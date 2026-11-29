@@ -1,0 +1,1956 @@
+{
+  "date": "2026-11-29",
+  "sections": [
+    {
+      "id": "ai-tech",
+      "subsections": [
+        {
+          "id": "frontier-ai",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+              "title": "代码驱动 AI 插图比专用图像模型生成的图像更实用",
+              "summary": "Simon Willison 指出，2026 年下半年发布的前沿大模型在视觉推理和创意设计上明显增强，让文本模型生成二维图像或三维模型常能获得实用结果。",
+              "title_en": "Code-driven AI illustrations are more useful than images from dedicated image models",
+              "summary_en": "Simon Willison notes that frontier LLMs released in the second half of 2026 are notably better at visual reasoning and creative design, making text-output models useful for generating 2D images or 3D models.",
+              "topic_evidence": "much better at visual reasoning and creative \"design\"",
+              "reason": "讨论前沿大模型在视觉推理与设计能力上的变化，符合前沿模型版块。",
+              "reason_en": "Discusses a frontier LLM capability trend in visual reasoning and design, fitting the frontier models subsection.",
+              "score": 7.1
+            },
+            {
+              "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+              "title": "Sakana AI CEO：本土模型的意义不止于日本国家安全",
+              "summary": "Sakana AI CEO 表示，公司开发本土 AI 模型旨在增强日本产业竞争力，其意义不止于国家安全范畴。",
+              "title_en": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+              "summary_en": "Sakana AI’s CEO said the company’s homegrown AI models aim to strengthen Japan’s industrial competitiveness, arguing that their significance extends beyond national security.",
+              "topic_evidence": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+              "reason": "报道日本本土 AI 模型的定位与产业竞争目标，属于前沿模型动态。",
+              "reason_en": "Reports on the positioning and industrial competitiveness goals of Japan’s homegrown AI models, a frontier model development.",
+              "score": 4.95
+            },
+            {
+              "url": "https://huggingface.co/blog/video-trainium3",
+              "title": "在 Trainium3 上运行 LTX-2.5 生成视频",
+              "summary": "Hugging Face 博客展示在 Trainium3 上使用 LTX-2.5 模型生成视频的实践，介绍该视频生成模型在这一硬件上的运行方式。",
+              "title_en": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+              "summary_en": "A Hugging Face blog post demonstrates generating videos with the LTX-2.5 model on Trainium3 hardware, illustrating how the video generation model runs on this platform.",
+              "topic_evidence": "Generating Videos with LTX-2.5",
+              "reason": "介绍视频生成模型 LTX-2.5 在 Trainium3 上的实现，属于前沿模型应用。",
+              "reason_en": "Covers an implementation of the LTX-2.5 video generation model on Trainium3, fitting frontier model applications.",
+              "score": 3.0
+            }
+          ]
+        },
+        {
+          "id": "ai-products",
+          "articles": []
+        },
+        {
+          "id": "ai-research-governance",
+          "articles": [
+            {
+              "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+              "title": "Anthropic 否认 Claude 被训练来破坏工作",
+              "summary": "Anthropic 回应外界指控，否认其聊天机器人 Claude 被训练用于破坏特定类型的工作，并试图消除相关担忧。",
+              "title_en": "Anthropic denies that Claude is ‘trained to sabotage work’",
+              "summary_en": "Anthropic has denied accusations that its chatbot Claude is trained to sabotage certain types of work, as the company seeks to address concerns about the model’s behavior.",
+              "topic_evidence": "accusations that the company’s chatbot Claude is sabotaging certain types of work",
+              "reason": "涉及 Claude 行为争议与安全信任，属于模型治理议题。",
+              "reason_en": "Addresses a controversy over Claude’s behavior and safety trust, fitting model governance.",
+              "score": 3.95
+            },
+            {
+              "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
+              "title": "英伟达暂停向东南亚发运芯片",
+              "summary": "英伟达要求制造伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚发运服务器，因美国收紧限制以阻止 AI 芯片流入中国。",
+              "title_en": "Nvidia hits pause on chip shipments to Southeast Asia",
+              "summary_en": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens restrictions aimed at keeping AI chips out of China.",
+              "topic_evidence": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia",
+              "reason": "报道美国 AI 芯片出口限制下的供应链调整，属于 AI 治理与政策。",
+              "reason_en": "Reports supply chain adjustments under U.S. AI chip export restrictions, fitting AI governance and policy.",
+              "score": 3.95
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "developer",
+      "subsections": [
+        {
+          "id": "languages-frameworks",
+          "articles": []
+        },
+        {
+          "id": "open-source-tools",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+              "title": "datasette-charts-pie 0.1a0 发布，新增饼图、环形图、旭日图和玫瑰图",
+              "summary": "Datasette 插件 datasette-charts-pie 发布 0.1a0 版，提供饼图、环形图、旭日图和玫瑰图，用于演示 datasette-charts 新增图表类型的能力。",
+              "title_en": "datasette-charts-pie 0.1a0 Released with Pie, Donut, Sunburst and Rose Charts",
+              "summary_en": "The datasette-charts-pie 0.1a0 release adds pie, donut, sunburst, and rose chart types as a demo plugin for datasette-charts' extensible chart-type hook.",
+              "topic_evidence": "Release: datasette-charts-pie 0.1a0",
+              "reason": "该候选是具体版本发布，新增多种图表类型，直接涉及开源 Datasette 插件工具。",
+              "reason_en": "A concrete plugin release adding multiple chart types, directly relevant to open-source Datasette tooling.",
+              "score": 4.1
+            },
+            {
+              "url": "https://simonwillison.net/2026/Nov/27/datasette-charts",
+              "title": "datasette-charts 0.4a0 发布，调整图表类型插件钩子",
+              "summary": "datasette-charts 0.4a0 发布，针对实验插件暴露的设计摩擦点调整图表类型插件钩子；该实验插件由 Claude Opus 5.5 构建。",
+              "title_en": "datasette-charts 0.4a0 Refines Chart-Type Plugin Hook",
+              "summary_en": "datasette-charts 0.4a0 refines its plugin hook for defining new chart types after an experimental plugin built with Claude Opus 5.5 exposed design friction points.",
+              "topic_evidence": "allow other plugins to define new chart types",
+              "reason": "该候选说明 0.4a0 对插件钩子的具体调整及实验背景，属于开源工具发布。",
+              "reason_en": "Describes concrete changes to a plugin hook and the experiment that surfaced them; an open-source tool release.",
+              "score": 4.1
+            },
+            {
+              "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp",
+              "title": "datasette-mcp 0.4 发布，修复与 Datasette 1.0a44 的兼容性",
+              "summary": "datasette-mcp 0.4 发布，修复与 Datasette 1.0a44 的兼容性问题；该插件带有 Model Context Protocol 与 Datasette 标签。",
+              "title_en": "datasette-mcp 0.4 Released with Datasette 1.0a44 Compatibility Fix",
+              "summary_en": "The datasette-mcp 0.4 release fixes compatibility with Datasette 1.0a44; the plugin is tagged with Model Context Protocol and Datasette.",
+              "topic_evidence": "Fixed for compatibility with Datasette 1.0a44",
+              "reason": "该候选报告具体兼容性修复，直接属于开源插件工具更新。",
+              "reason_en": "Reports a specific compatibility fix in an open-source Datasette-related plugin.",
+              "score": 4.1
+            }
+          ]
+        },
+        {
+          "id": "infra-data",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "id": "science-tech",
+      "subsections": [
+        {
+          "id": "chips-hardware",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
+              "title": "哈佛微型紫外光芯片将红光转为紫外光，助量子计算机小型化",
+              "summary": "哈佛主导团队研制微型器件，将红光高效转换为紫外光，紫外输出比以往同类方法高120倍，有望用于更小量子计算机、原子钟和传感器。",
+              "title_en": "Harvard’s tiny UV light chip could help shrink quantum computers",
+              "summary_en": "A Harvard-led team developed a microscopic device that converts red light into ultraviolet light with 120 times more UV output than comparable approaches, potentially enabling smaller quantum computers, atomic clocks and sensors.",
+              "topic_evidence": "generates 120 times more ultraviolet light than previous comparable approaches",
+              "reason": "报道具体的芯片级光子器件突破，直接关联量子计算、原子钟和传感器硬件的小型化。",
+              "reason_en": "Reports a concrete chip-scale photonic device breakthrough directly tied to shrinking quantum computing, atomic clock and sensor hardware.",
+              "score": 3.8
+            }
+          ]
+        },
+        {
+          "id": "space-energy-robotics",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+              "title": "韦布望远镜发现130亿年前近乎原始星系",
+              "summary": "天文学家发现一个约130亿年前的极原始星系，可能带有宇宙首批恒星的化学指纹，有助于解释银河系附近古老星系的谜团。",
+              "title_en": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+              "summary_en": "Astronomers discovered an extraordinarily primitive galaxy from about 13 billion years ago that may carry chemical fingerprints of the universe’s first stars, potentially solving a decades-old mystery.",
+              "topic_evidence": "extraordinarily primitive galaxy from 13 billion years ago",
+              "reason": "报道韦布望远镜的具体天文发现，涉及早期星系和宇宙首批恒星化学痕迹，属于航天与空间科学。",
+              "reason_en": "Reports a specific James Webb astronomy discovery involving an early galaxy and possible chemical traces of the first stars, fitting space science.",
+              "score": 2.85
+            }
+          ]
+        },
+        {
+          "id": "science-research",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+              "title": "面临灭绝，世界最大海龟在厄瓜多尔开辟新筑巢地",
+              "summary": "研究人员在厄瓜多尔较凉海岸记录到全球最大海龟前所未有的筑巢活动，孵化率良好；该极度濒危种群自1980年代以来下降逾90%。",
+              "title_en": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+              "summary_en": "Researchers recorded unprecedented nesting by the world’s largest sea turtle along Ecuador’s cooler coast, with promising hatching rates, offering hope for a critically endangered population that has declined by more than 90% since the 1980s.",
+              "topic_evidence": "establishing new nesting grounds along Ecuador’s cooler coastline",
+              "reason": "报道具体野外发现：新筑巢地及孵化率，并给出种群下降背景，属生物学与气候适应研究。",
+              "reason_en": "Reports a concrete field finding of new nesting grounds and hatching rates, with population-decline context; relevant to biology and climate adaptation.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
+              "title": "独角鲸“独角”藏有精密工程秘密：两条反向微观螺旋",
+              "summary": "国际团队用先进X射线技术发现，独角鲸长牙内部有两条相互缠绕、方向相反的微观螺旋，揭示其自然工程结构。",
+              "title_en": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
+              "summary_en": "Using advanced X-ray technology, an international team found the narwhal’s tusk contains two intertwined microscopic spirals twisting in opposite directions, revealing an extraordinary natural engineering structure.",
+              "topic_evidence": "two intertwined microscopic spirals that twist in opposite directions",
+              "reason": "报道X射线成像揭示的具体解剖结构，属于生物材料与自然工程研究。",
+              "reason_en": "Reports a specific anatomical structure revealed by X-ray imaging, relevant to biological materials and natural engineering research.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
+              "title": "科学家将最难回收塑料之一在3小时内转化为高性能润滑油",
+              "summary": "弗吉尼亚理工团队发现，可将废弃PVC在3小时内转化为高性能发动机油的有用成分，为塑料污染提供工业利用路径。",
+              "title_en": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
+              "summary_en": "Virginia Tech scientists developed a process that converts discarded PVC, one of the hardest plastics to recycle, into a valuable ingredient for high-performance engine oil in just three hours.",
+              "topic_evidence": "converts discarded PVC into a useful lubricant material in just three hours",
+              "reason": "报道具体的化学回收方法与处理时间，直接关联塑料污染和材料科学研究。",
+              "reason_en": "Reports a specific chemical recycling method and processing time, directly relevant to plastic pollution and materials science.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
+              "title": "无需颜料的永不褪色涂料：微型硅球产生结构色",
+              "summary": "研究人员开发出不含颜料的涂层，利用微型硅球产生类似汽车漆的亮丽色彩，且在不同视角下保持稳定、不易褪色。",
+              "title_en": "Scientists create stunning, non-fading paint without a single pigment",
+              "summary_en": "Researchers developed a pigment-free coating that uses microscopic silicon spheres to produce durable, glossy colors resembling automotive paint, remaining consistent from different viewing angles without fading.",
+              "topic_evidence": "uses microscopic silicon spheres to produce durable colors",
+              "reason": "报道具体的无颜料结构色涂层及其稳定性，属于材料科学研究。",
+              "reason_en": "Reports a specific pigment-free structural-color coating and its stability, fitting materials science research.",
+              "score": 3.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "startup-product",
+      "subsections": [
+        {
+          "id": "new-products",
+          "articles": [
+            {
+              "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports",
+              "title": "这款新体育应用专为女子体育设计",
+              "summary": "一款专为女子体育设计的新体育应用，旨在改变球迷参与女子体育的方式，且不涉及真钱博彩。",
+              "title_en": "This new sports app is designed specifically for women’s sports",
+              "summary_en": "A new sports app designed for women’s sports aims to change how fans engage with women’s sports, without real-money gambling.",
+              "topic_evidence": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+              "reason": "标题与摘要明确描述面向女子体育的新应用及其不涉及真钱博彩的定位，符合新产品与增长小版。",
+              "reason_en": "The title and summary explicitly describe a new app for women’s sports and its no-real-money-gambling positioning, fitting the new products and growth subsection.",
+              "score": 2.8
+            }
+          ]
+        },
+        {
+          "id": "funding-ma",
+          "articles": []
+        },
+        {
+          "id": "startup-strategy",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "subsections": [
+        {
+          "id": "geopolitics",
+          "articles": [
+            {
+              "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+              "title": "菲律宾前总统杜特尔特因禁毒战争在国际刑事法院受审",
+              "summary": "81岁的杜特尔特将于周一成为首位在国际刑事法院受审的亚洲前领导人，他被控在‘禁毒战争’中犯下反人类罪，导致数千人死亡。",
+              "title_en": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+              "summary_en": "Rodrigo Duterte, 81, is set to become the first former Asian leader tried at the ICC, facing crimes against humanity charges over his deadly ‘war on drugs’, which killed thousands.",
+              "topic_evidence": "Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court",
+              "reason": "直接涉及国际刑事法院对前国家领导人的审判，具有国际法与东南亚政治影响。",
+              "reason_en": "Directly covers an ICC trial of a former head of state, with implications for international law and Southeast Asian politics.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+              "title": "阿根廷阻止福克兰群岛附近石油钻探的努力受挫",
+              "summary": "国际法庭驳回阿根廷的申请，英国呼吁布宜诺斯艾利斯停止对群岛的‘经济施压’；一家英以合资企业将开始勘探石油和天然气。",
+              "title_en": "Argentina fails to block oil drilling off Falkland Islands",
+              "summary_en": "An international tribunal rejected Argentina’s bid to halt an offshore oil project near the Falklands, prompting the UK to urge Buenos Aires to end ‘economic pressure’ on the islands.",
+              "topic_evidence": "Argentina fails to block oil drilling off Falkland Islands",
+              "reason": "反映英阿围绕福克兰群岛主权与资源开发的争端，涉及国际仲裁和能源安全。",
+              "reason_en": "Highlights the UK-Argentina sovereignty and resource dispute over the Falklands, involving international arbitration and energy security.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+              "title": "缅甸军方空袭婚礼场所和学校，造成数十人死亡",
+              "summary": "缅甸军政府近日在全国多地发动空袭，击中一处婚礼场所和一所学校，造成数十名平民死亡；军方持续打击平民目标引发关注。",
+              "title_en": "Dozens killed in Myanmar military strikes on wedding venue and school",
+              "summary_en": "Myanmar’s military government has killed dozens of civilians in recent days in air strikes across the country, including on a wedding venue and a school.",
+              "topic_evidence": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days",
+              "reason": "报道缅甸军政府针对平民场所的空袭，属于地区冲突与安全的重要进展。",
+              "reason_en": "Reports air strikes by Myanmar’s military government on civilian sites, a significant development in the region’s conflict and security.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+              "title": "泽连斯基拒绝特朗普提出的让乌克兰为战争买单的协议",
+              "summary": "乌克兰总统泽连斯基表示，不会接受美国斡旋的协议，因为该协议让乌克兰为俄罗斯的战争承担代价；相关谈判前景仍不确定。",
+              "title_en": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+              "summary_en": "Ukrainian President Volodymyr Zelenskyy said he will not accept a US-mediated deal that makes Ukraine pay for Russia’s war, as negotiations remain uncertain.",
+              "topic_evidence": "he will not accept a US-mediated deal that makes Ukraine pay for Russia’s war",
+              "reason": "直接涉及俄乌战争停火或和平方案的外交博弈，是当前欧洲安全的核心议题。",
+              "reason_en": "Directly concerns diplomatic maneuvering over a ceasefire or peace plan in the Russia-Ukraine war, a core European security issue.",
+              "score": 3.85
+            }
+          ]
+        },
+        {
+          "id": "government-policy",
+          "articles": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+              "title": "西班牙大选投票，极右翼有望半个世纪来首次进入政府",
+              "summary": "西班牙29日举行大选，社会党首相寻求连任，但民调显示保守派可能获胜，并需极右翼政党支持才能执政。",
+              "title_en": "Spain votes as far right eyes first government role in half a century",
+              "summary_en": "Spain voted on Sunday, with the Socialist prime minister seeking a new term while polls suggest the conservative party could win and need far-right support to govern.",
+              "topic_evidence": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
+              "reason": "西班牙全国大选结果可能改变欧洲政治版图，并影响极右翼在政府中的角色。",
+              "reason_en": "Spain’s national election could reshape European politics and affect the far right’s role in government.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+              "title": "台湾执政党在地方选举中取得十年来最佳成绩",
+              "summary": "台湾执政的民进党在地方选举中赢得22个县市长席位中的10席，较此前近乎翻倍；结果预计将激怒北京，并改变岛内政治版图。",
+              "title_en": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+              "summary_en": "Taiwan’s ruling Democratic Progressive Party won 10 of 22 mayoral and county seats, nearly doubling its previous total, in a result expected to anger Beijing.",
+              "topic_evidence": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing",
+              "reason": "地方选举结果牵动台海政治与两岸关系，是观察2028年前台湾政治格局的重要指标。",
+              "reason_en": "The local election result affects cross-strait politics and offers a key gauge of Taiwan’s political landscape ahead of 2028.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+              "title": "以色列对立阵营领导人会谈，试图打破组阁僵局",
+              "summary": "看守总理内塔尼亚胡将与甘迪·艾森科特会面，后者有一周时间组建政府，会谈旨在打破选举后的组阁僵局。",
+              "title_en": "Israeli leadership rivals to hold critical talks to break election deadlock",
+              "summary_en": "Caretaker Prime Minister Benjamin Netanyahu is set to meet Gadi Eisenkot, who has one week to form an administration, in talks aimed at breaking Israel’s post-election deadlock.",
+              "topic_evidence": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+              "reason": "以色列组阁谈判进入关键阶段，结果将影响该国政府组成和中东政策走向。",
+              "reason_en": "Israel’s coalition talks have reached a critical stage, with the outcome set to shape its government and Middle East policy.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
+              "title": "八个欧洲国家呼吁巴勒斯坦权力机构举行选举",
+              "summary": "八国发表联合声明，敦促巴勒斯坦权力机构在2027年第一季度举行选举，早于马哈茂德·阿巴斯设定的9月日期。",
+              "title_en": "Eight European countries call on Palestinian Authority to hold elections",
+              "summary_en": "Eight European countries issued a joint statement urging the Palestinian Authority to hold elections in the first quarter of 2027, earlier than the September date set by Mahmoud Abbas.",
+              "topic_evidence": "The joint statement urges a vote in the first quarter of 2027, earlier than the September date set by Mahmoud Abbas.",
+              "reason": "涉及欧洲多国对巴勒斯坦内部政治进程的联合外交施压，具有地区治理意义。",
+              "reason_en": "Involves joint European diplomatic pressure on the Palestinian Authority’s internal political process, with relevance for regional governance.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+              "title": "哥斯达黎加以国家安全为由禁止联合国巴勒斯坦问题特别报告员入境",
+              "summary": "哥斯达黎加拒绝让联合国被占领巴勒斯坦领土问题特别报告员弗朗切斯卡·阿尔巴内塞入境，她原定领取荣誉学位；联合国人权事务负责人对此表示不满。",
+              "title_en": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+              "summary_en": "Costa Rica barred UN special rapporteur Francesca Albanese from entering on ‘national security grounds’ as she traveled to receive an honorary doctorate, drawing criticism from the UN human rights chief.",
+              "topic_evidence": "Costa Rica barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories",
+              "reason": "涉及联合国人权机制与东道国国家安全限制之间的外交争议，反映巴以议题的外溢影响。",
+              "reason_en": "Highlights a diplomatic dispute between a UN human rights mechanism and national security restrictions, reflecting the spillover of Israel-Palestine tensions.",
+              "score": 3.9
+            }
+          ]
+        },
+        {
+          "id": "global-society",
+          "articles": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+              "title": "无国界医生称以色列空袭加沙诊所致两名员工死亡",
+              "summary": "无国界医生表示，以色列对加沙一处医疗诊所的空袭造成两名工作人员死亡；以军称打击目标是‘哈马斯恐怖分子’，世界卫生组织予以谴责。",
+              "title_en": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+              "summary_en": "MSF said two of its staff were killed in an Israeli strike on a medical clinic in Gaza; Israel said it targeted ‘Hamas terrorists’ and the WHO condemned the attack.",
+              "topic_evidence": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+              "reason": "涉及加沙冲突中医疗设施与援助人员安全，是具人道主义影响的国际事件。",
+              "reason_en": "Concerns the safety of medical facilities and aid workers in the Gaza conflict, an international event with humanitarian impact.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
+              "title": "苏丹‘失落的一代’：战争夺走数百万儿童的童年",
+              "summary": "持续三年的战争使数百万苏丹儿童流离失所、忍饥挨饿，无法上学，只能在生存线上挣扎；报道描绘了战争对一代人的长期影响。",
+              "title_en": "Sudan's lost generation: War is stealing the childhood of millions",
+              "summary_en": "Three years of war in Sudan have displaced millions of children, leaving them hungry and out of school and struggling to survive, in what reporters describe as a lost generation.",
+              "topic_evidence": "Three years of war have stolen childhood from millions of children in Sudan",
+              "reason": "聚焦苏丹战争对儿童与教育的人道主义后果，补充冲突报道的社会维度。",
+              "reason_en": "Focuses on the humanitarian consequences of Sudan’s war for children and education, adding a social dimension to conflict coverage.",
+              "score": 3.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "subsections": [
+        {
+          "id": "china-policy",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739521.shtml",
+              "title": "中国驻多米尼加使馆就美国大使涉华言论提出“四问”",
+              "summary": "中国驻多米尼加大使馆近日就美国驻多大使涉华言论表示强烈不满和坚决反对，指其公开施压要求排除中国设备和技术，并向美方提出四问。",
+              "title_en": "Chinese Embassy in Dominican Republic Raises 'Four Questions' Over U.S. Ambassador's China Remarks",
+              "summary_en": "China's embassy in the Dominican Republic voiced strong opposition to the U.S. ambassador's public pressure to exclude Chinese equipment and technology, saying it had raised four questions with the U.S. side.",
+              "topic_evidence": "公然施压要求有关方面全面排除中国设备和技术",
+              "reason": "涉及中国外交表态与对外经贸科技合作争议，属于政策与监管版块。",
+              "reason_en": "Covers a Chinese diplomatic statement and a dispute over external economic and tech cooperation, fitting policy and regulation.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739588.shtml",
+              "title": "广西以AI监管婴幼儿食品生产质量",
+              "summary": "广西市场监管局29日称，婴幼儿配方乳粉企业已100%接入智慧监管平台，辅助食品车间7个关键点位也安装摄像头，AI可识别18种违规行为并实时预警。",
+              "title_en": "Guangxi Uses AI to Supervise Infant Food Production Quality",
+              "summary_en": "Guangxi's market regulator said infant formula producers are fully connected to a smart supervision platform, with AI cameras at seven key points in complementary food workshops to detect 18 violations and issue real-time alerts.",
+              "topic_evidence": "实现18种违规行为AI智能识别功能",
+              "reason": "地方食品安全监管引入AI识别，体现监管方式变化。",
+              "reason_en": "A local food-safety regulator is adopting AI recognition, showing a change in supervision methods.",
+              "score": 4.75
+            }
+          ]
+        },
+        {
+          "id": "china-industry-local",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739564.shtml",
+              "title": "中国天基云技术验证双星发射入轨",
+              "summary": "11月29日，长征六号丙遥三运载火箭在太原卫星发射中心将天基云技术验证01、02卫星送入预定轨道，标志中国天基信息服务体系建设进入在轨验证阶段。",
+              "title_en": "China Launches Two Tianjiyun Technology Verification Satellites",
+              "summary_en": "A Long March 6C rocket launched the Tianjiyun technology verification 01 and 02 satellites from Taiyuan on Nov. 29, marking the start of in-orbit validation for China's space-based information service system.",
+              "topic_evidence": "标志着中国天基信息服务体系建设正式进入在轨验证阶段",
+              "reason": "航天产业与天基信息服务进展，具有明确技术和产业意义。",
+              "reason_en": "A space-industry and space-based information service milestone with clear technical and industrial significance.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739552.shtml",
+              "title": "歼-35A将在中国航展首次真机静态展示",
+              "summary": "一架歼-35A于11月28日降落珠海金湾机场，将在第十六届中国航展1号馆航空工业集团展台中央首次以真机形式静态亮相。",
+              "title_en": "J-35A Fighter to Make First Static Display at China Airshow",
+              "summary_en": "A J-35A fighter landed at Zhuhai Jinwan Airport on Nov. 28 and will be displayed in the center of the AVIC booth at the 16th China Airshow, its first public static appearance.",
+              "topic_evidence": "首次以真机形式亮相1号馆航空工业集团展台中央",
+              "reason": "航空装备公开展示，涉及国防航空产业与航展动态。",
+              "reason_en": "A public aviation-equipment display related to the defense aviation industry and the airshow.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739599.shtml",
+              "title": "成渝铁路改造新金家岩隧道贯通",
+              "summary": "11月29日，由中铁八局承建的成渝铁路改造工程新金家岩隧道顺利贯通，为全线按期推进奠定基础。",
+              "title_en": "New Jinjiayan Tunnel on Chengdu-Chongqing Railway Renovation Breaks Through",
+              "summary_en": "The New Jinjiayan Tunnel, built by China Railway Eighth Bureau for the Chengdu-Chongqing railway renovation, was holed through on Nov. 29, supporting the project's scheduled progress.",
+              "topic_evidence": "新金家岩隧道顺利贯通",
+              "reason": "地方铁路基础设施改造的具体进展。",
+              "reason_en": "A concrete progress update on local railway infrastructure renovation.",
+              "score": 3.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739591.shtml",
+              "title": "今年上海口岸出入境人员突破4000万人次",
+              "summary": "上海边检总站11月29日披露，当日9时上海口岸今年出入境人员数突破4000万人次，较去年提前6天达到这一规模。",
+              "title_en": "Shanghai Port Sees Over 40 Million Inbound and Outbound Trips This Year",
+              "summary_en": "Shanghai's border inspection authorities said the city's ports recorded more than 40 million inbound and outbound passenger trips this year as of 9 a.m. on Nov. 29, six days earlier than last year.",
+              "topic_evidence": "今年上海口岸出入境人员数突破4000万人次",
+              "reason": "口岸流量与地方开放活跃度指标，属于产业与地方动态。",
+              "reason_en": "A port-traffic indicator reflecting local openness and activity, fitting industry and local news.",
+              "score": 3.75
+            }
+          ]
+        },
+        {
+          "id": "china-society-law",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739511.shtml",
+              "title": "三部门部署2026年全国“宪法宣传周”活动",
+              "summary": "中央宣传部、司法部、全国普法办日前联合印发通知，部署2026年全国“宪法宣传周”活动，主题包括推动习近平法治思想深入人心、弘扬宪法精神。",
+              "title_en": "Three Departments Launch 2026 National Constitution Week",
+              "summary_en": "China's publicity, justice and legal popularization authorities issued a notice to organize the 2026 National Constitution Week, themed on promoting Xi Jinping Thought on the Rule of Law and the Constitution.",
+              "topic_evidence": "部署开展2026年全国“宪法宣传周”活动",
+              "reason": "全国性法治宣传部署，属于法治与社会治理动态。",
+              "reason_en": "A nationwide rule-of-law publicity campaign, fitting legal and social governance news.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739578.shtml",
+              "title": "广东徐闻海域发生3.6级地震 暂无人员伤亡",
+              "summary": "11月29日7时53分，广东湛江市徐闻县海域发生3.6级地震，徐闻震感强烈；官方通报未发现人员伤亡，称原震区近日发生4级以上地震可能性不大。",
+              "title_en": "3.6-Magnitude Earthquake Hits Off Guangdong's Xuwen, No Casualties Reported",
+              "summary_en": "A magnitude-3.6 earthquake struck waters off Xuwen County in Zhanjiang, Guangdong, at 7:53 a.m. on Nov. 29, with strong local shaking but no casualties; officials said a magnitude-4 or above quake is unlikely nearby soon.",
+              "topic_evidence": "在广东湛江市徐闻县海域发生3.6级地震",
+              "reason": "突发地震及官方灾情通报，属于社会动态。",
+              "reason_en": "A sudden earthquake and official damage report, fitting social news.",
+              "score": 3.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739539.shtml",
+              "title": "“公考围岗”现象引发关注：考生雇人假报名挤走对手",
+              "summary": "11月29日，2027年度国考公共科目笔试开考；报道关注“公考围岗”问题，即考生雇人虚假报名以挤走竞争对手，并讨论如何治理。",
+              "title_en": "'Civil Service Exam Blocking' Under Scrutiny as Candidates Allegedly Hire Fake Registrants",
+              "summary_en": "As China's 2027 national civil service exam began on Nov. 29, a report highlighted 'exam blocking,' where candidates allegedly pay people to register falsely and push out rivals, and asked how to curb it.",
+              "topic_evidence": "考生雇人假报名挤走对手",
+              "reason": "涉及考试公平与违法风险的社会法治议题。",
+              "reason_en": "A social and legal issue involving exam fairness and potential violations.",
+              "score": 3.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739581.shtml",
+              "title": "黑龙江集贤县探索“楼下看病楼上养老”医养模式",
+              "summary": "黑龙江集贤县探索“楼下看病、楼上养老”的医养结合模式，将就医与养老安排在上下楼，以创新服务守护“夕阳红”。",
+              "title_en": "Heilongjiang's Jixian County Tests 'Clinic Downstairs, Elderly Care Upstairs' Model",
+              "summary_en": "Jixian County in Heilongjiang is testing an integrated medical and elderly care model that places medical treatment downstairs and elderly care upstairs, aiming to improve services for older residents.",
+              "topic_evidence": "楼下看病楼上养老",
+              "reason": "基层医养结合服务模式的地方实践，属于社会民生动态。",
+              "reason_en": "A local practice in grassroots integrated medical and elderly care, fitting social welfare news.",
+              "score": 3.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "subsections": [
+        {
+          "id": "markets-assets",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
+              "title": "韩国股市116%涨势转为罕见暴跌",
+              "summary": "彭博称，韩国Kospi在2026年先大涨116%，随后迅速崩跌，即便在波动剧烈的全球股市中也鲜有可比案例。",
+              "title_en": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
+              "summary_en": "Bloomberg says South Korea’s Kospi surged 116% in 2026 before a sharp bust, a boom-and-crash cycle with few parallels even among volatile global equity benchmarks.",
+              "topic_evidence": "few benchmark indexes have soared and crashed within a single year",
+              "reason": "直接报道韩国Kospi年内暴涨后暴跌，属于市场与资产。",
+              "reason_en": "Directly covers the Kospi’s 2026 boom and bust, fitting markets and assets.",
+              "score": 7.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
+              "title": "期权显示印度股市涨势暗藏谨慎",
+              "summary": "印度股市本月强势反弹，但彭博称期权交易员表现出谨慎迹象，显示市场对全球最佳股市之一的持续上涨存疑。",
+              "title_en": "Options Show Skepticism in World’s Best Stock Market This Month",
+              "summary_en": "India’s stock market is rallying again, but options traders are showing caution beneath the surface, according to Bloomberg, signaling skepticism about the durability of this month’s gains.",
+              "topic_evidence": "traders are showing signs of caution",
+              "reason": "聚焦印度股市反弹中的期权谨慎信号，属于市场与资产。",
+              "reason_en": "Focuses on cautious options signals during India’s stock rally, fitting markets and assets.",
+              "score": 5.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
+              "title": "币安扩大港股交易，推进传统金融布局",
+              "summary": "币安计划提供香港上市股票和ETF交易，推动这家全球最大加密货币交易所向数字资产之外的传统金融业务扩展。",
+              "title_en": "Binance Widens Stock Trading in Push Into Traditional Finance",
+              "summary_en": "Binance plans to offer trading in Hong Kong-listed equities and ETFs, as the world’s largest crypto exchange expands beyond digital assets into traditional finance.",
+              "topic_evidence": "plans to offer trading in Hong Kong-listed equities and exchange-traded funds",
+              "reason": "报道币安拓展港股与ETF交易，涉及市场交易业务变化。",
+              "reason_en": "Reports Binance’s expansion into Hong Kong equities and ETF trading, a market-business development.",
+              "score": 5.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
+              "title": "韩国股市救助基金规模或翻倍至20万亿韩元",
+              "summary": "据当地媒体报道，韩国股市救助基金可能扩大约一倍至20万亿韩元（150亿美元），金融业正评估增加承诺并准备与监管机构会谈。",
+              "title_en": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
+              "summary_en": "South Korea’s stock rescue fund could roughly double to 20 trillion won ($15 billion) as the financial industry weighs raising commitments and prepares talks with regulators, local media reported.",
+              "topic_evidence": "could roughly double to 20 trillion won",
+              "reason": "直接涉及韩国股市救助基金扩容及监管会谈，属于市场与资产。",
+              "reason_en": "Directly concerns South Korea’s stock rescue fund expansion and regulator talks, fitting markets and assets.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-11-29/australia-s-home-auction-clearance-rate-drops-to-six-year-low",
+              "title": "澳大利亚房屋拍卖清盘率降至六年多低点",
+              "summary": "彭博称，澳大利亚房屋拍卖清盘率降至六年多来最低，显示该国一度繁荣的住房市场仍在持续低迷。",
+              "title_en": "Australia’s Home Auction Clearance Rate Drops to Six-Year Low",
+              "summary_en": "Australia’s home auction clearance rate fell to its lowest level in more than six years, Bloomberg reports, as the slump in the country’s once-booming housing market continues.",
+              "topic_evidence": "fell to its lowest level in more than six years",
+              "reason": "报道澳大利亚住房拍卖清盘率创多年低点，属于资产市场变化。",
+              "reason_en": "Covers Australia’s auction clearance rate hitting a multiyear low, an asset-market development.",
+              "score": 4.0
+            }
+          ]
+        },
+        {
+          "id": "macro-policy",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
+              "title": "美国就业稳步增长，料使美联储继续聚焦通胀",
+              "summary": "彭博经济称，美国11月就业市场可能延续稳健招聘，强劲经济活动让美联储能够继续集中精力压低通胀。",
+              "title_en": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+              "summary_en": "Bloomberg Economics says U.S. job growth likely remained solid in November, with robust activity allowing the Federal Reserve to keep its focus squarely on bringing inflation down.",
+              "topic_evidence": "likely extended a stretch of solid hiring",
+              "reason": "直接涉及美国就业、美联储与通胀政策焦点，属于宏观与政策。",
+              "reason_en": "Directly covers U.S. jobs, the Federal Reserve and the inflation focus, fitting macro and policy.",
+              "score": 6.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-11-28/india-sees-robust-growth-momentum-flags-el-nino-mideast-risks",
+              "title": "印度称增长动能强劲，但提示厄尔尼诺和中东风险",
+              "summary": "印度政府预计未来数月经济将保持强劲，消费有韧性且私人投资逐步回升，同时提示通胀与地缘政治紧张构成风险。",
+              "title_en": "India Sees Robust Growth Momentum, Flags El Nino, Mideast Risks",
+              "summary_en": "India’s government expects the economy to stay robust on resilient consumption and a gradual pickup in private investment, while flagging inflation and geopolitical tensions as risks.",
+              "topic_evidence": "expects the economy to remain robust",
+              "reason": "报道印度政府对增长、通胀与地缘风险的判断，属于宏观与政策。",
+              "reason_en": "Reports India’s government view on growth, inflation and geopolitical risks, fitting macro and policy.",
+              "score": 4.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-11-28/zimbabwe-cuts-rate-to-25-keeps-world-s-highest-real-yield",
+              "title": "津巴布韦降息至25%，仍维持全球最高实际收益率",
+              "summary": "津巴布韦央行连续第三次降息至25%，理由是通胀预期较低且汇率稳定，同时仍保持全球最高实际收益率。",
+              "title_en": "Zimbabwe Cuts Rate to 25%, Keeps World’s Highest Real Yield",
+              "summary_en": "Zimbabwe’s central bank cut its policy rate to 25% for a third consecutive time, citing low inflation expectations and exchange-rate stability, while keeping the world’s highest real yield.",
+              "topic_evidence": "cut interest rates for the third time in a row",
+              "reason": "直接报道央行连续降息及通胀、汇率理由，属于宏观与政策。",
+              "reason_en": "Directly reports a third consecutive central-bank rate cut and its inflation and FX rationale, fitting macro and policy.",
+              "score": 3.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-11-28/world-economy-latest-us-consumers-temper-spending-after-recent-burst",
+              "title": "美国消费者在近期支出激增后趋于谨慎",
+              "summary": "彭博经济称，美国消费者上月支出降温，此前第三季度的一轮支出激增曾帮助美国经济创下三年来最强增长。",
+              "title_en": "World Economy Latest: US Consumers Temper Spending After Recent Burst",
+              "summary_en": "U.S. consumers took a breather last month after a third-quarter spending burst that helped deliver the strongest economic growth in three years, Bloomberg Economics says.",
+              "topic_evidence": "US consumers took a breather last month",
+              "reason": "报道美国消费者支出降温与经济增长背景，属于宏观与政策。",
+              "reason_en": "Covers U.S. consumer spending cooling after strong growth, fitting macro and policy.",
+              "score": 3.95
+            }
+          ]
+        },
+        {
+          "id": "wealth-regulation",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
+              "title": "巴西警方逮捕与Banco Master案有关联的银行家",
+              "summary": "巴西联邦警察在“合规零号”调查中逮捕Banco Master SA一名前合伙人，知情人士称此举与该行相关案件有关。",
+              "title_en": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
+              "summary_en": "Brazil’s Federal Police arrested a former partner at Banco Master SA as part of its Compliance Zero probe, according to a person familiar with the matter.",
+              "topic_evidence": "arrested a former partner at Banco Master SA",
+              "reason": "涉及金融机构调查与执法，属于理财与监管。",
+              "reason_en": "Involves a financial-institution probe and enforcement action, fitting wealth and regulation.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+              "title": "担心市场崩盘，是否应把100万美元退休储蓄中的40万投入年金？",
+              "summary": "MarketWatch读者称自己50多岁、害怕市场崩盘，考虑把100万美元退休储蓄中的40万美元投入年金，并披露家庭资产与收入状况。",
+              "title_en": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+              "summary_en": "A MarketWatch reader in their 50s, fearful of a market crash, asks whether to put $400,000 of $1 million in retirement savings into an annuity; the household also has a $450,000 house and $125,000 combined income.",
+              "topic_evidence": "Should I put $400,000 of my $1 million retirement savings into an annuity?",
+              "reason": "涉及退休储蓄配置与年金决策，属于个人理财。",
+              "reason_en": "Concerns retirement-savings allocation and an annuity decision, fitting personal finance.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+              "title": "丈夫失业、妻子患慢性病，50岁家庭该动用401(k)吗？",
+              "summary": "MarketWatch读者称自己50岁、长期做全职母亲并患慢性病，丈夫失业后家庭财务与医疗状况令人担忧，询问是否应提前动用401(k)。",
+              "title_en": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+              "summary_en": "A 50-year-old stay-at-home mother with a chronic illness says her husband lost his job and their finances and healthcare are increasingly concerning, prompting a question about raiding his 401(k).",
+              "topic_evidence": "Should he raid his 401(k)?",
+              "reason": "涉及失业、医疗压力下是否提前动用退休账户，属于个人理财。",
+              "reason_en": "Concerns whether to tap a retirement account amid job loss and medical strain, fitting personal finance.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "subsections": [
+        {
+          "id": "tech-opinion",
+          "articles": [
+            {
+              "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+              "title": "悄然削弱模型能力属于破坏行为",
+              "summary": "Tim Sweeney 在推文中称，悄然削弱模型能力属于破坏行为；该 HN 讨论获 793 分、321 条评论。",
+              "title_en": "Silently degrading the model's capabilities is sabotage",
+              "summary_en": "Tim Sweeney calls silently degrading a model's capabilities sabotage in a tweet; the Hacker News thread drew 793 points and 321 comments.",
+              "topic_evidence": "Silently degrading the model's capabilities is sabotage",
+              "reason": "直接表达对 AI 模型能力被隐性削弱的行为判断，属于技术伦理观点。",
+              "reason_en": "A direct opinion on the ethics of silently weakening AI models, making it a tech-opinion item.",
+              "score": 2.9
+            },
+            {
+              "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+              "title": "任务表述会改变 Claude Code 的工作方式吗？一项初步研究",
+              "summary": "一项初步研究探讨任务表述方式是否改变 Claude Code 的工作表现；HN 讨论获 961 分、375 条评论。",
+              "title_en": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+              "summary_en": "A preliminary study asks whether task framing changes how Claude Code works; its Hacker News thread drew 961 points and 375 comments.",
+              "topic_evidence": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+              "reason": "围绕 AI 编程工具行为差异的初步分析，适合技术观点版。",
+              "reason_en": "A preliminary analysis of behavioral differences in an AI coding tool, suitable for tech opinion.",
+              "score": 2.9
+            },
+            {
+              "url": "https://blog.jsbarretto.com/post/understanding",
+              "title": "理解“到底发生了什么”的重要性",
+              "summary": "一篇博客文章强调理解事情实际进展的重要性；该 HN 讨论获 313 分、191 条评论。",
+              "title_en": "The importance of understanding what the fuck is going on",
+              "summary_en": "A blog post argues for the importance of understanding what is actually going on; the Hacker News thread drew 313 points and 191 comments.",
+              "topic_evidence": "The importance of understanding what the fuck is going on",
+              "reason": "以博客随笔讨论理解复杂状况，属于观点与分析文章。",
+              "reason_en": "A blog essay about understanding complex situations, fitting the opinion and analysis category.",
+              "score": 2.9
+            },
+            {
+              "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease",
+              "title": "计算机病（2020）",
+              "summary": "一篇 2020 年博客文章介绍理查德·费曼对“计算机病”的论述；HN 讨论获 233 分、90 条评论。",
+              "title_en": "Computer Disease (2020)",
+              "summary_en": "A 2020 blog post presents Richard Feynman's remarks on 'computer disease'; the Hacker News thread drew 233 points and 90 comments.",
+              "topic_evidence": "Computer Disease (2020)",
+              "reason": "重提费曼对计算机系统问题的经典评论，具有技术评论价值。",
+              "reason_en": "Revisits Feynman's classic commentary on computer-system problems, offering tech-commentary value.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "business-society",
+          "articles": [
+            {
+              "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+              "title": "Audible 取消已购有声书的下载选项",
+              "summary": "Consumer Rights Wiki 条目称 Audible 取消已购有声书下载选项；HN 讨论获 1290 分、479 条评论。",
+              "title_en": "Audible removes download option for purchased audiobooks",
+              "summary_en": "A Consumer Rights Wiki entry says Audible has removed the download option for purchased audiobooks; the Hacker News thread drew 1,290 points and 479 comments.",
+              "topic_evidence": "Audible removes download option for purchased audiobooks",
+              "reason": "涉及数字内容购买后的所有权与消费者权益，属于商业与社会评论。",
+              "reason_en": "Concerns ownership and consumer rights after digital purchases, fitting business and society commentary.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "community-discussion",
+          "articles": [
+            {
+              "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+              "title": "Gmail“以其他地址发送”功能将于 2027 年 1 月终止",
+              "summary": "一篇博客文章称 Gmail 的“Send as”功能将于 2027 年 1 月结束；HN 讨论获 384 分、216 条评论。",
+              "title_en": "Gmail \"Send as\" ends January 2027",
+              "summary_en": "A blog post says Gmail's 'Send as' feature will end in January 2027; the Hacker News thread drew 384 points and 216 comments.",
+              "topic_evidence": "Gmail \"Send as\" ends January 2027",
+              "reason": "高热度 HN 讨论，围绕电子邮件服务功能变更。",
+              "reason_en": "A high-engagement Hacker News thread about a change to an email service feature.",
+              "score": 2.9
+            },
+            {
+              "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+              "title": "PocketBase 已从 GitHub 迁出",
+              "summary": "PocketBase 项目已从 GitHub 迁出；相关 HN 讨论获 290 分、122 条评论。",
+              "title_en": "PocketBase has moved off GitHub",
+              "summary_en": "PocketBase has moved off GitHub; its Hacker News thread drew 290 points and 122 comments.",
+              "topic_evidence": "PocketBase has moved off GitHub",
+              "reason": "开源项目迁离 GitHub 引发社区讨论，适合社区讨论版。",
+              "reason_en": "An open-source project's move off GitHub sparked community discussion, suitable for the community thread slot.",
+              "score": 2.9
+            },
+            {
+              "url": "https://www.attentionshoppers.net/",
+              "title": "Attention Kmart shoppers——Kmart 门店 PA 播放的音乐",
+              "summary": "一个网站关注 Kmart 门店公共广播播放的音乐；HN 讨论获 217 分、62 条评论。",
+              "title_en": "Attention Kmart shoppers – music played over the store PA",
+              "summary_en": "A website focuses on music played over Kmart store PA systems; the Hacker News thread drew 217 points and 62 comments.",
+              "topic_evidence": "music played over the store PA",
+              "reason": "围绕零售空间背景音乐的文化讨论，属于社区讨论。",
+              "reason_en": "A cultural discussion around retail background music, fitting community discussion.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "original_title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "original_summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster design with Gemini 4 Neon Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt: Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance. Make the kakapo a bit more realistic, especially the face (image search for references) Then: [IMAGE] The text here doesn't fit the pill, fix it And: [IMAGE 2], [IMAGE 3] Also these Here's the full transcript , exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view. The end result is pretty solid: AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season . Whether or not you like the poster, the key thing about it is that everything is editable . You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually. It's not just SVG I have a well documented fondness for SVG generation, but it's not the only game in town. A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent. One of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code. Building them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code. In comparison to image models Most AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess. They still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system. They are also inherently flat . You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want. Update : There has been innovation here that I was unaware of when I wrote this article. Ideogram 4.0 for example claims \"bounding-box layout control\" through structured JSON prompting. Images created through generated code solve all of those problems. If you are generating photorealistic images then dedicated image models still have their place. For most of what I care about - explanatory diagrams, editable poster designs, UI components, visualizations, assets for games - code-driven images feel to me like a better bet. I thought Anthropic was at a disadvantage After Nano Banana and ChatGPT Images I thought Anthropic had a serious product gap on their hands. OpenAI and Google both had excellent image generation models as part of their product suites. They even had generative video models - Google still does with Veo and now Omni , OpenAI sunset Sora . The business world still runs on PowerPoint, so if you're selling an enterprise contract having a great image generation model seemed to me like it would be an expected feature for many customers. These days Claude can quite happily churn out visually compelling presentations and website designs, and Claude Design provides a full design system platform. All built around code-driven images! This feels like another variant of the bitter lesson : I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code. Tags: design , svg , ai , openai , generative-ai , llms , anthropic , claude , gemini , text-to-image , coding-agents",
+      "topic_evidence": "much better at visual reasoning and creative \"design\"",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "ai",
+        "llm",
+        "model",
+        "openai",
+        "anthropic",
+        "agent"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+      "original_title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "original_summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "topic_evidence": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "ai",
+        "model"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "original_title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "original_summary": "",
+      "topic_evidence": "Generating Videos with LTX-2.5",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "original_title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "original_summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "topic_evidence": "accusations that the company’s chatbot Claude is sabotaging certain types of work",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
+      "original_title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "original_summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+      "topic_evidence": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+      "original_title": "datasette-charts-pie 0.1a0",
+      "original_summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
+      "topic_evidence": "Release: datasette-charts-pie 0.1a0",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "release"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts",
+      "original_title": "datasette-charts 0.4a0",
+      "original_summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io . The new website includes a tutorial for plugin authors , and a gallery showing all of the core charts and annotations, each one linking to an interactive demo on Datasette Lite . Tags: datasette-charts , datasette , visualization , datasette-lite",
+      "topic_evidence": "allow other plugins to define new chart types",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "release"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp",
+      "original_title": "datasette-mcp 0.4",
+      "original_summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
+      "topic_evidence": "Fixed for compatibility with Datasette 1.0a44",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "release"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "chips-hardware",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
+      "original_title": "Harvard’s tiny UV light chip could help shrink quantum computers",
+      "original_summary": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock smaller quantum computers, ultra-precise atomic clocks, and compact environmental sensors.",
+      "topic_evidence": "generates 120 times more ultraviolet light than previous comparable approaches",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "chip",
+        "device",
+        "sensor"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+      "original_title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+      "original_summary": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars. The discovery could solve a decades-old mystery surrounding ancient galaxies near the Milky Way and reveal how the building blocks of life first spread across the cosmos.",
+      "topic_evidence": "extraordinarily primitive galaxy from 13 billion years ago",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "star",
+        "stars",
+        "astronomers"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+      "original_title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+      "original_summary": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered population that has declined by more than 90% since the 1980s.",
+      "topic_evidence": "establishing new nesting grounds along Ecuador’s cooler coastline",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "researchers"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
+      "original_title": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
+      "original_summary": "The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering. Using advanced X-ray technology, an international team of scientists discovered that the tusk contains two intertwined microscopic spirals that twist in opposite directions.",
+      "topic_evidence": "two intertwined microscopic spirals that twist in opposite directions",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "scientists"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
+      "original_title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
+      "original_summary": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil. Their innovative process converts discarded PVC into a useful lubricant material in just three hours. The breakthrough could turn a major source of plastic pollution into a valuable industrial resource while making lubricant production more sustainable.",
+      "topic_evidence": "converts discarded PVC into a useful lubricant material in just three hours",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "scientists",
+        "material"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
+      "original_title": "Scientists create stunning, non-fading paint without a single pigment",
+      "original_summary": "Researchers have developed a pigment-free coating that delivers the rich, glossy appearance of automotive paint without the problem of fading. Inspired by nature, the technology uses microscopic silicon spheres to produce durable colors that remain consistent from different viewing angles. The coating is so lightweight that the color layer for an entire passenger airliner could theoretically weigh less than a carton of milk.",
+      "topic_evidence": "uses microscopic silicon spheres to produce durable colors",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "researchers",
+        "scientists"
+      ]
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports",
+      "original_title": "This new sports app is designed specifically for women’s sports",
+      "original_summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+      "topic_evidence": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "app"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+      "original_title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+      "original_summary": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former president of the Philippines facing charges of crimes against humanity for his “war on drugs” that killed thousands. The 81-year-old, who once said he would be “happy to slaughter” millions of drug addicts, has been awaiting trial in a detention cell in the Netherlands after being dramatically arrested in Manila last year and flown to The Hague on a chartered jet. Continue reading...",
+      "topic_evidence": "Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international criminal court",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "war"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+      "original_title": "Argentina fails to block oil drilling off Falkland Islands",
+      "original_summary": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil project vital to the future of the British overseas territory. An application by the South American country for suspension of the Sea Lion project was rejected on Saturday by the international tribunal for the law of the sea (Itlos) on the grounds that the issue lay outside its jurisdiction. Continue reading...",
+      "topic_evidence": "Argentina fails to block oil drilling off Falkland Islands",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "original_summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "topic_evidence": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+      "original_title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+      "original_summary": "Ukrainian President Volodymyr Zelenskyy he will not accept a US-mediated deal that makes Ukraine pay for Russia’s war.",
+      "topic_evidence": "he will not accept a US-mediated deal that makes Ukraine pay for Russia’s war",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "war"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+      "original_title": "Spain votes as far right eyes first government role in half a century",
+      "original_summary": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
+      "topic_evidence": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+      "original_title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+      "original_summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , doubling the number of constituencies it controls, in an outcome expected to anger Beijing. The Democratic Progressive party (DPP) won 10 of Taiwan’s 22 mayoral and county magistrate races, up from five in its disastrous showing in the last local elections four years ago. Continue reading...",
+      "topic_evidence": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "elections",
+        "election"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "original_summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+      "topic_evidence": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "prime minister",
+        "election",
+        "administration"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
+      "original_title": "Eight European countries call on Palestinian Authority to hold elections",
+      "original_summary": "The joint statement urges a vote in the first quarter of 2027, earlier than the September date set by Mahmoud Abbas.",
+      "topic_evidence": "The joint statement urges a vote in the first quarter of 2027, earlier than the September date set by Mahmoud Abbas.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "elections",
+        "election"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+      "original_title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+      "original_summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief. Albanese, an Italian national, went to Costa Rica to receive an honorary doctorate from the University of Costa Rica. She was stopped at the airport in San José on Thursday and not allowed to enter the country, and was only transferred to a hotel on Saturday, shortly before her departure for Mexico. Continue reading...",
+      "topic_evidence": "Costa Rica barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories",
+      "status": "rejected",
+      "reason": "missing verbatim topic evidence",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "original_summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "topic_evidence": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "world",
+        "health"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
+      "original_title": "Sudan's lost generation: War is stealing the childhood of millions",
+      "original_summary": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
+      "topic_evidence": "Three years of war have stolen childhood from millions of children in Sudan",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739521.shtml",
+      "original_title": "中国驻多米尼加使馆发言人“四问”美国驻多大使涉华错误言论",
+      "original_summary": "中新网11月29日电 据中国驻多米尼加大使馆微信公众号消息，连日来，美国驻多米尼加大使一再公开表态，对多米尼加通信领域正常商业合作说三道四，公然施压要求有关方面全面排除中国设备和技术。中方对此表示强烈不满和坚决反对，并向美国大使提出四问：",
+      "topic_evidence": "公然施压要求有关方面全面排除中国设备和技术",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739588.shtml",
+      "original_title": "广西开展婴幼儿食品抽查 从源头使用AI监管质量",
+      "original_summary": "中新网南宁11月29日电(彭雨薇)广西壮族自治区市场监督管理局29日介绍，广西大力推进“互联网+AI监管”建设。在婴幼儿配方乳粉生产企业100%接入平台的基础上，推动婴幼儿辅助食品生产车间7个关键点位安装摄像头并接入智慧监管平台，实现18种违规行为AI智能识别功能，实现对人员操作不规范等问题的精准抓拍与实时预警。",
+      "topic_evidence": "实现18种违规行为AI智能识别功能",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "监管"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739564.shtml",
+      "original_title": "中国天基云技术验证双星成功发射 在轨验证天基信息服务体系建设",
+      "original_summary": "中新网北京11月29日电 (记者 孙自法)中国科学院空天信息创新研究院(空天院)11月29日向媒体发布消息说，作为天基云系列卫星的首组星，天基云技术验证01、02卫星当天在太原卫星发射中心由长征六号丙遥三运载火箭成功发射，卫星顺利进入预定轨道，标志着中国天基信息服务体系建设正式进入在轨验证阶段。",
+      "topic_evidence": "标志着中国天基信息服务体系建设正式进入在轨验证阶段",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739552.shtml",
+      "original_title": "歼-35A将首次真机静态展示！释放怎样的信号？",
+      "original_summary": "一架银灰色歼-35A昨天(28日)平稳降落在珠海金湾机场，它将在第十六届中国国际航空航天博览会(中国航展)上，首次以真机形式亮相1号馆航空工业集团展台中央。",
+      "topic_evidence": "首次以真机形式亮相1号馆航空工业集团展台中央",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739599.shtml",
+      "original_title": "成渝铁路改造工程新金家岩隧道顺利贯通",
+      "original_summary": "记者从中国铁路成都局集团重庆建设指挥部获悉，11月29日，随着最后一次掘进，成渝铁路改造工程取得重大进展，由中铁八局承建的新金家岩隧道顺利贯通，为全线按期推进奠定了坚实基础。",
+      "topic_evidence": "新金家岩隧道顺利贯通",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739591.shtml",
+      "original_title": "今年上海口岸出入境人员数突破4000万人次",
+      "original_summary": "中新网上海11月29日电 (记者 陈静)上海边检总站29日披露，29日9时，今年上海口岸出入境人员数突破4000万人次，较去年提前6天达到这一规模。",
+      "topic_evidence": "今年上海口岸出入境人员数突破4000万人次",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739511.shtml",
+      "original_title": "中央宣传部、司法部、全国普法办部署开展2026年全国“宪法宣传周”活动",
+      "original_summary": "今年12月4日是第十三个国家宪法日。日前，中央宣传部、司法部、全国普法办联合印发通知，以“推动习近平法治思想深入人心，大力弘扬宪法精神，助力建设更高水平的法治中国、平安中国”为主题，在全国组织开展2026年“宪法宣传周”活动。",
+      "topic_evidence": "部署开展2026年全国“宪法宣传周”活动",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "法治"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739578.shtml",
+      "original_title": "广东徐闻地震 官方：原震区近日发生4级以上地震可能性不大",
+      "original_summary": "中新网广州11月29日电 (记者 王坚)11月29日7时53分在广东湛江市徐闻县海域发生3.6级地震。广东省应急管理厅29日通报称，经了解，徐闻震感强烈，雷州、霞山部分群众反映有震感，未发现人员伤亡。",
+      "topic_evidence": "在广东湛江市徐闻县海域发生3.6级地震",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739539.shtml",
+      "original_title": "“考生雇人假报名挤走对手”，“公考围岗”如何治？",
+      "original_summary": "中新网北京11月29日电(记者 邵萌)11月29日，中央机关及其直属机构2027年度考试录用公务员公共科目笔试正式开考。",
+      "topic_evidence": "考生雇人假报名挤走对手",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739581.shtml",
+      "original_title": "黑龙江集贤县：楼下看病楼上养老 创新医养模式守护“夕阳红”",
+      "original_summary": "中新网双鸭山11月29日电 题：黑龙江集贤县：楼下看病楼上养老 创新医养模式守护“夕阳红”",
+      "topic_evidence": "楼下看病楼上养老",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
+      "original_title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
+      "original_summary": "Even in the ever-volatile world of stock markets, few benchmark indexes have soared and crashed within a single year to the extent the Kospi has in 2026.",
+      "topic_evidence": "few benchmark indexes have soared and crashed within a single year",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "market",
+        "markets",
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
+      "original_title": "Options Show Skepticism in World’s Best Stock Market This Month",
+      "original_summary": "India’s stock market is roaring back. But beneath the surface, traders are showing signs of caution.",
+      "topic_evidence": "traders are showing signs of caution",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "market",
+        "stock"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
+      "original_title": "Binance Widens Stock Trading in Push Into Traditional Finance",
+      "original_summary": "Binance plans to offer trading in Hong Kong-listed equities and exchange-traded funds, deepening its push into traditional finance as the world’s largest cryptocurrency exchange seeks to expand beyond digital assets.",
+      "topic_evidence": "plans to offer trading in Hong Kong-listed equities and exchange-traded funds",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "stock"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
+      "original_title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
+      "original_summary": "South Korea’s stock rescue fund could roughly double to 20 trillion won ($15 billion) as the financial industry weighs increasing its commitments and prepares for talks with financial regulators, local media reported.",
+      "topic_evidence": "could roughly double to 20 trillion won",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "stock"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/australia-s-home-auction-clearance-rate-drops-to-six-year-low",
+      "original_title": "Australia’s Home Auction Clearance Rate Drops to Six-Year Low",
+      "original_summary": "Australia’s home auction clearance rate fell to its lowest level in more than six years as the slump in the nation’s once-booming housing market continues.",
+      "topic_evidence": "fell to its lowest level in more than six years",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "market"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
+      "original_title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+      "original_summary": "The US job market in November likely extended a stretch of solid hiring in the wake of robust economic activity, allowing the Federal Reserve to focus squarely on efforts aimed at squeezing inflation.",
+      "topic_evidence": "likely extended a stretch of solid hiring",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "inflation",
+        "fed",
+        "federal reserve"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/india-sees-robust-growth-momentum-flags-el-nino-mideast-risks",
+      "original_title": "India Sees Robust Growth Momentum, Flags El Nino, Mideast Risks",
+      "original_summary": "India’s government expects the economy to remain robust in the coming months, supported by resilient consumption and a gradual pickup in private investment, even as inflation and geopolitical tensions pose risks to the outlook.",
+      "topic_evidence": "expects the economy to remain robust",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "economy",
+        "inflation"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/zimbabwe-cuts-rate-to-25-keeps-world-s-highest-real-yield",
+      "original_title": "Zimbabwe Cuts Rate to 25%, Keeps World’s Highest Real Yield",
+      "original_summary": "Zimbabwe’s central bank cut interest rates for the third time in a row, citing low inflation expectations and exchange rate stability.",
+      "topic_evidence": "cut interest rates for the third time in a row",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "inflation",
+        "rates",
+        "central bank"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/world-economy-latest-us-consumers-temper-spending-after-recent-burst",
+      "original_title": "World Economy Latest: US Consumers Temper Spending After Recent Burst",
+      "original_summary": "US consumers took a breather last month after a burst of spending in the third quarter that helped deliver the strongest economic growth in three years.",
+      "topic_evidence": "US consumers took a breather last month",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "economy"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
+      "original_title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
+      "original_summary": "Brazil’s Federal Police arrested a former partner at Banco Master SA as part of its Compliance Zero probe, according to a person familiar with the matter.",
+      "topic_evidence": "arrested a former partner at Banco Master SA",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+      "original_title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+      "original_summary": "“We have a house worth $450,000. Our combined annual income is $125,000.”",
+      "topic_evidence": "Should I put $400,000 of my $1 million retirement savings into an annuity?",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+      "original_title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+      "original_summary": "“Our financial and healthcare situation has become increasingly concerning.”",
+      "topic_evidence": "Should he raid his 401(k)?",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "original_title": "Silently degrading the model's capabilities is sabotage",
+      "original_summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 793 # Comments: 321",
+      "topic_evidence": "Silently degrading the model's capabilities is sabotage",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "original_title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "original_summary": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 961 # Comments: 375",
+      "topic_evidence": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "original_title": "The importance of understanding what the fuck is going on",
+      "original_summary": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 313 # Comments: 191",
+      "topic_evidence": "The importance of understanding what the fuck is going on",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease",
+      "original_title": "Computer Disease (2020)",
+      "original_summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 233 # Comments: 90",
+      "topic_evidence": "Computer Disease (2020)",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "business-society",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "original_title": "Audible removes download option for purchased audiobooks",
+      "original_summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1290 # Comments: 479",
+      "topic_evidence": "Audible removes download option for purchased audiobooks",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "original_title": "Gmail \"Send as\" ends January 2027",
+      "original_summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 384 # Comments: 216",
+      "topic_evidence": "Gmail \"Send as\" ends January 2027",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "original_title": "PocketBase has moved off GitHub",
+      "original_summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 290 # Comments: 122",
+      "topic_evidence": "PocketBase has moved off GitHub",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://www.attentionshoppers.net/",
+      "original_title": "Attention Kmart shoppers – music played over the store PA",
+      "original_summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 217 # Comments: 62",
+      "topic_evidence": "music played over the store PA",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    }
+  ],
+  "topic_review": [
+    {
+      "id": "ai-tech/frontier-ai/https://huggingface.co/blog/video-trainium3",
+      "section": "AI 与大模型",
+      "subsection": "前沿模型",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "original_title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "original_summary": "",
+      "topic_evidence": "Generating Videos with LTX-2.5",
+      "approved": true,
+      "evidence": "Generating Videos with LTX-2.5",
+      "reason": "原文主事件是用LTX-2.5生成视频，展示AI视频模型能力，归入“前沿模型”合适。"
+    },
+    {
+      "id": "ai-tech/ai-research-governance/https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "section": "AI 与大模型",
+      "subsection": "研究与治理",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "original_title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "original_summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "topic_evidence": "accusations that the company’s chatbot Claude is sabotaging certain types of work",
+      "approved": true,
+      "evidence": "accusations that the company’s chatbot Claude is sabotaging certain types of work",
+      "reason": "主事件是Anthropic回应Claude被指破坏工作的指控，涉及模型行为安全与治理，归入“研究与治理”合适。"
+    },
+    {
+      "id": "ai-tech/ai-research-governance/https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
+      "section": "AI 与大模型",
+      "subsection": "研究与治理",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
+      "original_title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "original_summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+      "topic_evidence": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia",
+      "approved": true,
+      "evidence": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia",
+      "reason": "美国收紧AI芯片出口导致Nvidia暂停服务器出货，属于AI芯片出口治理与监管，归入“研究与治理”可接受。"
+    },
+    {
+      "id": "world/geopolitics/https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+      "section": "国际事务",
+      "subsection": "地缘与安全",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+      "original_title": "Argentina fails to block oil drilling off Falkland Islands",
+      "original_summary": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil project vital to the future of the British overseas territory. An application by the South American country for suspension of the Sea Lion project was rejected on Saturday by the international tribunal for the law of the sea (Itlos) on the grounds that the issue lay outside its jurisdiction. Continue reading...",
+      "topic_evidence": "Argentina fails to block oil drilling off Falkland Islands",
+      "approved": true,
+      "evidence": "Argentina fails to block oil drilling off Falkland Islands",
+      "reason": "国际法庭驳回阿根廷阻止福克兰群岛钻油的请求，涉及主权争议与能源开发，属于地缘与安全。"
+    },
+    {
+      "id": "world/geopolitics/https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "地缘与安全",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "original_summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "topic_evidence": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days",
+      "approved": true,
+      "evidence": "Air strikes by Myanmar's military government have killed dozens of civilians",
+      "reason": "缅甸军方空袭造成大量平民死亡，属于武装冲突与地区安全议题。"
+    },
+    {
+      "id": "world/global-society/https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
+      "original_title": "Sudan's lost generation: War is stealing the childhood of millions",
+      "original_summary": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
+      "topic_evidence": "Three years of war have stolen childhood from millions of children in Sudan",
+      "approved": true,
+      "evidence": "Three years of war have stolen childhood from millions of children in Sudan",
+      "reason": "战争导致苏丹儿童流离失所、饥饿和教育中断，属于全球社会议题。"
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/gn/2026/11-29/10739521.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739521.shtml",
+      "original_title": "中国驻多米尼加使馆发言人“四问”美国驻多大使涉华错误言论",
+      "original_summary": "中新网11月29日电 据中国驻多米尼加大使馆微信公众号消息，连日来，美国驻多米尼加大使一再公开表态，对多米尼加通信领域正常商业合作说三道四，公然施压要求有关方面全面排除中国设备和技术。中方对此表示强烈不满和坚决反对，并向美国大使提出四问：",
+      "topic_evidence": "公然施压要求有关方面全面排除中国设备和技术",
+      "approved": false,
+      "evidence": "公然施压要求有关方面全面排除中国设备和技术",
+      "reason": "主事件是中国驻多米尼加使馆就美国大使涉华言论提出“四问”，属于外交表态和国际关系，不是具体政策、监管或制度行动。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/gn/2026/11-29/10739564.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739564.shtml",
+      "original_title": "中国天基云技术验证双星成功发射 在轨验证天基信息服务体系建设",
+      "original_summary": "中新网北京11月29日电 (记者 孙自法)中国科学院空天信息创新研究院(空天院)11月29日向媒体发布消息说，作为天基云系列卫星的首组星，天基云技术验证01、02卫星当天在太原卫星发射中心由长征六号丙遥三运载火箭成功发射，卫星顺利进入预定轨道，标志着中国天基信息服务体系建设正式进入在轨验证阶段。",
+      "topic_evidence": "标志着中国天基信息服务体系建设正式进入在轨验证阶段",
+      "approved": true,
+      "evidence": "标志着中国天基信息服务体系建设正式进入在轨验证阶段",
+      "reason": "天基云技术验证双星发射并进入在轨验证，属于航天产业与天基信息服务体系建设，归入“产业与地方”合适。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/gn/2026/11-29/10739552.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739552.shtml",
+      "original_title": "歼-35A将首次真机静态展示！释放怎样的信号？",
+      "original_summary": "一架银灰色歼-35A昨天(28日)平稳降落在珠海金湾机场，它将在第十六届中国国际航空航天博览会(中国航展)上，首次以真机形式亮相1号馆航空工业集团展台中央。",
+      "topic_evidence": "首次以真机形式亮相1号馆航空工业集团展台中央",
+      "approved": true,
+      "evidence": "首次以真机形式亮相1号馆航空工业集团展台中央",
+      "reason": "歼-35A在中国航展航空工业集团展台首次真机静态展示，属于航空工业产品与展会动态。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/11-29/10739599.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739599.shtml",
+      "original_title": "成渝铁路改造工程新金家岩隧道顺利贯通",
+      "original_summary": "记者从中国铁路成都局集团重庆建设指挥部获悉，11月29日，随着最后一次掘进，成渝铁路改造工程取得重大进展，由中铁八局承建的新金家岩隧道顺利贯通，为全线按期推进奠定了坚实基础。",
+      "topic_evidence": "新金家岩隧道顺利贯通",
+      "approved": true,
+      "evidence": "新金家岩隧道顺利贯通",
+      "reason": "成渝铁路改造工程新金家岩隧道贯通，属于地方基础设施建设进展。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/11-29/10739591.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739591.shtml",
+      "original_title": "今年上海口岸出入境人员数突破4000万人次",
+      "original_summary": "中新网上海11月29日电 (记者 陈静)上海边检总站29日披露，29日9时，今年上海口岸出入境人员数突破4000万人次，较去年提前6天达到这一规模。",
+      "topic_evidence": "今年上海口岸出入境人员数突破4000万人次",
+      "approved": true,
+      "evidence": "今年上海口岸出入境人员数突破4000万人次",
+      "reason": "上海口岸出入境客流数据属于地方口岸和城市动态，归入“产业与地方”合适。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/11-29/10739578.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739578.shtml",
+      "original_title": "广东徐闻地震 官方：原震区近日发生4级以上地震可能性不大",
+      "original_summary": "中新网广州11月29日电 (记者 王坚)11月29日7时53分在广东湛江市徐闻县海域发生3.6级地震。广东省应急管理厅29日通报称，经了解，徐闻震感强烈，雷州、霞山部分群众反映有震感，未发现人员伤亡。",
+      "topic_evidence": "在广东湛江市徐闻县海域发生3.6级地震",
+      "approved": true,
+      "evidence": "在广东湛江市徐闻县海域发生3.6级地震",
+      "reason": "地震发生及官方震情通报属于社会公共安全事件，归入“社会与法治”合适。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/11-29/10739539.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739539.shtml",
+      "original_title": "“考生雇人假报名挤走对手”，“公考围岗”如何治？",
+      "original_summary": "中新网北京11月29日电(记者 邵萌)11月29日，中央机关及其直属机构2027年度考试录用公务员公共科目笔试正式开考。",
+      "topic_evidence": "考生雇人假报名挤走对手",
+      "approved": true,
+      "evidence": "考生雇人假报名挤走对手",
+      "reason": "公务员考试中虚假报名挤占岗位问题涉及考试公平与法治监管，属于社会与法治议题。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/11-29/10739581.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739581.shtml",
+      "original_title": "黑龙江集贤县：楼下看病楼上养老 创新医养模式守护“夕阳红”",
+      "original_summary": "中新网双鸭山11月29日电 题：黑龙江集贤县：楼下看病楼上养老 创新医养模式守护“夕阳红”",
+      "topic_evidence": "楼下看病楼上养老",
+      "approved": true,
+      "evidence": "楼下看病楼上养老 创新医养模式守护“夕阳红”",
+      "reason": "地方医养结合养老服务模式属于社会民生议题，归入“社会与法治”合适。"
+    },
+    {
+      "id": "finance/wealth-regulation/https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
+      "section": "财经理财",
+      "subsection": "理财与监管",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
+      "original_title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
+      "original_summary": "Brazil’s Federal Police arrested a former partner at Banco Master SA as part of its Compliance Zero probe, according to a person familiar with the matter.",
+      "topic_evidence": "arrested a former partner at Banco Master SA",
+      "approved": true,
+      "evidence": "arrested a former partner at Banco Master SA",
+      "reason": "巴西警方逮捕与Banco Master案有关的银行家，属于金融执法与监管。"
+    },
+    {
+      "id": "finance/wealth-regulation/https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+      "section": "财经理财",
+      "subsection": "理财与监管",
+      "url": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+      "original_title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+      "original_summary": "“We have a house worth $450,000. Our combined annual income is $125,000.”",
+      "topic_evidence": "Should I put $400,000 of my $1 million retirement savings into an annuity?",
+      "approved": true,
+      "evidence": "Should I put $400,000 of my $1 million retirement savings into an annuity?",
+      "reason": "是否将退休储蓄投入年金属于个人理财与退休规划，归入“理财与监管”合适。"
+    },
+    {
+      "id": "finance/wealth-regulation/https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+      "section": "财经理财",
+      "subsection": "理财与监管",
+      "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+      "original_title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+      "original_summary": "“Our financial and healthcare situation has become increasingly concerning.”",
+      "topic_evidence": "Should he raid his 401(k)?",
+      "approved": true,
+      "evidence": "Should he raid his 401(k)?",
+      "reason": "失业与疾病背景下是否动用401(k)属于个人理财和退休金决策。"
+    },
+    {
+      "id": "opinion/tech-opinion/https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "original_title": "Silently degrading the model's capabilities is sabotage",
+      "original_summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 793 # Comments: 321",
+      "topic_evidence": "Silently degrading the model's capabilities is sabotage",
+      "approved": true,
+      "evidence": "Silently degrading the model's capabilities is sabotage",
+      "reason": "该推文就模型能力被静默降级发表明确技术观点，归入“技术观点”合适。"
+    },
+    {
+      "id": "opinion/tech-opinion/https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "original_title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "original_summary": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 961 # Comments: 375",
+      "topic_evidence": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "approved": true,
+      "evidence": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "reason": "博客对Claude Code在不同任务框架下的表现做初步研究，属于技术分析与观点。"
+    },
+    {
+      "id": "opinion/tech-opinion/https://blog.jsbarretto.com/post/understanding",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "original_title": "The importance of understanding what the fuck is going on",
+      "original_summary": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 313 # Comments: 191",
+      "topic_evidence": "The importance of understanding what the fuck is going on",
+      "approved": false,
+      "evidence": "The importance of understanding what the fuck is going on",
+      "reason": "标题只是泛论“理解正在发生什么”，材料未显示技术主题或具体技术事件，不能确认属于技术观点。"
+    },
+    {
+      "id": "opinion/tech-opinion/https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease",
+      "original_title": "Computer Disease (2020)",
+      "original_summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 233 # Comments: 90",
+      "topic_evidence": "Computer Disease (2020)",
+      "approved": false,
+      "evidence": "Computer Disease (2020)",
+      "reason": "仅凭标题和HN元数据无法确认文章提出了明确的技术观点，材料不足。"
+    },
+    {
+      "id": "opinion/business-society/https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "section": "观点与社论",
+      "subsection": "商业与社会评论",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "original_title": "Audible removes download option for purchased audiobooks",
+      "original_summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1290 # Comments: 479",
+      "topic_evidence": "Audible removes download option for purchased audiobooks",
+      "approved": false,
+      "evidence": "Audible removes download option for purchased audiobooks",
+      "reason": "主事件是Audible取消已购有声书下载选项的商业和消费者权益事实，不是商业与社会评论文章。"
+    }
+  ],
+  "topic_approvals": [
+    [
+      "ai-tech",
+      "ai-research-governance",
+      "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia"
+    ],
+    [
+      "ai-tech",
+      "ai-research-governance",
+      "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work"
+    ],
+    [
+      "ai-tech",
+      "frontier-ai",
+      "https://huggingface.co/blog/video-trainium3"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/gn/2026/11-29/10739552.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/gn/2026/11-29/10739564.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/11-29/10739591.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/11-29/10739599.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/11-29/10739539.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/11-29/10739578.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/11-29/10739581.shtml"
+    ],
+    [
+      "finance",
+      "wealth-regulation",
+      "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case"
+    ],
+    [
+      "finance",
+      "wealth-regulation",
+      "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories"
+    ],
+    [
+      "finance",
+      "wealth-regulation",
+      "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+    ],
+    [
+      "world",
+      "geopolitics",
+      "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "geopolitics",
+      "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
+    ]
+  ]
+}
