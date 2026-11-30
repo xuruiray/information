@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 开发与编程 · 信息日报 2026-11-29</title>
+<title>02 开发与编程 · 信息日报 2026-11-30</title>
 <meta name="description" content="面向个人阅读的可配置中文日报">
 <link rel="stylesheet" href="../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>第 20261129 期</span>
+        <span>第 20261130 期</span>
         <span>AI 编纂 · 仅供阅读</span>
       </div>
       <h1 class="title">信息日报</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>2026年11月29日 星期日</span></div>
+      <div class="dateline"><span>2026年11月30日 星期一</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,12 +40,12 @@
 
     <header class="pagehead category-head">
       <h2>02 开发与编程</h2>
-      <span class="ed">3 条 / 3 个细分</span>
+      <span class="ed">4 条 / 3 个细分</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="Datasette 图表与 MCP 插件更新：新增图表类型并调整插件钩子">
-      <div class="lead-label">Datasette 图表与 MCP 插件更新：新增图表类型并调整插件钩子</div>
-      <p>datasette-charts-pie 0.1a0 新增饼图、环形图、旭日图和玫瑰图，作为 datasette-charts 可扩展图表类型钩子的演示；datasette-charts 0.4a0 根据用 Claude Opus 5.5 构建的实验插件暴露的设计摩擦点，调整该钩子；datasette-mcp 0.4 修复与 Datasette 1.0a44 的兼容性。</p>
+    <section class="briefing-panel category-briefing" aria-label="Simon Willison 发布 sqlite-utils 与 datasette-charts 系列更新">
+      <div class="lead-label">Simon Willison 发布 sqlite-utils 与 datasette-charts 系列更新</div>
+      <p>Simon Willison 发布 sqlite-utils 4.2.2 缺陷修复更新，并连续发布 datasette-charts-pie 0.1a0、datasette-charts 0.5a0 和 0.4a0：新增饼图、环形图、旭日图、玫瑰图、日历热力图、箱线图和随时间变化图，并在实验插件暴露设计摩擦后调整图表类型插件钩子。</p>
     </section>
 
     <div class="subsection-stack">
@@ -59,30 +59,36 @@
       <section class="subsection-block" id="open-source-tools">
         <header class="subsection-head">
           <h3>开源与工具</h3>
-          <span>3 条</span>
+          <span>4 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Datasette 插件发布：图表类型扩展与 MCP 兼容修复">
-          <div class="lead-label">Datasette 插件发布：图表类型扩展与 MCP 兼容修复</div>
-          <p>datasette-charts-pie 0.1a0 新增饼图、环形图、旭日图和玫瑰图，作为 datasette-charts 图表类型钩子的演示；datasette-charts 0.4a0 根据用 Claude Opus 5.5 构建的实验插件暴露的设计摩擦点调整该钩子；datasette-mcp 0.4 修复与 Datasette 1.0a44 的兼容性。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="sqlite-utils 与 Datasette 图表插件更新">
+          <div class="lead-label">sqlite-utils 与 Datasette 图表插件更新</div>
+          <p>sqlite-utils 发布 4.2.2 缺陷修复更新；datasette-charts-pie 0.1a0 为 Datasette 增加饼图、环形图、旭日图和玫瑰图；datasette-charts 0.5a0 新增日历热力图、箱线图和随时间变化图；0.4a0 则调整图表类型插件钩子，此前用 Claude Opus 5.5 构建的实验插件暴露了设计摩擦点。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie" target="_blank" rel="noopener">
-            <span class="at">datasette-charts-pie 0.1a0 发布，新增饼图、环形图、旭日图和玫瑰图</span>
+          <a class="art" href="https://simonwillison.net/2026/Nov/29/sqlite-utils" target="_blank" rel="noopener">
+            <span class="at">sqlite-utils 4.2.2 发布</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Datasette 插件 datasette-charts-pie 发布 0.1a0 版，提供饼图、环形图、旭日图和玫瑰图，用于演示 datasette-charts 新增图表类型的能力。</p>
+            <p class="as">sqlite-utils 发布 4.2.2 版本，这是一次规模较大的缺陷修复更新，汇集了 Sanidhya Saluja 等多位贡献者的提交。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie" target="_blank" rel="noopener">
+            <span class="at">datasette-charts-pie 0.1a0 发布</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">datasette-charts-pie 发布 0.1a0，为 Datasette 增加饼图、环形图、旭日图和玫瑰图等图表类型，并提供在线演示。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Nov/28/datasette-charts" target="_blank" rel="noopener">
+            <span class="at">datasette-charts 0.5a0 发布</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">datasette-charts 发布 0.5a0，新增日历热力图、箱线图和随时间变化图三种图表类型，经过大量原型开发后加入。</p>
             <span class="more">阅读全文 →</span>
           </a>
           <a class="art" href="https://simonwillison.net/2026/Nov/27/datasette-charts" target="_blank" rel="noopener">
-            <span class="at">datasette-charts 0.4a0 发布，调整图表类型插件钩子</span>
+            <span class="at">datasette-charts 0.4a0 发布</span>
             <span class="by">Simon Willison</span>
-            <p class="as">datasette-charts 0.4a0 发布，针对实验插件暴露的设计摩擦点调整图表类型插件钩子；该实验插件由 Claude Opus 5.5 构建。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://simonwillison.net/2026/Nov/27/datasette-mcp" target="_blank" rel="noopener">
-            <span class="at">datasette-mcp 0.4 发布，修复与 Datasette 1.0a44 的兼容性</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">datasette-mcp 0.4 发布，修复与 Datasette 1.0a44 的兼容性问题；该插件带有 Model Context Protocol 与 Datasette 标签。</p>
+            <p class="as">datasette-charts 发布 0.4a0，调整新图表类型的插件钩子设计；此前用 Claude Opus 5.5 构建实验插件以测试钩子，并发现设计摩擦点。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
