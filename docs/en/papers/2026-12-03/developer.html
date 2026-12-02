@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 Development &amp; Programming · Information Daily 2026-12-03</title>
+<meta name="description" content="A configurable personal daily newspaper for focused reading">
+<link rel="stylesheet" href="../../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>Issue 20261203</span>
+        <span>AI edited · For reading only</span>
+      </div>
+      <h1 class="title">Information Daily</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>December 3, 2026 · Thursday</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="developer.html" aria-current="page">English</a>
+      <a href="../../../papers/2026-12-03/developer.html">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="Daily Editions">
+      <a href="../../index.html">Overview</a>
+      <a href="ai-tech.html">01 AI &amp; LLMs</a>
+      <a href="developer.html" aria-current="page">02 Development &amp; Programming</a>
+      <a href="science-tech.html">03 Science &amp; Technology</a>
+      <a href="startup-product.html">04 Startups &amp; Products</a>
+      <a href="world.html">05 World Affairs</a>
+      <a href="china.html">06 China Watch</a>
+      <a href="finance.html">07 Finance &amp; Wealth</a>
+      <a href="opinion.html">08 Opinion &amp; Analysis</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 Development &amp; Programming</h2>
+      <span class="ed">8 articles / 3 subsections</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="Development &amp; Programming: ty 1.0, Datasette Updates, and AI Security/Protocol Progress">
+      <div class="lead-label">Development &amp; Programming: ty 1.0, Datasette Updates, and AI Security/Protocol Progress</div>
+      <p>This development and programming briefing covers: Astral&#39;s Python type checker ty reaching 1.0, with OpenAI adopting it as its default checker and reporting a median 24x speedup and 73% lower peak memory after migration; Datasette 1.0a45 and 1.0a46 adding many-to-many relationship display/editing and large CSV imports; Vercel CI support for public GitHub repositories, Vercel MCP support for Claude Enterprise-managed authentication, and AI Gateway BYOK teams retrying failed requests only on their own keys; GitHub&#39;s approach to secure building with static and AI-powered security analysis as AI writes more code; and AT Protocol&#39;s Spaces public beta introducing private and selectively shared data models.</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>Languages &amp; Frameworks</h3>
+          <span>1 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Languages &amp; Frameworks: ty 1.0 Released">
+          <div class="lead-label">Languages &amp; Frameworks: ty 1.0 Released</div>
+          <p>Astral&#39;s Python type checker ty has reached 1.0 and is recommended for production. OpenAI now uses it as its default type checker across millions of lines of Python, reporting a median 24x speedup and 73% lower peak memory after migration.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/1/ty" target="_blank" rel="noopener">
+            <span class="at">ty 1.0: Astral&#39;s Python Type Checker Reaches 1.0</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Astral&#39;s Python type checker ty has reached 1.0 and is recommended for production. OpenAI now uses it as its default type checker across millions of lines of Python, reporting a median 24x speedup and 73% lower peak memory after migration.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>Open Source &amp; Tools</h3>
+          <span>4 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Open Source &amp; Tools: Datasette 1.0a45/1.0a46 and Vercel Updates">
+          <div class="lead-label">Open Source &amp; Tools: Datasette 1.0a45/1.0a46 and Vercel Updates</div>
+          <p>Datasette released 1.0a46 alpha, adding large CSV imports and row pages that list incoming many-to-one foreign-key rows; 1.0a45 alpha adds display and editing of many-to-many relationships across table and row pages. Vercel CI now supports public GitHub repositories with the same configuration as private repos, and Vercel MCP supports auto-connect through Claude-issued Enterprise-managed Authentication, letting admins enable access for an entire Claude organization.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/1/datasette-2" target="_blank" rel="noopener">
+            <span class="at">Datasette 1.0a46 Adds Large CSV Imports</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette 1.0a46 is an alpha release adding large CSV imports and row pages that list incoming many-to-one foreign-key rows. The release notes also link to an Advent calendar video series demonstrating new features.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/1/datasette" target="_blank" rel="noopener">
+            <span class="at">Datasette 1.0a45 Introduces Many-to-Many Relationship Display and Editing</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette 1.0a45 adds display and editing of many-to-many relationships across table and row pages. Documentation includes details and screenshots, with a demo video in the pull request.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories" target="_blank" rel="noopener">
+            <span class="at">Vercel CI Now Supports Public GitHub Repositories</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel CI now supports public GitHub repositories with the same setup and task configuration as private repos. After tagging tasks in turbo.json, each push runs affected, uncached ci tasks.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp" target="_blank" rel="noopener">
+            <span class="at">Vercel MCP Supports Claude Enterprise-Managed Authentication</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel MCP now supports auto-connect through Claude-issued Enterprise-managed Authentication. Admins can connect Vercel once for an entire Claude organization, giving eligible members automatic access to Vercel MCP.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>Infrastructure &amp; Data</h3>
+          <span>3 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Infrastructure &amp; Data: AI Security, AT Protocol Spaces, and AI Gateway Fallback">
+          <div class="lead-label">Infrastructure &amp; Data: AI Security, AT Protocol Spaces, and AI Gateway Fallback</div>
+          <p>GitHub discusses secure building as AI writes more code, describing how it combines static and AI-powered security analysis in developer workflows. AT Protocol launched the Spaces public beta, introducing private and selectively shared data models to a previously fully public protocol. Vercel AI Gateway now lets BYOK teams turn off default fallback to Vercel keys so failed requests retry only on their own provider keys.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code" target="_blank" rel="noopener">
+            <span class="at">How GitHub Approaches Secure Building as AI Writes More Code</span>
+            <span class="by">GitHub 博客</span>
+            <p class="as">GitHub discusses secure building as AI writes more code, describing how it combines static and AI-powered security analysis directly in developer workflows.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces" target="_blank" rel="noopener">
+            <span class="at">AT Protocol Spaces Public Beta Goes Live</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">AT Protocol has launched the Spaces public beta, introducing a model for private and selectively shared data to a protocol that was previously fully public, expanding privacy options for the open social network.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback" target="_blank" rel="noopener">
+            <span class="at">BYOK Teams on AI Gateway Can Use Their Own Keys for Fallback</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel AI Gateway now lets bring-your-own-key teams turn off fallback to Vercel keys, so failed requests retry only on their own provider keys.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← Back to overview</a>
+      <a href="../../archive.html">Archive →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>

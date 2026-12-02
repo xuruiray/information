@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 开发与编程 · 信息日报 2026-12-03</title>
+<meta name="description" content="面向个人阅读的可配置中文日报">
+<link rel="stylesheet" href="../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>第 20261203 期</span>
+        <span>AI 编纂 · 仅供阅读</span>
+      </div>
+      <h1 class="title">信息日报</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>2026年12月3日 星期四</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="../../en/papers/2026-12-03/developer.html">English</a>
+      <a href="developer.html" aria-current="page">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="本期版面">
+      <a href="../../index.html">总览</a>
+      <a href="ai-tech.html">01 AI 与大模型</a>
+      <a href="developer.html" aria-current="page">02 开发与编程</a>
+      <a href="science-tech.html">03 科技与科学</a>
+      <a href="startup-product.html">04 创业与产品</a>
+      <a href="world.html">05 国际事务</a>
+      <a href="china.html">06 中国观察</a>
+      <a href="finance.html">07 财经理财</a>
+      <a href="opinion.html">08 观点与社论</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 开发与编程</h2>
+      <span class="ed">8 条 / 3 个细分</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="开发与编程：ty 1.0、Datasette 更新与 AI 安全及协议进展">
+      <div class="lead-label">开发与编程：ty 1.0、Datasette 更新与 AI 安全及协议进展</div>
+      <p>本期开发与编程涵盖：Astral 的 Python 类型检查器 ty 发布 1.0，OpenAI 将其作为默认检查器，并报告迁移后中位速度提升 24 倍、峰值内存下降 73%；Datasette 1.0a45 和 1.0a46 分别加入多对多关系展示与编辑、大型 CSV 导入等功能；Vercel CI 支持公共 GitHub 仓库，Vercel MCP 接入 Claude 企业托管认证，AI Gateway 允许 BYOK 团队仅用自有密钥重试失败请求；GitHub 介绍在 AI 编写更多代码时结合静态与 AI 安全分析保障构建安全；AT Protocol 的 Spaces 公测为协议引入私有与选择性共享数据模型。</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>语言与框架</h3>
+          <span>1 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="语言与框架：ty 1.0 发布">
+          <div class="lead-label">语言与框架：ty 1.0 发布</div>
+          <p>Astral 的 Python 类型检查器 ty 发布 1.0，并建议用于生产。OpenAI 将其作为默认检查器，覆盖数百万行代码；内部迁移后，中位速度提升 24 倍，峰值内存下降 73%。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/1/ty" target="_blank" rel="noopener">
+            <span class="at">Python 类型检查器 ty 发布 1.0</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Python 类型检查器 ty 达到 1.0，Astral 建议用于生产。OpenAI 将其作为默认检查器，覆盖数百万行代码；内部迁移后中位速度提升 24 倍，峰值内存下降 73%。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>开源与工具</h3>
+          <span>4 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="开源与工具：Datasette 1.0a45/1.0a46 与 Vercel 更新">
+          <div class="lead-label">开源与工具：Datasette 1.0a45/1.0a46 与 Vercel 更新</div>
+          <p>Datasette 发布 1.0a46 alpha，新增大型 CSV 导入，并让行页面列出指向该行的多对一外键记录；1.0a45 alpha 则在表页面和行页面展示、编辑多对多关系。Vercel CI 开始支持公共 GitHub 仓库，配置方式与私有仓库相同；Vercel MCP 支持通过 Claude 签发的企业托管认证自动连接，管理员可为整个 Claude 组织开通访问。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/1/datasette-2" target="_blank" rel="noopener">
+            <span class="at">Datasette 发布 1.0a46，加入大型 CSV 导入</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette 发布 1.0a46 alpha，新增大型 CSV 导入功能，并让行页面列出指向该行的多对一外键记录；发布说明还提到后续 Advent 视频演示。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/1/datasette" target="_blank" rel="noopener">
+            <span class="at">Datasette 1.0a45 引入多对多关系展示与编辑</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette 发布 1.0a45 alpha，新增在表页面和行页面展示、编辑多对多关系的功能；文档提供细节和截图，PR 中有演示视频。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories" target="_blank" rel="noopener">
+            <span class="at">Vercel CI 开始支持公共 GitHub 仓库</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel CI 现在支持公共 GitHub 仓库，设置和任务配置与私有仓库相同；在 turbo.json 中标记任务后，每次推送会运行受影响且未缓存的 ci 任务。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp" target="_blank" rel="noopener">
+            <span class="at">Vercel MCP 支持 Claude 企业托管认证</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel MCP 现在支持通过 Claude 签发的企业托管认证自动连接；管理员可为整个 Claude 组织连接 Vercel，符合条件的成员将自动获得 Vercel MCP 访问权限。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>基础设施与数据</h3>
+          <span>3 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="基础设施与数据：AI 安全、AT Protocol Spaces 与 AI Gateway 回退">
+          <div class="lead-label">基础设施与数据：AI 安全、AT Protocol Spaces 与 AI Gateway 回退</div>
+          <p>GitHub 发文讨论 AI 编写更多代码时如何安全构建，介绍将静态分析与 AI 驱动的安全分析结合，并集成到开发者工作流。AT Protocol 推出 Spaces 公测，为原本完全公开的协议引入私有与选择性共享数据模型。Vercel AI Gateway 允许 BYOK 团队关闭回退到 Vercel 密钥的默认行为，使失败请求只重试自有密钥。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code" target="_blank" rel="noopener">
+            <span class="at">AI 写更多代码时，GitHub 如何保障构建安全</span>
+            <span class="by">GitHub 博客</span>
+            <p class="as">GitHub 发文讨论 AI 生成更多代码时的安全构建方式，介绍其将静态分析与 AI 驱动的安全分析结合，并集成到开发者工作流中。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces" target="_blank" rel="noopener">
+            <span class="at">AT Protocol 的 Spaces 公测上线</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">AT Protocol 推出 Spaces 公测，为原本完全公开的协议引入私有与选择性共享数据模型，扩展开放社交网络的隐私能力。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback" target="_blank" rel="noopener">
+            <span class="at">AI Gateway 的 BYOK 团队可用自有密钥做故障回退</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel AI Gateway 允许自带密钥（BYOK）团队关闭回退到 Vercel 密钥的默认行为，使失败请求只重试自有密钥。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← 返回总览</a>
+      <a href="../../archive.html">往期 →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
