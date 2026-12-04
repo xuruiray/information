@@ -1,0 +1,1930 @@
+{
+  "date": "2026-12-04",
+  "sections": [
+    {
+      "id": "ai-tech",
+      "subsections": [
+        {
+          "id": "frontier-ai",
+          "articles": [
+            {
+              "url": "https://arxiv.org/abs/2612.02712",
+              "title": "把语言作为多模态表示学习的一等公民",
+              "summary": "论文聚焦多模态大模型中感知编码器与特定LLM联合训练、难以复用的问题，讨论将语言作为多模态表示学习一等公民的路径。",
+              "title_en": "Language as a First-Class Citizen in Multimodal Representation Learning",
+              "summary_en": "The paper examines how multimodal large language models tie perception encoders to one specific LLM and discusses making language a first-class citizen in multimodal representation learning.",
+              "topic_evidence": "perception remains tied to the language model it was trained with",
+              "reason": "针对多模态大模型感知编码器与单一LLM绑定的结构问题，属于前沿多模态表示方法讨论。",
+              "reason_en": "Addresses a structural limitation in multimodal LLMs where perception encoders remain tied to one LLM, relevant to frontier multimodal representation research.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.02741",
+              "title": "CogArch：受人类启发的小模型团队自改进架构",
+              "summary": "研究构建CogArch认知架构，用小型语言模型组成团队并借鉴人类解题方式，考察反复微调导致部分能力提升、另一些能力退化的自改进问题。",
+              "title_en": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
+              "summary_en": "The study builds CogArch, a human-inspired cognitive architecture with a small language model team, to examine self-improvement when repeated fine-tuning improves some problems but erodes others.",
+              "topic_evidence": "a team made up of one small language model whose design draws on how people solve problems",
+              "reason": "提出并实证考察类人组件组成的自改进语言模型团队，直接涉及模型训练与能力保持。",
+              "reason_en": "Introduces and empirically studies a self-improving language model team with human-inspired components, directly relevant to model training and capability retention.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.02814",
+              "title": "先想象再回答：多轮对话的推理时规划",
+              "summary": "论文提出在多轮对话推理阶段进行规划，先预想后续交互再作答，以弥补RLHF主要优化单轮回复、未显式考虑回复如何影响后续用户行为的问题。",
+              "title_en": "Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue",
+              "summary_en": "The paper proposes inference-time planning for multi-turn dialogue, imagining later interaction before responding, to address RLHF models optimized for individual responses rather than sequential user behavior.",
+              "topic_evidence": "Inference-Time Planning for Multi-Turn Dialogue",
+              "reason": "提出多轮对话推理时规划方法，针对RLHF单轮优化局限，属于前沿推理与对齐方法。",
+              "reason_en": "Proposes inference-time planning for multi-turn dialogue to address single-turn RLHF optimization, relevant to frontier inference and alignment methods.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.02821",
+              "title": "DR Tulu 2：为深度研究智能体扩展模拟环境",
+              "summary": "针对深度研究智能体长程强化学习受实时网页搜索API成本与任务合成难度制约，DR Tulu 2扩展模拟环境，以支持更可扩展的训练。",
+              "title_en": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+              "summary_en": "DR Tulu 2 scales simulated environments for long-horizon reinforcement learning of deep research agents, addressing costly live web search calls and the difficulty of synthesizing realistic tasks.",
+              "topic_evidence": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale",
+              "reason": "聚焦深度研究智能体的长程强化学习可扩展性，提出模拟环境扩展方案，属于智能体前沿训练基础设施。",
+              "reason_en": "Focuses on scaling long-horizon RL for deep research agents through simulated environments, relevant to frontier agent training infrastructure.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.02459",
+              "title": "Born注意力是线性的：精确次二次注意力与常数状态推理",
+              "summary": "论文提出Born注意力，以量子测量概率定义注意力权重，给出精确的次二次复杂度注意力，并支持常数状态推理，区别于对softmax核的线性近似。",
+              "title_en": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+              "summary_en": "The paper introduces Born-rule attention, using quantum-measurement probabilities as weights to achieve exact sub-quadratic attention and constant-state inference, unlike linear approximations of softmax attention.",
+              "topic_evidence": "Exact Sub-Quadratic Attention and Constant-State Inference",
+              "reason": "提出新的精确次二次注意力机制，直接关系大模型推理效率与架构设计。",
+              "reason_en": "Introduces an exact sub-quadratic attention mechanism with constant-state inference, directly relevant to LLM inference efficiency and architecture.",
+              "score": 4.9
+            }
+          ]
+        },
+        {
+          "id": "ai-products",
+          "articles": [
+            {
+              "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
+              "title": "Dew推出内置AI智能体的新浏览器，暂仅支持Mac",
+              "summary": "Dew发布一款面向Mac的网页浏览器，定位为Arc替代品并内置AI智能体；公司计划后续支持Linux和Windows。",
+              "title_en": "Dew’s new web browser is an Arc alternative with AI agents",
+              "summary_en": "Dew launched a new Mac web browser positioned as an Arc alternative with built-in AI agents; support for Linux and Windows is planned.",
+              "topic_evidence": "available only on Mac with support for Linux and Windows planned",
+              "reason": "这是明确的AI浏览器产品发布，包含平台可用性与后续支持计划，符合产品与平台小版。",
+              "reason_en": "A concrete AI browser product launch with platform availability and planned OS support, fitting the products and platforms subsection.",
+              "score": 4.95
+            }
+          ]
+        },
+        {
+          "id": "ai-research-governance",
+          "articles": [
+            {
+              "url": "https://arxiv.org/abs/2612.02538",
+              "title": "语言模型作为真实世界健康数据的“盲估计器”",
+              "summary": "研究测试大语言模型能否估计真实健康数据中尚未公开发布的数字，并评估其是否知道自身不确定性；作者构建了150项定量测试。",
+              "title_en": "Language models as blind estimators of real-world health data",
+              "summary_en": "The study tests whether LLMs can estimate real-world health figures that have not been published and whether they know their uncertainty, using 150 quantitative items.",
+              "topic_evidence": "estimate figures that real-world health data show but no one has published",
+              "reason": "评估LLM对未公开健康数据的定量估计与不确定性认知，属于模型评测与可靠性研究。",
+              "reason_en": "Evaluates LLMs' quantitative estimates of unpublished health data and their uncertainty awareness, fitting model evaluation and reliability research.",
+              "score": 7.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.02621",
+              "title": "两词实现多模态AI检测",
+              "summary": "针对AI生成的文本、图像、音频和视频难以可靠识别，论文提出一种统一检测方法，同时处理多模态检测与预测可解释性，指出现有检测器多为单模态且解释不足。",
+              "title_en": "Multimodal AI Detection In Two Words",
+              "summary_en": "The paper proposes a unified method to detect AI-generated text, images, audio and video while making predictions explainable, noting existing detectors are mostly unimodal and poorly explainable.",
+              "topic_evidence": "Existing detectors are, however, largely unimodal and their predictions are not faithfully explainable.",
+              "reason": "提出多模态AI生成内容检测与可解释性方法，直接回应检测与信任治理需求。",
+              "reason_en": "Proposes a multimodal AI-generated content detection method with explainability, directly addressing detection and trust governance needs.",
+              "score": 7.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.02758",
+              "title": "超越二值基准：端侧计算机使用智能体的遥测评估",
+              "summary": "研究提出基于遥测的评估方法，用其刻画小型语言模型驱动的端侧计算机使用智能体在真实客户端硬件上的运行表现，弥补数据中心GPU上通过/失败基准的不足。",
+              "title_en": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+              "summary_en": "The study proposes telemetry-grounded evaluation of on-device computer-using agents powered by small language models, capturing real client-hardware behavior that datacenter pass/fail benchmarks miss.",
+              "topic_evidence": "Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+              "reason": "针对端侧计算机使用智能体提出遥测评估，补足传统二值基准无法反映客户端运行情况的问题。",
+              "reason_en": "Introduces telemetry-based evaluation for on-device computer-using agents, addressing what binary datacenter benchmarks fail to capture.",
+              "score": 6.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.02543",
+              "title": "只看答案测错了：奥数评测的反猜测验证差距协议",
+              "summary": "论文指出仅看最终答案的准确率在奥数题上测量了错误的构念：模型可能无有效推导却答对；作者提出反猜测的验证差距协议，以评估可信的数学推理。",
+              "title_en": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+              "summary_en": "The paper argues answer-only accuracy on olympiad math measures the wrong construct, since models can answer correctly without valid derivation, and proposes an anti-guessing verification-gap protocol.",
+              "topic_evidence": "a model can produce the correct final answer without any valid derivation",
+              "reason": "揭示数学评测中答案匹配与真实推理的错位，并提出新评测协议，属于基准方法治理。",
+              "reason_en": "Shows the mismatch between answer matching and genuine reasoning in math evaluation and proposes a new protocol, relevant to benchmark methodology.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.02865",
+              "title": "多语言混合攻击下“通用拒绝方向”的稳健性",
+              "summary": "研究考察安全对齐大语言模型的“通用拒绝方向”在多语言混合攻击下是否稳健：这类攻击逐词混合多种语言，可能干扰有害意图识别。",
+              "title_en": "What Gets Lost in the Mix: Revisiting the Universal Refusal Direction under Multilingual Blending",
+              "summary_en": "The study examines whether the supposed universal refusal direction in safety-aligned LLMs remains robust under multilingual blending attacks that mix languages token by token and may disrupt harmful-intent recognition.",
+              "topic_evidence": "universal refusal direction across languages",
+              "reason": "检验安全对齐模型跨语言拒绝机制的鲁棒性，属于安全与治理研究。",
+              "reason_en": "Tests the robustness of cross-lingual refusal mechanisms in safety-aligned models, fitting safety and governance research.",
+              "score": 4.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "developer",
+      "subsections": [
+        {
+          "id": "languages-frameworks",
+          "articles": [
+            {
+              "url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+              "title": "Vercel CDN 为框架新增缓存绕过规则",
+              "summary": "Vercel 允许框架通过 Build Output API 添加 afterCacheBypass 规则，可依据请求头、缓存响应或两者决定提供或绕过缓存页面，规则按顺序检查。",
+              "title_en": "Vercel CDN adds cache bypass rules for frameworks",
+              "summary_en": "Vercel lets frameworks add afterCacheBypass rules through the Build Output API to serve or bypass cached pages based on request headers, cached responses, or both, checking rules in order.",
+              "topic_evidence": "Frameworks can now add afterCacheBypass rules",
+              "reason": "涉及框架通过构建输出配置 CDN 缓存规则，属于框架集成与缓存控制。",
+              "reason_en": "Covers frameworks configuring CDN cache rules via build output, relevant to framework integration and cache control.",
+              "score": 3.9
+            }
+          ]
+        },
+        {
+          "id": "open-source-tools",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql",
+              "title": "datasette-graphql 发布 3.1a0",
+              "summary": "datasette-graphql 3.1a0 发布，GraphQL 查询现以已登录用户身份运行，可在需认证的实例和表上工作；插件还将内置 GraphiQL 从 1.5.1 升级到 4.1.2。",
+              "title_en": "datasette-graphql 3.1a0",
+              "summary_en": "datasette-graphql 3.1a0 lets GraphQL queries run as the signed-in actor on authenticated instances and tables, and upgrades the bundled GraphiQL from 1.5.1 to 4.1.2.",
+              "topic_evidence": "GraphQL queries now run as the signed-in actor",
+              "reason": "开源插件发布，具体说明认证查询与 GraphiQL 升级，适合开源与工具板块。",
+              "reason_en": "An open-source plugin release detailing authenticated queries and a GraphiQL upgrade, fitting open source and tools.",
+              "score": 4.1
+            }
+          ]
+        },
+        {
+          "id": "infra-data",
+          "articles": [
+            {
+              "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+              "title": "Vercel 回应 NSA 后量子密码指南",
+              "summary": "Vercel 发文说明其已部署符合 NSA 后量子密码建议的防护措施，并指出该指南旨在推动行业向后量子密码迁移，当前尚无立即的大规模威胁。",
+              "title_en": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+              "summary_en": "Vercel says it has deployed protections aligned with NSA post-quantum cryptography guidance, which seeks to accelerate industry migration while noting there is no immediate widespread threat today.",
+              "topic_evidence": "NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography",
+              "reason": "涉及后量子密码迁移与部署防护，属于基础设施安全与数据保护议题。",
+              "reason_en": "Covers post-quantum cryptography migration and deployed protections, relevant to infrastructure security and data protection.",
+              "score": 5.9
+            },
+            {
+              "url": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
+              "title": "Vercel 构建初始化速度最高提升 14 秒",
+              "summary": "Vercel 称构建缓存恢复从秒级降至毫秒级，构建初始化平均快 2.3 秒、P90 快 6.5 秒，P99 最高快 14 秒，缓存越大收益越明显。",
+              "title_en": "Builds now initialize up to 14s faster",
+              "summary_en": "Vercel says build cache restores dropped from seconds to milliseconds, making build initialization 2.3 seconds faster on average, 6.5 seconds at P90, and up to 14 seconds at P99.",
+              "topic_evidence": "The slowest build cache restores dropped from seconds to milliseconds.",
+              "reason": "具体报告构建缓存与初始化性能改进，适合基础设施性能板块。",
+              "reason_en": "Reports concrete build cache and initialization performance improvements, fitting infrastructure performance.",
+              "score": 4.9
+            },
+            {
+              "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
+              "title": "Datasette 教程演示建表与数据录入",
+              "summary": "Simon Willison 发布 Datasette Advent 第三天视频，演示建表、插入与更新数据、修改表结构及设置外键和多对多关系，并介绍 1.0a47 新增的标签列设置。",
+              "title_en": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+              "summary_en": "A Datasette Advent Day 3 video demonstrates creating tables, inserting and updating data, altering schemas, setting foreign key and many-to-many relationships, and configuring a label column added in Datasette 1.0a47.",
+              "topic_evidence": "creating tables in Datasette, inserting and updating data, altering tables",
+              "reason": "围绕开源数据工具 Datasette 的建表、录入与关系设置，属于数据库与数据工具。",
+              "reason_en": "Focuses on creating tables, data entry, and relationships in the open-source Datasette data tool, relevant to databases and data tooling.",
+              "score": 4.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science-tech",
+      "subsections": [
+        {
+          "id": "science-research",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
+              "title": "科学家或解开困扰50年的固态氮结构之谜",
+              "summary": "研究人员报告了可能解决固态氮晶体结构数十年谜团的证据，支持长期理论预测，并揭示极端条件下物质的反常行为。",
+              "title_en": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
+              "summary_en": "Researchers report evidence that may resolve a decades-old mystery about solid nitrogen’s crystal structure, supporting a long-standing theoretical prediction and shedding light on matter under extreme conditions.",
+              "topic_evidence": "resolve a decades-old mystery about the crystal structure of solid nitrogen",
+              "reason": "报道固态氮晶体结构研究的新证据，直接涉及物理学与材料科学，并可能验证长期理论预测。",
+              "reason_en": "It reports new evidence on solid nitrogen’s crystal structure, directly relevant to physics and materials science and potentially validating a long-standing theoretical prediction.",
+              "score": 2.85
+            }
+          ]
+        },
+        {
+          "id": "space-energy-robotics",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+              "title": "天文学家在28光年外发现本不应存在的三恒星系统",
+              "summary": "天文学家在距地球28光年处发现一个由两颗死亡恒星和一颗红矮星组成的三星系统；其意外轨道排列挑战现有恒星演化理论。",
+              "title_en": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+              "summary_en": "Astronomers found a triple-star system 28 light-years away containing two dead stars and a red dwarf; its unexpected orbital arrangement challenges existing theories of stellar evolution.",
+              "topic_evidence": "a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist",
+              "reason": "报道近距离三星系统的发现及其对恒星演化理论的挑战，属于天文学与空间科学的具体进展。",
+              "reason_en": "It reports the discovery of a nearby triple-star system and its challenge to stellar evolution theory, a concrete advance in astronomy and space science.",
+              "score": 2.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "startup-product",
+      "subsections": [
+        {
+          "id": "new-products",
+          "articles": []
+        },
+        {
+          "id": "funding-ma",
+          "articles": [
+            {
+              "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation",
+              "title": "推理创业公司 Baseten 以 300 亿美元估值融资 30 亿美元",
+              "summary": "推理创业公司 Baseten 完成 30 亿美元融资，估值达 300 亿美元；距上一轮大规模融资仅六个月，估值较此前增长逾一倍。",
+              "title_en": "Inference startup Baseten raises $3B at $30B valuation",
+              "summary_en": "Inference startup Baseten raised $3 billion at a $30 billion valuation, six months after its last mega round, with the new valuation more than double the previous level.",
+              "topic_evidence": "Inference startup Baseten raises $3B at $30B valuation",
+              "reason": "直接报道融资轮次与估值变化，属于融资与并购小版。",
+              "reason_en": "Directly reports a funding round and valuation change, fitting the funding and M&A subsection.",
+              "score": 3.8
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b",
+              "title": "Cognition 估值达 780 亿美元，三个月前为 480 亿美元",
+              "summary": "Cognition 在三个月内估值从 480 亿美元升至 780 亿美元；公司称年化收入运行率已达 14 亿美元。",
+              "title_en": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+              "summary_en": "Cognition’s valuation reached $78 billion, up from $48 billion three months earlier; the company says its annualized revenue run rate is now pacing at $1.4 billion.",
+              "topic_evidence": "reaches $78B valuation just 3 months after hitting $48B",
+              "reason": "直接报道新一轮巨额融资、估值跃升及收入运行率，属于融资与并购小版。",
+              "reason_en": "Directly reports a new mega round, a valuation jump and revenue run rate, fitting the funding and M&A subsection.",
+              "score": 2.8
+            }
+          ]
+        },
+        {
+          "id": "startup-strategy",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "subsections": [
+        {
+          "id": "geopolitics",
+          "articles": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+              "title": "俄罗斯袭击基辅购物中心，连续致命攻击引发混乱",
+              "summary": "乌克兰首都基辅遭俄罗斯无人机和导弹大规模袭击，一处购物中心被击中。袭击量压垮防空系统并造成流血，当地混乱加剧。",
+              "title_en": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+              "summary_en": "Russia struck a shopping centre in Kyiv as a wave of deadly drone and missile attacks overwhelmed air defences and caused bloodshed in the Ukrainian capital.",
+              "topic_evidence": "Russia strikes shopping centre",
+              "reason": "直接涉及俄乌战争中的大规模空袭与平民设施受袭，属于地缘与安全核心事件。",
+              "reason_en": "Directly covers a major Russian air attack on a Ukrainian city and civilian infrastructure, core geopolitical security news.",
+              "score": 5.0
+            },
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
+              "title": "伊朗战争直播：德黑兰称更多油轮在霍尔木兹海峡触雷",
+              "summary": "伊朗伊斯兰革命卫队称，一艘油轮在霍尔木兹海峡秘密通行时触雷起火；德黑兰还称更多油轮遭遇水雷，海峡航运安全担忧上升。",
+              "title_en": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
+              "summary_en": "Iran’s Revolutionary Guard said an oil tanker caught fire after hitting a sea mine in the Strait of Hormuz during a covert exit, as Tehran claimed more tankers had struck naval mines.",
+              "topic_evidence": "an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine",
+              "reason": "涉及霍尔木兹海峡航运遭水雷袭击和伊朗战事，直接影响国际能源与海上安全。",
+              "reason_en": "Covers maritime attacks in the Strait of Hormuz and Iran war developments, with direct implications for energy and naval security.",
+              "score": 5.0
+            },
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
+              "title": "贝鲁特冲突持续，真主党抗议进入第三天",
+              "summary": "黎巴嫩首都贝鲁特连续第三天发生真主党支持者与安全部队的冲突。抗议与对抗持续，显示当地紧张局势尚未缓和。",
+              "title_en": "Clashes in Beirut as Hezbollah protests enter third day",
+              "summary_en": "Clashes between Hezbollah supporters and Lebanese security forces continued for a third day in Beirut, signaling persistent tensions in the Lebanese capital.",
+              "topic_evidence": "Clashes between Hezbollah supporters and Lebanese security forces continued for a third day",
+              "reason": "贝鲁特街头冲突涉及真主党与安全部队，是中东安全局势的直接动态。",
+              "reason_en": "Direct update on street clashes between Hezbollah supporters and Lebanese security forces, relevant to Middle East security.",
+              "score": 4.8
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+              "title": "叙利亚称海军司令在沙特演习期间丧生，胡塞武装宣称袭击",
+              "summary": "叙利亚官员称，一名海军司令在沙特演习期间死于也门胡塞武装的袭击；胡塞方面称袭击了两处沙特基地，事件涉及跨境军事打击。",
+              "title_en": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+              "summary_en": "Syrian officials said a naval chief was killed during a Saudi exercise in a strike by Yemen’s Houthis, who claimed they attacked two Saudi bases.",
+              "topic_evidence": "Naval chief was killed during Saudi exercise",
+              "reason": "涉及胡塞武装跨境袭击、沙特基地和叙利亚军官死亡，属于中东地缘安全事件。",
+              "reason_en": "Involves a Houthi cross-border attack on Saudi bases and the death of a Syrian naval chief, a Middle East security event.",
+              "score": 4.7
+            },
+            {
+              "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+              "title": "鲁比奥称俄乌战争可能外溢至其他国家",
+              "summary": "美国国务卿鲁比奥警告，俄罗斯对乌克兰的战争可能蔓延到乌境外。无人机袭击升级，引发对北约更广泛冲突的担忧。",
+              "title_en": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+              "summary_en": "US Secretary of State Marco Rubio warned that Russia’s war on Ukraine could spill beyond its borders, as escalating drone attacks raise fears of a wider NATO conflict.",
+              "topic_evidence": "Russia-Ukraine war could spill into other countries",
+              "reason": "直接反映俄乌战争外溢风险与北约安全担忧，属于高层外交与地缘安全信号。",
+              "reason_en": "High-level warning about the risk of the Russia-Ukraine war spilling over and wider NATO security concerns.",
+              "score": 4.8
+            }
+          ]
+        },
+        {
+          "id": "government-policy",
+          "articles": [
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+              "title": "尼日利亚记者因网络跟踪法被拘引发愤怒",
+              "summary": "尼日利亚记者丹尼尔·奥朱库和菲萨约·索约姆博因调查政府腐败指控被还押候审，引发对网络跟踪法被滥用的愤怒；该国一月大选临近。",
+              "title_en": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+              "summary_en": "Two Nigerian journalists investigating alleged government corruption were remanded under a controversial cyberstalking law, prompting outrage ahead of January elections.",
+              "topic_evidence": "Detention of Nigerian journalists under cyberstalking law",
+              "reason": "涉及记者因调查腐败被拘、法律争议和选举前政治环境，属于政府与政策。",
+              "reason_en": "Covers detention of journalists investigating corruption under a controversial law, raising rule-of-law and election concerns.",
+              "score": 5.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+              "title": "埃塞俄比亚支持总理阿比转任总统的计划",
+              "summary": "埃塞俄比亚支持修改安排，让总理阿比转任总统。按计划他将于明年四月宣誓就职，任期六年，并可再竞选一次。",
+              "title_en": "Ethiopia backs plans for Prime Minister Abiy to become president",
+              "summary_en": "Ethiopia backed plans for Prime Minister Abiy Ahmed to become president, with a swearing-in set for next April for a six-year term and one possible re-election.",
+              "topic_evidence": "he would be sworn in next April for a six-year term",
+              "reason": "涉及埃塞俄比亚最高权力安排和任期制度变化，属于政府与政策。",
+              "reason_en": "Concerns a major change in Ethiopia’s top leadership and term arrangements, fitting government and policy.",
+              "score": 4.8
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+              "title": "以色列新执政联盟组阁谈判遭遇最后通牒",
+              "summary": "纳夫塔利·贝内特表示不会加入依赖阿拉伯政党支持的政府，并就极端正统派犹太政党入阁提出强硬条件，使以色列组阁谈判受挫。",
+              "title_en": "Race to form new Israeli governing coalition hit by ultimatum",
+              "summary_en": "Naftali Bennett said he would not join a government relying on an Arab party’s support and set tough conditions for ultra-Orthodox parties, complicating Israel’s coalition talks.",
+              "topic_evidence": "Naftali Bennett says he will not join a government that relies on an Arab party's support",
+              "reason": "直接涉及以色列执政联盟组阁条件和政党谈判，属于政府与政策。",
+              "reason_en": "Directly concerns Israeli coalition formation and party conditions, fitting government and policy.",
+              "score": 4.7
+            },
+            {
+              "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+              "title": "印度议会扩员引发选区划分不公与莫迪获益质疑",
+              "summary": "印度议会扩员与划界进程引发审查，可能改变南北各邦代表权。批评者担心有利于莫迪票仓，政府则保证公平。",
+              "title_en": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+              "summary_en": "India’s parliament expansion and delimitation process are drawing scrutiny over representation between northern and southern states, with critics fearing advantages for Modi’s strongholds despite government assurances.",
+              "topic_evidence": "The expansion ties to delimitation, potentially affecting representation between northern and southern states",
+              "reason": "涉及印度议会扩员、选区划界和联邦代表权争议，属于政府与政策。",
+              "reason_en": "Covers India’s parliament expansion, delimitation and representation disputes, fitting government and policy.",
+              "score": 4.8
+            }
+          ]
+        },
+        {
+          "id": "global-society",
+          "articles": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+              "title": "“我的七名亲属从塞内加尔乘船偷渡欧洲，全部遇难”",
+              "summary": "一名塞内加尔男子讲述七名亲属乘船前往欧洲途中全部遇难；西班牙内政部称，仅十一月就有创纪录的15754名移民从西非乘船抵达加那利群岛。",
+              "title_en": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+              "summary_en": "A Senegalese man said seven relatives died after secretly leaving for Europe by boat, as Spain’s interior ministry recorded 15,754 migrants reaching the Canary Islands from West Africa in November.",
+              "topic_evidence": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November",
+              "reason": "涉及西非至欧洲移民路线、海上死亡和创纪录抵达人数，属于全球社会与人道议题。",
+              "reason_en": "Covers West African migration to Europe, deaths at sea and record arrivals, a global humanitarian issue.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+              "title": "加沙暴雨引发更多洪水，男童溺亡数千人流离失所",
+              "summary": "加沙再次遭暴雨和强风袭击，一名男童在农业池塘溺亡，数千人流离失所。其家人称男童死于洪水相关水域，灾情加剧人道困境。",
+              "title_en": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+              "summary_en": "Heavy rain and strong winds lashed Gaza for the second time in a month, causing flooding, displacing thousands and drowning a boy in an agricultural pond, his family said.",
+              "topic_evidence": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+              "reason": "涉及加沙洪水、流离失所和人员死亡，是全球社会与人道救援关注的事件。",
+              "reason_en": "Concerns flooding, displacement and a child’s death in Gaza, a humanitarian issue.",
+              "score": 4.8
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+              "title": "创纪录厄尔尼诺推动全球气温升至新高",
+              "summary": "联合国气象机构称，今年的厄尔尼诺是1950年有记录以来最强的一次，并推动全球气温达到新高。这一气候现象加剧全球高温影响。",
+              "title_en": "Record-breaking El Niño pushes global temperatures to new heights",
+              "summary_en": "This year’s El Niño is the strongest since records began in 1950, the UN’s weather and climate agency said, pushing global temperatures to new highs.",
+              "topic_evidence": "This year's El Niño is the strongest since records began in 1950",
+              "reason": "涉及联合国机构确认的创纪录厄尔尼诺及其全球气温影响，属于全球社会气候议题。",
+              "reason_en": "Covers a record El Niño confirmed by a UN agency and its global temperature impact, fitting global society and climate.",
+              "score": 4.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "subsections": [
+        {
+          "id": "china-policy",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742402.shtml",
+              "title": "外交部就日方海空领域侵权挑衅提出交涉 要求立即停止",
+              "summary": "外交部发言人毛宁12月3日表示，针对日方近期在海空领域的侵权挑衅行为，中方已提出交涉，日方对此清楚，应深刻反思纠错并立即停止一切侵权挑衅举动。",
+              "title_en": "Chinese FM lodges representations over Japan's infringing provocations at sea and air, urges immediate halt",
+              "summary_en": "Foreign Ministry spokesperson Mao Ning said on Dec. 3 that China has lodged representations over Japan's recent infringing and provocative acts in the sea and air, and urged Tokyo to reflect, correct course, and stop such actions immediately.",
+              "topic_evidence": "针对近期日方在海空领域的侵权挑衅行为，中方已经提出交涉",
+              "reason": "直接涉及中国外交部对日交涉，属于中国时政与对外政策动态。",
+              "reason_en": "Directly concerns China's Foreign Ministry representations to Japan, a key China policy and foreign affairs development.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742342.shtml",
+              "title": "9部门联合部署“人工智能+城市治理”行动 提出2030年打造城市治理智能体",
+              "summary": "住房城乡建设部、国家发展改革委等9部门近日联合印发意见，推动人工智能与城市治理深度融合，明确到2030年打造一批高水平、自主可控的“城市治理智能体”。",
+              "title_en": "Nine Chinese departments launch AI plus urban governance initiative, targeting city governance agents by 2030",
+              "summary_en": "Nine Chinese departments, including housing and development, have issued a joint opinion to deepen AI integration in urban governance and build a batch of high-level, self-controllable 'city governance agents' by 2030.",
+              "topic_evidence": "打造一批高水平、自主可控的“城市治理智能体”",
+              "reason": "国家多部门联合出台AI城市治理政策，属政策与监管要闻。",
+              "reason_en": "A multi-department national policy on AI urban governance, directly relevant to China policy and regulation.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "china-industry-local",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742325.shtml",
+              "title": "“2026年十大流行语”发布 词元、China Haul、一人公司折射经济新动能",
+              "summary": "《咬文嚼字》12月1日发布“2026年十大流行语”，词元、中国购物开箱（China Haul）、一人公司等入选，折射中国经济发展中的新变化、新特点与新动能。",
+              "title_en": "2026 top 10 buzzwords reflect new drivers of China's economy",
+              "summary_en": "《咬文嚼字》 released its '2026 Top 10 Buzzwords' on Dec. 1. Terms such as 'token,' 'China Haul,' and 'one-person company' reflect new changes, features, and drivers in China's economy.",
+              "topic_evidence": "词元、中国购物开箱(China Haul)、一人公司等流行语反映出中国经济发展的新变化",
+              "reason": "以年度流行语为切口观察中国经济新动能，属产业与经济动态。",
+              "reason_en": "Uses annual buzzwords as a lens on China's new economic drivers, relevant to industry and economy.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742407.shtml",
+              "title": "中国材料研究学会：AI正重构材料研发范式 提高新材料筛选效率",
+              "summary": "中国材料研究学会秘书长张增志在第四届世界材料大会新闻吹风会上表示，AI筛选新材料效率高、组合思路开阔，将从根本上重构材料研发范式，但讨论也涉及是否会取代科学家。",
+              "title_en": "Chinese materials society says AI is reshaping materials R&D, raising question of replacing scientists",
+              "summary_en": "At a press briefing for the 4th World Materials Conference, Chinese Materials Research Society secretary-general Zhang Zengzhi said AI can efficiently screen new materials and will fundamentally reshape R&D, while discussions ask whether it could replace scientists.",
+              "topic_evidence": "人工智能将从根本上重构材料研发范式",
+              "reason": "报道AI在材料研发中的应用与影响，属科技产业动态。",
+              "reason_en": "Reports AI's application and impact in materials R&D, relevant to China's science and industry.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742406.shtml",
+              "title": "三四百元平价羽绒服热销断货 消费者关注低价能否保证品质",
+              "summary": "多款三四百元羽绒服卖断货，平价羽绒服热销引发对质价比的讨论；有消费者担心低价难以保证品质，市场关注成本与质量如何平衡。",
+              "title_en": "Affordable down jackets priced around 300-400 yuan sell out, raising quality-for-price questions",
+              "summary_en": "Several down jackets priced around 300 to 400 yuan have sold out, fueling discussion over value for money as some consumers worry low prices may not guarantee quality.",
+              "topic_evidence": "多款三四百元的羽绒服卖断货",
+              "reason": "反映消费市场与服装产业动向，属产业与地方消费观察。",
+              "reason_en": "Reflects consumer market and apparel industry trends, relevant to industry and local consumption.",
+              "score": 2.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742422.shtml",
+              "title": "高校向师生发放算力“Token”渐成潮流 引发对教学科研影响的关注",
+              "summary": "报道称，高校给学生、老师发算力正在从零星试水变成一股潮流；这一做法如何影响教学、科研与AI使用，成为值得关注的变化。",
+              "title_en": "Chinese universities increasingly give students and faculty compute 'tokens,' raising questions about impact",
+              "summary_en": "Chinese universities are increasingly providing students and faculty with compute 'tokens,' moving from isolated trials to a broader trend, raising questions about how this will affect teaching, research and AI use.",
+              "topic_evidence": "高校给学生、老师发算力正在从零星试水变成一股潮流",
+              "reason": "反映中国高校算力资源分配新趋势，属科技与教育产业动态。",
+              "reason_en": "Reflects a new trend in university compute allocation in China, relevant to technology and education industry.",
+              "score": 2.75
+            }
+          ]
+        },
+        {
+          "id": "china-society-law",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742383.shtml",
+              "title": "广西推进公立医院改革全域提质 梧州示范项目带动就医负担下降",
+              "summary": "广西卫健委12月3日介绍，广西已形成示范引领、多点拓展、梯次推进、全域提质的公立医院改革发展格局，梧州示范项目带动就医负担稳步下降。",
+              "title_en": "Guangxi advances public hospital reform, Wuzhou pilot helps lower medical burden",
+              "summary_en": "Guangxi's health commission said on Dec. 3 that the region has formed a public hospital reform pattern featuring demonstration, expansion and region-wide quality improvement, with the Wuzhou pilot helping steadily reduce medical burdens.",
+              "topic_evidence": "梧州示范项目带动就医负担稳步下降",
+              "reason": "涉及公立医院改革与民众就医负担，属社会民生与健康议题。",
+              "reason_en": "Concerns public hospital reform and residents' medical burden, relevant to social welfare and health.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742322.shtml",
+              "title": "人民大会堂举行宪法课活动 推动宪法学习宣传",
+              "summary": "12月3日，中新社报道在人民大会堂举行的“宪法课”活动，以现场授课形式推动宪法学习宣传，属于国家宪法日相关法治教育活动。",
+              "title_en": "Constitution class held at Great Hall of the People to promote constitutional learning",
+              "summary_en": "A 'constitution class' was held at the Great Hall of the People on Dec. 3, using on-site teaching to promote constitutional learning and publicity as part of Constitution Day-related legal education.",
+              "topic_evidence": "在人民大会堂，共上一堂“宪法课”",
+              "reason": "宪法学习宣传活动，属法治教育与社会法治动态。",
+              "reason_en": "A constitutional learning and publicity event, relevant to legal education and society/law.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742400.shtml",
+              "title": "理财产品触发止损线被强制赎回 投资者损失近7万元起诉银行 法院判了",
+              "summary": "北京西城区法院发布涉互联网金融审判白皮书，披露一起纠纷：李先生手机银行认购60万元理财产品，因产品设止损线被强制赎回损失近7万元，其起诉银行索赔，法院已判决。",
+              "title_en": "Court rules in dispute over forced redemption of wealth product that cost investor nearly 70,000 yuan",
+              "summary_en": "Beijing's Xicheng District Court disclosed a case in which an investor lost nearly 70,000 yuan after a wealth product was forcibly redeemed at a stop-loss line; he sued the bank, and the court has ruled.",
+              "topic_evidence": "因为产品设置了止损线，被强制赎回，损失了近7万元",
+              "reason": "涉及互联网金融理财纠纷与司法裁判，属社会法治与金融消费权益。",
+              "reason_en": "Concerns an online wealth management dispute and court ruling, relevant to law and financial consumer rights.",
+              "score": 2.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742430.shtml",
+              "title": "中央气象台继续发布大雾黄色预警 江西重庆广西部分地区有强浓雾",
+              "summary": "中央气象台12月4日6时继续发布大雾黄色预警，预计4日早晨至上午，江西中部、重庆中西部、广西中部等部分地区有浓雾或强浓雾。",
+              "title_en": "China's meteorological center renews yellow fog alert for parts of Jiangxi, Chongqing, Guangxi",
+              "summary_en": "China's National Meteorological Center renewed a yellow fog alert on Dec. 4, forecasting dense or heavy fog in parts of Jiangxi, Chongqing and Guangxi from the morning to the forenoon.",
+              "topic_evidence": "中央气象台12月4日06时继续发布大雾黄色预警",
+              "reason": "天气预警涉及交通与公共安全，属社会民生信息。",
+              "reason_en": "A weather alert affecting transport and public safety, relevant to society and daily life.",
+              "score": 3.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "subsections": [
+        {
+          "id": "markets-assets",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+              "title": "亚洲股市上涨、韩国领涨，比特币跌至两年低点",
+              "summary": "亚洲股市上涨，美国芯片股走强提振情绪，并延续11月动荡后AI交易的修复；比特币周四重挫后徘徊在两年低点附近。",
+              "title_en": "Asian Stocks Rise as Korea Rallies, Bitcoin Sinks: Markets Wrap",
+              "summary_en": "Asian equities advanced as gains in US chipmakers improved sentiment and extended a recovery in the artificial intelligence trade after November’s turmoil. Bitcoin hovered near a two-year low after Thursday’s plunge.",
+              "topic_evidence": "Bitcoin traded near a two-year low",
+              "reason": "覆盖亚洲股市、AI交易与比特币，反映风险资产分化。",
+              "reason_en": "Covers Asian equities, the AI trade and Bitcoin, showing divergence across risk assets.",
+              "score": 7.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-stocks-rise-20-in-seven-sessions-as-chipmakers-climb",
+              "title": "韩国股市七个交易日涨20%，芯片股攀升",
+              "summary": "韩国股市继续上涨，基准指数较11月低点涨幅超过20%，有望进入技术性牛市，芯片股上涨带动行情。",
+              "title_en": "Korean Stocks Rise 20% in Seven Sessions as Chipmakers Climb",
+              "summary_en": "South Korean stocks extended gains, lifting the benchmark more than 20% from its November low and putting it on track for a technical bull market as chipmakers advanced.",
+              "topic_evidence": "pushing the benchmark index’s gain from a November low to more than 20%",
+              "reason": "记录韩国市场短期大涨及芯片股驱动。",
+              "reason_en": "Captures the sharp short-term rally in Korean stocks driven by chipmakers.",
+              "score": 6.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-03/japanese-firms-foreign-currency-bond-sales-reach-130-billion",
+              "title": "日本企业外币债券发行额达1300亿美元",
+              "summary": "日本企业今年外币债券发行量创历史纪录，反映国内利率上升削弱日元融资吸引力后，企业融资模式正在转变。",
+              "title_en": "Japanese Firms’ Foreign-Currency Bond Sales Reach $130 Billion",
+              "summary_en": "Japanese companies have sold a record amount of foreign-currency bonds this year, as rising domestic interest rates reduce the appeal of yen financing and shift corporate funding patterns.",
+              "topic_evidence": "record amount of foreign-currency bonds",
+              "reason": "显示日本利率变化对企业融资结构的影响。",
+              "reason_en": "Shows how higher Japanese rates are changing corporate funding structure.",
+              "score": 4.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares",
+              "title": "英伟达冲击加速全球投资者撤离台积电股票",
+              "summary": "全球投资者对台积电的兴趣降至二十年来最低，美国芯片限制与全球AI交易平仓削弱了这家亚洲最大股票的吸引力。",
+              "title_en": "Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares",
+              "summary_en": "Global investor interest in TSMC has fallen to its lowest in two decades, as US chip restrictions and the unwinding of the global AI trade reduce the appeal of Asia’s largest stock.",
+              "topic_evidence": "lowest in two decades",
+              "reason": "反映AI交易调整和芯片限制对亚洲龙头股的影响。",
+              "reason_en": "Reflects the AI trade unwind and chip restrictions affecting Asia’s leading stock.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-03/crypto-s-crisis-of-faith-deepens-as-ai-threatens-to-crack-code",
+              "title": "加密行业信任危机加深，AI威胁动摇其叙事",
+              "summary": "加密行业过去一年多项宏大承诺落空，比特币未能在市场动荡中提供避险，AI革命已取代加密成为时代标志性科技交易。",
+              "title_en": "Crypto’s Crisis of Faith Deepens as AI Threatens to Crack Code",
+              "summary_en": "The crypto industry has seen major promises misfire over the past year, with Bitcoin failing to offer refuge from market turmoil and AI replacing crypto as the era’s defining technology trade.",
+              "topic_evidence": "AI revolution has supplanted crypto",
+              "reason": "概括加密资产表现与AI竞争对行业叙事的冲击。",
+              "reason_en": "Summarizes crypto’s performance and AI competition reshaping the industry narrative.",
+              "score": 5.0
+            }
+          ]
+        },
+        {
+          "id": "macro-policy",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-04/traders-eye-jobs-data-as-test-for-rate-volatility-and-fed-path",
+              "title": "交易员关注就业数据，以评估利率波动与美联储路径",
+              "summary": "一份弱于预期的就业报告可能重新引发利率波动，迫使交易员调整对美联储2027年政策路径的预期。",
+              "title_en": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
+              "summary_en": "A softer-than-forecast employment report could trigger fresh rate volatility and force traders to reassess their expectations for the Federal Reserve’s policy path in 2027.",
+              "topic_evidence": "softer-than-forecast employment report",
+              "reason": "就业数据可能影响利率波动和美联储预期。",
+              "reason_en": "Jobs data could shape rate volatility and Fed expectations.",
+              "score": 5.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-03/bank-groups-to-drop-suit-against-fed-after-stress-test-changes",
+              "title": "银行团体将撤销针对美联储压力测试的诉讼",
+              "summary": "银行团体表示将撤回针对美联储压力测试的诉讼；在美联储全面调整年度考核后，这场持续数年的争端得以解决。",
+              "title_en": "Bank Groups to Drop Lawsuit Against Fed Over Stress Tests",
+              "summary_en": "Bank groups said they will dismiss their lawsuit against the Federal Reserve over stress tests, resolving a years-long dispute after the agency overhauled the annual exam.",
+              "topic_evidence": "moving to dismiss their lawsuit against the Federal Reserve",
+              "reason": "反映银行监管与压力测试规则变化。",
+              "reason_en": "Highlights changes in bank regulation and stress-test rules.",
+              "score": 5.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-04/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat",
+              "title": "菲律宾通胀因加息和油价回落降至7.4%",
+              "summary": "菲律宾11月通胀放缓，燃料以及大米、蔬菜等主要农产品价格下降，加上央行连续加息，共同压低物价压力。",
+              "title_en": "Philippine Inflation Eases to 7.4% on Rate Hikes, Oil Retreat",
+              "summary_en": "Philippine inflation eased in November as fuel and key agricultural commodity prices, including rice and vegetables, fell and a series of central bank rate hikes helped curb price pressures.",
+              "topic_evidence": "Philippine inflation eased in November",
+              "reason": "提供亚洲经济体通胀与加息效果的最新数据。",
+              "reason_en": "Offers fresh data on inflation and rate-hike effects in an Asian economy.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-03/argentina-dusts-off-old-tool-kit-to-stem-month-long-drop-in-peso",
+              "title": "阿根廷重启旧工具组合，遏制比索一个月跌势",
+              "summary": "阿根廷央行正加大力度捍卫持续走弱的比索，总统米莱希望在2027年竞选连任前控制通胀。",
+              "title_en": "Argentina Dusts Off Old Tool Kit to Stem Month-Long Drop in Peso",
+              "summary_en": "Argentina’s central bank is stepping up efforts to defend the sliding peso, as President Javier Milei seeks to keep inflation in check ahead of his 2027 reelection bid.",
+              "topic_evidence": "defend its sliding currency",
+              "reason": "涉及汇率防御、通胀与选举前政策压力。",
+              "reason_en": "Covers currency defense, inflation and pre-election policy pressure.",
+              "score": 3.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-service-sector-grows-by-most-in-nine-months-on-strong-demand",
+              "title": "美国服务业创九个月来最快扩张",
+              "summary": "受新订单和商业活动回升推动，美国服务业11月以九个月来最快速度扩张，显示需求仍具韧性。",
+              "title_en": "US Service Sector Grew by Most in Nine Months on Firm Demand",
+              "summary_en": "The US service sector expanded in November at the fastest pace in nine months, supported by a pickup in new orders and business activity that pointed to firm demand.",
+              "topic_evidence": "fastest pace in nine months",
+              "reason": "反映美国需求与服务业景气，是宏观判断的重要指标。",
+              "reason_en": "Reflects US demand and service-sector momentum, a key macro indicator.",
+              "score": 3.95
+            }
+          ]
+        },
+        {
+          "id": "wealth-regulation",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-04/r-r-donnelley-to-pay-17-million-in-sec-case-over-brazil-unit",
+              "title": "R.R. Donnelley因巴西子公司案向SEC支付1700万美元",
+              "summary": "R.R. Donnelley & Sons同意向美国SEC支付逾1750万美元，以和解有关其巴西子公司处理标准化考试印刷合同的调查。",
+              "title_en": "R.R. Donnelley to Pay $17 Million in SEC Case Over Brazil Unit",
+              "summary_en": "R.R. Donnelley & Sons agreed to pay the US Securities and Exchange Commission more than $17.5 million to settle a probe into a Brazilian unit’s handling of standardized-test printing contracts.",
+              "topic_evidence": "agreed to pay the US Securities and Exchange Commission more than $17.5 million",
+              "reason": "涉及SEC执法与企业合规，属于监管动态。",
+              "reason_en": "Covers SEC enforcement and corporate compliance in a regulatory development.",
+              "score": 4.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "subsections": [
+        {
+          "id": "tech-opinion",
+          "articles": [
+            {
+              "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+              "title": "开放权重模型落后多少？",
+              "summary": "Sebastian Raschka 撰文分析开放权重模型与闭源模型的差距；Hacker News 讨论获 490 分、412 条评论。",
+              "title_en": "How Far Behind Are Open-Weight Models?",
+              "summary_en": "Sebastian Raschka analyzes how far open-weight models lag behind closed models; the Hacker News thread has 490 points and 412 comments.",
+              "topic_evidence": "How Far Behind Are Open-Weight Models?",
+              "reason": "文章比较开放权重模型与闭源模型差距，属于技术分析/评论；Hacker News 讨论热烈。",
+              "reason_en": "The article compares open-weight and closed models, fitting tech analysis and commentary; HN discussion is active.",
+              "score": 9
+            },
+            {
+              "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous",
+              "title": "macOS 27.3 新增“辅助功能”权限警告被批荒谬",
+              "summary": "文章批评 macOS 27.3 新增的“辅助功能”权限警告过于荒谬；Hacker News 讨论获 189 分、122 条评论。",
+              "title_en": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+              "summary_en": "The post argues that macOS 27.3's new Accessibility permission warning is unreasonable; the Hacker News thread has 189 points and 122 comments.",
+              "topic_evidence": "New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+              "reason": "标题直接批评 macOS 27.3 的辅助功能权限提示，符合技术观点；Hacker News 互动量高。",
+              "reason_en": "The title directly criticizes macOS 27.3's accessibility permission prompt, fitting tech opinion; HN engagement is high.",
+              "score": 8
+            },
+            {
+              "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+              "title": "单张 RTX 4090 运行未修改的 748B DeepSeek-v4.1-Flash",
+              "summary": "一篇研究文章称可在单张 RTX 4090 上运行未修改的 748B DeepSeek-v4.1-Flash；HN 讨论获 158 分、34 条评论。",
+              "title_en": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+              "summary_en": "A research post claims an unmodified 748B DeepSeek-v4.1-Flash can run on a single RTX 4090; the HN thread has 158 points and 34 comments.",
+              "topic_evidence": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+              "reason": "研究博客讨论大模型在单张消费级 GPU 上的运行可行性，属于技术分析；Hacker News 有讨论。",
+              "reason_en": "The research blog examines whether a large model can run on one consumer GPU, fitting tech analysis; HN has discussion.",
+              "score": 7
+            },
+            {
+              "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+              "title": "量子紧急情况下如何硬分叉以挽救多数资金（2024）",
+              "summary": "Ethresear.ch 文章讨论量子紧急情况下通过硬分叉挽救多数用户资金的方案；HN 讨论获 118 分、37 条评论。",
+              "title_en": "How to hard-fork to save most funds in a quantum emergency (2024)",
+              "summary_en": "An Ethresear.ch post discusses a hard-fork plan to save most user funds in a quantum emergency; the HN thread has 118 points and 37 comments.",
+              "topic_evidence": "How to hard-fork to save most funds in a quantum emergency",
+              "reason": "以太坊研究论坛提出量子紧急情况下的硬分叉方案，涉及安全与治理，属于技术分析。",
+              "reason_en": "The Ethereum research forum proposes a hard-fork plan for a quantum emergency, involving security and governance, fitting tech analysis.",
+              "score": 7
+            }
+          ]
+        },
+        {
+          "id": "business-society",
+          "articles": []
+        },
+        {
+          "id": "community-discussion",
+          "articles": []
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.02712",
+      "original_title": "Language as a First-Class Citizen in Multimodal Representation Learning",
+      "original_summary": "arXiv:2612.02712v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) have become the default framework for connecting perception to language, yet perception remains tied to the language model it was trained with. Most systems, from adapter-based models to natively multimodal ones, still train their encoders jointly with one specific LLM, forcing retraining whenever a new language backbone arrives and breaking down for data-scarce modalities. Projecting frozen off-the-shelf encoders into unseen LLMs also falls short, because semantic and modality-specific information remain entangled. We study how to train perceptual encoders that arbitrary unseen LLMs can read directly, without compressing perception into words; we call the resulting representations Language-Native. To our knowledge, this is the first framework to optimize the language-shared variance fraction $\\eta$ during training rather than diagnose it afterward. By orthogonally splitting each feature into a language-shared subspace and a private complement, each modality aligns once to one frozen reference LLM in one to two GPU-hours, or under three hours from scratch for 3D fMRI. Any unseen frozen LLM, including Transformers, state-space models, and linear-attention hybrids, then connects in under a minute from plain text alone, with zero target-LLM multimodal pairs or weight updates. Across vision, audio, video, and 3D fMRI, one frozen encoder per modality transfers across six LLM families, reaching 96.0% COCO groundedness on Qwen3-8B, 93.7% on Olmo3-7B, and 90.0% on Mamba-2 hybrid Nemotron-3-4B with near-parity ImageNet classification and pixel reconstruction. Independently aligned encoders also compose audio and video without paired audio-video data and generalize zero-shot to unseen languages and held-out object categories. Language-Native representations provide a simpler, reusable foundation for modular multimodal intelligence. Code coming soon.",
+      "topic_evidence": "perception remains tied to the language model it was trained with",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "llm",
+        "model"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.02741",
+      "original_title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
+      "original_summary": "arXiv:2612.02741v1 Announce Type: new Abstract: Language models, when repeatedly fine-tuned on their correct answers, can become more accurate on some problems while losing the ability to solve others. We build CogArch (Cognitive Architecture), a team made up of one small language model whose design draws on how people solve problems. People often look at a problem in several ways (logically, creatively, or emotionally) and draw on memories of similar problems. CogArch therefore runs one model (Qwen2.5-1.5B-Instruct) as four persona-prompted specialists and a coordinator that learns which of their answers to submit, with an episodic memory of past problems. The team is retrained on whether its answers were correct after every 100 practice problems. In 21 preregistered runs, we remove one component at a time and compare the team on eight benchmarks with majority voting, multi-agent debate, and mixture-of-agents. We find that the specialists together often hold a correct answer that a single specialist misses, and the coordinator learns to select it more often than majority voting. Without memory, the range of problems that at least one specialist solves does not narrow during training, and the trained team improves over its untrained version on all eight benchmarks. It also has a higher average than the multi-call baselines, a lead that comes from code. Personas add little to the range of answers and lower the accuracy of most specialists. Contrary to our expectation, episodic memory lowers accuracy on questions where a similar past problem is recalled, while other questions are unaffected. Overall, our findings suggest that learning to select among several answers helps a language model improve from its own outcomes, while recalling raw past problems can lower its accuracy.",
+      "topic_evidence": "a team made up of one small language model whose design draws on how people solve problems",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "model",
+        "agent"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.02814",
+      "original_title": "Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue",
+      "original_summary": "arXiv:2612.02814v1 Announce Type: new Abstract: RLHF-trained language models are typically optimized during training for the quality of individual responses and deployed with fixed parameters, without explicitly optimizing for how each response shapes subsequent user behavior. Yet dialogue is inherently sequential: a response that appears preferable in isolation, such as a confident answer to an ambiguous request, may lead to a worse conversational outcome than a seemingly less helpful response, such as a clarifying question. We propose imagined-conversation planning, an inference-time method that couples a preference oracle, an LLM-based user simulator, and a conversation-level value function. For each candidate response, the model imagines how the conversation would unfold over $H$ assistant-user exchanges, evaluates the resulting trajectories using turn-level preference rewards, a terminal conversation score, or their combination, and selects the candidate with the highest estimated objective, inspired by the principles of model predictive control. We use a preference reward defined relative to a fixed reference policy to avoid the degeneracy of comparing a policy against its own samples. We also discuss gradient-based local policy adaptation as an extension and examine the challenges of differentiating through discrete rollouts. We evaluate the resulting conversations on PRISM and ColBench, using multiple LLM-based evaluators to compare the three planning objectives against direct sampling and Best-of-$K$ selection. Our preliminary results highlight the potential of conversational lookahead to improve response selection and suggest that the effectiveness of inference-time planning depends on the choice of planning objective.",
+      "topic_evidence": "Inference-Time Planning for Multi-Turn Dialogue",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "llm",
+        "model",
+        "inference"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.02821",
+      "original_title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "original_summary": "arXiv:2612.02821v1 Announce Type: new Abstract: Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult. Inspired by automatic environment construction for coding agents, we introduce DR-Anything, a framework that co-designs research tasks and simulated search environments for long-horizon RL. Given a document collection and a small set of seeds, DR-Anything uses a Deep Research agent to synthesize questions and verifiers grounded in the collection, and expands the local search corpus with web pages an agent is likely to issue queries for. We use DR-Anything to construct training environments for general web search, finance, and science. Local retrieval reduces search wait time per rollout 233-fold, enabling substantially higher training throughput without per-query API fees. We observe no sim-to-real gap across the three domains, with agents trained in simulation matching the performance of those trained using live search. Trained entirely in these simulated environments, our model, DR-Tulu2-4B, sets a new state of the art among open Deep Research agents on 9 of 10 diverse benchmarks, outperforming specialized agents nearly 10 times its size and on par with general models nearly 100 times its size.",
+      "topic_evidence": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "model",
+        "agent"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.02459",
+      "original_title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+      "original_summary": "arXiv:2612.02459v1 Announce Type: new Abstract: Softmax attention costs O(T^2) in sequence length because the exponential kernel has no finite feature map, so linear-time variants approximate it. We observe that Born-rule attention, whose weights are quantum-measurement probabilities | |^2 over complex queries and keys, is an exact finite kernel with the rank-one density-matrix feature map rho_x = x x^dagger, since | |^2 = tr(rho_Q rho_K). As the complex degree-two case of polynomial-kernel linear attention, it admits an exact O(T d^2) causal recurrence and constant-state decoding, independent of T, and keeps rotary positions exactly. On an A100, constant-state decoding uses 6.4 MB per layer at 0.12 ms per token at any length, against a 3.2 GB FlashAttention-2 cache at 2.26 ms per token at 1M tokens; a fused prefill overtakes FlashAttention-2 between 16k and 32k tokens (4x at 128k). Whether the operator matches softmax is a separate modeling question, answered here at small scale: bolted into a real-valued GPT it trails softmax by 0.12 nats at 1k context and 0.77 at 16k (attention dilution, which a decay kept exactly in the state repairs), while inside a fully complex residual stream it matches softmax at 1k; gated linear attention beats both. At 128k context on PG-19, Born with a fixed decay is 0.32 nats ahead of softmax and within 0.04 of gated linear attention, which is 1.8x faster. Streamed in constant state over the PG-19 test set in 5M-byte windows, 4M-complex-parameter byte models score 1.66 (Born with decay) and 1.70 (gated) bits per byte, where a 350M-parameter hierarchical model built for that window reports 2.45.",
+      "topic_evidence": "Exact Sub-Quadratic Attention and Constant-State Inference",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "model",
+        "inference"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
+      "original_title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "original_summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "topic_evidence": "available only on Mac with support for Linux and Windows planned",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.02538",
+      "original_title": "Language models as blind estimators of real-world health data",
+      "original_summary": "arXiv:2612.02538v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test recall of published numbers. We tested whether LLMs can estimate figures that real-world health data show but no one has published, and whether they know how uncertain they are. We wrote 150 quantitative questions about NHANES 2017-March 2020, MIMIC-IV v2.2 and the All of Us Research Program, each screened against the literature, and computed the true values from the data; for the credentialed datasets only aggregates left the approved environments. Nineteen current model configurations from Anthropic, OpenAI and Google, and eight earlier models released from April 2025 to July 2026, answered through their APIs without tools or data, three times per dataset, with a point estimate and a 90% interval. The primary outcome was an error ratio: each answer's error relative to the typical error on the same question (1 = typical; lower is better). Claude Fable 5.2 made the smallest errors (error ratio 0.56, 95% CI 0.50-0.63, at extra-high effort), followed by GPT-6.2 astra (0.66), Gemini 4 neon (0.71) and Claude Opus 5.5 (0.73); small models made errors 16-50% larger than typical. The best configuration answered 49% of questions within 10% of the truth, and Fable's 90% intervals contained the truth 89-91% of the time. More reasoning effort reduced errors by at most 14% at up to 5.3 times the cost. Errors fell steadily with release date, from 1.69 for GPT-4.1 to 0.56 for Fable 5.2, and single runs varied by up to 16 points in the share within 10%. Frontier LLMs can estimate unpublished figures from real-world health data within 10% for up to half of questions, and the best are well calibrated; most errors are systematic and shared across vendors.",
+      "topic_evidence": "estimate figures that real-world health data show but no one has published",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "research",
+        "benchmark",
+        "dataset"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.02621",
+      "original_title": "Multimodal AI Detection In Two Words",
+      "original_summary": "arXiv:2612.02621v1 Announce Type: new Abstract: AI-generated text, images, audio, and video are now ubiquitous and difficult for humans to reliably identify, making automated detection a practical necessity. Existing detectors are, however, largely unimodal and their predictions are not faithfully explainable. We propose a unified method that addresses both of these issues by extending neologism learning from steering of text generation to multimodal classification. We add two tokens $\\lt\\mathtt{REAL}\\gt$ and $\\lt\\mathtt{AIGEN}\\gt$, to the vocabulary of an otherwise-frozen multimodal LLM (MLLM) and train only their embedding rows (less than 0.001% of the backbone), making the model's next-token distribution encode the real vs. AI-generated prediction. Because all modalities exist in a shared input embedding space, the same token pair may apply across text, image, audio, and video without the need for modality-specific heads. We show that configurations trained on only some of these modalities do, in fact, transfer to held-out modalities. The trained tokens further admit natural-language descriptions of what $\\lt\\mathtt{REAL}\\gt$ and $\\lt\\mathtt{AIGEN}\\gt$ have come to mean, without explicit supervision; we validate their causal faithfulness via plug-in evaluation. Across text, audio, image, and video benchmarks, our method matches or exceeds modality-specific detectors and outperforms MLLM-based explainable detectors, despite training orders of magnitude fewer parameters without human-annotated explanations. Code, weights, and data are available at https://neologism-detection.github.io/.",
+      "topic_evidence": "Existing detectors are, however, largely unimodal and their predictions are not faithfully explainable.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "evaluation",
+        "explainable",
+        "benchmark"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.02758",
+      "original_title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+      "original_summary": "arXiv:2612.02758v1 Announce Type: new Abstract: Small Language Models (SLMs) are a natural component for on-device Computer-Using Agents (CUAs), keeping data local, working offline, and avoiding per-token cloud costs. Standard pass/fail benchmarks, measured on datacenter GPUs, say little about whether such agents can actually run on client hardware. We characterize the UI-TARS CUA family on OSWorld across two hardware tiers, from H100 servers to a workstation PC, using a telemetry harness that logs per-step latency, token growth, VRAM composition, and GPU utilization. Three bottlenecks emerge. Under long-context serving engines, non-weight serving state exceeds static model weights in VRAM. Re-encoding full-frame screenshots can rapidly inflate prompts, consuming a substantial portion of the context window within only a few steps. Compute is duty-cycled, with brief saturation bursts separated by multi-second idle gaps. We also derive a trace-level taxonomy of agent failure modes. Motivated by these findings, we build AgOS, an OS-integrated system pairing a 2B CUA with NPU intent routing and vector task memory, and evaluate it on a separate 30-task suite (300 trials) on a consumer AI PC. AgOS raises task success rate from 57$\\%$ to 71$\\%$ while cutting VLM calls by 2.0x, tokens by 2.3x, and latency by 1.8x. These results advocate for evaluating on-device agents on memory, context, and latency traces rather than success rate alone.",
+      "topic_evidence": "Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "evaluation",
+        "benchmark"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.02543",
+      "original_title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+      "original_summary": "arXiv:2612.02543v1 Announce Type: new Abstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed. We make this measurement failure explicit through the per-problem verification gap (answer-only accuracy minus graded solution correctness) and introduce a simple, low-cost multi-stage filtering pipeline that, applied to any candidate pool of olympiad-style problems, removes problems susceptible to answer-only guessing and retains only those for which it is hard to guess the answer without completing the full proof. Applying our pipeline to 4,000 NuminaMath-1.5 olympiad problems across two disjoint runs (1,000 and 3,000 candidates), we create Numina-HARD-guess, a benchmark of N=881 problems. We adopt the relative verification gap as the headline metric: the per-problem answer-only accuracy minus solution-correctness accuracy (the mean of three judges >6.5/7 and the answer being correct), normalized by answer-only accuracy and averaged per model. On 8 held-out comparable-tier models, the relative gap on Numina-HARD-guess is 21.4% (bootstrap 95% CI [18.2%, 24.6%]), roughly half the 41.74% AIME 1983-2024 baseline; the two independent runs yield 20.8% and 21.0%, with all 8 models well below the AIME baseline. The triple-judge consensus aggregator is validated against N=200 IMO-GradingBench human-graded examples (aggregate Pearson r=0.820, Cohen kappa@5=0.677), with high binary inter-judge agreement at the 6.5 cutoff (Fleiss kappa=0.87). We release Numina-HARD-guess, the per-stage easy-to-guess pools as transparency artifacts, and the full reproducible filtering pipeline, at a total compute cost of roughly $1,100.",
+      "topic_evidence": "a model can produce the correct final answer without any valid derivation",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "evaluation",
+        "benchmark"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.02865",
+      "original_title": "What Gets Lost in the Mix: Revisiting the Universal Refusal Direction under Multilingual Blending",
+      "original_summary": "arXiv:2612.02865v1 Announce Type: new Abstract: Safety-aligned large language models (LLMs) are thought to share a universal refusal direction across languages, but its robustness to multilingual blending attacks remains unclear. These attacks mix several languages token by token, potentially disrupting harmful-intent recognition. We investigate whether an English-derived refusal direction remains effective on blended prompts and compare it with a direction extracted from the blends themselves. Across 17 pools of four-language mixtures and three instruction-tuned models (Qwen2.5-7B, Llama-3.1-8B, and Aya-Expanse-8B), both directions causally increase refusal rates by 14-35 percentage points, with neither direction consistently outperforming the other. Their positive alignment (mean middle-layer cosine similarity 0.66-0.72) suggests that refusal steering retains a shared functional component across blended inputs. What gets lost is not the ability to refuse, but the separation between harmful and harmless inputs: blending reduces harmful-harmless separation along the English direction (Cohen's d from approximately 5.5 to 2), despite strong probe ranking performance (AUC $\\geq0.92$), indicating that a fixed decision threshold becomes unreliable. Moreover, instructing models to respond in the language blend roughly doubles harmful compliance (29.9% to 62.7% for Qwen2.5-7B) and reduces the measured harm signal across all 51 model-blend pairs. These findings suggest a dissociation between transferable refusal steering and harmful-intent recognition: refusal-related directions remain functionally effective even as blending degrades harmfulness separation. Robust multilingual defenses must therefore account for representation shifts and response-language instructions rather than rely solely on fixed English-derived thresholds",
+      "topic_evidence": "universal refusal direction across languages",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "safety"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "languages-frameworks",
+      "url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+      "original_title": "Vercel CDN adds cache bypass rules for frameworks",
+      "original_summary": "Frameworks can now add afterCacheBypass rules that serve or bypass a cached page based on headers from the request, the cached response, or both. Bypass rules are set through the Build Output API, which frameworks can use to produce a Vercel deployment with platform features like Vercel Functions, routing, and caching.Vercel checks the rules in order. If a rule matches, Vercel bypasses the cache and invokes the function, and the response is served with x-vercel-cache: BYPASS. If no rule matches, Vercel serves the cached page. Rules apply only to prerendered pages, not API routes or server-rendered pages.Next.js is the first framework to use these rules. Previously, on partially prerendered pages, Next.js bypassed the cache for every request from HTML-limited bots such as Bingbot and Slackbot. These bots need complete metadata, and Next.js could not tell whether the cached page included it. Next.js 16.5 bypasses only when the metadata is missing, with no configuration beyond upgrading. On nextjs.org, over 70% of those requests are now cache hits.Read the afterCacheBypass documentation to configure your first rule. Read more",
+      "topic_evidence": "Frameworks can now add afterCacheBypass rules",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "framework"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql",
+      "original_title": "datasette-graphql 3.1a0",
+      "original_summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url , including in Datasette Lite . #106 Now requires Datasette 1.0a47 or later. Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has links to those in a bunch of places now, for example this one . I had to bump to GraphiQL 4.1.2 but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn't have a good story for running on a mobile phone. Tags: datasette , graphql",
+      "topic_evidence": "GraphQL queries now run as the signed-in actor",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "release"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+      "original_title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+      "original_summary": "On December 2, the NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography.The notice was published in response to recent advances in AI’s mathematical and cryptographic capabilities. U.S. agencies emphasized that there is no immediate, widespread threat today, and Vercel has already deployed protections that follow NSA best practices:Domains hosted on Vercel already follow current TLS best practices using post-quantum cryptography by defaultCurrent Vercel runtimes already support post-quantum TLS for outgoing connectionsStill, preparation for a post-quantum future is a priority, and we are already taking steps to ensure our customers’ workloads stay safe. We are moving digitally signed OIDC tokens to post-quantum algorithms and are ready to roll out post-quantum TLS certificates automatically as certificate authorities adopt new standards and browsers implement them with no customer action required.Here are the layers of protection on Vercel across incoming traffic, outgoing traffic, and authentication.Incoming TLS connectionsUsers access agents and applications running on Vercel through browsers, API clients, and other agents. The communication between those systems happens over Transport Layer Security (TLS) connections, which encrypt traffic in transit and verify that the servers clients connect to are who they claim to be.Vercel already prefers TLS 1.3 (the latest standard), requires TLS 1.2+, and has enabled X25519MLKEM768 by default since November 7, 2025.X25519MLKEM768 is a hybrid algorithm that pairs classical and post-quantum encryption, so an attacker would have to break both. Modern browsers including Chrome, Firefox, and Safari use it automatically today.TLS certificatesVercel also manages and renews TLS certificates automatically.Today those certificates use RSA-2048 signing keys, which the NSA guidance treats as an acceptable interim state, and we are moving them to ECDSA P-384 keys as certificates renew, with no action required.P-384 is a stronger classical algorithm. No publicly trusted post-quantum certificates exist yet (broader availability is expected in 2027), and Vercel will roll them out automatically as certificate authorities and browsers adopt them with no customer action required.Outgoing TLS connectionsWorkloads on Vercel also make outgoing connections to external APIs, services, and private endpoints. Because both sides of a connection negotiate TLS together, post-quantum protection depends on both your runtime and the destination you are calling.All supported versions of Node.js on Vercel already support X25519MLKEM768, and we are updating the Python runtime to use post-quantum ciphers (no customer action will be required). Earlier releases of Node.js 22 and 24 required an update for this, which Vercel has already applied for our customers. For applications still running Node.js 20 or older, we recommend upgrading to Node.js 24 or later, both for automatic post-quantum protection and for broader runtime security updates (many of which are critical). If your workloads connect to destinations hosted outside Vercel, check that those services support post-quantum TLS so those connections are protected as well.Authentication tokens (OIDC and JWTs)Beyond encrypting traffic, applications and agents on Vercel also need to verify the identity of a user or service making a request before granting access.For example, to confirm a logged-in user’s session or authorize access to an external API or database, systems exchange a signed token so the receiving side can trust that the request wasn’t forged.OIDC tokensVercel is migrating OIDC tokens issued by Vercel KMS to post-quantum algorithms such as ML-DSA. Validation support across the ecosystem is already strong, and we will roll out the change carefully to ensure no disruption since post-quantum signatures are significantly larger than classical signatures.JWTsMany JSON Web Tokens (JWTs) that applications use internally are signed with shared-key (symmetric) algorithms, which are not affected by the NSA guidance and do not need to change.We will share more specific guidance on authentication tokens as post-quantum support matures.Protecting workloads in a post-quantum webMoving to a post-quantum web will require coordinated work across browsers, certificate authorities, and cloud platforms. Workloads on Vercel follow best practices recommended by the NSA today. We deployed post-quantum key exchange in 2025 for 100% of our customers, and we will continue to handle platform upgrades automatically as further standards mature.For your agents and applications, it is still more important than ever to keep your runtimes current and check the external endpoints you depend on. Vercel is committed to transparently upgrading our platform and managed runtimes with little or no action required from you.Learn more about how Vercel protects your workloads in our security documentation. Read more",
+      "topic_evidence": "NSA issued guidance to accelerate industry-wide movement to post-quantum cryptography",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "database",
+        "cloud",
+        "server",
+        "security"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
+      "original_title": "Builds now initialize up to 14s faster",
+      "original_summary": "The slowest build cache restores dropped from seconds to milliseconds.The gain carries into build initialization, the stretch between build start and the build command running. Across all plans that phase is now 2.3s faster on average, and 6.5s faster at P90. The improvement grows with build cache size, with P99 improving most at 14s faster.Two examples from real builds, measured before and after the change:A small Python backend: build initialization is now ~35% fasterThe build cache restore went from 1.3s to 3msOne of our largest Next.js docs sites: build initialization is now ~30% fasterThe build cache restore went from 8.6s to 8msLearn more in the build cache documentation. Read more",
+      "topic_evidence": "The slowest build cache restores dropped from seconds to milliseconds.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
+      "original_title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "original_summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without needing to first install it: uvx --pre datasette sightings.db --create --root The --pre gets me the latest Datasette alpha, --create causes it to create that sightings.db database if it does not yet exist, and the --root option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data. Tags: youtube , datasette",
+      "topic_evidence": "creating tables in Datasette, inserting and updating data, altering tables",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "database",
+        "data"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+      "original_title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+      "original_summary": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest stellar companion. Its unexpected orbital arrangement challenges existing theories of stellar evolution.",
+      "topic_evidence": "a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "star",
+        "stars",
+        "astronomers"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
+      "original_title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
+      "original_summary": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
+      "topic_evidence": "resolve a decades-old mystery about the crystal structure of solid nitrogen",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "researchers",
+        "scientists"
+      ]
+    },
+    {
+      "section": "startup-product",
+      "subsection": "funding-ma",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation",
+      "original_title": "Inference startup Baseten raises $3B at $30B valuation",
+      "original_summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "topic_evidence": "Inference startup Baseten raises $3B at $30B valuation",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "funding-ma",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b",
+      "original_title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "original_summary": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+      "topic_evidence": "reaches $78B valuation just 3 months after hitting $48B",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "original_summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "topic_evidence": "Russia strikes shopping centre",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "attack",
+        "attacks"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
+      "original_title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
+      "original_summary": "Iran’s IRGC says an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine during a covert exit.",
+      "topic_evidence": "an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "war"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
+      "original_title": "Clashes in Beirut as Hezbollah protests enter third day",
+      "original_summary": "Clashes between Hezbollah supporters and Lebanese security forces continued for a third day in Beirut.",
+      "topic_evidence": "Clashes between Hezbollah supporters and Lebanese security forces continued for a third day",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "security"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "original_summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+      "topic_evidence": "Naval chief was killed during Saudi exercise",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "attack"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+      "original_title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+      "original_summary": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks raise fears of a wider NATO conflict.",
+      "topic_evidence": "Russia-Ukraine war could spill into other countries",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "attack",
+        "attacks",
+        "war"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+      "original_title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+      "original_summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage in the run-up to crucial elections in January. Daniel Ojukwu, a reporter with the Foundation for Investigative Journalism (FIJ), and his editor-in-chief, Fisayo Soyombo, were this week remanded in custody over charges related to cyberstalking and defamation. Both men pleaded not guilty. Continue reading...",
+      "topic_evidence": "Detention of Nigerian journalists under cyberstalking law",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "elections",
+        "election",
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+      "original_summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+      "topic_evidence": "he would be sworn in next April for a six-year term",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "prime minister",
+        "election"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+      "original_title": "Race to form new Israeli governing coalition hit by ultimatum",
+      "original_summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+      "topic_evidence": "Naftali Bennett says he will not join a government that relies on an Arab party's support",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+      "original_title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+      "original_summary": "The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi's strongholds, despite government assurances of fairness.",
+      "topic_evidence": "The expansion ties to delimitation, potentially affecting representation between northern and southern states",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "government",
+        "parliament"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "original_title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "original_summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+      "topic_evidence": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+      "original_title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+      "original_summary": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
+      "topic_evidence": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "original_summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+      "topic_evidence": "This year's El Niño is the strongest since records began in 1950",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "climate"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742402.shtml",
+      "original_title": "外交部：日方应立即停止一切侵权挑衅举动",
+      "original_summary": "新华社北京12月3日电(记者曹嘉玥、王慧慧)外交部发言人毛宁3日在例行记者会上答问时表示，针对近期日方在海空领域的侵权挑衅行为，中方已经提出交涉，日方对此是清楚的。日方应当深刻反思纠错，立即停止一切侵权挑衅举动。",
+      "topic_evidence": "针对近期日方在海空领域的侵权挑衅行为，中方已经提出交涉",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "外交部"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742342.shtml",
+      "original_title": "9部门联合部署“人工智能+城市治理”行动 “城市治理智能体”要来了",
+      "original_summary": "央视网消息：记者12月2日从住房城乡建设部了解到，为推动人工智能与城市治理广泛深入融合，住房城乡建设部、国家发展改革委等9部门近日联合印发《关于实施“人工智能+城市治理”行动的意见》(以下简称《意见》)，明确提出到2030年，打造一批高水平、自主可控的“城市治理智能体”。",
+      "topic_evidence": "打造一批高水平、自主可控的“城市治理智能体”",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "意见"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742325.shtml",
+      "original_title": "从“2026年十大流行语”看中国经济新动能",
+      "original_summary": "语言是时代的传感器。12月1日，《咬文嚼字》编辑部发布“2026年十大流行语”，其中词元、中国购物开箱(China Haul)、一人公司等流行语反映出中国经济发展的新变化、新特点、新动能。",
+      "topic_evidence": "词元、中国购物开箱(China Haul)、一人公司等流行语反映出中国经济发展的新变化",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742407.shtml",
+      "original_title": "AI“找”新材料，会取代科学家吗",
+      "original_summary": "更便宜安全的电池、更省电的数据中心、更耐用的电子产品……这些都与新材料研究息息相关，而AI正在极大提高这一领域的效率——近日，中国材料研究学会秘书长张增志在第四届世界材料大会新闻吹风会上说：“AI不仅筛选新材料的效率高，而且对各种材料的组合天马行空，人工智能将从根本上重构材料研发范式。”",
+      "topic_evidence": "人工智能将从根本上重构材料研发范式",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742406.shtml",
+      "original_title": "多款三四百元的羽绒服卖断货 平价羽绒服热销，质价比靠啥托底？",
+      "original_summary": "多款三四百元的羽绒服卖断货，有消费者担心低价难以保证品质",
+      "topic_evidence": "多款三四百元的羽绒服卖断货",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742422.shtml",
+      "original_title": "高校给师生发“Token”，会改变什么",
+      "original_summary": "高校给学生、老师发算力正在从零星试水变成一股潮流。",
+      "topic_evidence": "高校给学生、老师发算力正在从零星试水变成一股潮流",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742383.shtml",
+      "original_title": "广西公立医院改革全域提质 梧州示范项目带动就医负担稳步下降",
+      "original_summary": "中新网南宁12月3日电(黄艳梅 杨彩虹)广西壮族自治区卫生健康委员会3日举行新闻发布会介绍，广西已形成示范引领、多点拓展、梯次推进、全域提质的公立医院改革发展新格局，改革覆盖面、影响力持续扩大，更好地满足民众就近享有优质医疗服务的美好期盼。",
+      "topic_evidence": "梧州示范项目带动就医负担稳步下降",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "健康"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742322.shtml",
+      "original_title": "在人民大会堂，共上一堂“宪法课”",
+      "original_summary": "中新社北京12月3日电 题：在人民大会堂，共上一堂“宪法课”",
+      "topic_evidence": "在人民大会堂，共上一堂“宪法课”",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742400.shtml",
+      "original_title": "理财产品被强制赎回损失近7万元，银行该担责吗？法院判了",
+      "original_summary": "12月3日，北京市西城区人民法院发布《涉互联网金融审判白皮书》，披露一起线上理财纠纷案：李先生通过手机银行认购理财产品60万元，之后因为产品设置了止损线，被强制赎回，损失了近7万元。他起诉银行索赔，理由是根本不知道“止损线”是怎么回事。他的损失银行该赔吗？",
+      "topic_evidence": "因为产品设置了止损线，被强制赎回，损失了近7万元",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742430.shtml",
+      "original_title": "大雾黄色预警继续：江西重庆广西部分地区有浓雾或强浓雾",
+      "original_summary": "中新网12月4日电 据中央气象台网站消息，中央气象台12月4日06时继续发布大雾黄色预警：预计，12月4日早晨至上午，安徽南部、湖北东南部、江西中北部、湖南中部和东北部、重庆中西部、广西中部等地有大雾，其中，江西中部、重庆中西部、广西中部等地的部分地区有浓雾或强浓雾。",
+      "topic_evidence": "中央气象台12月4日06时继续发布大雾黄色预警",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+      "original_title": "Asian Stocks Rise as Korea Rallies, Bitcoin Sinks: Markets Wrap",
+      "original_summary": "Asian stocks rose as gains in US chipmakers bolstered sentiment and helped sustain the recovery in the artificial intelligence trade following November’s turmoil. Bitcoin traded near a two-year low after plunging on Thursday.",
+      "topic_evidence": "Bitcoin traded near a two-year low",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "market",
+        "markets",
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-stocks-rise-20-in-seven-sessions-as-chipmakers-climb",
+      "original_title": "Korean Stocks Rise 20% in Seven Sessions as Chipmakers Climb",
+      "original_summary": "South Korean stocks advanced, pushing the benchmark index’s gain from a November low to more than 20% and putting it on course to enter a technical bull market.",
+      "topic_evidence": "pushing the benchmark index’s gain from a November low to more than 20%",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "market",
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/japanese-firms-foreign-currency-bond-sales-reach-130-billion",
+      "original_title": "Japanese Firms’ Foreign-Currency Bond Sales Reach $130 Billion",
+      "original_summary": "Japanese companies have sold a record amount of foreign-currency bonds this year, highlighting a shift in funding patterns as rising domestic interest rates erode the appeal of yen financing.",
+      "topic_evidence": "record amount of foreign-currency bonds",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "bond",
+        "bonds"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares",
+      "original_title": "Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares",
+      "original_summary": "Global investor interest in Taiwan Semiconductor Manufacturing Co. has fallen to its lowest in two decades, as US chip restrictions and an unwinding of the global AI trade damp the appeal of Asia’s largest stock.",
+      "topic_evidence": "lowest in two decades",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "stock"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/crypto-s-crisis-of-faith-deepens-as-ai-threatens-to-crack-code",
+      "original_title": "Crypto’s Crisis of Faith Deepens as AI Threatens to Crack Code",
+      "original_summary": "The crypto industry has spent much of the past year watching its grandest promises misfire. Bitcoin has failed to offer refuge from market turmoil. An industry that promised to democratize finance has again been tarnished by pump-and-dump schemes and insider enrichment. The AI revolution has supplanted crypto as the defining technology trade of the era.",
+      "topic_evidence": "AI revolution has supplanted crypto",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "market"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/traders-eye-jobs-data-as-test-for-rate-volatility-and-fed-path",
+      "original_title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
+      "original_summary": "A softer-than-forecast employment report looms as a potential fresh trigger for rate volatility that would force traders to reassess their Federal Reserve expectations for 2027.",
+      "topic_evidence": "softer-than-forecast employment report",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "fed",
+        "federal reserve"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/bank-groups-to-drop-suit-against-fed-after-stress-test-changes",
+      "original_title": "Bank Groups to Drop Lawsuit Against Fed Over Stress Tests",
+      "original_summary": "Bank groups said they are moving to dismiss their lawsuit against the Federal Reserve over its stress tests, resolving a years-long dispute after the agency overhauled the annual exam in a win for Wall Street lending giants.",
+      "topic_evidence": "moving to dismiss their lawsuit against the Federal Reserve",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "fed",
+        "federal reserve"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat",
+      "original_title": "Philippine Inflation Eases to 7.4% on Rate Hikes, Oil Retreat",
+      "original_summary": "Philippine inflation eased in November thanks to lower prices for fuel and key agricultural commodities like rice and vegetables, and a series of interest rate hikes by the central bank.",
+      "topic_evidence": "Philippine inflation eased in November",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "inflation",
+        "central bank"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/argentina-dusts-off-old-tool-kit-to-stem-month-long-drop-in-peso",
+      "original_title": "Argentina Dusts Off Old Tool Kit to Stem Month-Long Drop in Peso",
+      "original_summary": "Argentina’s central bank is stepping up efforts to defend its sliding currency as President Javier Milei seeks to keep inflation in check ahead of his 2027 reelection bid.",
+      "topic_evidence": "defend its sliding currency",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "inflation",
+        "central bank"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-service-sector-grows-by-most-in-nine-months-on-strong-demand",
+      "original_title": "US Service Sector Grew by Most in Nine Months on Firm Demand",
+      "original_summary": "The US service sector expanded in November at the fastest pace in nine months on a pickup in new orders and business activity.",
+      "topic_evidence": "fastest pace in nine months",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/r-r-donnelley-to-pay-17-million-in-sec-case-over-brazil-unit",
+      "original_title": "R.R. Donnelley to Pay $17 Million in SEC Case Over Brazil Unit",
+      "original_summary": "R.R. Donnelley & Sons agreed to pay the US Securities and Exchange Commission more than $17.5 million to settle a probe into a Brazilian unit’s handling of standardized testing printing contracts.",
+      "topic_evidence": "agreed to pay the US Securities and Exchange Commission more than $17.5 million",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "sec"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "original_title": "How Far Behind Are Open-Weight Models?",
+      "original_summary": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html Comments URL: https://news.ycombinator.com/item?id=50748168 Points: 490 # Comments: 412",
+      "topic_evidence": "How Far Behind Are Open-Weight Models?",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous",
+      "original_title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+      "original_summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 189 # Comments: 122",
+      "topic_evidence": "New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "original_title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "original_summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 158 # Comments: 34",
+      "topic_evidence": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "original_title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "original_summary": "Article URL: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901 Comments URL: https://news.ycombinator.com/item?id=50751763 Points: 118 # Comments: 37",
+      "topic_evidence": "How to hard-fork to save most funds in a quantum emergency",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    }
+  ],
+  "topic_review": [
+    {
+      "id": "ai-tech/ai-products/https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
+      "section": "AI 与大模型",
+      "subsection": "AI 产品与平台",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
+      "original_title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "original_summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "topic_evidence": "available only on Mac with support for Linux and Windows planned",
+      "approved": true,
+      "evidence": "Dew's new browser, an Arc alternative with AI agents",
+      "reason": "主事件是搭载 AI 代理的新浏览器产品发布，直接属于 AI 产品与平台。EN: The main event is the launch of a new browser with AI agents, directly fitting AI products and platforms."
+    },
+    {
+      "id": "developer/infra-data/https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
+      "section": "开发与编程",
+      "subsection": "基础设施与数据",
+      "url": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
+      "original_title": "Builds now initialize up to 14s faster",
+      "original_summary": "The slowest build cache restores dropped from seconds to milliseconds.The gain carries into build initialization, the stretch between build start and the build command running. Across all plans that phase is now 2.3s faster on average, and 6.5s faster at P90. The improvement grows with build cache size, with P99 improving most at 14s faster.Two examples from real builds, measured before and after the change:A small Python backend: build initialization is now ~35% fasterThe build cache restore went from 1.3s to 3msOne of our largest Next.js docs sites: build initialization is now ~30% fasterThe build cache restore went from 8.6s to 8msLearn more in the build cache documentation. Read more",
+      "topic_evidence": "The slowest build cache restores dropped from seconds to milliseconds.",
+      "approved": true,
+      "evidence": "The slowest build cache restores dropped from seconds to milliseconds.",
+      "reason": "主事件是构建缓存与构建初始化性能优化，属于开发基础设施。EN: The main event is build-cache and build-initialization performance improvement, fitting developer infrastructure."
+    },
+    {
+      "id": "startup-product/funding-ma/https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation",
+      "section": "创业与产品",
+      "subsection": "融资与并购",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation",
+      "original_title": "Inference startup Baseten raises $3B at $30B valuation",
+      "original_summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "topic_evidence": "Inference startup Baseten raises $3B at $30B valuation",
+      "approved": true,
+      "evidence": "Inference startup Baseten raises $3B at $30B valuation",
+      "reason": "主事件是创业公司完成融资并披露估值，属于融资与并购。EN: The main event is a startup funding raise with a valuation, fitting funding and M&A."
+    },
+    {
+      "id": "startup-product/funding-ma/https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b",
+      "section": "创业与产品",
+      "subsection": "融资与并购",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b",
+      "original_title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "original_summary": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+      "topic_evidence": "reaches $78B valuation just 3 months after hitting $48B",
+      "approved": true,
+      "evidence": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "reason": "主事件是 Cognition 短时间内再次融资并大幅提升估值，属于融资与并购。EN: The main event is Cognition raising another mega round and sharply increasing its valuation, fitting funding and M&A."
+    },
+    {
+      "id": "world/global-society/https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "original_title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "original_summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+      "topic_evidence": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November",
+      "approved": true,
+      "evidence": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November",
+      "reason": "主事件是西非移民经海路前往加那利群岛并出现死亡，属于国际移民与社会议题。EN: The main event is West African migration by boat to the Canary Islands with deaths, fitting international society."
+    },
+    {
+      "id": "world/global-society/https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+      "original_title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+      "original_summary": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
+      "topic_evidence": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+      "approved": true,
+      "evidence": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+      "reason": "主事件是加沙强降雨引发洪灾、人员死亡与流离失所，属于国际社会人道议题。EN: The main event is flooding in Gaza causing a death and displacement, fitting international society."
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/gn/2026/12-03/10742325.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742325.shtml",
+      "original_title": "从“2026年十大流行语”看中国经济新动能",
+      "original_summary": "语言是时代的传感器。12月1日，《咬文嚼字》编辑部发布“2026年十大流行语”，其中词元、中国购物开箱(China Haul)、一人公司等流行语反映出中国经济发展的新变化、新特点、新动能。",
+      "topic_evidence": "词元、中国购物开箱(China Haul)、一人公司等流行语反映出中国经济发展的新变化",
+      "approved": false,
+      "evidence": "词元、中国购物开箱(China Haul)、一人公司等流行语反映出中国经济发展的新变化",
+      "reason": "主事件是年度流行语发布及其经济解读，并非具体产业或地方动态，故不属于产业与地方。EN: The main event is the release of annual buzzwords and an economic reading, not a specific industry or local development."
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/gn/2026/12-04/10742407.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742407.shtml",
+      "original_title": "AI“找”新材料，会取代科学家吗",
+      "original_summary": "更便宜安全的电池、更省电的数据中心、更耐用的电子产品……这些都与新材料研究息息相关，而AI正在极大提高这一领域的效率——近日，中国材料研究学会秘书长张增志在第四届世界材料大会新闻吹风会上说：“AI不仅筛选新材料的效率高，而且对各种材料的组合天马行空，人工智能将从根本上重构材料研发范式。”",
+      "topic_evidence": "人工智能将从根本上重构材料研发范式",
+      "approved": false,
+      "evidence": "人工智能将从根本上重构材料研发范式",
+      "reason": "主事件是 AI 用于材料研发的科研范式讨论，不是具体产业或地方新闻。EN: The main event is a discussion of AI reshaping materials R&D, not specific industry or local news."
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-04/10742406.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742406.shtml",
+      "original_title": "多款三四百元的羽绒服卖断货 平价羽绒服热销，质价比靠啥托底？",
+      "original_summary": "多款三四百元的羽绒服卖断货，有消费者担心低价难以保证品质",
+      "topic_evidence": "多款三四百元的羽绒服卖断货",
+      "approved": true,
+      "evidence": "多款三四百元的羽绒服卖断货",
+      "reason": "主事件是平价羽绒服在消费市场热销，属于消费品产业与市场动态。EN: The main event is strong sales of affordable down jackets in the consumer market, fitting industry and market news."
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-04/10742422.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742422.shtml",
+      "original_title": "高校给师生发“Token”，会改变什么",
+      "original_summary": "高校给学生、老师发算力正在从零星试水变成一股潮流。",
+      "topic_evidence": "高校给学生、老师发算力正在从零星试水变成一股潮流",
+      "approved": false,
+      "evidence": "高校给学生、老师发算力正在从零星试水变成一股潮流",
+      "reason": "主事件是高校发放算力 token 的教育与 AI 应用趋势，不是产业或地方动态。EN: The main event is a trend of universities distributing compute tokens, an education and AI adoption story, not industry or local news."
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/gn/2026/12-03/10742322.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742322.shtml",
+      "original_title": "在人民大会堂，共上一堂“宪法课”",
+      "original_summary": "中新社北京12月3日电 题：在人民大会堂，共上一堂“宪法课”",
+      "topic_evidence": "在人民大会堂，共上一堂“宪法课”",
+      "approved": true,
+      "evidence": "在人民大会堂，共上一堂“宪法课”",
+      "reason": "主事件是人民大会堂宪法课与宪法教育，属于法治宣传与法律教育。EN: The main event is a Constitution class and constitutional education at the Great Hall of the People, fitting rule-of-law education."
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/12-04/10742400.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742400.shtml",
+      "original_title": "理财产品被强制赎回损失近7万元，银行该担责吗？法院判了",
+      "original_summary": "12月3日，北京市西城区人民法院发布《涉互联网金融审判白皮书》，披露一起线上理财纠纷案：李先生通过手机银行认购理财产品60万元，之后因为产品设置了止损线，被强制赎回，损失了近7万元。他起诉银行索赔，理由是根本不知道“止损线”是怎么回事。他的损失银行该赔吗？",
+      "topic_evidence": "因为产品设置了止损线，被强制赎回，损失了近7万元",
+      "approved": true,
+      "evidence": "因为产品设置了止损线，被强制赎回，损失了近7万元",
+      "reason": "主事件是理财产品强制赎回引发的诉讼与法院判决，属于社会与法治。EN: The main event is litigation and a court ruling over forced redemption of a wealth product, fitting society and law."
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/12-04/10742430.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742430.shtml",
+      "original_title": "大雾黄色预警继续：江西重庆广西部分地区有浓雾或强浓雾",
+      "original_summary": "中新网12月4日电 据中央气象台网站消息，中央气象台12月4日06时继续发布大雾黄色预警：预计，12月4日早晨至上午，安徽南部、湖北东南部、江西中北部、湖南中部和东北部、重庆中西部、广西中部等地有大雾，其中，江西中部、重庆中西部、广西中部等地的部分地区有浓雾或强浓雾。",
+      "topic_evidence": "中央气象台12月4日06时继续发布大雾黄色预警",
+      "approved": false,
+      "evidence": "中央气象台12月4日06时继续发布大雾黄色预警",
+      "reason": "主事件是气象预警发布，不属于社会与法治栏目。EN: The main event is a weather warning, not society and law."
+    },
+    {
+      "id": "finance/macro-policy/https://www.bloomberg.com/news/articles/2026-12-03/us-service-sector-grows-by-most-in-nine-months-on-strong-demand",
+      "section": "财经理财",
+      "subsection": "宏观与政策",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-service-sector-grows-by-most-in-nine-months-on-strong-demand",
+      "original_title": "US Service Sector Grew by Most in Nine Months on Firm Demand",
+      "original_summary": "The US service sector expanded in November at the fastest pace in nine months on a pickup in new orders and business activity.",
+      "topic_evidence": "fastest pace in nine months",
+      "approved": true,
+      "evidence": "fastest pace in nine months",
+      "reason": "主事件是美国服务业扩张的宏观经济数据，属于宏观与政策。EN: The main event is US service-sector expansion as macroeconomic data, fitting macro and policy."
+    },
+    {
+      "id": "opinion/tech-opinion/https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "original_title": "How Far Behind Are Open-Weight Models?",
+      "original_summary": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html Comments URL: https://news.ycombinator.com/item?id=50748168 Points: 490 # Comments: 412",
+      "topic_evidence": "How Far Behind Are Open-Weight Models?",
+      "approved": true,
+      "evidence": "How Far Behind Are Open-Weight Models?",
+      "reason": "主事件是对开放权重模型差距的技术评论，属于技术观点。EN: The main event is technical commentary on the gap in open-weight models, fitting tech opinion."
+    },
+    {
+      "id": "opinion/tech-opinion/https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous",
+      "original_title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+      "original_summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 189 # Comments: 122",
+      "topic_evidence": "New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+      "approved": true,
+      "evidence": "New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+      "reason": "主事件是对 macOS 辅助功能权限警告的批评性技术评论，属于技术观点。EN: The main event is critical technical commentary on a macOS accessibility permission warning, fitting tech opinion."
+    },
+    {
+      "id": "opinion/tech-opinion/https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "original_title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "original_summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 158 # Comments: 34",
+      "topic_evidence": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "approved": true,
+      "evidence": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "reason": "主事件是单张 RTX 4090 运行大型模型的实验性技术文章，属于技术观点。EN: The main event is an experimental technical article on running a large model on one RTX 4090, fitting tech opinion."
+    },
+    {
+      "id": "opinion/tech-opinion/https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "original_title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "original_summary": "Article URL: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901 Comments URL: https://news.ycombinator.com/item?id=50751763 Points: 118 # Comments: 37",
+      "topic_evidence": "How to hard-fork to save most funds in a quantum emergency",
+      "approved": true,
+      "evidence": "How to hard-fork to save most funds in a quantum emergency",
+      "reason": "主事件是量子紧急情况下硬分叉保护资金的技術研究/观点文章，属于技术观点。EN: The main event is a technical research/opinion post on hard-forking to protect funds in a quantum emergency, fitting tech opinion."
+    }
+  ],
+  "topic_approvals": [
+    [
+      "ai-tech",
+      "ai-products",
+      "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-04/10742406.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/gn/2026/12-03/10742322.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/12-04/10742400.shtml"
+    ],
+    [
+      "developer",
+      "infra-data",
+      "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster"
+    ],
+    [
+      "finance",
+      "macro-policy",
+      "https://www.bloomberg.com/news/articles/2026-12-03/us-service-sector-grows-by-most-in-nine-months-on-strong-demand"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous"
+    ],
+    [
+      "startup-product",
+      "funding-ma",
+      "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b"
+    ],
+    [
+      "startup-product",
+      "funding-ma",
+      "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss"
+    ]
+  ]
+}

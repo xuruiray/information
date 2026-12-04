@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 Development &amp; Programming · Information Daily 2026-12-03</title>
+<title>02 Development &amp; Programming · Information Daily 2026-12-04</title>
 <meta name="description" content="A configurable personal daily newspaper for focused reading">
 <link rel="stylesheet" href="../../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>Issue 20261203</span>
+        <span>Issue 20261204</span>
         <span>AI edited · For reading only</span>
       </div>
       <h1 class="title">Information Daily</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>December 3, 2026 · Thursday</span></div>
+      <div class="dateline"><span>December 4, 2026 · Friday</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,12 +40,12 @@
 
     <header class="pagehead category-head">
       <h2>02 Development &amp; Programming</h2>
-      <span class="ed">8 articles / 3 subsections</span>
+      <span class="ed">5 articles / 3 subsections</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="Development &amp; Programming: ty 1.0, Datasette Updates, and AI Security/Protocol Progress">
-      <div class="lead-label">Development &amp; Programming: ty 1.0, Datasette Updates, and AI Security/Protocol Progress</div>
-      <p>This development and programming briefing covers: Astral&#39;s Python type checker ty reaching 1.0, with OpenAI adopting it as its default checker and reporting a median 24x speedup and 73% lower peak memory after migration; Datasette 1.0a45 and 1.0a46 adding many-to-many relationship display/editing and large CSV imports; Vercel CI support for public GitHub repositories, Vercel MCP support for Claude Enterprise-managed authentication, and AI Gateway BYOK teams retrying failed requests only on their own keys; GitHub&#39;s approach to secure building with static and AI-powered security analysis as AI writes more code; and AT Protocol&#39;s Spaces public beta introducing private and selectively shared data models.</p>
+    <section class="briefing-panel category-briefing" aria-label="Developer &amp; Programming: Vercel cache and build updates, Datasette tooling and tutorial">
+      <div class="lead-label">Developer &amp; Programming: Vercel cache and build updates, Datasette tooling and tutorial</div>
+      <p>Vercel added CDN cache bypass rules for frameworks, said build cache restores dropped to milliseconds with build initialization up to 14 seconds faster, and responded to NSA post-quantum cryptography guidance. In the Datasette ecosystem, datasette-graphql 3.1a0 runs queries as the signed-in actor and upgrades GraphiQL, while a tutorial demonstrates table creation, data entry, and relationships.</p>
     </section>
 
     <div class="subsection-stack">
@@ -54,16 +54,16 @@
           <h3>Languages &amp; Frameworks</h3>
           <span>1 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Languages &amp; Frameworks: ty 1.0 Released">
-          <div class="lead-label">Languages &amp; Frameworks: ty 1.0 Released</div>
-          <p>Astral&#39;s Python type checker ty has reached 1.0 and is recommended for production. OpenAI now uses it as its default type checker across millions of lines of Python, reporting a median 24x speedup and 73% lower peak memory after migration.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Vercel CDN adds cache bypass rules for frameworks">
+          <div class="lead-label">Vercel CDN adds cache bypass rules for frameworks</div>
+          <p>Vercel lets frameworks add afterCacheBypass rules through the Build Output API to serve or bypass cached pages based on request headers, cached responses, or both, checking rules in order.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/1/ty" target="_blank" rel="noopener">
-            <span class="at">ty 1.0: Astral&#39;s Python Type Checker Reaches 1.0</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">Astral&#39;s Python type checker ty has reached 1.0 and is recommended for production. OpenAI now uses it as its default type checker across millions of lines of Python, reporting a median 24x speedup and 73% lower peak memory after migration.</p>
+          <a class="art" href="https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks" target="_blank" rel="noopener">
+            <span class="at">Vercel CDN adds cache bypass rules for frameworks</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel lets frameworks add afterCacheBypass rules through the Build Output API to serve or bypass cached pages based on request headers, cached responses, or both, checking rules in order.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -71,36 +71,18 @@
       <section class="subsection-block" id="open-source-tools">
         <header class="subsection-head">
           <h3>Open Source &amp; Tools</h3>
-          <span>4 articles</span>
+          <span>1 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Open Source &amp; Tools: Datasette 1.0a45/1.0a46 and Vercel Updates">
-          <div class="lead-label">Open Source &amp; Tools: Datasette 1.0a45/1.0a46 and Vercel Updates</div>
-          <p>Datasette released 1.0a46 alpha, adding large CSV imports and row pages that list incoming many-to-one foreign-key rows; 1.0a45 alpha adds display and editing of many-to-many relationships across table and row pages. Vercel CI now supports public GitHub repositories with the same configuration as private repos, and Vercel MCP supports auto-connect through Claude-issued Enterprise-managed Authentication, letting admins enable access for an entire Claude organization.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="datasette-graphql 3.1a0 released">
+          <div class="lead-label">datasette-graphql 3.1a0 released</div>
+          <p>datasette-graphql 3.1a0 lets GraphQL queries run as the signed-in actor on authenticated instances and tables, and upgrades the bundled GraphiQL from 1.5.1 to 4.1.2.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/1/datasette-2" target="_blank" rel="noopener">
-            <span class="at">Datasette 1.0a46 Adds Large CSV Imports</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/3/datasette-graphql" target="_blank" rel="noopener">
+            <span class="at">datasette-graphql 3.1a0</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Datasette 1.0a46 is an alpha release adding large CSV imports and row pages that list incoming many-to-one foreign-key rows. The release notes also link to an Advent calendar video series demonstrating new features.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/1/datasette" target="_blank" rel="noopener">
-            <span class="at">Datasette 1.0a45 Introduces Many-to-Many Relationship Display and Editing</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">Datasette 1.0a45 adds display and editing of many-to-many relationships across table and row pages. Documentation includes details and screenshots, with a demo video in the pull request.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories" target="_blank" rel="noopener">
-            <span class="at">Vercel CI Now Supports Public GitHub Repositories</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel CI now supports public GitHub repositories with the same setup and task configuration as private repos. After tagging tasks in turbo.json, each push runs affected, uncached ci tasks.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp" target="_blank" rel="noopener">
-            <span class="at">Vercel MCP Supports Claude Enterprise-Managed Authentication</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel MCP now supports auto-connect through Claude-issued Enterprise-managed Authentication. Admins can connect Vercel once for an entire Claude organization, giving eligible members automatic access to Vercel MCP.</p>
+            <p class="as">datasette-graphql 3.1a0 lets GraphQL queries run as the signed-in actor on authenticated instances and tables, and upgrades the bundled GraphiQL from 1.5.1 to 4.1.2.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -110,28 +92,28 @@
           <h3>Infrastructure &amp; Data</h3>
           <span>3 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Infrastructure &amp; Data: AI Security, AT Protocol Spaces, and AI Gateway Fallback">
-          <div class="lead-label">Infrastructure &amp; Data: AI Security, AT Protocol Spaces, and AI Gateway Fallback</div>
-          <p>GitHub discusses secure building as AI writes more code, describing how it combines static and AI-powered security analysis in developer workflows. AT Protocol launched the Spaces public beta, introducing private and selectively shared data models to a previously fully public protocol. Vercel AI Gateway now lets BYOK teams turn off default fallback to Vercel keys so failed requests retry only on their own provider keys.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Vercel build and post-quantum updates; Datasette tutorial covers tables and data entry">
+          <div class="lead-label">Vercel build and post-quantum updates; Datasette tutorial covers tables and data entry</div>
+          <p>Vercel said it has deployed protections aligned with NSA post-quantum cryptography guidance, and said build cache restores dropped to milliseconds, with build initialization 2.3 seconds faster on average, 6.5 seconds at P90, and up to 14 seconds at P99. A Datasette tutorial demonstrates creating tables, inserting and updating data, altering schemas, setting foreign key and many-to-many relationships, and configuring a label column added in Datasette 1.0a47.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code" target="_blank" rel="noopener">
-            <span class="at">How GitHub Approaches Secure Building as AI Writes More Code</span>
-            <span class="by">GitHub 博客</span>
-            <p class="as">GitHub discusses secure building as AI writes more code, describing how it combines static and AI-powered security analysis directly in developer workflows.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces" target="_blank" rel="noopener">
-            <span class="at">AT Protocol Spaces Public Beta Goes Live</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">AT Protocol has launched the Spaces public beta, introducing a model for private and selectively shared data to a protocol that was previously fully public, expanding privacy options for the open social network.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback" target="_blank" rel="noopener">
-            <span class="at">BYOK Teams on AI Gateway Can Use Their Own Keys for Fallback</span>
+          <a class="art" href="https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography" target="_blank" rel="noopener">
+            <span class="at">Vercel’s response to the NSA guidance on post-quantum cryptography</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Vercel AI Gateway now lets bring-your-own-key teams turn off fallback to Vercel keys, so failed requests retry only on their own provider keys.</p>
+            <p class="as">Vercel says it has deployed protections aligned with NSA post-quantum cryptography guidance, which seeks to accelerate industry migration while noting there is no immediate widespread threat today.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster" target="_blank" rel="noopener">
+            <span class="at">Builds now initialize up to 14s faster</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel says build cache restores dropped from seconds to milliseconds, making build initialization 2.3 seconds faster on average, 6.5 seconds at P90, and up to 14 seconds at P99.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry" target="_blank" rel="noopener">
+            <span class="at">Creating tables and data entry in Datasette (Datasette Advent Day 3)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">A Datasette Advent Day 3 video demonstrates creating tables, inserting and updating data, altering schemas, setting foreign key and many-to-many relationships, and configuring a label column added in Datasette 1.0a47.</p>
             <span class="more">Read more →</span>
           </a>
         </div>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 开发与编程 · 信息日报 2026-12-04</title>
+<meta name="description" content="面向个人阅读的可配置中文日报">
+<link rel="stylesheet" href="../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>第 20261204 期</span>
+        <span>AI 编纂 · 仅供阅读</span>
+      </div>
+      <h1 class="title">信息日报</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>2026年12月4日 星期五</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="../../en/papers/2026-12-04/developer.html">English</a>
+      <a href="developer.html" aria-current="page">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="本期版面">
+      <a href="../../index.html">总览</a>
+      <a href="ai-tech.html">01 AI 与大模型</a>
+      <a href="developer.html" aria-current="page">02 开发与编程</a>
+      <a href="science-tech.html">03 科技与科学</a>
+      <a href="startup-product.html">04 创业与产品</a>
+      <a href="world.html">05 国际事务</a>
+      <a href="china.html">06 中国观察</a>
+      <a href="finance.html">07 财经理财</a>
+      <a href="opinion.html">08 观点与社论</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 开发与编程</h2>
+      <span class="ed">5 条 / 3 个细分</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="开发与编程：Vercel 缓存与构建更新、Datasette 工具与教程">
+      <div class="lead-label">开发与编程：Vercel 缓存与构建更新、Datasette 工具与教程</div>
+      <p>Vercel 为框架新增 CDN 缓存绕过规则，并说明构建缓存恢复降至毫秒级、构建初始化最高快 14 秒；同时回应 NSA 后量子密码指南。Datasette 方面，datasette-graphql 3.1a0 支持以登录用户身份运行查询并升级 GraphiQL，教程则演示建表、数据录入与关系设置。</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>语言与框架</h3>
+          <span>1 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Vercel CDN 为框架新增缓存绕过规则">
+          <div class="lead-label">Vercel CDN 为框架新增缓存绕过规则</div>
+          <p>Vercel 允许框架通过 Build Output API 添加 afterCacheBypass 规则，依据请求头、缓存响应或两者决定提供或绕过缓存页面，规则按顺序检查。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks" target="_blank" rel="noopener">
+            <span class="at">Vercel CDN 为框架新增缓存绕过规则</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel 允许框架通过 Build Output API 添加 afterCacheBypass 规则，可依据请求头、缓存响应或两者决定提供或绕过缓存页面，规则按顺序检查。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>开源与工具</h3>
+          <span>1 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="datasette-graphql 3.1a0 发布">
+          <div class="lead-label">datasette-graphql 3.1a0 发布</div>
+          <p>datasette-graphql 3.1a0 让 GraphQL 查询以已登录用户身份运行，可在需认证的实例和表上工作，并将内置 GraphiQL 从 1.5.1 升级到 4.1.2。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/3/datasette-graphql" target="_blank" rel="noopener">
+            <span class="at">datasette-graphql 发布 3.1a0</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">datasette-graphql 3.1a0 发布，GraphQL 查询现以已登录用户身份运行，可在需认证的实例和表上工作；插件还将内置 GraphiQL 从 1.5.1 升级到 4.1.2。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>基础设施与数据</h3>
+          <span>3 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Vercel 构建与后量子防护更新，Datasette 教程演示建表录入">
+          <div class="lead-label">Vercel 构建与后量子防护更新，Datasette 教程演示建表录入</div>
+          <p>Vercel 说明已部署符合 NSA 后量子密码建议的防护措施，并称构建缓存恢复降至毫秒级，构建初始化平均快 2.3 秒、P90 快 6.5 秒、P99 最高快 14 秒。Datasette 教程演示建表、插入与更新数据、修改表结构、设置外键和多对多关系，以及 1.0a47 新增的标签列设置。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography" target="_blank" rel="noopener">
+            <span class="at">Vercel 回应 NSA 后量子密码指南</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel 发文说明其已部署符合 NSA 后量子密码建议的防护措施，并指出该指南旨在推动行业向后量子密码迁移，当前尚无立即的大规模威胁。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster" target="_blank" rel="noopener">
+            <span class="at">Vercel 构建初始化速度最高提升 14 秒</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel 称构建缓存恢复从秒级降至毫秒级，构建初始化平均快 2.3 秒、P90 快 6.5 秒，P99 最高快 14 秒，缓存越大收益越明显。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry" target="_blank" rel="noopener">
+            <span class="at">Datasette 教程演示建表与数据录入</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Simon Willison 发布 Datasette Advent 第三天视频，演示建表、插入与更新数据、修改表结构及设置外键和多对多关系，并介绍 1.0a47 新增的标签列设置。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← 返回总览</a>
+      <a href="../../archive.html">往期 →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>

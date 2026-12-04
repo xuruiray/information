@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 Development &amp; Programming · Information Daily 2026-12-04</title>
+<meta name="description" content="A configurable personal daily newspaper for focused reading">
+<link rel="stylesheet" href="../../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>Issue 20261204</span>
+        <span>AI edited · For reading only</span>
+      </div>
+      <h1 class="title">Information Daily</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>December 4, 2026 · Friday</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="developer.html" aria-current="page">English</a>
+      <a href="../../../papers/2026-12-04/developer.html">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="Daily Editions">
+      <a href="../../index.html">Overview</a>
+      <a href="ai-tech.html">01 AI &amp; LLMs</a>
+      <a href="developer.html" aria-current="page">02 Development &amp; Programming</a>
+      <a href="science-tech.html">03 Science &amp; Technology</a>
+      <a href="startup-product.html">04 Startups &amp; Products</a>
+      <a href="world.html">05 World Affairs</a>
+      <a href="china.html">06 China Watch</a>
+      <a href="finance.html">07 Finance &amp; Wealth</a>
+      <a href="opinion.html">08 Opinion &amp; Analysis</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 Development &amp; Programming</h2>
+      <span class="ed">5 articles / 3 subsections</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="Developer &amp; Programming: Vercel cache and build updates, Datasette tooling and tutorial">
+      <div class="lead-label">Developer &amp; Programming: Vercel cache and build updates, Datasette tooling and tutorial</div>
+      <p>Vercel added CDN cache bypass rules for frameworks, said build cache restores dropped to milliseconds with build initialization up to 14 seconds faster, and responded to NSA post-quantum cryptography guidance. In the Datasette ecosystem, datasette-graphql 3.1a0 runs queries as the signed-in actor and upgrades GraphiQL, while a tutorial demonstrates table creation, data entry, and relationships.</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>Languages &amp; Frameworks</h3>
+          <span>1 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Vercel CDN adds cache bypass rules for frameworks">
+          <div class="lead-label">Vercel CDN adds cache bypass rules for frameworks</div>
+          <p>Vercel lets frameworks add afterCacheBypass rules through the Build Output API to serve or bypass cached pages based on request headers, cached responses, or both, checking rules in order.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks" target="_blank" rel="noopener">
+            <span class="at">Vercel CDN adds cache bypass rules for frameworks</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel lets frameworks add afterCacheBypass rules through the Build Output API to serve or bypass cached pages based on request headers, cached responses, or both, checking rules in order.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>Open Source &amp; Tools</h3>
+          <span>1 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="datasette-graphql 3.1a0 released">
+          <div class="lead-label">datasette-graphql 3.1a0 released</div>
+          <p>datasette-graphql 3.1a0 lets GraphQL queries run as the signed-in actor on authenticated instances and tables, and upgrades the bundled GraphiQL from 1.5.1 to 4.1.2.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/3/datasette-graphql" target="_blank" rel="noopener">
+            <span class="at">datasette-graphql 3.1a0</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">datasette-graphql 3.1a0 lets GraphQL queries run as the signed-in actor on authenticated instances and tables, and upgrades the bundled GraphiQL from 1.5.1 to 4.1.2.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>Infrastructure &amp; Data</h3>
+          <span>3 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Vercel build and post-quantum updates; Datasette tutorial covers tables and data entry">
+          <div class="lead-label">Vercel build and post-quantum updates; Datasette tutorial covers tables and data entry</div>
+          <p>Vercel said it has deployed protections aligned with NSA post-quantum cryptography guidance, and said build cache restores dropped to milliseconds, with build initialization 2.3 seconds faster on average, 6.5 seconds at P90, and up to 14 seconds at P99. A Datasette tutorial demonstrates creating tables, inserting and updating data, altering schemas, setting foreign key and many-to-many relationships, and configuring a label column added in Datasette 1.0a47.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography" target="_blank" rel="noopener">
+            <span class="at">Vercel’s response to the NSA guidance on post-quantum cryptography</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel says it has deployed protections aligned with NSA post-quantum cryptography guidance, which seeks to accelerate industry migration while noting there is no immediate widespread threat today.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster" target="_blank" rel="noopener">
+            <span class="at">Builds now initialize up to 14s faster</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel says build cache restores dropped from seconds to milliseconds, making build initialization 2.3 seconds faster on average, 6.5 seconds at P90, and up to 14 seconds at P99.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry" target="_blank" rel="noopener">
+            <span class="at">Creating tables and data entry in Datasette (Datasette Advent Day 3)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">A Datasette Advent Day 3 video demonstrates creating tables, inserting and updating data, altering schemas, setting foreign key and many-to-many relationships, and configuring a label column added in Datasette 1.0a47.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← Back to overview</a>
+      <a href="../../archive.html">Archive →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
