@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 开发与编程 · 信息日报 2026-12-04</title>
+<title>02 开发与编程 · 信息日报 2026-12-05</title>
 <meta name="description" content="面向个人阅读的可配置中文日报">
 <link rel="stylesheet" href="../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>第 20261204 期</span>
+        <span>第 20261205 期</span>
         <span>AI 编纂 · 仅供阅读</span>
       </div>
       <h1 class="title">信息日报</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>2026年12月4日 星期五</span></div>
+      <div class="dateline"><span>2026年12月5日 星期六</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,12 +40,12 @@
 
     <header class="pagehead category-head">
       <h2>02 开发与编程</h2>
-      <span class="ed">5 条 / 3 个细分</span>
+      <span class="ed">9 条 / 3 个细分</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="开发与编程：Vercel 缓存与构建更新、Datasette 工具与教程">
-      <div class="lead-label">开发与编程：Vercel 缓存与构建更新、Datasette 工具与教程</div>
-      <p>Vercel 为框架新增 CDN 缓存绕过规则，并说明构建缓存恢复降至毫秒级、构建初始化最高快 14 秒；同时回应 NSA 后量子密码指南。Datasette 方面，datasette-graphql 3.1a0 支持以登录用户身份运行查询并升级 GraphiQL，教程则演示建表、数据录入与关系设置。</p>
+    <section class="briefing-panel category-briefing" aria-label="开发与编程：Vercel 多项更新与 Datasette 工具进展">
+      <div class="lead-label">开发与编程：Vercel 多项更新与 Datasette 工具进展</div>
+      <p>Vercel 为框架新增 CDN 缓存绕过规则，CLI 支持 OIDC 令牌交换，Connect 增加 Jira Webhook 事件，Drives 支持命名快照，Sandbox 在 iad1 区域公测 arm64，并称构建初始化最多加快 14 秒；Vercel 还表示已按 NSA 最佳实践部署后量子密码防护。Datasette Lite 借助 WebAssembly 和 Pyodide 在浏览器运行 Datasette，datasette-graphql 3.1a0 支持以登录用户身份执行 GraphQL 查询并升级 GraphiQL。</p>
     </section>
 
     <div class="subsection-stack">
@@ -54,16 +54,16 @@
           <h3>语言与框架</h3>
           <span>1 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Vercel CDN 为框架新增缓存绕过规则">
-          <div class="lead-label">Vercel CDN 为框架新增缓存绕过规则</div>
-          <p>Vercel 允许框架通过 Build Output API 添加 afterCacheBypass 规则，依据请求头、缓存响应或两者决定提供或绕过缓存页面，规则按顺序检查。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="框架可配置 Vercel CDN 缓存绕过规则">
+          <div class="lead-label">框架可配置 Vercel CDN 缓存绕过规则</div>
+          <p>Vercel CDN 新增 afterCacheBypass 规则，框架可通过 Build Output API 根据请求头、缓存响应头或两者决定提供缓存页面还是绕过缓存；Vercel 会按顺序检查规则。</p>
         </section>
 
         <div class="columns subsection-columns">
           <a class="art" href="https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks" target="_blank" rel="noopener">
-            <span class="at">Vercel CDN 为框架新增缓存绕过规则</span>
+            <span class="at">Vercel CDN 为框架增加缓存绕过规则</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Vercel 允许框架通过 Build Output API 添加 afterCacheBypass 规则，可依据请求头、缓存响应或两者决定提供或绕过缓存页面，规则按顺序检查。</p>
+            <p class="as">框架现在可通过 Build Output API 添加 afterCacheBypass 规则，依据请求头、缓存响应头或两者决定提供缓存页面还是绕过缓存；Vercel 会按顺序检查规则。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -71,18 +71,36 @@
       <section class="subsection-block" id="open-source-tools">
         <header class="subsection-head">
           <h3>开源与工具</h3>
-          <span>1 条</span>
+          <span>4 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="datasette-graphql 3.1a0 发布">
-          <div class="lead-label">datasette-graphql 3.1a0 发布</div>
-          <p>datasette-graphql 3.1a0 让 GraphQL 查询以已登录用户身份运行，可在需认证的实例和表上工作，并将内置 GraphiQL 从 1.5.1 升级到 4.1.2。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Datasette 工具与 Vercel 集成更新">
+          <div class="lead-label">Datasette 工具与 Vercel 集成更新</div>
+          <p>Datasette Lite 借助 WebAssembly 和 Pyodide 在浏览器中运行 Datasette，并展示 2019 年松鼠普查数据示例；datasette-graphql 3.1a0 让 GraphQL 查询以登录 actor 身份运行，并将 GraphiQL 从 1.5.1 升级到 4.1.2。Vercel CLI 支持用 OIDC 令牌换取短期访问令牌，Vercel Connect 增加 Jira Webhook 事件支持，覆盖 20 种动态事件。</p>
         </section>
 
         <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/4/datasette-lite" target="_blank" rel="noopener">
+            <span class="at">Datasette Lite 用 WebAssembly 在浏览器运行 Datasette</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette Lite 借助 WebAssembly 和 Pyodide，在浏览器中完整运行服务端 Datasette Python Web 应用；文章附带视频介绍其用途，并展示 2019 年松鼠普查数据示例。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange" target="_blank" rel="noopener">
+            <span class="at">Vercel CLI 支持 OIDC 令牌交换</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel CLI 现在可将来自可信工作负载（包括 GitHub Actions）的 OIDC 令牌换取短期访问令牌，即工作负载身份联邦，作为长期个人访问令牌的更安全替代。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
           <a class="art" href="https://simonwillison.net/2026/Dec/3/datasette-graphql" target="_blank" rel="noopener">
             <span class="at">datasette-graphql 发布 3.1a0</span>
             <span class="by">Simon Willison</span>
-            <p class="as">datasette-graphql 3.1a0 发布，GraphQL 查询现以已登录用户身份运行，可在需认证的实例和表上工作；插件还将内置 GraphiQL 从 1.5.1 升级到 4.1.2。</p>
+            <p class="as">datasette-graphql 3.1a0 发布，GraphQL 查询现在以已登录 actor 身份运行，因此可用于需要认证的实例和表；同时将内置 GraphiQL 从 1.5.1 升级到 4.1.2。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events" target="_blank" rel="noopener">
+            <span class="at">Vercel Connect 增加 Jira Webhook 事件</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Connect 支持 Jira Webhook 触发器：Connect 在 Jira Cloud 注册 Webhook、验证每个事件并转发到项目；覆盖问题、评论、冲刺和项目版本等 20 种动态事件，并用令牌续期。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -90,30 +108,36 @@
       <section class="subsection-block" id="infra-data">
         <header class="subsection-head">
           <h3>基础设施与数据</h3>
-          <span>3 条</span>
+          <span>4 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Vercel 构建与后量子防护更新，Datasette 教程演示建表录入">
-          <div class="lead-label">Vercel 构建与后量子防护更新，Datasette 教程演示建表录入</div>
-          <p>Vercel 说明已部署符合 NSA 后量子密码建议的防护措施，并称构建缓存恢复降至毫秒级，构建初始化平均快 2.3 秒、P90 快 6.5 秒、P99 最高快 14 秒。Datasette 教程演示建表、插入与更新数据、修改表结构、设置外键和多对多关系，以及 1.0a47 新增的标签列设置。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Vercel 基础设施与构建功能更新">
+          <div class="lead-label">Vercel 基础设施与构建功能更新</div>
+          <p>Vercel Drives 支持创建只读命名快照，可挂载到多个沙箱或 fork 为新的可写 Drive；Vercel Sandbox 在 iad1 区域公测 arm64，支持直接运行 linux/arm64 容器镜像或 Arm 二进制。Vercel 称已按 NSA 最佳实践部署后量子密码防护，并宣布构建初始化平均加快 2.3 秒、P90 加快 6.5 秒、P99 最多加快 14 秒。</p>
         </section>
 
         <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots" target="_blank" rel="noopener">
+            <span class="at">Vercel Drives 支持命名快照</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel 宣布可为 Drive 创建命名快照，快照为创建时的只读副本，后续写入不会改变其内容；可同时挂载到多个沙箱，或 fork 为新的可写 Drive 继续使用。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-sandbox-now-supports-arm" target="_blank" rel="noopener">
+            <span class="at">Vercel Sandbox 开始支持 Arm64</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Sandbox 在 iad1 区域公测 arm64，可直接运行 linux/arm64 容器镜像或 Arm 二进制，无需为 amd64 交叉构建；默认仍为 amd64，部分托管镜像已提供 arm64 构建。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
           <a class="art" href="https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography" target="_blank" rel="noopener">
             <span class="at">Vercel 回应 NSA 后量子密码指南</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Vercel 发文说明其已部署符合 NSA 后量子密码建议的防护措施，并指出该指南旨在推动行业向后量子密码迁移，当前尚无立即的大规模威胁。</p>
+            <p class="as">Vercel 称已按 NSA 最佳实践部署防护，以应对后量子密码迁移；文章提到 NSA 12 月 2 日发布指南，推动行业向后量子密码迁移，并指出当前尚无立即的大范围威胁。</p>
             <span class="more">阅读全文 →</span>
           </a>
           <a class="art" href="https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster" target="_blank" rel="noopener">
-            <span class="at">Vercel 构建初始化速度最高提升 14 秒</span>
+            <span class="at">Vercel 构建初始化最多加快 14 秒</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Vercel 称构建缓存恢复从秒级降至毫秒级，构建初始化平均快 2.3 秒、P90 快 6.5 秒，P99 最高快 14 秒，缓存越大收益越明显。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry" target="_blank" rel="noopener">
-            <span class="at">Datasette 教程演示建表与数据录入</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">Simon Willison 发布 Datasette Advent 第三天视频，演示建表、插入与更新数据、修改表结构及设置外键和多对多关系，并介绍 1.0a47 新增的标签列设置。</p>
+            <p class="as">Vercel 称最慢的构建缓存恢复已从秒级降至毫秒级，构建初始化平均加快 2.3 秒、P90 加快 6.5 秒；改进随缓存增大而提升，P99 最多加快 14 秒。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>

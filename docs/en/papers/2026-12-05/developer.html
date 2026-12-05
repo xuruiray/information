@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 Development &amp; Programming · Information Daily 2026-12-05</title>
+<meta name="description" content="A configurable personal daily newspaper for focused reading">
+<link rel="stylesheet" href="../../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>Issue 20261205</span>
+        <span>AI edited · For reading only</span>
+      </div>
+      <h1 class="title">Information Daily</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>December 5, 2026 · Saturday</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="developer.html" aria-current="page">English</a>
+      <a href="../../../papers/2026-12-05/developer.html">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="Daily Editions">
+      <a href="../../index.html">Overview</a>
+      <a href="ai-tech.html">01 AI &amp; LLMs</a>
+      <a href="developer.html" aria-current="page">02 Development &amp; Programming</a>
+      <a href="science-tech.html">03 Science &amp; Technology</a>
+      <a href="startup-product.html">04 Startups &amp; Products</a>
+      <a href="world.html">05 World Affairs</a>
+      <a href="china.html">06 China Watch</a>
+      <a href="finance.html">07 Finance &amp; Wealth</a>
+      <a href="opinion.html">08 Opinion &amp; Analysis</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 Development &amp; Programming</h2>
+      <span class="ed">9 articles / 3 subsections</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="Developer Update: Vercel Platform Changes and Datasette Tooling">
+      <div class="lead-label">Developer Update: Vercel Platform Changes and Datasette Tooling</div>
+      <p>Vercel added framework cache-bypass rules, OIDC token exchange in its CLI, Jira webhook events in Connect, named Drive snapshots, an arm64 Sandbox public beta in iad1, and faster build initialization by up to 14 seconds. It also said it has deployed post-quantum cryptography protections following NSA best practices. Datasette Lite runs Datasette in the browser via WebAssembly and Pyodide, while datasette-graphql 3.1a0 enables GraphQL queries as the signed-in actor and upgrades GraphiQL.</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>Languages &amp; Frameworks</h3>
+          <span>1 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Frameworks Can Configure Vercel CDN Cache Bypass Rules">
+          <div class="lead-label">Frameworks Can Configure Vercel CDN Cache Bypass Rules</div>
+          <p>Vercel CDN now supports afterCacheBypass rules. Frameworks can use the Build Output API to decide whether to serve or bypass a cached page based on request headers, cached response headers, or both, with Vercel checking the rules in order.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks" target="_blank" rel="noopener">
+            <span class="at">Vercel CDN adds cache bypass rules for frameworks</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Frameworks can now add afterCacheBypass rules through the Build Output API to serve or bypass a cached page based on request headers, cached response headers or both. Vercel checks the rules in order.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>Open Source &amp; Tools</h3>
+          <span>4 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Datasette Tooling and Vercel Integration Updates">
+          <div class="lead-label">Datasette Tooling and Vercel Integration Updates</div>
+          <p>Datasette Lite runs Datasette in the browser using WebAssembly and Pyodide and demonstrates a 2019 Squirrel Census dataset. datasette-graphql 3.1a0 runs GraphQL queries as the signed-in actor and upgrades GraphiQL from 1.5.1 to 4.1.2. Vercel CLI now exchanges OIDC tokens for short-lived access tokens, and Vercel Connect adds Jira webhook events covering 20 dynamic event types.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/4/datasette-lite" target="_blank" rel="noopener">
+            <span class="at">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette Lite runs the server-side Datasette Python web application entirely in the browser using WebAssembly and Pyodide. The post includes a video introduction and a 2019 Squirrel Census data example.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange" target="_blank" rel="noopener">
+            <span class="at">Vercel CLI supports OIDC token exchange</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel CLI can now exchange OIDC tokens from trusted workloads, including GitHub workflows, for short-lived access tokens. The Workload Identity Federation approach is positioned as a safer alternative to long-lived personal access tokens.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/3/datasette-graphql" target="_blank" rel="noopener">
+            <span class="at">datasette-graphql 3.1a0</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">datasette-graphql 3.1a0 is released. GraphQL queries now run as the signed-in actor, so they work on instances and tables requiring authentication. The bundled GraphiQL was upgraded from 1.5.1 to 4.1.2.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events" target="_blank" rel="noopener">
+            <span class="at">Vercel Connect adds Jira webhook events</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Connect now supports Jira webhook triggers. It registers the webhook with Jira Cloud, verifies each event and forwards it to the project, covering 20 dynamic events across issues, comments, sprints and project versions.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>Infrastructure &amp; Data</h3>
+          <span>4 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Vercel Infrastructure and Build Updates">
+          <div class="lead-label">Vercel Infrastructure and Build Updates</div>
+          <p>Vercel Drives now supports named read-only snapshots that can be mounted in multiple sandboxes or forked into a new writable drive. Vercel Sandbox adds an arm64 public beta in iad1 for running linux/arm64 container images or Arm binaries. Vercel says it has deployed post-quantum cryptography protections following NSA best practices, and reports build initialization is 2.3 seconds faster on average, 6.5 seconds faster at P90, and up to 14 seconds faster at P99.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots" target="_blank" rel="noopener">
+            <span class="at">Vercel Drives now supports named snapshots</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Drives can now create named, read-only snapshots of a drive at a given moment. The snapshot can be mounted in multiple sandboxes or forked into a new writable drive.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-sandbox-now-supports-arm" target="_blank" rel="noopener">
+            <span class="at">Vercel Sandbox now supports Arm</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Sandbox adds arm64 public beta in iad1, allowing linux/arm64 container images or Arm binaries without cross-building for amd64. The default remains amd64, and some managed images now include arm64 builds.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography" target="_blank" rel="noopener">
+            <span class="at">Vercel’s response to the NSA guidance on post-quantum cryptography</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel says it has deployed protections following NSA best practices for post-quantum cryptography. The NSA issued guidance on December 2 to accelerate industry migration, while noting no immediate widespread threat.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster" target="_blank" rel="noopener">
+            <span class="at">Builds now initialize up to 14s faster</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel says the slowest build cache restores dropped from seconds to milliseconds. Build initialization is now 2.3 seconds faster on average and 6.5 seconds faster at P90, with P99 improving by up to 14 seconds.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← Back to overview</a>
+      <a href="../../archive.html">Archive →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
