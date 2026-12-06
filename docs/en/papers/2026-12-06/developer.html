@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 Development &amp; Programming · Information Daily 2026-12-06</title>
+<meta name="description" content="A configurable personal daily newspaper for focused reading">
+<link rel="stylesheet" href="../../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>Issue 20261206</span>
+        <span>AI edited · For reading only</span>
+      </div>
+      <h1 class="title">Information Daily</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>December 6, 2026 · Sunday</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="developer.html" aria-current="page">English</a>
+      <a href="../../../papers/2026-12-06/developer.html">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="Daily Editions">
+      <a href="../../index.html">Overview</a>
+      <a href="ai-tech.html">01 AI &amp; LLMs</a>
+      <a href="developer.html" aria-current="page">02 Development &amp; Programming</a>
+      <a href="science-tech.html">03 Science &amp; Technology</a>
+      <a href="startup-product.html">04 Startups &amp; Products</a>
+      <a href="world.html">05 World Affairs</a>
+      <a href="china.html">06 China Watch</a>
+      <a href="finance.html">07 Finance &amp; Wealth</a>
+      <a href="opinion.html">08 Opinion &amp; Analysis</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 Development &amp; Programming</h2>
+      <span class="ed">10 articles / 3 subsections</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="Developer &amp; Programming: Vercel platform expansions and Datasette tooling updates">
+      <div class="lead-label">Developer &amp; Programming: Vercel platform expansions and Datasette tooling updates</div>
+      <p>This edition covers Vercel CDN&#39;s afterCacheBypass rules for frameworks, Vercel CLI&#39;s OIDC token exchange, Vercel Connect&#39;s Jira webhook events, Vercel Drives named snapshots, Vercel Sandbox arm64 support, and a 14 vCPU option for Elastic build machines. Datasette updates include Datasette Lite running in the browser, datasette-graphql 3.1a0 running queries as the signed-in actor, and Datasette Agent for analyzing SQLite data; it also includes a project running Linux 7.3 on a stock 4 MB Macintosh Plus.</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>Languages &amp; Frameworks</h3>
+          <span>2 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Languages &amp; Frameworks: Framework cache control and Datasette in the browser">
+          <div class="lead-label">Languages &amp; Frameworks: Framework cache control and Datasette in the browser</div>
+          <p>Vercel CDN lets frameworks add afterCacheBypass rules through the Build Output API, deciding whether to serve or bypass a cached page based on request headers, cached response headers, or both, with rules checked in order. Datasette Lite runs the full server-side Datasette Python web application in the browser using WebAssembly and Pyodide, with a demo using 2019 Squirrel Census data.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks" target="_blank" rel="noopener">
+            <span class="at">Vercel CDN adds cache bypass rules for frameworks</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel CDN now lets frameworks add afterCacheBypass rules via the Build Output API, deciding whether to serve or bypass a cached page based on request headers, cached response headers, or both; rules are checked in order.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/4/datasette-lite" target="_blank" rel="noopener">
+            <span class="at">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette Lite runs the server-side Datasette Python web application entirely in the browser using WebAssembly and Pyodide; a video demonstrates its uses, including data from the 2019 Squirrel Census.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>Open Source &amp; Tools</h3>
+          <span>4 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Open Source &amp; Tools: OIDC token exchange, GraphQL auth, and Linux on vintage hardware">
+          <div class="lead-label">Open Source &amp; Tools: OIDC token exchange, GraphQL auth, and Linux on vintage hardware</div>
+          <p>Vercel CLI can exchange OIDC tokens from trusted workloads such as GitHub workflows for short-lived access tokens. datasette-graphql 3.1a0 makes GraphQL queries run as the signed-in actor and upgrades bundled GraphiQL to 4.1.2. Vercel Connect adds Jira webhook triggers covering 20 events across issues, comments, sprints, and project versions. A separate project runs Linux 7.3 on a stock 4 MB Macintosh Plus.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange" target="_blank" rel="noopener">
+            <span class="at">Vercel CLI supports OIDC token exchange</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel CLI can now exchange OIDC tokens from trusted workloads such as GitHub workflows for short-lived access tokens, using Workload Identity Federation as a more secure alternative to long-lived personal access tokens.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/3/datasette-graphql" target="_blank" rel="noopener">
+            <span class="at">datasette-graphql 3.1a0</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">The release makes GraphQL queries run as the signed-in actor, so they work on instances and tables that require authentication, and upgrades the bundled GraphiQL from 1.5.1 to 4.1.2.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://github.com/ActionRetro/nugget-linux" target="_blank" rel="noopener">
+            <span class="at">Linux 7.3 on a stock 4 MB Macintosh Plus</span>
+            <span class="by">Hacker News</span>
+            <p class="as">A Hacker News post links to the nugget-linux GitHub project, which describes running Linux 7.3 on a stock 4 MB Macintosh Plus; the post has 111 points and 32 comments.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events" target="_blank" rel="noopener">
+            <span class="at">Vercel Connect adds Jira webhook events</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Connect now supports Jira webhook triggers: it registers the webhook with Jira Cloud, verifies each event, and forwards it to the project. It covers 20 dynamic events across issues, comments, sprints, and project versions.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>Infrastructure &amp; Data</h3>
+          <span>4 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Infrastructure &amp; Data: Snapshots, Arm sandboxes, and a SQLite AI assistant">
+          <div class="lead-label">Infrastructure &amp; Data: Snapshots, Arm sandboxes, and a SQLite AI assistant</div>
+          <p>Vercel Drives now supports named snapshots that are read-only copies at creation time, mountable in multiple sandboxes or forkable into a new writable drive. Vercel Sandbox supports arm64 in public beta in the iad1 region, running linux/arm64 images or Arm binaries. Elastic build machines add a 14 vCPU, 28 GB memory option. Datasette Agent is an AI assistant for analyzing SQLite data, with a demo of integration with Datasette Charts and adding annotations to a chart.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots" target="_blank" rel="noopener">
+            <span class="at">Vercel Drives now supports named snapshots</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Drives can now create named snapshots: each is a read-only copy of the drive&#39;s contents at creation time, unaffected by later writes. Snapshots can be mounted in multiple sandboxes or forked into a new writable drive.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-sandbox-now-supports-arm" target="_blank" rel="noopener">
+            <span class="at">Vercel Sandbox now supports Arm®</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Sandbox now supports arm64 in public beta in the iad1 region, allowing linux/arm64 container images or Arm binaries to run directly; pass architecture: &#34;arm64&#34; when creating a sandbox, while amd64 remains the default.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine" target="_blank" rel="noopener">
+            <span class="at">Elastic build machines can now select a 14 vCPU machine</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Elastic build machines are no longer limited to the fixed Standard, Enhanced, and Turbo types; Elastic can now select a 14 vCPU, 28 GB memory machine to better balance build performance and cost.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/5/datasette-agent" target="_blank" rel="noopener">
+            <span class="at">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette Agent is an AI assistant for Datasette that helps analyze and explore data held in a SQLite database; the demo also shows integration with Datasette Charts, including asking the agent to add annotations to a chart.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← Back to overview</a>
+      <a href="../../archive.html">Archive →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
