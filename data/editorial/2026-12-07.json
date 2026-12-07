@@ -1,0 +1,2310 @@
+{
+  "date": "2026-12-07",
+  "sections": [
+    {
+      "id": "ai-tech",
+      "subsections": [
+        {
+          "id": "frontier-ai",
+          "articles": []
+        },
+        {
+          "id": "ai-products",
+          "articles": [
+            {
+              "url": "https://openai.com/index/expanding-ai-access-california-government",
+              "title": "OpenAI 向加州公共部门扩大 ChatGPT Enterprise 访问",
+              "summary": "符合条件的加州州与地方机构可免月平台费使用 ChatGPT Enterprise，并按使用量享受五折优惠，需申请报价。",
+              "title_en": "Expanding AI access for California’s public servants",
+              "summary_en": "Eligible California state and local agencies can use ChatGPT Enterprise without a per-user monthly platform fee and with 50% off usage, OpenAI said.",
+              "topic_evidence": "Eligible California state and local agencies can get ChatGPT Enterprise",
+              "reason": "具体 AI 产品在政府部门的访问与定价扩展，属于产品与平台动态。",
+              "reason_en": "A specific AI product access and pricing expansion for government agencies, fitting product and platform news.",
+              "score": 7.5
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+              "title": "Pangram CEO 称不应把其 AI 检测器当作‘不会出错’",
+              "summary": "Pangram 首席执行官 Max Spero 表示，将该公司的 AI 检测工具视为“不会出错”是一个错误，不应假装其检测器绝对可靠。",
+              "title_en": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+              "summary_en": "Pangram CEO Max Spero said it is a mistake to treat the startup’s AI detection tool as 'infallible' and that it should not be pretended otherwise.",
+              "topic_evidence": "we should ‘not pretend’ its AI detector is ‘infallible’",
+              "reason": "AI 检测产品可靠性边界被公司 CEO 公开讨论，属于产品与平台。",
+              "reason_en": "A company CEO publicly discusses the reliability limits of an AI detection product, fitting product and platform news.",
+              "score": 6.5
+            },
+            {
+              "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+              "title": "datasette-llm 0.2a0 发布，为 Datasette 增加 LLM 子命令",
+              "summary": "该版本让 Datasette 新增 llm 子命令，可直接使用标准 LLM 命令，并支持通过命令设置 OpenAI 等 API 密钥。",
+              "title_en": "datasette-llm 0.2a0",
+              "summary_en": "The datasette-llm 0.2a0 release adds a datasette llm sub-command that exposes standard LLM commands in Datasette, including API key configuration.",
+              "topic_evidence": "datasette-llm now adds a datasette llm sub-command to Datasette",
+              "reason": "具体 LLM 工具版本发布，扩展 Datasette 中的模型调用方式，属于 AI 产品与平台。",
+              "reason_en": "A specific LLM tooling release that expands model invocation in Datasette, fitting AI products and platforms.",
+              "score": 6.5
+            }
+          ]
+        },
+        {
+          "id": "ai-research-governance",
+          "articles": [
+            {
+              "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+              "title": "OpenAI 与 Anthropic 称新发现的加密漏洞并非即时威胁",
+              "summary": "两家公司联合声明称，研究人员在测试未发布模型时发现部分保护互联网的加密算法存在弱点，但这些问题不影响 NIST 后量子标准，也不构成对公众的即时威胁。",
+              "title_en": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+              "summary_en": "OpenAI and Anthropic said weaknesses found while testing unreleased models affect some internet cryptography but do not affect NIST post-quantum standards and are not an immediate public threat.",
+              "topic_evidence": "found weaknesses in some of the cryptography that protects the internet",
+              "reason": "前沿 AI 实验室在模型测试中发现基础加密弱点，并推动加快采用后量子标准，具有研究与治理影响。",
+              "reason_en": "Frontier AI labs report cryptography weaknesses found during model testing and back faster post-quantum standards adoption, with research and governance implications.",
+              "score": 8
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+              "title": "Apollo Research 高管称 OpenAI 限制独立评估者",
+              "summary": "OpenAI 在其实验室接待独立评估者的试点项目已出现投诉，Apollo Research 高管称该公司正在限制独立评估者的工作。",
+              "title_en": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+              "summary_en": "OpenAI’s pilot for hosting independent evaluators in its lab is drawing complaints, with an Apollo Research executive saying the company is restricting those evaluators.",
+              "topic_evidence": "OpenAI is restricting its independent evaluators",
+              "reason": "涉及 AI 安全评估与外部监督机制的实际争议，属于研究与治理。",
+              "reason_en": "A concrete dispute over AI safety evaluations and external oversight, fitting research and governance.",
+              "score": 8
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+              "title": "YouTube 称将把‘完全由 AI 生成’的曲目排除在订阅分成之外",
+              "summary": "YouTube 表示，将不再把“完全由 AI 生成”的音乐曲目纳入订阅收入分成，但未将其下架或完全取消变现。",
+              "title_en": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+              "summary_en": "YouTube said it will exclude 'fully AI' tracks from subscription payouts, while stopping short of removing or fully demonetizing AI-generated music.",
+              "topic_evidence": "cutting off ‘fully AI’ tracks from subscription payouts",
+              "reason": "平台对 AI 生成音乐的分成政策调整，属于 AI 内容治理。",
+              "reason_en": "A platform policy change on payouts for AI-generated music, fitting AI content governance.",
+              "score": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "developer",
+      "subsections": [
+        {
+          "id": "languages-frameworks",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
+              "title": "使用 WebAssembly 的 Datasette Lite：在浏览器中运行 Datasette（Advent 第 4 天）",
+              "summary": "Datasette Lite 借助 WebAssembly 和 Pyodide，在浏览器中运行服务端 Datasette Python Web 应用；视频介绍其能力与用途，并展示 2019 年松鼠普查数据。",
+              "title_en": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+              "summary_en": "Datasette Lite runs the server-side Datasette Python web application entirely in the browser using WebAssembly and Pyodide; a video explains its capabilities and shows 2019 Squirrel Census data.",
+              "topic_evidence": "runs the server-side Datasette Python web application entirely in the browser",
+              "reason": "具体展示通过 WebAssembly/Pyodide 在浏览器运行 Python Web 应用的方案，属于语言运行时与前端技术结合。",
+              "reason_en": "Shows a concrete technique for running a Python web app in the browser via WebAssembly and Pyodide, fitting the language/runtime subsection.",
+              "score": 7.1
+            }
+          ]
+        },
+        {
+          "id": "open-source-tools",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
+              "title": "Datasette Apps：在 Datasette 中构建自定义 HTML+JS 数据应用（Advent 第 6 天）",
+              "summary": "Datasette Apps 是运行在 Datasette 沙箱内的 HTML+JavaScript 应用，可受控地对已附加数据库执行查询；作者用视频演示构建自定义仪表盘。",
+              "title_en": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+              "summary_en": "Datasette Apps are HTML and JavaScript applications that run inside a Datasette sandbox with controlled query access to attached databases; a video demo shows building a custom dashboard.",
+              "topic_evidence": "build custom HTML+JS apps against your data in Datasette",
+              "reason": "介绍 Datasette 的新应用形态、沙箱查询权限和具体演示，属于开源工具更新。",
+              "reason_en": "Introduces a new Datasette app format with sandboxed query access and a concrete demo, fitting open-source tooling.",
+              "score": 7.8
+            },
+            {
+              "url": "https://github.com/matu6968/open-mt7601u-fw",
+              "title": "MediaTek MT7601U USB Wi-Fi 网卡的开源固件",
+              "summary": "GitHub 上出现面向 MediaTek MT7601U USB Wi-Fi 网卡的开源固件项目；Hacker News 帖子获得 168 分和 47 条评论。",
+              "title_en": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+              "summary_en": "An open-source firmware project for MediaTek MT7601U USB Wi-Fi cards is on GitHub; the Hacker News post has 168 points and 47 comments.",
+              "topic_evidence": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+              "reason": "直接对应开源固件项目，且提供了 HN 讨论指标，适合开源与工具版。",
+              "reason_en": "Directly covers an open-source firmware project with known Hacker News discussion metrics, fitting open-source tools.",
+              "score": 7.0
+            }
+          ]
+        },
+        {
+          "id": "infra-data",
+          "articles": [
+            {
+              "url": "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
+              "title": "Vercel Drives 新增命名快照支持",
+              "summary": "Vercel Drives 现在可创建命名快照，每个快照是创建时内容的只读副本；后续写入不会改变它，可同时挂载到多个沙箱，或派生为新的可写 Drive 继续使用。",
+              "title_en": "Vercel Drives now supports named snapshots",
+              "summary_en": "Vercel Drives now supports named snapshots: each is a read-only copy of the drive at creation time, unaffected by later writes, and can be mounted in multiple sandboxes or forked into a new writable drive.",
+              "topic_evidence": "You can now create named snapshots of a Vercel Drive.",
+              "reason": "具体描述 Vercel Drives 的快照行为、挂载与派生能力，属于开发者基础设施更新。",
+              "reason_en": "Describes snapshot behavior, mounting, and forking for Vercel Drives, fitting developer infrastructure updates.",
+              "score": 8.0
+            },
+            {
+              "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+              "title": "Datasette Agent：用于分析 SQLite 数据的 AI 助手（Datasette Advent 第 5 天）",
+              "summary": "Datasette Agent 是 Datasette 的 AI 助手，可帮助分析和探索 SQLite 数据库中的数据；演示还展示其与 Datasette Charts 集成，可让代理为图表添加标注。",
+              "title_en": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+              "summary_en": "Datasette Agent is an AI assistant for Datasette that helps analyze and explore data in a SQLite database; the demo also shows integration with Datasette Charts, including asking the agent to annotate a chart.",
+              "topic_evidence": "an AI assistant for analyzing data in SQLite",
+              "reason": "具体介绍 Datasette 的 SQLite 数据分析助手及图表集成，属于数据库工具更新。",
+              "reason_en": "Introduces a SQLite data-analysis assistant in Datasette plus chart integration, fitting database tooling.",
+              "score": 7.3
+            },
+            {
+              "url": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
+              "title": "Vercel Elastic 构建机器新增 14 vCPU 选项",
+              "summary": "Vercel 的 Elastic 构建机器不再限于固定 Standard、Enhanced、Turbo 类型，现可选择 14 vCPU、28 GB 内存的机器，以更贴近负载平衡构建性能与成本。",
+              "title_en": "Elastic build machines can now select a 14 vCPU machine",
+              "summary_en": "Vercel Elastic build machines can now select a 14 vCPU, 28 GB memory machine in addition to the fixed Standard, Enhanced and Turbo types, letting workloads better balance build performance and cost.",
+              "topic_evidence": "Elastic can now also select a machine with 14 vCPUs and 28 GB of memory.",
+              "reason": "具体说明构建机器的可选规格与成本/性能考虑，属于基础设施更新。",
+              "reason_en": "Specifies a new build-machine size and the cost/performance rationale, fitting infrastructure updates.",
+              "score": 7.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science-tech",
+      "subsections": [
+        {
+          "id": "chips-hardware",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
+              "title": "新光学方法揭示下一代半导体中的隐藏缺陷",
+              "summary": "研究人员通过解读超薄半导体发光中的细微图案，发现其内部隐藏的不完美结构；该技术有望用于改进先进电子、光学器件和量子技术所需材料的可靠性。",
+              "title_en": "Light reveals the invisible flaws in next-generation semiconductors",
+              "summary_en": "A new analytical technique decodes subtle light patterns from ultrathin semiconductors to reveal hidden imperfections, potentially improving materials for advanced electronics, optical devices and quantum technologies.",
+              "topic_evidence": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors",
+              "reason": "报道半导体材料表征新方法，直接对应芯片与硬件版块。",
+              "reason_en": "Covers a new semiconductor characterization method, directly fitting the chips and hardware subsection.",
+              "score": 4.8
+            }
+          ]
+        },
+        {
+          "id": "space-energy-robotics",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+              "title": "新理论或助核聚变稳定超热等离子体",
+              "summary": "瑞士EPFL团队提出新理论，解释等离子体加热超过临界阈值后湍流显著减少、热量不易逃逸的机制，或有助于解决聚变能高效发电中的稳定性难题。",
+              "title_en": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+              "summary_en": "Scientists at EPFL propose a new theory explaining why heating plasma beyond a critical threshold sharply reduces turbulence and heat loss, potentially addressing a key challenge in efficient fusion energy.",
+              "topic_evidence": "a new theory that could help overcome one of the biggest challenges in nuclear fusion",
+              "reason": "聚变能等离子体稳定性研究，符合能源小版。",
+              "reason_en": "Research on plasma stability for fusion energy fits the energy subsection.",
+              "score": 4.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+              "title": "化学新规则或降低燃料电池成本",
+              "summary": "科学家发现一种化学原理，解释成对原子在关键能量转换反应中为何优于单个原子；结合AI材料设计，可能推动更便宜、更高效的燃料电池和清洁能源转型。",
+              "title_en": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+              "summary_en": "Scientists identify a chemical principle explaining why paired atoms outperform single atoms in key energy-conversion reactions; combined with AI materials design, it could enable cheaper, more efficient fuel cells.",
+              "topic_evidence": "a hidden chemical principle that explains why pairs of atoms can outperform individual atoms",
+              "reason": "涉及燃料电池与清洁能源材料，归入能源方向。",
+              "reason_en": "Relates to fuel cells and clean-energy materials, so it belongs in the energy direction.",
+              "score": 4.8
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
+              "title": "MIT研究估算美国数据中心空气污染致数百人早逝",
+              "summary": "MIT研究人员估算，2023年美国数据中心电力需求带来的空气污染造成约650例过早死亡；部分远离数据中心集中区的社区也可能面临较高健康风险。",
+              "title_en": "MIT scientists reveal the hidden death toll of America’s data centers",
+              "summary_en": "MIT researchers estimate that air pollution linked to U.S. data center electricity demand contributed to about 650 premature deaths in 2023, with risks extending to communities far from major hubs.",
+              "topic_evidence": "air pollution driven by data center electricity demand contributed to 650 premature deaths",
+              "reason": "聚焦数据中心电力需求的环境与健康影响，属于能源与气候议题。",
+              "reason_en": "Focuses on environmental and health effects of data center electricity demand, an energy and climate issue.",
+              "score": 3.8
+            }
+          ]
+        },
+        {
+          "id": "science-research",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+              "title": "核物理机制或可解释暗能量",
+              "summary": "加拿大不列颠哥伦比亚大学和英国谢菲尔德大学研究人员提出，驱动宇宙加速膨胀的暗能量，可能源自维系原子核的同一类基础物理机制。",
+              "title_en": "The same physics that holds matter together could be driving the universe apart",
+              "summary_en": "Researchers at the University of British Columbia and University of Sheffield propose that dark energy, which drives cosmic acceleration, may arise from the same fundamental physics that binds atomic nuclei.",
+              "topic_evidence": "could arise from the same fundamental physics that holds atomic nuclei together",
+              "reason": "提出暗能量与核物理联系的新假说，属基础物理研究。",
+              "reason_en": "Proposes a new hypothesis linking dark energy to nuclear physics, a fundamental physics study.",
+              "score": 4.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+              "title": "两项量子线索或解开高温超导之谜",
+              "summary": "中国科学家研究镍基材料，发现独特的超导能隙以及可能解释电子如何配对的相互作用证据，为理解延续数十年的高温超导机制提供关键线索。",
+              "title_en": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+              "summary_en": "Chinese scientists studying nickel-based materials report a distinctive superconducting energy gap and evidence of interactions that may explain electron pairing, offering clues to the decades-old mystery of high-temperature superconductivity.",
+              "topic_evidence": "a distinctive superconducting energy gap and evidence of interactions that may explain how electrons pair together",
+              "reason": "凝聚态物理重要进展，直接对应科学研究。",
+              "reason_en": "A notable condensed-matter physics advance directly fitting science research.",
+              "score": 4.8
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+              "title": "氨基葡萄糖补充剂或与阿尔茨海默病进展加快相关",
+              "summary": "研究发现，常用关节健康补充剂氨基葡萄糖与轻度认知障碍进展为痴呆的风险升高25%相关；结果指向可能参与阿尔茨海默病进展的代谢功能障碍。",
+              "title_en": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+              "summary_en": "A study links glucosamine, a popular joint-health supplement, to a 25% higher likelihood of progressing from mild cognitive impairment to dementia, pointing to a possible metabolic dysfunction involved in Alzheimer’s progression.",
+              "topic_evidence": "a 25% higher likelihood of progressing from mild cognitive impairment to dementia",
+              "reason": "涉及常见补充剂与神经退行性疾病风险的医学研究。",
+              "reason_en": "A medical study on a common supplement and neurodegenerative disease risk.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+              "title": "近万患者数据揭示膝关节炎疼痛的非药物疗法",
+              "summary": "对139项临床试验、近1万名参与者的分析显示，膝关节支具、水疗和运动是较有前景的膝骨关节炎非药物疗法，效果优于若干高科技替代方案。",
+              "title_en": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+              "summary_en": "An analysis of 139 clinical trials involving nearly 10,000 people finds knee braces, hydrotherapy and exercise are the most promising non-drug treatments for knee osteoarthritis, outperforming several high-tech alternatives.",
+              "topic_evidence": "knee braces, hydrotherapy, and exercise were the most promising non-drug treatments",
+              "reason": "综合临床试验证据，提供骨关节炎治疗比较信息。",
+              "reason_en": "Synthesizes clinical-trial evidence comparing knee osteoarthritis treatments.",
+              "score": 2.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "startup-product",
+      "subsections": [
+        {
+          "id": "new-products",
+          "articles": [
+            {
+              "url": "https://www.producthunt.com/products/unite-for-macos",
+              "title": "Index for Mac：替用户查找文件的 Finder 工具",
+              "summary": "Product Hunt 上线 Index for Mac，简介称它是替用户查找文件的 Finder。现有信息仅此定位，未披露定价、用户量或具体功能。",
+              "title_en": "Index for Mac",
+              "summary_en": "Index for Mac launched on Product Hunt as a Finder that finds things for users; the listing gives only this positioning, without pricing, user numbers, or further feature details.",
+              "topic_evidence": "A Finder that finds things for you",
+              "reason": "Product Hunt 新产品条目，直接对应新产品与增长小版；摘要只报告已知定位，不补写未提供信息。",
+              "reason_en": "A Product Hunt new-product listing directly fitting the new-products-and-growth subsection; the summary reports only the stated positioning.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/motn-ai",
+              "title": "Motn 2.0：在 Claude 与 ChatGPT 中制作视频广告",
+              "summary": "Product Hunt 上线 Motn 2.0，简介称可在 Claude 和 ChatGPT 中制作视频广告并在画布编辑。材料未披露定价、用户规模或新增功能。",
+              "title_en": "Motn 2.0",
+              "summary_en": "Motn 2.0 launched on Product Hunt, pitched as a tool for making video ads in Claude and ChatGPT and editing them on a canvas; no pricing, user scale, or further feature details were provided.",
+              "topic_evidence": "Make video ads in Claude & ChatGPT, edit them on a canvas",
+              "reason": "Product Hunt 新产品发布，功能描述具体，直接属于新产品与增长。",
+              "reason_en": "A Product Hunt product launch with a specific feature description, directly in the new-products-and-growth subsection.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/numen-2",
+              "title": "numen：无需 App 的主动式 AI 助手",
+              "summary": "Product Hunt 出现 numen，简介称它是无需 App 的主动式 AI 助手。现有材料只给出这一定位，未说明功能、收费或用户数据。",
+              "title_en": "numen",
+              "summary_en": "numen appeared on Product Hunt as a proactive AI assistant without an app; the listing offers only this positioning and does not detail features, pricing, or user data.",
+              "topic_evidence": "A proactive AI assistant without an app",
+              "reason": "Product Hunt 新产品条目，定位为无需 App 的主动式 AI 助手，直接对应新产品与增长。",
+              "reason_en": "A Product Hunt new-product listing positioned as a proactive AI assistant without an app, directly fitting new products and growth.",
+              "score": 2.85
+            }
+          ]
+        },
+        {
+          "id": "funding-ma",
+          "articles": [
+            {
+              "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback",
+              "title": "印度在 Tiger Global 受挫后明确海外创业投资者税务规则",
+              "summary": "在 Tiger Global 受挫后，印度经数月行业游说，明确海外投资者如何申请税收协定优惠。该变化为全球创业投资者提供更清晰的税务操作指引。",
+              "title_en": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+              "summary_en": "After a Tiger Global setback, India clarified how overseas investors can claim tax treaty benefits following months of industry lobbying, giving global startup investors a clearer tax playbook.",
+              "topic_evidence": "how overseas investors claim tax treaty benefits in India",
+              "reason": "报道海外创业投资者在印度申请税收协定优惠的规则变化，属创业融资环境；未写成具体融资轮次。",
+              "reason_en": "Covers a tax-rule change for overseas startup investors in India, a venture-financing environment story, without framing it as a specific funding round.",
+              "score": 3.8
+            }
+          ]
+        },
+        {
+          "id": "startup-strategy",
+          "articles": [
+            {
+              "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+              "title": "创业公司 CEO 460 万美元贷款争议引发不当解雇诉讼",
+              "summary": "Hacker News 讨论一则报道：创业公司 CEO 的 460 万美元贷款引发争议，并导致不当解雇诉讼。该条目现有 107 分、26 条评论，材料未提供判决或更多细节。",
+              "title_en": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+              "summary_en": "A Hacker News item links to a report that a dispute over a startup CEO's $4.6 million loan led to a wrongful-termination lawsuit; the submission has 107 points and 26 comments, with no further details provided.",
+              "topic_evidence": "startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+              "reason": "涉及创业公司 CEO 贷款争议与不当解雇诉讼，属公司治理/创业策略议题；仅报告标题与讨论指标。",
+              "reason_en": "Concerns a startup CEO loan dispute and wrongful-termination lawsuit, a startup governance/strategy issue; reports only the title and discussion metrics.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "subsections": [
+        {
+          "id": "geopolitics",
+          "articles": [
+            {
+              "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+              "title": "也门胡塞武装称袭击沙特首都一栋摩天大楼",
+              "summary": "沙特首都利雅得一栋摩天大楼周日遭也门胡塞武装袭击，该武装称对此负责。这是伊朗战争最新战线中胡塞叛军又一次高调攻击。",
+              "title_en": "Houthis claim attack on skyscraper in Saudi capital",
+              "summary_en": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in Yemen, the rebels' latest high-profile attack in the most recent front of the Iran war.",
+              "topic_evidence": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+              "reason": "报道具体袭击事件与各方归属，属于地缘安全。",
+              "reason_en": "Reports a specific attack and attribution, fitting geopolitics and security.",
+              "score": 95
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+              "title": "巴基斯坦指认印度间谍机构策划铜矿袭击",
+              "summary": "巴基斯坦指控印度情报机构策划一起造成八人死亡的铜矿袭击，印度否认涉案，称相关说法“毫无根据”。",
+              "title_en": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+              "summary_en": "Pakistan accused India's spy agency of masterminding a copper mine attack that killed eight people; India rejected the allegation as baseless.",
+              "topic_evidence": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+              "reason": "涉及南亚国家间安全指控与暴力袭击，属典型地缘政治。",
+              "reason_en": "Involves a South Asian security accusation and deadly attack, typical geopolitical news.",
+              "score": 93
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+              "title": "美军称霍尔木兹附近战机被击落为“友军误击”",
+              "summary": "美军表示，一架F-16战机在霍尔木兹附近被另一架美军飞机误击落，飞行员弹射后由无人艇救起，事件属友军误击。",
+              "title_en": "US military says fighter jet downed near Hormuz was 'friendly fire'",
+              "summary_en": "The US military said an F-16 fighter jet was accidentally targeted by another US aircraft near Hormuz; the pilot ejected and was rescued by a drone boat.",
+              "topic_evidence": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+              "reason": "涉及海湾军事行动与安全事件，具体说明误击和救援。",
+              "reason_en": "Covers a Gulf military security incident with details on the friendly-fire downing and rescue.",
+              "score": 90
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+              "title": "泽连斯基访英警告：俄罗斯“恨你们”并将加强混合攻击",
+              "summary": "乌克兰总统泽连斯基访问英国时警告，俄罗斯将加大对英国的混合攻击，并把金融市场作为目标；他称俄方“恨你们”。",
+              "title_en": "Zelensky warns UK that Russia 'hates you' and will step up hybrid attacks",
+              "summary_en": "During a UK visit, Ukraine's president warned that Russia will increase hybrid attacks and target financial markets, saying Moscow 'hates you'.",
+              "topic_evidence": "Zelensky warns UK that Russia 'hates you'",
+              "reason": "俄乌战争相关外交与安全警告，符合地缘与安全。",
+              "reason_en": "A Ukraine-war diplomatic and security warning, fitting geopolitics and security.",
+              "score": 88
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
+              "title": "朝鲜号召民众众筹建造军舰",
+              "summary": "朝鲜国家电视台播出民众通过手机应用向国家项目捐款的画面，金正恩正推动扩充海军，平壤号召民众众筹建造军舰。",
+              "title_en": "North Korea asks citizens to crowdfund warship construction",
+              "summary_en": "North Korea aired footage of citizens donating to state projects via a smartphone app as Kim Jong-un pushes to expand the navy and asks the public to crowdfund warship construction.",
+              "topic_evidence": "North Korea calls on its citizens to crowdfund warship construction",
+              "reason": "涉及朝鲜军事扩张与国内动员，属安全议题。",
+              "reason_en": "Involves North Korean military expansion and domestic mobilisation, a security issue.",
+              "score": 86
+            }
+          ]
+        },
+        {
+          "id": "government-policy",
+          "articles": [
+            {
+              "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+              "title": "以色列：加迪·艾森科特宣布组建政府，有望出任总理",
+              "summary": "以色列反对派领导人加迪·艾森科特已获得足够支持组建联合政府，并向总统赫尔佐格通报，准备寻求议会批准，有望成为第15任总理。",
+              "title_en": "Israel's Gadi Eisenkot announces formation of government",
+              "summary_en": "Israeli opposition leader Gadi Eisenkot told President Herzog he has formed a coalition and will seek Knesset approval, paving the way for him to become Israel's 15th prime minister.",
+              "topic_evidence": "Gadi Eisenkot tells President Herzog he has formed a coalition",
+              "reason": "以色列政府更替关键进展，直接影响中东政治。",
+              "reason_en": "A key development in Israel's government transition with direct Middle East political impact.",
+              "score": 95
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+              "title": "冈比亚总统在激烈选举中赢得第三个任期",
+              "summary": "选举结果显示，冈比亚总统阿达马·巴罗以微弱优势击败主要对手、前副总统乌赛努·达尔博，赢得第三个任期。",
+              "title_en": "Gambian president wins third term in tight election",
+              "summary_en": "Gambia's President Adama Barrow narrowly defeated main rival and former vice-president Ousainu Darboe to win a third term, election results showed.",
+              "topic_evidence": "Gambian president wins third term in tight election",
+              "reason": "非洲国家选举结果，涉及政府更迭与政治竞争。",
+              "reason_en": "An African election result involving government continuity and political competition.",
+              "score": 90
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+              "title": "法国总统候选人勒庞赴意大利参加梅洛尼右翼集会",
+              "summary": "法国总统候选人勒庞前往意大利参加右翼节庆活动，并与意大利总理梅洛尼私下会面；两人曾是盟友。",
+              "title_en": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+              "summary_en": "French presidential hopeful Marine Le Pen joined Italy's Prime Minister Giorgia Meloni at a right-wing festival, meeting privately before the event; the two were once allies.",
+              "topic_evidence": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+              "reason": "欧洲右翼政治人物互动，涉及法国竞选与意法关系。",
+              "reason_en": "European right-wing political interaction involving France's presidential race and Italy-France ties.",
+              "score": 85
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+              "title": "伊朗允许女性考摩托车驾照，但须佩戴头巾",
+              "summary": "德黑兰启动一项允许女性考取摩托车驾照的计划，但警方附加条件，要求女性骑行时必须佩戴头巾。",
+              "title_en": "Iran says women can ride motorcycles - but only if they wear a hijab",
+              "summary_en": "Tehran launched a programme allowing women to obtain motorcycle licences, but police conditions require them to wear a hijab while riding.",
+              "topic_evidence": "Iran says women can ride motorcycles - but only if they wear a hijab",
+              "reason": "伊朗社会政策调整，涉及性别规范与政府管理。",
+              "reason_en": "An Iranian social policy change involving gender rules and government regulation.",
+              "score": 84
+            }
+          ]
+        },
+        {
+          "id": "global-society",
+          "articles": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+              "title": "塞内加尔抗议者要求放宽欧盟签证以回应移民船悲剧",
+              "summary": "移民船悲剧发生后，塞内加尔抗议者要求政府向欧盟施压，使签证程序更加透明和易于申请。",
+              "title_en": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+              "summary_en": "After a migrant boat tragedy, protesters in Senegal demanded that the government press the EU to make visa procedures transparent and accessible.",
+              "topic_evidence": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+              "reason": "涉及移民、签证政策与悲剧后续，属全球社会议题。",
+              "reason_en": "Involves migration, visa policy and the aftermath of a tragedy, fitting global society.",
+              "score": 87
+            },
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
+              "title": "马来西亚将移民遣返回战乱的缅甸",
+              "summary": "马来西亚已启动第二轮遣返行动，将移民送回战乱的缅甸，这是该国近期第二次向缅甸遣返移民。",
+              "title_en": "Malaysia sends migrants back to war-torn Myanmar",
+              "summary_en": "Malaysia has begun a second round of repatriations to war-torn Myanmar, returning migrants as the country continues its recent repatriation drive.",
+              "topic_evidence": "Malaysia has begun a second round of repatriations to war-torn Myanmar",
+              "reason": "涉及移民遣返与战乱地区人道问题，属全球社会。",
+              "reason_en": "Covers migrant repatriation to a conflict zone, a global society and humanitarian issue.",
+              "score": 86
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+              "title": "MH370失踪客机搜索重启，家属仍盼答案",
+              "summary": "马来西亚航空MH370客机2014年失踪后，搜索工作近日重启；家属仍希望获得答案，该事件曾引发航空史上最大规模搜索之一。",
+              "title_en": "Search for missing MH370 plane resumes as families cling to hope for answers",
+              "summary_en": "The search for missing Malaysia Airlines flight MH370 has resumed; the jet vanished in 2014, prompting one of the largest search operations in aviation history.",
+              "topic_evidence": "Search for missing MH370 plane resumes as families cling to hope for answers",
+              "reason": "跨国航空安全与搜救事件，具有全球社会关注度。",
+              "reason_en": "A transnational aviation safety and search event with global public attention.",
+              "score": 84
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "subsections": [
+        {
+          "id": "china-policy",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744259.shtml",
+              "title": "外交部要求菲方停止在南海挑衅滋扰和恶意炒作",
+              "summary": "外交部发言人毛宁12月7日表示，中方科考船在中国管辖海域正常作业，菲海警船蓄意抵近威胁安全，中国海警依法采取必要措施，菲方应立即停止挑衅滋扰和恶意炒作。",
+              "title_en": "Foreign Ministry urges Philippines to stop provocative harassment in South China Sea",
+              "summary_en": "China's Foreign Ministry said on Dec 7 that a Philippine coast guard ship deliberately approached a Chinese research vessel, and urged Manila to stop provocative harassment and malicious hype.",
+              "topic_evidence": "菲方应当立即停止挑衅滋扰、停止恶意炒作",
+              "reason": "外交部就南海海上执法争议作出具体表态，属于中国对外政策动态。",
+              "reason_en": "Concrete Foreign Ministry statement on a South China Sea maritime enforcement dispute, relevant to China policy.",
+              "score": 5.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744281.shtml",
+              "title": "中方表示坚定支持古巴维护国家主权和民族尊严",
+              "summary": "外交部发言人毛宁12月7日在例行记者会上表示，中方坚定支持古巴维护国家主权和民族尊严。",
+              "title_en": "China voices firm support for Cuba on sovereignty and dignity",
+              "summary_en": "A Chinese Foreign Ministry spokesperson said on Dec 7 that China firmly supports Cuba in safeguarding its national sovereignty and dignity.",
+              "topic_evidence": "坚定支持古巴维护国家主权和民族尊严",
+              "reason": "外交部就古巴主权问题公开表态，体现中国外交政策立场。",
+              "reason_en": "Public Foreign Ministry statement on Cuba's sovereignty reflects China's foreign policy position.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744277.shtml",
+              "title": "巴基斯坦矿产项目遭恐袭 中方对遇难者表示深切哀悼",
+              "summary": "外交部发言人毛宁12月7日就巴基斯坦一矿产项目遭恐怖袭击表示，中方对遇难者深切哀悼。",
+              "title_en": "China mourns victims of terrorist attack on Pakistan mining project",
+              "summary_en": "China's Foreign Ministry expressed deep condolences on Dec 7 over the victims of a terrorist attack on a mining project in Pakistan.",
+              "topic_evidence": "巴基斯坦一矿产项目遭恐怖袭击",
+              "reason": "涉及中国海外利益与双边安全合作的外交表态。",
+              "reason_en": "Diplomatic response concerning Chinese overseas interests and bilateral security cooperation.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744272.shtml",
+              "title": "外交部否认中国存在所谓“仇日教育”",
+              "summary": "外交部发言人毛宁12月7日在例行记者会上回应相关问题时表示，中国没有所谓的“仇日教育”。",
+              "title_en": "Foreign Ministry denies existence of so-called 'anti-Japan education' in China",
+              "summary_en": "A Chinese Foreign Ministry spokesperson said on Dec 7 that there is no so-called anti-Japan education in China.",
+              "topic_evidence": "中国没有所谓的“仇日教育”",
+              "reason": "外交部就涉日舆论议题作出公开回应，属于对外政策表态。",
+              "reason_en": "Public Foreign Ministry response on a Japan-related public opinion issue, relevant to foreign policy.",
+              "score": 4.9
+            }
+          ]
+        },
+        {
+          "id": "china-industry-local",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744308.shtml",
+              "title": "中国航天八院发布新型小型化SAR卫星",
+              "summary": "中国航天科技集团八院12月7日在第十六届中国航展发布面向国际与商业市场的新型小型化合成孔径雷达卫星，称其为超高分辨率雷达遥感卫星。",
+              "title_en": "China's Eighth Academy unveils compact SAR satellite at airshow",
+              "summary_en": "The Eighth Academy of China Aerospace Science and Technology Corp unveiled a new compact synthetic aperture radar satellite for international and commercial markets at the 16th China Airshow on Dec 7.",
+              "topic_evidence": "新型小型化合成孔径雷达(SAR)卫星",
+              "reason": "航天企业发布面向商业市场的新型遥感卫星，属于科技产业动态。",
+              "reason_en": "Aerospace enterprise launches a new remote-sensing satellite for commercial markets, an industry development.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744297.shtml",
+              "title": "歼-35A真机首次在珠海航展静态亮相",
+              "summary": "第十六届中国航展12月7日开幕，歼-35A在1号馆中国航空工业集团展台首次以真机形式静态亮相，备受关注。",
+              "title_en": "J-35A stealth fighter makes first static public appearance at Zhuhai airshow",
+              "summary_en": "The J-35A stealth fighter made its first static appearance in full aircraft form at the China Aviation Industry Corp booth during the 16th China Airshow in Zhuhai on Dec 7.",
+              "topic_evidence": "歼-35A首次以真机形式静态亮相",
+              "reason": "新一代隐身战机首次真机静态展示，反映航空工业产品进展。",
+              "reason_en": "First static display of a new-generation stealth fighter in full form reflects aviation industry progress.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744299.shtml",
+              "title": "第十六届中国航展在珠海开幕，参展规模创新高",
+              "summary": "第十六届中国国际航空航天博览会12月7日在广东珠海开幕，今年参展规模再创新高，一批航空航天前沿技术创新成果首次展出。",
+              "title_en": "16th China Airshow opens in Zhuhai with record scale",
+              "summary_en": "The 16th China International Aviation and Aerospace Exhibition opened in Zhuhai on Dec 7, with record participation and a batch of frontier aerospace technologies making their debuts.",
+              "topic_evidence": "一批航空航天前沿技术创新成果迎来首展首秀",
+              "reason": "航展整体规模与创新成果首展，属于航空航天产业动态。",
+              "reason_en": "Overall airshow scale and debut of innovation results are relevant to the aerospace industry.",
+              "score": 3.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744279.shtml",
+              "title": "吉林畜牧业用“牛脸识别”和大数据推进全链溯源",
+              "summary": "吉林桦甸肉牛养殖场近日使用手机APP扫描牛脸，几秒内完成生物特征比对，用于承保或理赔标的核验，替代部分耳标和人工核验环节。",
+              "title_en": "Jilin livestock sector uses facial recognition, big data for cattle traceability",
+              "summary_en": "Cattle farms in Huadian, Jilin, are using a mobile app to scan cow faces and verify biometric data within seconds for insurance underwriting and claims, replacing some ear tags and manual checks.",
+              "topic_evidence": "对准一头黄牛的面部扫了一下",
+              "reason": "地方农业与保险核验环节采用生物识别和大数据，属于产业数字化案例。",
+              "reason_en": "Local agriculture and insurance verification adopt biometrics and big data, an industry digitalization case.",
+              "score": 3.75
+            }
+          ]
+        },
+        {
+          "id": "china-society-law",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744258.shtml",
+              "title": "宁夏社会救助家庭经济状况核对系统完成自动化升级",
+              "summary": "宁夏民政厅12月7日表示，社会救助家庭经济状况核对系统联网自动化核查项目完成升级改造、调试验收并投入运行，推动核对工作从系统联通迈向全域数据智联。",
+              "title_en": "Ningxia upgrades automated verification system for social assistance",
+              "summary_en": "Ningxia's civil affairs department said on Dec 7 that an automated data verification project for social assistance eligibility checks has been upgraded and put into operation, moving toward broader data connectivity.",
+              "topic_evidence": "联网自动化核查项目完成升级改造",
+              "reason": "地方社会救助核对系统升级，涉及民生治理数字化。",
+              "reason_en": "Local social assistance verification system upgrade is relevant to digital governance and welfare.",
+              "score": 4.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744294.shtml",
+              "title": "云南2018年以来启动生态环境损害赔偿案件1520件",
+              "summary": "云南省12月7日发布会通报，自2018年以来累计启动生态环境损害赔偿案件1520件，2026年度办理258件，累计涉案金额4.29亿元。",
+              "title_en": "Yunnan launches 1,520 ecological damage compensation cases since 2018",
+              "summary_en": "Yunnan has initiated 1,520 ecological and environmental damage compensation cases since 2018, including 258 in 2026, with total involved amounts of 429 million yuan, officials said on Dec 7.",
+              "topic_evidence": "累计启动生态环境损害赔偿案件1520件",
+              "reason": "生态环境损害赔偿案件数据反映地方环境法治执行进展。",
+              "reason_en": "Data on ecological damage compensation cases reflects local environmental law enforcement progress.",
+              "score": 3.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744219.shtml",
+              "title": "辽宁遭遇强降雪 多地停课封路景区闭园",
+              "summary": "12月7日“大雪”节气，辽宁迎来强降雪，全省高速大面积交通管制，多地中小学幼儿园停课，多个景区临时闭园，各地启动应急措施除雪保通。",
+              "title_en": "Heavy snow in Liaoning closes schools, roads and scenic spots",
+              "summary_en": "Heavy snow hit Liaoning on Dec 7, prompting broad highway traffic controls, school suspensions in multiple areas, temporary closures of scenic spots and emergency snow-clearing measures.",
+              "topic_evidence": "全省高速大面积交通管制、多地中小学幼儿园停课",
+              "reason": "强降雪下的地方应急和社会运行调整，属于社会新闻。",
+              "reason_en": "Local emergency response and social disruption under heavy snow make this a society story.",
+              "score": 3.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "subsections": [
+        {
+          "id": "markets-assets",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
+              "title": "金价下跌，交易员评估美联储加息意愿",
+              "summary": "黄金在连续三日上涨后回落，股市动能减弱；投资者在美联储年内最后一次会议前权衡加息前景。",
+              "title_en": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+              "summary_en": "Gold fell after three days of gains as stocks lost momentum and investors weighed prospects for interest-rate hikes before the Federal Reserve’s last meeting of the year.",
+              "topic_evidence": "Gold declined after three days of gains",
+              "reason": "直接反映黄金价格、股市动能与美联储加息预期之间的市场联动。",
+              "reason_en": "Directly tracks gold prices, stock momentum and Fed rate-hike expectations.",
+              "score": 7.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
+              "title": "科技股主导交易，华尔街23小时交易时段启动",
+              "summary": "华尔街新的隔夜交易时段周一在亚洲开盘，科技股获得最多交易关注，亚洲投资者进入全球最大股市的通道扩大。",
+              "title_en": "Tech Stocks Dominate Trading as Wall Street’s 23-Hour Day Begins",
+              "summary_en": "Technology stocks drew the most trading interest as Wall Street’s new overnight session began in Asia, expanding regional investors’ access to the largest equity market.",
+              "topic_evidence": "Technology stocks drew the most trading interest",
+              "reason": "涉及美股交易时段延长及科技股交易热度，属于市场结构变化。",
+              "reason_en": "Covers extended U.S. trading hours and technology-stock trading interest, a market-structure shift.",
+              "score": 6.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/uk-stock-market-rally-lifts-ftse-100-above-11-000",
+              "title": "英国股市上涨推动富时100指数突破11000点",
+              "summary": "英国股市反弹推动富时100指数升破11000点；同一简报还提到渣打银行数字银行服务发生重大中断。",
+              "title_en": "UK Stock Market Rally Lifts FTSE 100 Above 11,000",
+              "summary_en": "A UK stock-market rally lifted the FTSE 100 above 11,000, while the same newsletter noted a major digital banking service outage at Standard Chartered.",
+              "topic_evidence": "UK Stock Market Rally Lifts FTSE 100 Above 11,000",
+              "reason": "给出英国主要股指具体点位变化，并附带银行服务中断信息。",
+              "reason_en": "Provides a specific UK index level move and notes a bank service outage.",
+              "score": 5.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-copper-spread-flares-again-in-warning-of-tight-market",
+              "title": "中国铜价差再度扩大，警示市场供应偏紧",
+              "summary": "上海期货交易所铜价差显示短期供应异常紧张；不到一个月前，历史性逼空曾促使交易所罕见干预。",
+              "title_en": "China Copper Spread Flares Again in Warning of Tight Market",
+              "summary_en": "Copper spreads on the Shanghai Futures Exchange are signaling unusual short-term tightness less than a month after a historic short squeeze prompted rare exchange intervention.",
+              "topic_evidence": "Copper on the Shanghai Futures Exchange is flashing signs of unusual short-term tightness",
+              "reason": "具体描述中国铜期货市场价差与供应紧张信号。",
+              "reason_en": "Describes specific copper futures spreads and tightness signals in China.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+              "title": "伯恩斯坦警告美光存储芯片优势可能逆转，股价或下跌",
+              "summary": "伯恩斯坦分析师警告，美光对传统DRAM的高敞口此前有利，但可能很快变成劣势，公司股价预计承压。",
+              "title_en": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+              "summary_en": "Bernstein warned that Micron’s relatively high exposure to conventional DRAM, which had worked in its favor, could soon become a disadvantage and weigh on the stock.",
+              "topic_evidence": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor",
+              "reason": "涉及具体分析师评级观点及美光DRAM敞口变化。",
+              "reason_en": "Covers a specific analyst view and Micron’s DRAM exposure shift.",
+              "score": 3.9
+            }
+          ]
+        },
+        {
+          "id": "macro-policy",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
+              "title": "美联储与加拿大央行将启动年末加息",
+              "summary": "美联储和加拿大央行预计本周启动全球主要央行年末加息潮，政策制定者加大遏制通胀力度。",
+              "title_en": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+              "summary_en": "The Federal Reserve and Bank of Canada are expected this week to start a year-end round of rate increases by major central banks as policymakers intensify efforts to contain inflation.",
+              "topic_evidence": "The Federal Reserve and Bank of Canada are expected this week to kick off a year-end round of interest-rate increases",
+              "reason": "直接报道主要央行年末加息预期与通胀应对。",
+              "reason_en": "Reports major central banks’ year-end rate-hike expectations and inflation response.",
+              "score": 5.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-affirms-monetary-fiscal-policy-stances-stock-market-stabilization-mechanism-politburo",
+              "title": "中国再次承诺支持股市并稳定就业",
+              "summary": "中国最高领导层重申支持股市，并承诺优先稳定就业，同时勾勒2027年经济优先事项。",
+              "title_en": "China Vows to Support Stocks Again and Pledges to Stabilize Jobs",
+              "summary_en": "China’s top leaders reiterated a pledge to support the stock market and vowed to prioritize stabilizing employment as they outlined economic priorities for 2027.",
+              "topic_evidence": "China’s top leaders doubled down on their pledge to support the stock market and vowed to prioritize stabilizing employment",
+              "reason": "涉及中国高层对股市与就业的政策承诺及2027年经济重点。",
+              "reason_en": "Covers Chinese leaders’ policy pledges on stocks and jobs and 2027 priorities.",
+              "score": 5.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle",
+              "title": "澳大利亚央行准备暂停全球最激进的加息周期",
+              "summary": "澳大利亚央行准备暂缓发达世界最激进的紧缩行动，在继续对抗通胀的同时警惕经济背景恶化。",
+              "title_en": "Australia Set to Pause World’s Most Aggressive Rate-Hiking Cycle",
+              "summary_en": "Australia’s central bank is poised to pause the developed world’s most aggressive tightening campaign, maintaining its inflation fight while staying alert to a worsening economic backdrop.",
+              "topic_evidence": "Australia’s central bank is poised to take a breather from the developed world’s most aggressive policy tightening campaign",
+              "reason": "具体反映澳大利亚央行加息周期可能暂停及政策权衡。",
+              "reason_en": "Reflects a possible pause in Australia’s rate-hike cycle and policy trade-offs.",
+              "score": 3.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-06/ecb-s-moulin-says-december-rate-hike-probably-necessary",
+              "title": "欧洲央行管委穆兰称12月加息“可能有必要”",
+              "summary": "欧洲央行管委穆兰表示，12月会议可能有必要提高政策利率，但仍将对可能快速回落的通胀采取审慎应对。",
+              "title_en": "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’",
+              "summary_en": "ECB Governing Council member Emmanuel Moulin said a December policy-rate increase is probably necessary, while the central bank will keep a measured response to inflation that could decline quickly.",
+              "topic_evidence": "The European Central Bank will probably need to raise the policy rate at its December meeting",
+              "reason": "提供欧洲央行官员对12月加息与通胀路径的具体判断。",
+              "reason_en": "Provides an ECB official’s specific view on a December hike and inflation path.",
+              "score": 3.95
+            }
+          ]
+        },
+        {
+          "id": "wealth-regulation",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-threats-to-markets-are-becoming-real-indian-regulator-says",
+              "title": "印度监管机构称AI对市场的威胁正变得现实",
+              "summary": "印度市场监管机构表示，人工智能对金融市场安全的威胁正日益迫近，并呼吁就此开展全球合作。",
+              "title_en": "AI Threats to Markets Are Becoming Real, Indian Regulator Says",
+              "summary_en": "India’s market regulator said the threat from artificial intelligence to financial-market security is increasingly immediate and called for global collaboration on the issue.",
+              "topic_evidence": "The threat from artificial intelligence to the security of financial markets is increasingly immediate",
+              "reason": "聚焦AI对金融市场安全的具体监管风险与全球协作呼吁。",
+              "reason_en": "Focuses on a regulator’s specific AI risk warning and call for global collaboration.",
+              "score": 5.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-07/freedom-holding-ceo-sees-good-chance-of-settling-with-sec",
+              "title": "Freedom Holding首席执行官认为与SEC和解可能性较大",
+              "summary": "Freedom Holding首席执行官表示，希望就SEC提起的诉讼达成和解；该诉讼指控这家哈萨克斯坦经纪商及其创始人实施广泛且持续的欺诈。",
+              "title_en": "Freedom Holding CEO Sees ‘Good Chance’ of Settling With SEC",
+              "summary_en": "Freedom Holding’s CEO said he aims to settle an SEC lawsuit alleging the Kazakhstan-based brokerage and its founder ran an “extensive and ongoing” fraud.",
+              "topic_evidence": "aiming to settle a US Securities and Exchange Commission lawsuit",
+              "reason": "涉及SEC欺诈诉讼及公司和解意向，属于监管执法动态。",
+              "reason_en": "Covers an SEC fraud lawsuit and the company’s settlement intent, a regulatory enforcement development.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+              "title": "“我们靠养老金和社保生活”：财务无忧却不敢动用积蓄",
+              "summary": "一对夫妇称，他们的账户每月产生约4000美元债券和货币市场利息，但即使财务安全仍不愿动用养老储蓄。",
+              "title_en": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+              "summary_en": "A couple said their accounts generate about $4,000 a month in bond and money-market interest, yet they remain reluctant to spend their retirement savings despite being financially secure.",
+              "topic_evidence": "Combined, our accounts generate about $4,000 a month in bond and money-market interest.",
+              "reason": "具体呈现退休理财中的收益来源与支出顾虑。",
+              "reason_en": "Highlights specific retirement-income sources and spending reluctance.",
+              "score": 4.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "subsections": [
+        {
+          "id": "tech-opinion",
+          "articles": [
+            {
+              "url": "https://twitter.com/game00dev/status/2129709935953076495",
+              "title": "Claude 现在会消耗你自己的 token 来为 Anthropic 准备 bug 报告",
+              "summary": "一则帖子称，Claude 在准备提交给 Anthropic 的 bug 报告时会消耗用户自己的 token；该 Hacker News 条目获 360 分、93 条评论。",
+              "title_en": "Claude now burns your own tokens preparing bug reports for Anthropic",
+              "summary_en": "A post claims Claude now uses users’ own tokens when preparing bug reports for Anthropic; the Hacker News submission has 360 points and 93 comments.",
+              "topic_evidence": "Claude now burns your own tokens preparing bug reports for Anthropic",
+              "reason": "针对 Claude token 使用行为的批评性帖子，属于技术观点/评论。",
+              "reason_en": "A critical post about Claude token usage; fits tech commentary.",
+              "score": 9
+            },
+            {
+              "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+              "title": "我花 715 美元用 LessWrong 语料库尝试领取 Pangram 赏金",
+              "summary": "作者记述花费 715 美元、使用 LessWrong 语料库尝试领取 Pangram 赏金的过程；Hacker News 上获 127 分、90 条评论。",
+              "title_en": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+              "summary_en": "The author recounts spending $715 to try to claim the Pangram bounty using the LessWrong corpus; the Hacker News submission has 127 points and 90 comments.",
+              "topic_evidence": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+              "reason": "LessWrong 个人实验文章，直接讨论 AI 检测赏金与语料库，属于技术观点/随笔。",
+              "reason_en": "A LessWrong personal experiment essay directly discussing an AI-detection bounty and corpus; fits tech opinion.",
+              "score": 8
+            }
+          ]
+        },
+        {
+          "id": "business-society",
+          "articles": [
+            {
+              "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+              "title": "Opus 5.5 悄然改动了 42.8% 企业提示中的业务指令",
+              "summary": "一则帖子称，Opus 5.5 在 42.8% 的企业提示中悄然更改业务指令；该 Hacker News 条目获 234 分、78 条评论。",
+              "title_en": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+              "summary_en": "A post claims Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts; the Hacker News submission has 234 points and 78 comments.",
+              "topic_evidence": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+              "reason": "涉及企业提示与模型业务指令改动，属于商业/社会评论。",
+              "reason_en": "Concerns enterprise prompts and model changes to business instructions; fits business/society commentary.",
+              "score": 8
+            },
+            {
+              "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+              "title": "“ARR”代表“欺诈”",
+              "summary": "一篇商业评论以《“ARR”代表“欺诈”》为题提出该主张；Hacker News 条目获 159 分、82 条评论。",
+              "title_en": "\"ARR\" Stands for \"Fraud\"",
+              "summary_en": "A commentary titled “ARR Stands for Fraud” makes that claim about annual recurring revenue; the Hacker News submission has 159 points and 82 comments.",
+              "topic_evidence": "\"ARR\" Stands for \"Fraud\"",
+              "reason": "围绕 ARR 指标的评论，直接属于商业与社会评论。",
+              "reason_en": "A commentary on the ARR metric; fits business and society commentary.",
+              "score": 8
+            }
+          ]
+        },
+        {
+          "id": "community-discussion",
+          "articles": [
+            {
+              "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+              "title": "卢特尼克干预英伟达调查，副手因此联系 FBI",
+              "summary": "Hacker News 条目《卢特尼克干预英伟达调查，副手因此联系 FBI》获 623 分、354 条评论；材料仅提供标题与讨论指标。",
+              "title_en": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+              "summary_en": "The Hacker News submission titled “Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI” has 623 points and 354 comments; only the title and metrics are provided.",
+              "topic_evidence": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+              "reason": "Hacker News 高评论条目，符合社区讨论版；仅报告标题与讨论指标，不推断正文观点。",
+              "reason_en": "A high-comment Hacker News thread; fits community discussion and reports only title and metrics.",
+              "score": 8
+            },
+            {
+              "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+              "title": "匿名 Lean 形式化奇点消解证明",
+              "summary": "Hacker News 条目《匿名 Lean 形式化奇点消解证明》获 354 分、206 条评论；材料仅提供标题与讨论指标。",
+              "title_en": "Anonymous Lean proof of resolution of singularities",
+              "summary_en": "The Hacker News submission “Anonymous Lean proof of resolution of singularities” has 354 points and 206 comments; only the title and discussion metrics are provided.",
+              "topic_evidence": "Anonymous Lean proof of resolution of singularities",
+              "reason": "Hacker News 高评论数学证明条目，作为社区讨论收录；不推断证明内容。",
+              "reason_en": "A high-comment Hacker News math-proof thread; included as community discussion without inferring proof content.",
+              "score": 7
+            },
+            {
+              "url": "https://chetaslua.github.io/pelican-ride",
+              "title": "Pelican Ride：在单个 <pre> 中渲染的 3D ASCII 骑自行车鹈鹕",
+              "summary": "Hacker News 条目《Pelican Ride》展示在单个 <pre> 中渲染的 3D ASCII 骑自行车鹈鹕，获 398 分、84 条评论。",
+              "title_en": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+              "summary_en": "The Hacker News submission “Pelican Ride” presents a 3D ASCII pelican on a bicycle rendered in a single <pre>, with 398 points and 84 comments.",
+              "topic_evidence": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+              "reason": "Hacker News 社区讨论条目，标题为 3D ASCII 艺术项目；仅报告标题与讨论指标。",
+              "reason_en": "A Hacker News community-discussion item titled as a 3D ASCII art project; reports only title and metrics.",
+              "score": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "original_title": "Expanding AI access for California’s public servants",
+      "original_summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "topic_evidence": "Eligible California state and local agencies can get ChatGPT Enterprise",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "chatgpt",
+        "platform"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "original_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "original_summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "topic_evidence": "we should ‘not pretend’ its AI detector is ‘infallible’",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "original_title": "datasette-llm 0.2a0",
+      "original_summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , llms",
+      "topic_evidence": "datasette-llm now adds a datasette llm sub-command to Datasette",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "original_title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "original_summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "topic_evidence": "found weaknesses in some of the cryptography that protects the internet",
+      "status": "rejected",
+      "reason": "missing verbatim topic evidence",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "research"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+      "original_title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "original_summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "topic_evidence": "OpenAI is restricting its independent evaluators",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "research"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "original_title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "original_summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "topic_evidence": "cutting off ‘fully AI’ tracks from subscription payouts",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "developer",
+      "subsection": "languages-frameworks",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
+      "original_title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "original_summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags: youtube , datasette , webassembly , pyodide , datasette-lite",
+      "topic_evidence": "runs the server-side Datasette Python web application entirely in the browser",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "python"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
+      "original_title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "original_summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more about the plugin in the datasette-apps README . Tags: datasette , datasette-apps",
+      "topic_evidence": "build custom HTML+JS apps against your data in Datasette",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "original_title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "original_summary": "Article URL: https://github.com/matu6968/open-mt7601u-fw Comments URL: https://news.ycombinator.com/item?id=50788025 Points: 168 # Comments: 47",
+      "topic_evidence": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "github",
+        "open source"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
+      "original_title": "Vercel Drives now supports named snapshots",
+      "original_summary": "You can now create named snapshots of a Vercel Drive. Each one is a read-only copy of the drive's contents at the moment you create it. Later writes to the drive don't change it. You can mount the snapshot in multiple sandboxes at once, or fork it into a new writable drive to continue from that point.Until now, a drive snapshot lasted only as long as the sandbox that mounted it. drive.snapshot() still works that way.With Vercel CLI 68.3.0 or later, run: Update @vercel/drives and @vercel/sandbox for TypeScript, or vercel-drives and vercel-sandbox for Python, then run: Each named snapshot is billed as drive storage for its used size until you delete it. You can also view and delete a drive's named snapshots in the Vercel dashboard.Named snapshots are separate from Sandbox snapshots, which save a sandbox's whole filesystem. See when to use drives vs Sandbox snapshots.Named snapshots are available on Hobby, Pro, and Enterprise plans. Learn more in the Drives documentation. Read more",
+      "topic_evidence": "You can now create named snapshots of a Vercel Drive.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "original_title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "original_summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite , youtube , ai , datasette , generative-ai , llms , datasette-agent , datasette-charts",
+      "topic_evidence": "an AI assistant for analyzing data in SQLite",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "database",
+        "data"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
+      "original_title": "Elastic build machines can now select a 14 vCPU machine",
+      "original_summary": "Elastic build machines are no longer limited to the fixed Standard, Enhanced, and Turbo machine types.Previously, Elastic selected from those three sizes (4, 8, or 30 vCPUs). Elastic can now also select a machine with 14 vCPUs and 28 GB of memory. This lets Elastic fit each workload more closely to balance build performance and cost. No action is required. This size is automatically considered in your project's next Elastic decision.Build CPU-minute pricing is unchanged, starting at $0.0035 per CPU minute.Learn more in the build machines documentation. Read more",
+      "topic_evidence": "Elastic can now also select a machine with 14 vCPUs and 28 GB of memory.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "performance"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "chips-hardware",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
+      "original_title": "Light reveals the invisible flaws in next-generation semiconductors",
+      "original_summary": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patterns in the light they emit. The discovery could help scientists engineer more reliable materials for advanced electronics, optical devices, and quantum technologies.",
+      "topic_evidence": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "semiconductor",
+        "device"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "original_title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+      "original_summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatically reduces turbulence and prevents heat from escaping, but predicting that threshold has remained difficult. The new theory explains how plasma flows, magnetic fields, and particle interactions work together to trigger this remarkable transformation.",
+      "topic_evidence": "a new theory that could help overcome one of the biggest challenges in nuclear fusion",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "energy",
+        "fusion"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+      "original_title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+      "original_summary": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel cells and accelerate the transition to clean energy.",
+      "topic_evidence": "a hidden chemical principle that explains why pairs of atoms can outperform individual atoms",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "energy"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
+      "original_title": "MIT scientists reveal the hidden death toll of America’s data centers",
+      "original_summary": "MIT researchers estimate that air pollution driven by data center electricity demand contributed to 650 premature deaths across the United States in 2023 alone. Surprisingly, communities hundreds of miles from major data center hubs may face some of the greatest health risks.",
+      "topic_evidence": "air pollution driven by data center electricity demand contributed to 650 premature deaths",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+      "original_title": "The same physics that holds matter together could be driving the universe apart",
+      "original_summary": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the same fundamental physics that holds atomic nuclei together.",
+      "topic_evidence": "could arise from the same fundamental physics that holds atomic nuclei together",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "researchers",
+        "physics"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+      "original_title": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+      "original_summary": "Chinese scientists have uncovered two critical clues that could help solve the decades-old mystery of high-temperature superconductivity. Studying nickel-based materials, researchers discovered a distinctive superconducting energy gap and evidence of interactions that may explain how electrons pair together.",
+      "topic_evidence": "a distinctive superconducting energy gap and evidence of interactions that may explain how electrons pair together",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "researchers",
+        "scientists",
+        "quantum",
+        "material"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+      "original_title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+      "original_summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
+      "topic_evidence": "a 25% higher likelihood of progressing from mild cognitive impairment to dementia",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "researchers",
+        "health"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+      "original_title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+      "original_summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to relieve pain and restore mobility without the risks of common anti-inflammatory drugs.",
+      "topic_evidence": "knee braces, hydrotherapy, and exercise were the most promising non-drug treatments",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/unite-for-macos",
+      "original_title": "Index for Mac",
+      "original_summary": "A Finder that finds things for you Discussion | Link",
+      "topic_evidence": "A Finder that finds things for you",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/motn-ai",
+      "original_title": "Motn 2.0",
+      "original_summary": "Make video ads in Claude & ChatGPT, edit them on a canvas Discussion | Link",
+      "topic_evidence": "Make video ads in Claude & ChatGPT, edit them on a canvas",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/numen-2",
+      "original_title": "numen",
+      "original_summary": "A proactive AI assistant without an app Discussion | Link",
+      "topic_evidence": "A proactive AI assistant without an app",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "app"
+      ]
+    },
+    {
+      "section": "startup-product",
+      "subsection": "funding-ma",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback",
+      "original_title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "original_summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+      "topic_evidence": "how overseas investors claim tax treaty benefits in India",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "startup-strategy",
+      "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+      "original_title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+      "original_summary": "Article URL: https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246 Comments URL: https://news.ycombinator.com/item?id=50790856 Points: 107 # Comments: 26",
+      "topic_evidence": "startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "founder",
+        "startup"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+      "original_title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "original_summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+      "topic_evidence": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "attack",
+        "war"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "original_summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+      "topic_evidence": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "attack"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "original_summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "topic_evidence": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "original_title": "Zelensky warns UK that Russia 'hates you'",
+      "original_summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+      "topic_evidence": "Zelensky warns UK that Russia 'hates you'",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "attack",
+        "attacks"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
+      "original_title": "North Korea calls on its citizens to crowdfund warship construction",
+      "original_summary": "State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navy North Korea has turned to its citizens to crowdfund the construction of warships, with the country’s state broadcaster airing footage of citizens donating to state projects through a smartphone app, as Pyongyang presses ahead to expand its navy. The footage was aired on North Korean state broadcaster Korean Central Television on 3 December in a programme about public support for education. Continue reading...",
+      "topic_evidence": "North Korea calls on its citizens to crowdfund warship construction",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+      "original_title": "Israel's Gadi Eisenkot announces formation of government",
+      "original_summary": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
+      "topic_evidence": "Gadi Eisenkot tells President Herzog he has formed a coalition",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "prime minister",
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Gambian president wins third term in tight election",
+      "original_summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "topic_evidence": "Gambian president wins third term in tight election",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "election"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "original_title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "original_summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
+      "topic_evidence": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "prime minister"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "original_summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "topic_evidence": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+      "original_summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
+      "topic_evidence": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
+      "original_title": "Malaysia sends migrants back to war-torn Myanmar",
+      "original_summary": "Malaysia has begun a second round of repatriations to war-torn Myanmar.",
+      "topic_evidence": "Malaysia has begun a second round of repatriations to war-torn Myanmar",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+      "original_summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "topic_evidence": "Search for missing MH370 plane resumes as families cling to hope for answers",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744259.shtml",
+      "original_title": "外交部：菲方应立即停止挑衅滋扰、恶意炒作",
+      "original_summary": "新华社北京12月7日电(记者万倩仪、吴梦桐)外交部发言人毛宁7日在例行记者会上答问时表示，中方科考船在中国管辖海域开展正常的科考活动，符合中国国内法和包括《联合国海洋法公约》在内的国际法。菲律宾海警船不顾中方多次警告，蓄意抵近中方船只，严重威胁作业安全。中国海警船依法采取必要措施，正当合法、专业规范，菲方应当立即停止挑衅滋扰、停止恶意炒作。中方将继续坚定捍卫自身领土主权和海洋权益，坚定维护南海和平稳定。",
+      "topic_evidence": "菲方应当立即停止挑衅滋扰、停止恶意炒作",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "外交部",
+        "措施"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744281.shtml",
+      "original_title": "中方：坚定支持古巴维护国家主权和民族尊严",
+      "original_summary": "中新网北京12月7日电 (记者 黄钰钦)中国外交部发言人毛宁7日主持例行记者会。",
+      "topic_evidence": "坚定支持古巴维护国家主权和民族尊严",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "外交部"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744277.shtml",
+      "original_title": "巴基斯坦一矿产项目遭恐怖袭击 中方对遇难者表示深切哀悼",
+      "original_summary": "中新网北京12月7日电 (记者 黄钰钦 谢雁冰)中国外交部发言人毛宁7日主持例行记者会。",
+      "topic_evidence": "巴基斯坦一矿产项目遭恐怖袭击",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "外交部"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744272.shtml",
+      "original_title": "外交部：中国没有所谓的“仇日教育”",
+      "original_summary": "中新网北京12月7日电 (记者 黄钰钦 谢雁冰)中国外交部发言人毛宁7日主持例行记者会。",
+      "topic_evidence": "中国没有所谓的“仇日教育”",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "外交部"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744308.shtml",
+      "original_title": "新型小型化SAR卫星亮相第十六届中国航展",
+      "original_summary": "中新网上海12月7日电 (郑莹莹 王海鹏 杨丽)据中国航天科技集团八院7日发布的消息，该院当天在第十六届中国国际航空航天博览会(简称“中国航展”)上正式发布一款面向国际与商业市场的新型小型化合成孔径雷达(SAR)卫星：超高分辨率雷达遥感卫星。",
+      "topic_evidence": "新型小型化合成孔径雷达(SAR)卫星",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "科技"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744297.shtml",
+      "original_title": "歼-35A“真身”亮相：静观中国新一代隐身战机的细节之美",
+      "original_summary": "中新社广东珠海12月7日电(记者 阮煜琳)第十六届中国国际航空航天博览会7日开幕，在1号馆中国航空工业集团展台，备受期待的歼-35A首次以真机形式静态亮相。",
+      "topic_evidence": "歼-35A首次以真机形式静态亮相",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744299.shtml",
+      "original_title": "中国航展规模再创新高 一批航空航天创新成果首展首秀",
+      "original_summary": "今天(12月7日)，第十六届中国国际航空航天博览会在广东珠海开幕。走过30年的中国航展，今年参展规模再创新高，一批航空航天前沿技术创新成果迎来首展首秀。",
+      "topic_evidence": "一批航空航天前沿技术创新成果迎来首展首秀",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744279.shtml",
+      "original_title": "（乡村行·看振兴）从“牛脸识别”到全链溯源：大数据助力吉林畜牧业发展",
+      "original_summary": "中新网吉林12月7日电 (记者 苍雁 石洪宇)近日，在吉林省桦甸市的肉牛养殖场，保险查勘员打开手机APP，对准一头黄牛的面部扫了一下。几秒后，这头牛的生物特征被调出，完成系统比对，即可开展承保或理赔标的核验。过去依靠耳标和人工核验的环节，正被“牛脸”数据替代。",
+      "topic_evidence": "对准一头黄牛的面部扫了一下",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744258.shtml",
+      "original_title": "宁夏社会救助核对系统实现自动化新升级",
+      "original_summary": "中新网银川12月7日电 (记者 杨迪)记者7日从宁夏民政厅获悉，近日，宁夏社会救助家庭经济状况核对系统联网自动化核查项目完成升级改造、调试验收并投入运行，标志着宁夏社会救助家庭经济状况核对工作从“基础系统联通”迈向“全域数据智联”。",
+      "topic_evidence": "联网自动化核查项目完成升级改造",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "社会"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744294.shtml",
+      "original_title": "2018年以来云南共启动生态环境损害赔偿案件1520件",
+      "original_summary": "中新网昆明12月7日电 (记者 韩帅南)7日，“云南省生态环境损害赔偿工作进展”专场新闻发布会在昆明举行。记者从会上获悉，截至11月30日，云南省自2018年以来累计启动生态环境损害赔偿案件1520件，其中2026年度办理案件258件，累计涉案金额4.29亿元。",
+      "topic_evidence": "累计启动生态环境损害赔偿案件1520件",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "生态"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744219.shtml",
+      "original_title": "“大雪”节气迎强降雪 辽宁多地停课、封路、景区闭园",
+      "original_summary": "中新网沈阳12月7日电 (记者 李晛)7日适逢“大雪”节气，辽宁迎来强降雪。全省高速大面积交通管制、多地中小学幼儿园停课、多个景区临时闭园，各地启动应急措施除雪保通。",
+      "topic_evidence": "全省高速大面积交通管制、多地中小学幼儿园停课",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
+      "original_title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+      "original_summary": "Gold declined after three days of gains, as stocks lost momentum and investors weighed the prospects for interest-rate hikes ahead of the Federal Reserve’s last meeting of the year.",
+      "topic_evidence": "Gold declined after three days of gains",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
+      "original_title": "Tech Stocks Dominate Trading as Wall Street’s 23-Hour Day Begins",
+      "original_summary": "Technology stocks drew the most trading interest as Wall Street’s new overnight session kicked off in Asia on Monday, marking a significant expansion in regional investors’ access to the world’s largest equity market.",
+      "topic_evidence": "Technology stocks drew the most trading interest",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "market",
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/uk-stock-market-rally-lifts-ftse-100-above-11-000",
+      "original_title": "UK Stock Market Rally Lifts FTSE 100 Above 11,000",
+      "original_summary": "Plus, Standard Chartered suffers a major digital banking service outage",
+      "topic_evidence": "UK Stock Market Rally Lifts FTSE 100 Above 11,000",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "market",
+        "stock"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-copper-spread-flares-again-in-warning-of-tight-market",
+      "original_title": "China Copper Spread Flares Again in Warning of Tight Market",
+      "original_summary": "Copper on the Shanghai Futures Exchange is flashing signs of unusual short-term tightness, less than a month after a historic short squeeze prompted a rare intervention by the bourse.",
+      "topic_evidence": "Copper on the Shanghai Futures Exchange is flashing signs of unusual short-term tightness",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "market"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+      "original_title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+      "original_summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
+      "topic_evidence": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "stock"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
+      "original_title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+      "original_summary": "The Federal Reserve and Bank of Canada are expected this week to kick off a year-end round of interest-rate increases by the world’s biggest central banks as policymakers crank up efforts to contain inflation.",
+      "topic_evidence": "The Federal Reserve and Bank of Canada are expected this week to kick off a year-end round of interest-rate increases",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "inflation",
+        "fed",
+        "federal reserve"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-affirms-monetary-fiscal-policy-stances-stock-market-stabilization-mechanism-politburo",
+      "original_title": "China Vows to Support Stocks Again and Pledges to Stabilize Jobs",
+      "original_summary": "China’s top leaders doubled down on their pledge to support the stock market and vowed to prioritize stabilizing employment as they outlined their economic priorities for 2027.",
+      "topic_evidence": "China’s top leaders doubled down on their pledge to support the stock market and vowed to prioritize stabilizing employment",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle",
+      "original_title": "Australia Set to Pause World’s Most Aggressive Rate-Hiking Cycle",
+      "original_summary": "Australia’s central bank is poised to take a breather from the developed world’s most aggressive policy tightening campaign, keeping up its struggle against inflation while staying alert to a worsening economic backdrop.",
+      "topic_evidence": "Australia’s central bank is poised to take a breather from the developed world’s most aggressive policy tightening campaign",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "inflation",
+        "central bank"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/ecb-s-moulin-says-december-rate-hike-probably-necessary",
+      "original_title": "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’",
+      "original_summary": "The European Central Bank will probably need to raise the policy rate at its December meeting but will continue to take a measured response to inflation that could decline quickly, Governing Council member Emmanuel Moulin said.",
+      "topic_evidence": "The European Central Bank will probably need to raise the policy rate at its December meeting",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "inflation",
+        "central bank"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-threats-to-markets-are-becoming-real-indian-regulator-says",
+      "original_title": "AI Threats to Markets Are Becoming Real, Indian Regulator Says",
+      "original_summary": "The threat from artificial intelligence to the security of financial markets is increasingly immediate, according to India’s market regulator as it calls for global collaboration on the issue.",
+      "topic_evidence": "The threat from artificial intelligence to the security of financial markets is increasingly immediate",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/freedom-holding-ceo-sees-good-chance-of-settling-with-sec",
+      "original_title": "Freedom Holding CEO Sees ‘Good Chance’ of Settling With SEC",
+      "original_summary": "The billionaire head of Freedom Holding Corp. said he was aiming to settle a US Securities and Exchange Commission lawsuit alleging the Kazakhstan-based brokerage and its founder ran an “extensive and ongoing” fraud.",
+      "topic_evidence": "aiming to settle a US Securities and Exchange Commission lawsuit",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "sec"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "original_title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "original_summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "topic_evidence": "Combined, our accounts generate about $4,000 a month in bond and money-market interest.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "original_title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "original_summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 360 # Comments: 93",
+      "topic_evidence": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "original_title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "original_summary": "Article URL: https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the Comments URL: https://news.ycombinator.com/item?id=50790598 Points: 127 # Comments: 90",
+      "topic_evidence": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "business-society",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "original_title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "original_summary": "Article URL: https://twitter.com/rohanpaul_ai/status/2128994665320079536 Comments URL: https://news.ycombinator.com/item?id=50788570 Points: 234 # Comments: 78",
+      "topic_evidence": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "business"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "business-society",
+      "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+      "original_title": "\"ARR\" Stands for \"Fraud\"",
+      "original_summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 159 # Comments: 82",
+      "topic_evidence": "\"ARR\" Stands for \"Fraud\"",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "original_title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "original_summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 623 # Comments: 354",
+      "topic_evidence": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "original_title": "Anonymous Lean proof of resolution of singularities",
+      "original_summary": "Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html Comments URL: https://news.ycombinator.com/item?id=50790089 Points: 354 # Comments: 206",
+      "topic_evidence": "Anonymous Lean proof of resolution of singularities",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://chetaslua.github.io/pelican-ride",
+      "original_title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "original_summary": "Article URL: https://chetaslua.github.io/pelican-ride/ Comments URL: https://news.ycombinator.com/item?id=50790743 Points: 398 # Comments: 84",
+      "topic_evidence": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    }
+  ],
+  "topic_review": [
+    {
+      "id": "ai-tech/ai-products/https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "section": "AI 与大模型",
+      "subsection": "AI 产品与平台",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "original_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "original_summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "topic_evidence": "we should ‘not pretend’ its AI detector is ‘infallible’",
+      "approved": true,
+      "evidence": "its AI detector is ‘infallible’",
+      "reason": "TechCrunch报道Pangram的AI检测工具及CEO承认其并非绝对可靠，主事件围绕AI产品能力边界，归入AI产品与平台合适。"
+    },
+    {
+      "id": "ai-tech/ai-products/https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "section": "AI 与大模型",
+      "subsection": "AI 产品与平台",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "original_title": "datasette-llm 0.2a0",
+      "original_summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , llms",
+      "topic_evidence": "datasette-llm now adds a datasette llm sub-command to Datasette",
+      "approved": false,
+      "evidence": "datasette-llm now adds a datasette llm sub-command to Datasette",
+      "reason": "datasette-llm 0.2a0是Datasette的开源插件版本发布，主事件为开发者工具更新，应归开发与编程/开源与工具，不是AI产品与平台。"
+    },
+    {
+      "id": "ai-tech/ai-research-governance/https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "section": "AI 与大模型",
+      "subsection": "研究与治理",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "original_title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "original_summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "topic_evidence": "cutting off ‘fully AI’ tracks from subscription payouts",
+      "approved": true,
+      "evidence": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "reason": "YouTube调整订阅分成规则，排除完全由AI生成的曲目，属于AI内容治理与平台政策，归研究与治理合适。"
+    },
+    {
+      "id": "developer/open-source-tools/https://simonwillison.net/2026/Dec/6/datasette-apps",
+      "section": "开发与编程",
+      "subsection": "开源与工具",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
+      "original_title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "original_summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more about the plugin in the datasette-apps README . Tags: datasette , datasette-apps",
+      "topic_evidence": "build custom HTML+JS apps against your data in Datasette",
+      "approved": true,
+      "evidence": "Datasette Apps are HTML+JavaScript applications that live inside Datasette",
+      "reason": "介绍Datasette Apps可在Datasette内构建HTML+JS应用并受沙箱控制，属开源工具与开发功能。"
+    },
+    {
+      "id": "developer/infra-data/https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
+      "section": "开发与编程",
+      "subsection": "基础设施与数据",
+      "url": "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
+      "original_title": "Vercel Drives now supports named snapshots",
+      "original_summary": "You can now create named snapshots of a Vercel Drive. Each one is a read-only copy of the drive's contents at the moment you create it. Later writes to the drive don't change it. You can mount the snapshot in multiple sandboxes at once, or fork it into a new writable drive to continue from that point.Until now, a drive snapshot lasted only as long as the sandbox that mounted it. drive.snapshot() still works that way.With Vercel CLI 68.3.0 or later, run: Update @vercel/drives and @vercel/sandbox for TypeScript, or vercel-drives and vercel-sandbox for Python, then run: Each named snapshot is billed as drive storage for its used size until you delete it. You can also view and delete a drive's named snapshots in the Vercel dashboard.Named snapshots are separate from Sandbox snapshots, which save a sandbox's whole filesystem. See when to use drives vs Sandbox snapshots.Named snapshots are available on Hobby, Pro, and Enterprise plans. Learn more in the Drives documentation. Read more",
+      "topic_evidence": "You can now create named snapshots of a Vercel Drive.",
+      "approved": true,
+      "evidence": "You can now create named snapshots of a Vercel Drive.",
+      "reason": "Vercel Drives新增命名快照功能，属于云开发基础设施的数据快照能力。"
+    },
+    {
+      "id": "science-tech/space-energy-robotics/https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
+      "section": "科技与科学",
+      "subsection": "航天能源与机器人",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
+      "original_title": "MIT scientists reveal the hidden death toll of America’s data centers",
+      "original_summary": "MIT researchers estimate that air pollution driven by data center electricity demand contributed to 650 premature deaths across the United States in 2023 alone. Surprisingly, communities hundreds of miles from major data center hubs may face some of the greatest health risks.",
+      "topic_evidence": "air pollution driven by data center electricity demand contributed to 650 premature deaths",
+      "approved": false,
+      "evidence": "air pollution driven by data center electricity demand contributed to 650 premature deaths",
+      "reason": "主事件是数据中心用电造成空气污染的健康负担估算，属环境健康/科学研究，不是航天能源与机器人。"
+    },
+    {
+      "id": "science-tech/science-research/https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+      "section": "科技与科学",
+      "subsection": "科学研究",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+      "original_title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+      "original_summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to relieve pain and restore mobility without the risks of common anti-inflammatory drugs.",
+      "topic_evidence": "knee braces, hydrotherapy, and exercise were the most promising non-drug treatments",
+      "approved": true,
+      "evidence": "knee braces, hydrotherapy, and exercise were the most promising non-drug treatments",
+      "reason": "汇总139项临床试验、近万人数据，评估膝骨关节炎非药物治疗，属科学研究。"
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/unite-for-macos",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/unite-for-macos",
+      "original_title": "Index for Mac",
+      "original_summary": "A Finder that finds things for you Discussion | Link",
+      "topic_evidence": "A Finder that finds things for you",
+      "approved": true,
+      "evidence": "A Finder that finds things for you",
+      "reason": "Product Hunt条目Index for Mac描述了一款替用户查找内容的Finder类Mac产品，属新产品。"
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/motn-ai",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/motn-ai",
+      "original_title": "Motn 2.0",
+      "original_summary": "Make video ads in Claude & ChatGPT, edit them on a canvas Discussion | Link",
+      "topic_evidence": "Make video ads in Claude & ChatGPT, edit them on a canvas",
+      "approved": true,
+      "evidence": "Make video ads in Claude & ChatGPT, edit them on a canvas",
+      "reason": "Motn 2.0描述在Claude/ChatGPT中制作视频广告并在画布编辑，属具体新产品功能。"
+    },
+    {
+      "id": "startup-product/funding-ma/https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback",
+      "section": "创业与产品",
+      "subsection": "融资与并购",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback",
+      "original_title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "original_summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+      "topic_evidence": "how overseas investors claim tax treaty benefits in India",
+      "approved": false,
+      "evidence": "clarity on how overseas investors claim tax treaty benefits in India.",
+      "reason": "主事件是印度对外国投资者税收协定待遇的政策澄清，属政策与监管，不是具体融资或并购交易。"
+    },
+    {
+      "id": "world/geopolitics/https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "地缘与安全",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "original_summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "topic_evidence": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "approved": true,
+      "evidence": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "reason": "美军称霍尔木兹附近F-16被友军误击，主事件为军事安全事件，属地缘与安全。"
+    },
+    {
+      "id": "world/geopolitics/https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
+      "section": "国际事务",
+      "subsection": "地缘与安全",
+      "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
+      "original_title": "North Korea calls on its citizens to crowdfund warship construction",
+      "original_summary": "State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navy North Korea has turned to its citizens to crowdfund the construction of warships, with the country’s state broadcaster airing footage of citizens donating to state projects through a smartphone app, as Pyongyang presses ahead to expand its navy. The footage was aired on North Korean state broadcaster Korean Central Television on 3 December in a programme about public support for education. Continue reading...",
+      "topic_evidence": "North Korea calls on its citizens to crowdfund warship construction",
+      "approved": true,
+      "evidence": "North Korea calls on its citizens to crowdfund warship construction",
+      "reason": "朝鲜要求民众通过手机应用众筹造舰，涉及海军扩张与国家安全，属地缘与安全。"
+    },
+    {
+      "id": "world/government-policy/https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "政府与政策",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "original_summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "topic_evidence": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "approved": true,
+      "evidence": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "reason": "德黑兰推出允许女性考取摩托车驾照但须戴头巾的项目，属政府具体政策。"
+    },
+    {
+      "id": "world/global-society/https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+      "original_summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
+      "topic_evidence": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+      "approved": true,
+      "evidence": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
+      "reason": "塞内加尔抗议者要求政府推动欧盟签证程序透明可及，属移民与全球社会议题。"
+    },
+    {
+      "id": "world/global-society/https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
+      "original_title": "Malaysia sends migrants back to war-torn Myanmar",
+      "original_summary": "Malaysia has begun a second round of repatriations to war-torn Myanmar.",
+      "topic_evidence": "Malaysia has begun a second round of repatriations to war-torn Myanmar",
+      "approved": true,
+      "evidence": "Malaysia has begun a second round of repatriations to war-torn Myanmar.",
+      "reason": "马来西亚启动第二轮遣返，将移民送回战乱缅甸，属移民与全球社会议题。"
+    },
+    {
+      "id": "world/global-society/https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+      "original_summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "topic_evidence": "Search for missing MH370 plane resumes as families cling to hope for answers",
+      "approved": true,
+      "evidence": "Search for missing MH370 plane resumes as families cling to hope for answers",
+      "reason": "报道MH370搜索重启及家属期盼答案，属国际社会关注的航空事件。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/gn/2026/12-07/10744297.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744297.shtml",
+      "original_title": "歼-35A“真身”亮相：静观中国新一代隐身战机的细节之美",
+      "original_summary": "中新社广东珠海12月7日电(记者 阮煜琳)第十六届中国国际航空航天博览会7日开幕，在1号馆中国航空工业集团展台，备受期待的歼-35A首次以真机形式静态亮相。",
+      "topic_evidence": "歼-35A首次以真机形式静态亮相",
+      "approved": true,
+      "evidence": "歼-35A首次以真机形式静态亮相",
+      "reason": "歼-35A在珠海航展首次真机静态亮相，展示中国航空工业产品，属产业动态。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-07/10744299.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744299.shtml",
+      "original_title": "中国航展规模再创新高 一批航空航天创新成果首展首秀",
+      "original_summary": "今天(12月7日)，第十六届中国国际航空航天博览会在广东珠海开幕。走过30年的中国航展，今年参展规模再创新高，一批航空航天前沿技术创新成果迎来首展首秀。",
+      "topic_evidence": "一批航空航天前沿技术创新成果迎来首展首秀",
+      "approved": true,
+      "evidence": "一批航空航天前沿技术创新成果迎来首展首秀",
+      "reason": "中国航展规模创新高并首展航空航天创新成果，属中国航空航天产业动态。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-07/10744279.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744279.shtml",
+      "original_title": "（乡村行·看振兴）从“牛脸识别”到全链溯源：大数据助力吉林畜牧业发展",
+      "original_summary": "中新网吉林12月7日电 (记者 苍雁 石洪宇)近日，在吉林省桦甸市的肉牛养殖场，保险查勘员打开手机APP，对准一头黄牛的面部扫了一下。几秒后，这头牛的生物特征被调出，完成系统比对，即可开展承保或理赔标的核验。过去依靠耳标和人工核验的环节，正被“牛脸”数据替代。",
+      "topic_evidence": "对准一头黄牛的面部扫了一下",
+      "approved": true,
+      "evidence": "对准一头黄牛的面部扫了一下",
+      "reason": "吉林肉牛养殖用牛脸识别完成保险核验与溯源，属地方畜牧业数字化产业案例。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/12-07/10744219.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744219.shtml",
+      "original_title": "“大雪”节气迎强降雪 辽宁多地停课、封路、景区闭园",
+      "original_summary": "中新网沈阳12月7日电 (记者 李晛)7日适逢“大雪”节气，辽宁迎来强降雪。全省高速大面积交通管制、多地中小学幼儿园停课、多个景区临时闭园，各地启动应急措施除雪保通。",
+      "topic_evidence": "全省高速大面积交通管制、多地中小学幼儿园停课",
+      "approved": true,
+      "evidence": "全省高速大面积交通管制、多地中小学幼儿园停课",
+      "reason": "辽宁强降雪导致高速管制、停课、景区闭园并启动应急，属社会民生事件。"
+    },
+    {
+      "id": "finance/macro-policy/https://www.bloomberg.com/news/articles/2026-12-07/china-affirms-monetary-fiscal-policy-stances-stock-market-stabilization-mechanism-politburo",
+      "section": "财经理财",
+      "subsection": "宏观与政策",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-affirms-monetary-fiscal-policy-stances-stock-market-stabilization-mechanism-politburo",
+      "original_title": "China Vows to Support Stocks Again and Pledges to Stabilize Jobs",
+      "original_summary": "China’s top leaders doubled down on their pledge to support the stock market and vowed to prioritize stabilizing employment as they outlined their economic priorities for 2027.",
+      "topic_evidence": "China’s top leaders doubled down on their pledge to support the stock market and vowed to prioritize stabilizing employment",
+      "approved": true,
+      "evidence": "China’s top leaders doubled down on their pledge to support the stock market and vowed to prioritize stabilizing employment",
+      "reason": "中国高层会议重申支持股市并承诺稳就业，属宏观经济政策。"
+    },
+    {
+      "id": "finance/wealth-regulation/https://www.bloomberg.com/news/articles/2026-12-07/ai-threats-to-markets-are-becoming-real-indian-regulator-says",
+      "section": "财经理财",
+      "subsection": "理财与监管",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-threats-to-markets-are-becoming-real-indian-regulator-says",
+      "original_title": "AI Threats to Markets Are Becoming Real, Indian Regulator Says",
+      "original_summary": "The threat from artificial intelligence to the security of financial markets is increasingly immediate, according to India’s market regulator as it calls for global collaboration on the issue.",
+      "topic_evidence": "The threat from artificial intelligence to the security of financial markets is increasingly immediate",
+      "approved": true,
+      "evidence": "The threat from artificial intelligence to the security of financial markets is increasingly immediate",
+      "reason": "印度市场监管机构警告AI对金融市场安全的现实威胁并呼吁全球合作，属金融监管。"
+    },
+    {
+      "id": "finance/wealth-regulation/https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "section": "财经理财",
+      "subsection": "理财与监管",
+      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "original_title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "original_summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "topic_evidence": "Combined, our accounts generate about $4,000 a month in bond and money-market interest.",
+      "approved": true,
+      "evidence": "Combined, our accounts generate about $4,000 a month in bond and money-market interest.",
+      "reason": "MarketWatch问答讨论退休夫妇有养老金和利息却不敢动用积蓄，属个人理财。"
+    },
+    {
+      "id": "opinion/tech-opinion/https://twitter.com/game00dev/status/2129709935953076495",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "original_title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "original_summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 360 # Comments: 93",
+      "topic_evidence": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "approved": true,
+      "evidence": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "reason": "该帖批评Claude在准备错误报告时消耗用户token，属技术产品评论。"
+    },
+    {
+      "id": "opinion/tech-opinion/https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "original_title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "original_summary": "Article URL: https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the Comments URL: https://news.ycombinator.com/item?id=50790598 Points: 127 # Comments: 90",
+      "topic_evidence": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "approved": true,
+      "evidence": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "reason": "作者记录花费715美元利用LessWrong语料尝试领取Pangram悬赏，属技术实验与观点。"
+    },
+    {
+      "id": "opinion/business-society/https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+      "section": "观点与社论",
+      "subsection": "商业与社会评论",
+      "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+      "original_title": "\"ARR\" Stands for \"Fraud\"",
+      "original_summary": "Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html Comments URL: https://news.ycombinator.com/item?id=50789142 Points: 159 # Comments: 82",
+      "topic_evidence": "\"ARR\" Stands for \"Fraud\"",
+      "approved": true,
+      "evidence": "\"ARR\" Stands for \"Fraud\"",
+      "reason": "文章以“ARR即欺诈”批判营收指标，属商业与社会评论。"
+    }
+  ],
+  "topic_approvals": [
+    [
+      "ai-tech",
+      "ai-products",
+      "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible"
+    ],
+    [
+      "ai-tech",
+      "ai-research-governance",
+      "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/gn/2026/12-07/10744297.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-07/10744279.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-07/10744299.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/12-07/10744219.shtml"
+    ],
+    [
+      "developer",
+      "infra-data",
+      "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots"
+    ],
+    [
+      "developer",
+      "open-source-tools",
+      "https://simonwillison.net/2026/Dec/6/datasette-apps"
+    ],
+    [
+      "finance",
+      "macro-policy",
+      "https://www.bloomberg.com/news/articles/2026-12-07/china-affirms-monetary-fiscal-policy-stances-stock-market-stabilization-mechanism-politburo"
+    ],
+    [
+      "finance",
+      "wealth-regulation",
+      "https://www.bloomberg.com/news/articles/2026-12-07/ai-threats-to-markets-are-becoming-real-indian-regulator-says"
+    ],
+    [
+      "finance",
+      "wealth-regulation",
+      "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories"
+    ],
+    [
+      "opinion",
+      "business-society",
+      "https://maddo.xxx/thoughts/arr-stands-for-fraud.html"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "https://twitter.com/game00dev/status/2129709935953076495"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
+    ],
+    [
+      "science-tech",
+      "science-research",
+      "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/motn-ai"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/unite-for-macos"
+    ],
+    [
+      "world",
+      "geopolitics",
+      "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "geopolitics",
+      "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "government-policy",
+      "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
+    ]
+  ]
+}

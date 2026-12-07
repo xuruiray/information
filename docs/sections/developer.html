@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 开发与编程 · 信息日报 2026-12-06</title>
+<title>02 开发与编程 · 信息日报 2026-12-07</title>
 <meta name="description" content="面向个人阅读的可配置中文日报">
 <link rel="stylesheet" href="../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>第 20261206 期</span>
+        <span>第 20261207 期</span>
         <span>AI 编纂 · 仅供阅读</span>
       </div>
       <h1 class="title">信息日报</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>2026年12月6日 星期日</span></div>
+      <div class="dateline"><span>2026年12月7日 星期一</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,36 +40,30 @@
 
     <header class="pagehead category-head">
       <h2>02 开发与编程</h2>
-      <span class="ed">10 条 / 3 个细分</span>
+      <span class="ed">6 条 / 3 个细分</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="开发与编程：Vercel 平台能力扩展与 Datasette 工具更新">
-      <div class="lead-label">开发与编程：Vercel 平台能力扩展与 Datasette 工具更新</div>
-      <p>本期汇总 Vercel CDN 的 afterCacheBypass 框架规则、CLI 的 OIDC 令牌交换、Connect 的 Jira Webhook 事件，以及 Drives 命名快照、Sandbox 的 arm64 支持和 Elastic 构建机器的 14 vCPU 规格；Datasette 生态则包括浏览器端 Datasette Lite、按登录身份运行的 datasette-graphql 3.1a0、分析 SQLite 数据的 Datasette Agent，另有在 4 MB Macintosh Plus 上运行 Linux 7.3 的项目。</p>
+    <section class="briefing-panel category-briefing" aria-label="开发与编程：Datasette 工具链扩展与 Vercel 基础设施更新">
+      <div class="lead-label">开发与编程：Datasette 工具链扩展与 Vercel 基础设施更新</div>
+      <p>本期涵盖 Datasette Lite 通过 WebAssembly 在浏览器中运行服务端应用、Datasette Apps 在沙箱内构建自定义 HTML+JS 应用、Datasette Agent 辅助分析 SQLite 数据，以及 MediaTek MT7601U 网卡的开源固件。Vercel 方面新增 Drives 命名快照，并为 Elastic 构建机器增加 14 vCPU、28 GB 内存选项。</p>
     </section>
 
     <div class="subsection-stack">
       <section class="subsection-block" id="languages-frameworks">
         <header class="subsection-head">
           <h3>语言与框架</h3>
-          <span>2 条</span>
+          <span>1 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="语言与框架：框架缓存控制与浏览器端 Datasette">
-          <div class="lead-label">语言与框架：框架缓存控制与浏览器端 Datasette</div>
-          <p>Vercel CDN 通过 Build Output API 允许框架添加 afterCacheBypass 规则，可按请求头、缓存响应头或两者决定返回还是绕过缓存页面，并按顺序检查；Datasette Lite 借助 WebAssembly 与 Pyodide 在浏览器中运行完整的 Datasette Python Web 应用，演示使用 2019 年松鼠普查数据。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="语言与框架：Datasette Lite 借助 WebAssembly 在浏览器中运行">
+          <div class="lead-label">语言与框架：Datasette Lite 借助 WebAssembly 在浏览器中运行</div>
+          <p>Datasette Lite 利用 WebAssembly 和 Pyodide，在浏览器中运行服务端 Datasette Python Web 应用；相关视频介绍其能力与用途，并展示 2019 年松鼠普查数据。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks" target="_blank" rel="noopener">
-            <span class="at">Vercel CDN 为框架新增缓存绕过规则</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel CDN 允许框架通过 Build Output API 添加 afterCacheBypass 规则，依据请求头、缓存响应头或两者决定返回还是绕过缓存页面；规则按顺序检查。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
           <a class="art" href="https://simonwillison.net/2026/Dec/4/datasette-lite" target="_blank" rel="noopener">
-            <span class="at">Datasette Lite 用 WebAssembly 在浏览器运行 Datasette</span>
+            <span class="at">使用 WebAssembly 的 Datasette Lite：在浏览器中运行 Datasette（Advent 第 4 天）</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Datasette Lite 借助 WebAssembly 与 Pyodide，在浏览器中完整运行服务端 Datasette Python Web 应用；文章用视频介绍其用途，并展示 2019 年松鼠普查数据。</p>
+            <p class="as">Datasette Lite 借助 WebAssembly 和 Pyodide，在浏览器中运行服务端 Datasette Python Web 应用；视频介绍其能力与用途，并展示 2019 年松鼠普查数据。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -77,36 +71,24 @@
       <section class="subsection-block" id="open-source-tools">
         <header class="subsection-head">
           <h3>开源与工具</h3>
-          <span>4 条</span>
+          <span>2 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="开源与工具：OIDC 令牌交换、GraphQL 认证与复古硬件 Linux">
-          <div class="lead-label">开源与工具：OIDC 令牌交换、GraphQL 认证与复古硬件 Linux</div>
-          <p>Vercel CLI 可将 GitHub 工作流等可信工作负载的 OIDC 令牌交换为短期访问令牌；datasette-graphql 3.1a0 让 GraphQL 查询以已登录 actor 身份运行，并将内置 GraphiQL 升级到 4.1.2；Vercel Connect 新增 Jira Webhook 触发器，覆盖问题、评论、冲刺和项目版本等 20 种事件；另有项目在原生 4 MB Macintosh Plus 上运行 Linux 7.3。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="开源与工具：Datasette Apps 与 MT7601U 开源固件">
+          <div class="lead-label">开源与工具：Datasette Apps 与 MT7601U 开源固件</div>
+          <p>Datasette Apps 是运行在 Datasette 沙箱内的 HTML+JavaScript 应用，可在受控权限下查询已附加数据库，视频演示了构建自定义仪表盘。GitHub 上出现面向 MediaTek MT7601U USB Wi-Fi 网卡的开源固件项目，相关 Hacker News 帖子获得 168 分和 47 条评论。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange" target="_blank" rel="noopener">
-            <span class="at">Vercel CLI 支持 OIDC 令牌交换</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel CLI 现可将来自 GitHub 工作流等可信工作负载的 OIDC 令牌，交换为短期访问令牌，即工作负载身份联合，以替代长期 Personal Access Token。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/3/datasette-graphql" target="_blank" rel="noopener">
-            <span class="at">datasette-graphql 3.1a0 发布</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/6/datasette-apps" target="_blank" rel="noopener">
+            <span class="at">Datasette Apps：在 Datasette 中构建自定义 HTML+JS 数据应用（Advent 第 6 天）</span>
             <span class="by">Simon Willison</span>
-            <p class="as">该版本让 GraphQL 查询以已登录 actor 身份运行，因此可在需要认证的实例和表上工作；同时将内置 GraphiQL 从 1.5.1 升级到 4.1.2。</p>
+            <p class="as">Datasette Apps 是运行在 Datasette 沙箱内的 HTML+JavaScript 应用，可受控地对已附加数据库执行查询；作者用视频演示构建自定义仪表盘。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://github.com/ActionRetro/nugget-linux" target="_blank" rel="noopener">
-            <span class="at">在原生 4 MB Macintosh Plus 上运行 Linux 7.3</span>
+          <a class="art" href="https://github.com/matu6968/open-mt7601u-fw" target="_blank" rel="noopener">
+            <span class="at">MediaTek MT7601U USB Wi-Fi 网卡的开源固件</span>
             <span class="by">Hacker News</span>
-            <p class="as">Hacker News 讨论帖指向 GitHub 项目 nugget-linux，介绍在仅 4 MB 内存的 Macintosh Plus 上运行 Linux 7.3；帖子获 111 分、32 条评论。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/vercel-connect-adds-jira-webhook-events" target="_blank" rel="noopener">
-            <span class="at">Vercel Connect 新增 Jira Webhook 事件</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Connect 现支持 Jira Webhook 触发器，会向 Jira Cloud 注册并校验事件后转发到项目；覆盖问题、评论、冲刺和项目版本等 20 种动态事件，并可用令牌续期。</p>
+            <p class="as">GitHub 上出现面向 MediaTek MT7601U USB Wi-Fi 网卡的开源固件项目；Hacker News 帖子获得 168 分和 47 条评论。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -114,36 +96,30 @@
       <section class="subsection-block" id="infra-data">
         <header class="subsection-head">
           <h3>基础设施与数据</h3>
-          <span>4 条</span>
+          <span>3 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="基础设施与数据：快照、Arm 沙箱与 SQLite AI 助手">
-          <div class="lead-label">基础设施与数据：快照、Arm 沙箱与 SQLite AI 助手</div>
-          <p>Vercel Drives 支持命名快照，快照为创建时的只读副本，可挂载到多个沙箱或 fork 为新的可写 Drive；Vercel Sandbox 在 iad1 区域公测支持 arm64，可运行 linux/arm64 镜像或 Arm 二进制；Elastic 构建机器新增 14 vCPU、28 GB 内存规格；Datasette Agent 作为 AI 助手帮助分析 SQLite 数据，并演示与 Datasette Charts 集成、在图表上添加标注。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="基础设施与数据：Vercel 快照、构建机器与 Datasette Agent">
+          <div class="lead-label">基础设施与数据：Vercel 快照、构建机器与 Datasette Agent</div>
+          <p>Vercel Drives 支持创建命名快照，每个快照是创建时的只读副本，后续写入不会改变它，可同时挂载到多个沙箱，或派生为新的可写 Drive。Vercel Elastic 构建机器新增 14 vCPU、28 GB 内存选项，用于平衡构建性能与成本。Datasette Agent 作为 Datasette 的 AI 助手，可帮助分析和探索 SQLite 数据，并可与 Datasette Charts 集成，让代理为图表添加标注。</p>
         </section>
 
         <div class="columns subsection-columns">
           <a class="art" href="https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots" target="_blank" rel="noopener">
-            <span class="at">Vercel Drives 现支持命名快照</span>
+            <span class="at">Vercel Drives 新增命名快照支持</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Drive 可创建命名快照，每个快照是创建时内容的只读副本，后续写入不会改变它；快照可同时挂载到多个沙箱，或 fork 成新的可写 Drive 继续使用。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/vercel-sandbox-now-supports-arm" target="_blank" rel="noopener">
-            <span class="at">Vercel Sandbox 现已支持 Arm</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Sandbox 在 iad1 区域公测支持 arm64，可直接运行 linux/arm64 容器镜像或 Arm 二进制；创建沙箱时传入 architecture: &#34;arm64&#34;，默认仍为 amd64。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine" target="_blank" rel="noopener">
-            <span class="at">Vercel Elastic 构建机器可选 14 vCPU 规格</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Elastic 构建机器不再局限于 Standard、Enhanced、Turbo 三种固定规格，新增可选 14 vCPU、28 GB 内存的机器，以便按负载平衡构建性能与成本。</p>
+            <p class="as">Vercel Drives 现在可创建命名快照，每个快照是创建时内容的只读副本；后续写入不会改变它，可同时挂载到多个沙箱，或派生为新的可写 Drive 继续使用。</p>
             <span class="more">阅读全文 →</span>
           </a>
           <a class="art" href="https://simonwillison.net/2026/Dec/5/datasette-agent" target="_blank" rel="noopener">
-            <span class="at">Datasette Agent：用于分析 SQLite 数据的 AI 助手</span>
+            <span class="at">Datasette Agent：用于分析 SQLite 数据的 AI 助手（Datasette Advent 第 5 天）</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Datasette Agent 是面向 Datasette 的 AI 助手，可帮助分析和探索 SQLite 数据库中的数据；演示还展示它与 Datasette Charts 集成，并可让助手在图表上添加标注。</p>
+            <p class="as">Datasette Agent 是 Datasette 的 AI 助手，可帮助分析和探索 SQLite 数据库中的数据；演示还展示其与 Datasette Charts 集成，可让代理为图表添加标注。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine" target="_blank" rel="noopener">
+            <span class="at">Vercel Elastic 构建机器新增 14 vCPU 选项</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel 的 Elastic 构建机器不再限于固定 Standard、Enhanced、Turbo 类型，现可选择 14 vCPU、28 GB 内存的机器，以更贴近负载平衡构建性能与成本。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>

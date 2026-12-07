@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 Development &amp; Programming · Information Daily 2026-12-07</title>
+<meta name="description" content="A configurable personal daily newspaper for focused reading">
+<link rel="stylesheet" href="../../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>Issue 20261207</span>
+        <span>AI edited · For reading only</span>
+      </div>
+      <h1 class="title">Information Daily</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>December 7, 2026 · Monday</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="developer.html" aria-current="page">English</a>
+      <a href="../../../papers/2026-12-07/developer.html">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="Daily Editions">
+      <a href="../../index.html">Overview</a>
+      <a href="ai-tech.html">01 AI &amp; LLMs</a>
+      <a href="developer.html" aria-current="page">02 Development &amp; Programming</a>
+      <a href="science-tech.html">03 Science &amp; Technology</a>
+      <a href="startup-product.html">04 Startups &amp; Products</a>
+      <a href="world.html">05 World Affairs</a>
+      <a href="china.html">06 China Watch</a>
+      <a href="finance.html">07 Finance &amp; Wealth</a>
+      <a href="opinion.html">08 Opinion &amp; Analysis</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 Development &amp; Programming</h2>
+      <span class="ed">6 articles / 3 subsections</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="Developer &amp; Programming: Datasette Tooling Expands Alongside Vercel Infrastructure Updates">
+      <div class="lead-label">Developer &amp; Programming: Datasette Tooling Expands Alongside Vercel Infrastructure Updates</div>
+      <p>This edition covers Datasette Lite running the server-side application in the browser via WebAssembly, Datasette Apps for building custom HTML and JavaScript apps inside a sandbox, Datasette Agent for AI-assisted analysis of SQLite data, and open-source firmware for MediaTek MT7601U Wi-Fi cards. Vercel adds named snapshots for Drives and a 14 vCPU, 28 GB memory option for Elastic build machines.</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>Languages &amp; Frameworks</h3>
+          <span>1 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Languages &amp; Frameworks: Datasette Lite Runs in the Browser via WebAssembly">
+          <div class="lead-label">Languages &amp; Frameworks: Datasette Lite Runs in the Browser via WebAssembly</div>
+          <p>Datasette Lite uses WebAssembly and Pyodide to run the server-side Datasette Python web application entirely in the browser; a video explains its capabilities and shows 2019 Squirrel Census data.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/4/datasette-lite" target="_blank" rel="noopener">
+            <span class="at">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette Lite runs the server-side Datasette Python web application entirely in the browser using WebAssembly and Pyodide; a video explains its capabilities and shows 2019 Squirrel Census data.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>Open Source &amp; Tools</h3>
+          <span>2 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Open Source &amp; Tools: Datasette Apps and Open-Source MT7601U Firmware">
+          <div class="lead-label">Open Source &amp; Tools: Datasette Apps and Open-Source MT7601U Firmware</div>
+          <p>Datasette Apps are HTML and JavaScript applications that run inside a Datasette sandbox with controlled query access to attached databases; a video demo shows building a custom dashboard. An open-source firmware project for MediaTek MT7601U USB Wi-Fi cards is on GitHub, and the Hacker News post has 168 points and 47 comments.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/6/datasette-apps" target="_blank" rel="noopener">
+            <span class="at">Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette Apps are HTML and JavaScript applications that run inside a Datasette sandbox with controlled query access to attached databases; a video demo shows building a custom dashboard.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://github.com/matu6968/open-mt7601u-fw" target="_blank" rel="noopener">
+            <span class="at">Open source firmware for MediaTek MT7601U USB WiFi cards</span>
+            <span class="by">Hacker News</span>
+            <p class="as">An open-source firmware project for MediaTek MT7601U USB Wi-Fi cards is on GitHub; the Hacker News post has 168 points and 47 comments.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>Infrastructure &amp; Data</h3>
+          <span>3 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Infrastructure &amp; Data: Vercel Snapshots, Build Machines and Datasette Agent">
+          <div class="lead-label">Infrastructure &amp; Data: Vercel Snapshots, Build Machines and Datasette Agent</div>
+          <p>Vercel Drives now supports named snapshots: each is a read-only copy at creation time, unaffected by later writes, and can be mounted in multiple sandboxes or forked into a new writable drive. Vercel Elastic build machines add a 14 vCPU, 28 GB memory option to balance build performance and cost. Datasette Agent is an AI assistant for Datasette that helps analyze and explore SQLite data, and can integrate with Datasette Charts to let the agent annotate a chart.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots" target="_blank" rel="noopener">
+            <span class="at">Vercel Drives now supports named snapshots</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Drives now supports named snapshots: each is a read-only copy of the drive at creation time, unaffected by later writes, and can be mounted in multiple sandboxes or forked into a new writable drive.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/5/datasette-agent" target="_blank" rel="noopener">
+            <span class="at">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette Agent is an AI assistant for Datasette that helps analyze and explore data in a SQLite database; the demo also shows integration with Datasette Charts, including asking the agent to annotate a chart.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine" target="_blank" rel="noopener">
+            <span class="at">Elastic build machines can now select a 14 vCPU machine</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Elastic build machines can now select a 14 vCPU, 28 GB memory machine in addition to the fixed Standard, Enhanced and Turbo types, letting workloads better balance build performance and cost.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← Back to overview</a>
+      <a href="../../archive.html">Archive →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
