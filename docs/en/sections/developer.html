@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 Development &amp; Programming · Information Daily 2026-12-07</title>
+<title>02 Development &amp; Programming · Information Daily 2026-12-08</title>
 <meta name="description" content="A configurable personal daily newspaper for focused reading">
 <link rel="stylesheet" href="../../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>Issue 20261207</span>
+        <span>Issue 20261208</span>
         <span>AI edited · For reading only</span>
       </div>
       <h1 class="title">Information Daily</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>December 7, 2026 · Monday</span></div>
+      <div class="dateline"><span>December 8, 2026 · Tuesday</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,12 +40,12 @@
 
     <header class="pagehead category-head">
       <h2>02 Development &amp; Programming</h2>
-      <span class="ed">6 articles / 3 subsections</span>
+      <span class="ed">7 articles / 3 subsections</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="Developer &amp; Programming: Datasette Tooling Expands Alongside Vercel Infrastructure Updates">
-      <div class="lead-label">Developer &amp; Programming: Datasette Tooling Expands Alongside Vercel Infrastructure Updates</div>
-      <p>This edition covers Datasette Lite running the server-side application in the browser via WebAssembly, Datasette Apps for building custom HTML and JavaScript apps inside a sandbox, Datasette Agent for AI-assisted analysis of SQLite data, and open-source firmware for MediaTek MT7601U Wi-Fi cards. Vercel adds named snapshots for Drives and a 14 vCPU, 28 GB memory option for Elastic build machines.</p>
+    <section class="briefing-panel category-briefing" aria-label="Developer brief: workflow limits, open-source tools and data apps">
+      <div class="lead-label">Developer brief: workflow limits, open-source tools and data apps</div>
+      <p>This developer briefing covers Vercel Workflow SDK adding durable rate limits; Vercel Labs open-sourcing screen-relay to stream Sandbox desktops; Meta contributing Velox to the Linux Foundation; datasette-llm 0.3a0 adding model management permissions; GitHub claiming Copilot Fusion ranks first on a coding-agent index at one-third the cost; and Datasette Apps and Datasette Agent enabling custom data apps and SQLite data analysis assistance.</p>
     </section>
 
     <div class="subsection-stack">
@@ -54,16 +54,16 @@
           <h3>Languages &amp; Frameworks</h3>
           <span>1 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Languages &amp; Frameworks: Datasette Lite Runs in the Browser via WebAssembly">
-          <div class="lead-label">Languages &amp; Frameworks: Datasette Lite Runs in the Browser via WebAssembly</div>
-          <p>Datasette Lite uses WebAssembly and Pyodide to run the server-side Datasette Python web application entirely in the browser; a video explains its capabilities and shows 2019 Squirrel Census data.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Vercel Workflow SDK adds durable rate limits">
+          <div class="lead-label">Vercel Workflow SDK adds durable rate limits</div>
+          <p>Vercel Workflow SDK adds experimental_rateLimit(), letting workflows share a key-based limit across runs so large numbers of concurrent starts stay within the cap.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/4/datasette-lite" target="_blank" rel="noopener">
-            <span class="at">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">Datasette Lite runs the server-side Datasette Python web application entirely in the browser using WebAssembly and Pyodide; a video explains its capabilities and shows 2019 Squirrel Census data.</p>
+          <a class="art" href="https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits" target="_blank" rel="noopener">
+            <span class="at">Vercel Workflow SDK adds durable rate limits</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Workflow SDK adds experimental_rateLimit(), letting workflows share a key-based limit across runs so large numbers of concurrent starts stay within the cap.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -71,24 +71,36 @@
       <section class="subsection-block" id="open-source-tools">
         <header class="subsection-head">
           <h3>Open Source &amp; Tools</h3>
-          <span>2 articles</span>
+          <span>4 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Open Source &amp; Tools: Datasette Apps and Open-Source MT7601U Firmware">
-          <div class="lead-label">Open Source &amp; Tools: Datasette Apps and Open-Source MT7601U Firmware</div>
-          <p>Datasette Apps are HTML and JavaScript applications that run inside a Datasette sandbox with controlled query access to attached databases; a video demo shows building a custom dashboard. An open-source firmware project for MediaTek MT7601U USB Wi-Fi cards is on GitHub, and the Hacker News post has 168 points and 47 comments.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Open-source and coding-agent updates: screen-relay, Velox, datasette-llm and Copilot Fusion">
+          <div class="lead-label">Open-source and coding-agent updates: screen-relay, Velox, datasette-llm and Copilot Fusion</div>
+          <p>Vercel Labs released screen-relay, an open-source tool that streams a Vercel Sandbox desktop to a browser or chat client; Meta is transferring Velox to the Linux Foundation; datasette-llm 0.3a0 adds manage-llm-models permissions and default model settings; GitHub claims Copilot Fusion ranks first on the Artificial Analysis Coding Agent Index at one-third the cost.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/6/datasette-apps" target="_blank" rel="noopener">
-            <span class="at">Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">Datasette Apps are HTML and JavaScript applications that run inside a Datasette sandbox with controlled query access to attached databases; a video demo shows building a custom dashboard.</p>
+          <a class="art" href="https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client" target="_blank" rel="noopener">
+            <span class="at">Vercel launches screen-relay to stream Sandbox desktop to browser or chat client</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Labs released screen-relay, an open-source tool that streams a Vercel Sandbox desktop to a browser or chat client, with remote control and agent observation.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://github.com/matu6968/open-mt7601u-fw" target="_blank" rel="noopener">
-            <span class="at">Open source firmware for MediaTek MT7601U USB WiFi cards</span>
-            <span class="by">Hacker News</span>
-            <p class="as">An open-source firmware project for MediaTek MT7601U USB Wi-Fi cards is on GitHub; the Hacker News post has 168 points and 47 comments.</p>
+          <a class="art" href="https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation" target="_blank" rel="noopener">
+            <span class="at">Meta contributes open-source Velox engine to Linux Foundation</span>
+            <span class="by">Meta 工程</span>
+            <p class="as">Meta is transferring Velox, its open-source unified execution engine, to the Linux Foundation to support neutral community development; it also intends to launch a Velox Foundation.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/7/datasette-llm-2" target="_blank" rel="noopener">
+            <span class="at">datasette-llm 0.3a0 released with model management permissions</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">datasette-llm 0.3a0 adds a manage-llm-models permission so users can set default models per purpose, allow or block models, and view change history.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost" target="_blank" rel="noopener">
+            <span class="at">GitHub launches Copilot Fusion, claims top coding-agent ranking at one-third cost</span>
+            <span class="by">GitHub 博客</span>
+            <p class="as">GitHub introduced Copilot Fusion, which selects models, workflow and reasoning effort per turn of agentic coding tasks; it claims first place on the Artificial Analysis Coding Agent Index at one-third the cost.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -96,30 +108,24 @@
       <section class="subsection-block" id="infra-data">
         <header class="subsection-head">
           <h3>Infrastructure &amp; Data</h3>
-          <span>3 articles</span>
+          <span>2 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Infrastructure &amp; Data: Vercel Snapshots, Build Machines and Datasette Agent">
-          <div class="lead-label">Infrastructure &amp; Data: Vercel Snapshots, Build Machines and Datasette Agent</div>
-          <p>Vercel Drives now supports named snapshots: each is a read-only copy at creation time, unaffected by later writes, and can be mounted in multiple sandboxes or forked into a new writable drive. Vercel Elastic build machines add a 14 vCPU, 28 GB memory option to balance build performance and cost. Datasette Agent is an AI assistant for Datasette that helps analyze and explore SQLite data, and can integrate with Datasette Charts to let the agent annotate a chart.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Datasette launches Apps and Agent for data applications">
+          <div class="lead-label">Datasette launches Apps and Agent for data applications</div>
+          <p>Datasette Apps let HTML and JavaScript applications run inside Datasette with sandboxed query access to attached databases; Datasette Agent is an AI assistant for Datasette that helps analyze and explore data in SQLite, with a demo showing integration with Datasette Charts.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots" target="_blank" rel="noopener">
-            <span class="at">Vercel Drives now supports named snapshots</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Drives now supports named snapshots: each is a read-only copy of the drive at creation time, unaffected by later writes, and can be mounted in multiple sandboxes or forked into a new writable drive.</p>
+          <a class="art" href="https://simonwillison.net/2026/Dec/6/datasette-apps" target="_blank" rel="noopener">
+            <span class="at">Datasette Apps lets users build custom HTML+JS apps on Datasette data</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette Apps are HTML and JavaScript applications running inside Datasette, with sandboxed query access to attached databases; a demo builds a dashboard against iNaturalist data.</p>
             <span class="more">Read more →</span>
           </a>
           <a class="art" href="https://simonwillison.net/2026/Dec/5/datasette-agent" target="_blank" rel="noopener">
-            <span class="at">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</span>
+            <span class="at">Datasette Agent introduced as an AI assistant for SQLite data analysis</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Datasette Agent is an AI assistant for Datasette that helps analyze and explore data in a SQLite database; the demo also shows integration with Datasette Charts, including asking the agent to annotate a chart.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine" target="_blank" rel="noopener">
-            <span class="at">Elastic build machines can now select a 14 vCPU machine</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Elastic build machines can now select a 14 vCPU, 28 GB memory machine in addition to the fixed Standard, Enhanced and Turbo types, letting workloads better balance build performance and cost.</p>
+            <p class="as">Datasette Agent is an AI assistant for Datasette that helps analyze and explore data in SQLite; the demo shows integration with Datasette Charts, including adding annotations.</p>
             <span class="more">Read more →</span>
           </a>
         </div>

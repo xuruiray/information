@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 开发与编程 · 信息日报 2026-12-08</title>
+<meta name="description" content="面向个人阅读的可配置中文日报">
+<link rel="stylesheet" href="../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>第 20261208 期</span>
+        <span>AI 编纂 · 仅供阅读</span>
+      </div>
+      <h1 class="title">信息日报</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>2026年12月8日 星期二</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="../../en/papers/2026-12-08/developer.html">English</a>
+      <a href="developer.html" aria-current="page">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="本期版面">
+      <a href="../../index.html">总览</a>
+      <a href="ai-tech.html">01 AI 与大模型</a>
+      <a href="developer.html" aria-current="page">02 开发与编程</a>
+      <a href="science-tech.html">03 科技与科学</a>
+      <a href="startup-product.html">04 创业与产品</a>
+      <a href="world.html">05 国际事务</a>
+      <a href="china.html">06 中国观察</a>
+      <a href="finance.html">07 财经理财</a>
+      <a href="opinion.html">08 观点与社论</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 开发与编程</h2>
+      <span class="ed">7 条 / 3 个细分</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="开发与编程：工作流限额、开源工具与数据应用更新">
+      <div class="lead-label">开发与编程：工作流限额、开源工具与数据应用更新</div>
+      <p>本期开发与编程涵盖 Vercel Workflow SDK 新增持久化速率限制，Vercel Labs 开源 screen-relay 以串流 Sandbox 桌面；Meta 将 Velox 捐赠给 Linux 基金会；datasette-llm 0.3a0 增加模型管理权限；GitHub 称 Copilot Fusion 在编码代理评测中排名第一且成本为三分之一；Datasette Apps 与 Datasette Agent 分别支持自定义数据应用和 SQLite 数据分析助手。</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>语言与框架</h3>
+          <span>1 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Vercel Workflow SDK 增加持久化速率限制">
+          <div class="lead-label">Vercel Workflow SDK 增加持久化速率限制</div>
+          <p>Vercel Workflow SDK 加入 experimental_rateLimit()，让工作流在调用 API 或模型提供商时共享同一键的限额，即使大量任务同时启动也能受控。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits" target="_blank" rel="noopener">
+            <span class="at">Vercel Workflow SDK 新增持久化速率限制</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Workflow SDK 加入 experimental_rateLimit()，让工作流在调用 API 或模型提供商时共享同一键的限额，即使大量任务同时启动也能受控。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>开源与工具</h3>
+          <span>4 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="开源工具与编码代理更新：screen-relay、Velox、datasette-llm 与 Copilot Fusion">
+          <div class="lead-label">开源工具与编码代理更新：screen-relay、Velox、datasette-llm 与 Copilot Fusion</div>
+          <p>Vercel Labs 发布开源工具 screen-relay，可将 Vercel Sandbox 桌面实时串流到浏览器或聊天客户端；Meta 将开源执行引擎 Velox 移交 Linux 基金会管理；datasette-llm 0.3a0 新增 manage-llm-models 权限与默认模型设置；GitHub 称 Copilot Fusion 在 Artificial Analysis Coding Agent Index 排名第一，成本约为三分之一。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client" target="_blank" rel="noopener">
+            <span class="at">Vercel 推出 screen-relay，可将沙箱桌面串流至浏览器或聊天客户端</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Labs 发布开源工具 screen-relay，可将 Vercel Sandbox 桌面实时串流到浏览器或聊天客户端，并支持远程控制和代理观察。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation" target="_blank" rel="noopener">
+            <span class="at">Meta 将开源执行引擎 Velox 捐赠给 Linux 基金会</span>
+            <span class="by">Meta 工程</span>
+            <p class="as">Meta 宣布将开源统一执行引擎 Velox 移交 Linux 基金会管理，以借助其中立性与资源继续发展社区，并计划发起 Velox Foundation。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/7/datasette-llm-2" target="_blank" rel="noopener">
+            <span class="at">datasette-llm 0.3a0 发布：新增模型管理权限与默认模型设置</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">datasette-llm 0.3a0 新增 manage-llm-models 权限，可在 /-/llm 按用途设置默认模型、允许或屏蔽模型；设置存入内部数据库并记录变更历史。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost" target="_blank" rel="noopener">
+            <span class="at">GitHub 称 Copilot Fusion 在编码代理评测中排名第一且成本为三分之一</span>
+            <span class="by">GitHub 博客</span>
+            <p class="as">GitHub 称 Copilot Fusion 会为代理编码任务的每一轮选择模型、工作流和推理强度，在 Artificial Analysis Coding Agent Index 排名第一，成本约为三分之一。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>基础设施与数据</h3>
+          <span>2 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Datasette 推出 Apps 与 Agent 数据应用能力">
+          <div class="lead-label">Datasette 推出 Apps 与 Agent 数据应用能力</div>
+          <p>Datasette Apps 允许在 Datasette 内运行 HTML+JavaScript 应用，并通过沙箱受控访问已连接数据库和执行查询；Datasette Agent 是面向 Datasette 的 AI 助手，可帮助分析和探索 SQLite 数据库中的数据，演示还展示其与 Datasette Charts 集成。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/6/datasette-apps" target="_blank" rel="noopener">
+            <span class="at">Datasette Apps 发布：可在 Datasette 内构建自定义 HTML+JS 数据应用</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette Apps 允许在 Datasette 内运行 HTML+JavaScript 应用，通过沙箱受控访问已连接数据库并执行查询；演示用其搭建了针对 iNaturalist 数据的仪表盘。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/5/datasette-agent" target="_blank" rel="noopener">
+            <span class="at">Datasette Agent 推出：用于分析 SQLite 数据的 AI 助手</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette Agent 是面向 Datasette 的 AI 助手，可帮助分析和探索 SQLite 数据库中的数据；演示还展示其与 Datasette Charts 集成，可让代理在图表上添加注释。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← 返回总览</a>
+      <a href="../../archive.html">往期 →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
