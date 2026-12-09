@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 开发与编程 · 信息日报 2026-12-08</title>
+<title>02 开发与编程 · 信息日报 2026-12-09</title>
 <meta name="description" content="面向个人阅读的可配置中文日报">
 <link rel="stylesheet" href="../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>第 20261208 期</span>
+        <span>第 20261209 期</span>
         <span>AI 编纂 · 仅供阅读</span>
       </div>
       <h1 class="title">信息日报</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>2026年12月8日 星期二</span></div>
+      <div class="dateline"><span>2026年12月9日 星期三</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -43,9 +43,9 @@
       <span class="ed">7 条 / 3 个细分</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="开发与编程：工作流限额、开源工具与数据应用更新">
-      <div class="lead-label">开发与编程：工作流限额、开源工具与数据应用更新</div>
-      <p>本期开发与编程涵盖 Vercel Workflow SDK 新增持久化速率限制，Vercel Labs 开源 screen-relay 以串流 Sandbox 桌面；Meta 将 Velox 捐赠给 Linux 基金会；datasette-llm 0.3a0 增加模型管理权限；GitHub 称 Copilot Fusion 在编码代理评测中排名第一且成本为三分之一；Datasette Apps 与 Datasette Agent 分别支持自定义数据应用和 SQLite 数据分析助手。</p>
+    <section class="briefing-panel category-briefing" aria-label="开发与编程：Rust 形式化验证、GitHub 安全工具与数据平台更新">
+      <div class="lead-label">开发与编程：Rust 形式化验证、GitHub 安全工具与数据平台更新</div>
+      <p>2026 年 12 月 9 日开发与编程版汇总：Anneal 项目以 Lean 4 对 Rust 程序做形式化验证并在 Hacker News 获 389 分；GitHub 推出 gh secure 以简化公共仓库安全设置；Cloudflare CLI 1.0 正式可用；Datasette 1.0a48 与 1.0 alpha JSON API 更新、dbshare.town 通过 AT Protocol 共享 SQLite 数据库，以及 Vercel 自定义监控器发布。</p>
     </section>
 
     <div class="subsection-stack">
@@ -54,16 +54,16 @@
           <h3>语言与框架</h3>
           <span>1 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Vercel Workflow SDK 增加持久化速率限制">
-          <div class="lead-label">Vercel Workflow SDK 增加持久化速率限制</div>
-          <p>Vercel Workflow SDK 加入 experimental_rateLimit()，让工作流在调用 API 或模型提供商时共享同一键的限额，即使大量任务同时启动也能受控。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Anneal 用 Lean 4 形式化验证 Rust 程序">
+          <div class="lead-label">Anneal 用 Lean 4 形式化验证 Rust 程序</div>
+          <p>GitHub 项目 Anneal 在 Hacker News 获 389 分、117 条评论；其标题称目标是用 Lean 4 对 Rust 程序进行形式化验证，输入材料未提供更多技术细节。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits" target="_blank" rel="noopener">
-            <span class="at">Vercel Workflow SDK 新增持久化速率限制</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Workflow SDK 加入 experimental_rateLimit()，让工作流在调用 API 或模型提供商时共享同一键的限额，即使大量任务同时启动也能受控。</p>
+          <a class="art" href="https://github.com/google/anneal" target="_blank" rel="noopener">
+            <span class="at">Anneal：用 Lean 4 对 Rust 程序进行形式化验证</span>
+            <span class="by">Hacker News</span>
+            <p class="as">GitHub 上的 Anneal 项目在 Hacker News 获 389 分、117 条评论；标题显示其目标是用 Lean 4 对 Rust 程序做形式化验证，材料未提供更多技术细节。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -71,36 +71,24 @@
       <section class="subsection-block" id="open-source-tools">
         <header class="subsection-head">
           <h3>开源与工具</h3>
-          <span>4 条</span>
+          <span>2 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="开源工具与编码代理更新：screen-relay、Velox、datasette-llm 与 Copilot Fusion">
-          <div class="lead-label">开源工具与编码代理更新：screen-relay、Velox、datasette-llm 与 Copilot Fusion</div>
-          <p>Vercel Labs 发布开源工具 screen-relay，可将 Vercel Sandbox 桌面实时串流到浏览器或聊天客户端；Meta 将开源执行引擎 Velox 移交 Linux 基金会管理；datasette-llm 0.3a0 新增 manage-llm-models 权限与默认模型设置；GitHub 称 Copilot Fusion 在 Artificial Analysis Coding Agent Index 排名第一，成本约为三分之一。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="GitHub gh secure 与 Cloudflare CLI 1.0 发布">
+          <div class="lead-label">GitHub gh secure 与 Cloudflare CLI 1.0 发布</div>
+          <p>GitHub 发布免费 CLI 扩展 gh secure，可一次性为公共仓库启用核心安全设置；Cloudflare CLI（cf）1.0 进入正式可用阶段，Hacker News 讨论页显示 199 分、57 条评论。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client" target="_blank" rel="noopener">
-            <span class="at">Vercel 推出 screen-relay，可将沙箱桌面串流至浏览器或聊天客户端</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Labs 发布开源工具 screen-relay，可将 Vercel Sandbox 桌面实时串流到浏览器或聊天客户端，并支持远程控制和代理观察。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation" target="_blank" rel="noopener">
-            <span class="at">Meta 将开源执行引擎 Velox 捐赠给 Linux 基金会</span>
-            <span class="by">Meta 工程</span>
-            <p class="as">Meta 宣布将开源统一执行引擎 Velox 移交 Linux 基金会管理，以借助其中立性与资源继续发展社区，并计划发起 Velox Foundation。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/7/datasette-llm-2" target="_blank" rel="noopener">
-            <span class="at">datasette-llm 0.3a0 发布：新增模型管理权限与默认模型设置</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">datasette-llm 0.3a0 新增 manage-llm-models 权限，可在 /-/llm 按用途设置默认模型、允许或屏蔽模型；设置存入内部数据库并记录变更历史。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost" target="_blank" rel="noopener">
-            <span class="at">GitHub 称 Copilot Fusion 在编码代理评测中排名第一且成本为三分之一</span>
+          <a class="art" href="https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure" target="_blank" rel="noopener">
+            <span class="at">GitHub 推出 gh secure：两分钟启用仓库核心安全设置</span>
             <span class="by">GitHub 博客</span>
-            <p class="as">GitHub 称 Copilot Fusion 会为代理编码任务的每一轮选择模型、工作流和推理强度，在 Artificial Analysis Coding Agent Index 排名第一，成本约为三分之一。</p>
+            <p class="as">GitHub 发布免费 CLI 扩展 gh secure，可一次性为公共仓库开启核心安全设置，目标是简化仓库安全配置流程。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability" target="_blank" rel="noopener">
+            <span class="at">Cloudflare CLI（cf）1.0 正式可用</span>
+            <span class="by">Hacker News</span>
+            <p class="as">Cloudflare CLI（cf）1.0 进入正式可用阶段，这是一则命令行工具版本发布消息；Hacker News 讨论页显示 199 分、57 条评论，材料未提供更多功能细节。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -108,24 +96,36 @@
       <section class="subsection-block" id="infra-data">
         <header class="subsection-head">
           <h3>基础设施与数据</h3>
-          <span>2 条</span>
+          <span>4 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Datasette 推出 Apps 与 Agent 数据应用能力">
-          <div class="lead-label">Datasette 推出 Apps 与 Agent 数据应用能力</div>
-          <p>Datasette Apps 允许在 Datasette 内运行 HTML+JavaScript 应用，并通过沙箱受控访问已连接数据库和执行查询；Datasette Agent 是面向 Datasette 的 AI 助手，可帮助分析和探索 SQLite 数据库中的数据，演示还展示其与 Datasette Charts 集成。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Datasette、dbshare.town 与 Vercel 更新数据与可观测工具">
+          <div class="lead-label">Datasette、dbshare.town 与 Vercel 更新数据与可观测工具</div>
+          <p>Datasette 1.0a48 新增带外键和常见值自动补全的表过滤表单，并改进受限 API Token 创建界面；Datasette Advent 第 8 天介绍 1.0 alpha JSON API，修改数据需 API 密钥；dbshare.town 通过 Bluesky 的 AT Protocol 共享 SQLite 数据库；Vercel 为 Pro 和 Enterprise 团队推出 Speed Insights 与 Web Analytics 自定义监控器，无需 Observability Plus，可在 LCP p75 或页面浏览量等指标越过阈值或异常波动时发出通知。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/6/datasette-apps" target="_blank" rel="noopener">
-            <span class="at">Datasette Apps 发布：可在 Datasette 内构建自定义 HTML+JS 数据应用</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/9/datasette" target="_blank" rel="noopener">
+            <span class="at">Datasette 发布 1.0a48：新增表过滤表单与受限 API Token 界面</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Datasette Apps 允许在 Datasette 内运行 HTML+JavaScript 应用，通过沙箱受控访问已连接数据库并执行查询；演示用其搭建了针对 iNaturalist 数据的仪表盘。</p>
+            <p class="as">Datasette 1.0a48 发布，新增支持外键和常见值自动补全的表过滤表单，并改进受限 API Token 的创建界面，作者附有演示视频。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/5/datasette-agent" target="_blank" rel="noopener">
-            <span class="at">Datasette Agent 推出：用于分析 SQLite 数据的 AI 助手</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/9/dbshare-town" target="_blank" rel="noopener">
+            <span class="at">dbshare.town 通过 AT Protocol 与 Bluesky 发布 SQLite 数据库</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Datasette Agent 是面向 Datasette 的 AI 助手，可帮助分析和探索 SQLite 数据库中的数据；演示还展示其与 Datasette Charts 集成，可让代理在图表上添加注释。</p>
+            <p class="as">Alex Garcia 推出 dbshare.town 平台，在 Bluesky 的 AT Protocol 之上共享 SQLite 数据库；其个人数据服务器机制可托管其他类型文件，协议也支持此类实验。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/8/the-datasette-json-api" target="_blank" rel="noopener">
+            <span class="at">Datasette JSON API 入门：读取与修改数据的 1.0 alpha 接口</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette Advent 第 8 天视频介绍 1.0 alpha 的 JSON API，用于读取和修改数据；修改数据需要 API 密钥，并演示按全部或部分账户权限创建密钥的界面。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics" target="_blank" rel="noopener">
+            <span class="at">Vercel 为 Speed Insights 与 Web Analytics 推出自定义监控器</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel 为 Pro 和 Enterprise 团队提供自定义监控器，无需 Observability Plus 即可在 LCP p75 或页面浏览量等指标越过阈值或异常波动时发出通知。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>

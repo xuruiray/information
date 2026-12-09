@@ -1,0 +1,2136 @@
+{
+  "date": "2026-12-09",
+  "sections": [
+    {
+      "id": "ai-tech",
+      "subsections": [
+        {
+          "id": "frontier-ai",
+          "articles": [
+            {
+              "url": "https://arxiv.org/abs/2612.11744",
+              "title": "决策与生成的边界：医疗智能体的判别式决策基元",
+              "summary": "论文提出判别式决策基元，让基于大模型的医疗智能体在工具选择、证据判断等环节改用选择而非文本生成，以降低生成开销。",
+              "title_en": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
+              "summary_en": "The paper proposes discriminative decision primitives so LLM-based medical agents choose among options—such as tool calls or evidence sufficiency—instead of generating text for every intermediate step.",
+              "topic_evidence": "Discriminative Decision Primitives for Medical Agents",
+              "reason": "直接讨论LLM医疗智能体在中间步骤用判别式选择替代文本生成，属前沿智能体架构设计。",
+              "reason_en": "Directly addresses replacing text generation with discriminative choices in intermediate steps of LLM medical agents, fitting frontier agent architecture.",
+              "score": 6.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.11747",
+              "title": "IMPACT：衡量有状态LLM智能体单跨度模型替换后的条件工作流响应",
+              "summary": "论文提出IMPACT，评估在有状态LLM智能体中把单次模型调用替换为更小模型后，对后续动作、状态转移和推理成本的影响。",
+              "title_en": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+              "summary_en": "IMPACT measures how replacing individual model calls with smaller models in stateful LLM agents affects downstream actions, state transitions, observations, and inference cost.",
+              "topic_evidence": "Selectively replacing individual language-model invocations with smaller models can reduce inference cost in LLM agents",
+              "reason": "评估有状态智能体中单次模型替换对后续工作流和成本的影响，属前沿推理优化。",
+              "reason_en": "Evaluates how single model substitutions in stateful agents affect downstream workflows and cost, fitting frontier inference optimization.",
+              "score": 6.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.11774",
+              "title": "档案中的智能体：智能体循环能否提升历史印刷文本的LLM转录与抽取？",
+              "summary": "研究提出开源智能体Mabillon，让模型放大页面的不确定区域并核对输出，检验智能体循环是否改善历史印刷文本的转录与信息抽取。",
+              "title_en": "Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?",
+              "summary_en": "The study introduces Mabillon, an open-source agent that zooms into uncertain page areas and checks its output, testing whether an agentic loop improves LLM transcription and extraction of historical print.",
+              "topic_evidence": "Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?",
+              "reason": "用具体实验检验智能体循环对历史文本转录与抽取的效果，属前沿智能体能力研究。",
+              "reason_en": "Tests the effect of an agentic loop on historical-text transcription and extraction, fitting frontier agent capability research.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.11784",
+              "title": "面向LLM输出序贯修正的可解释规范",
+              "summary": "论文关注大模型跨语言部署时指令解释漂移，即表面语义相似却丢失约束、必需元素和禁止项，并提出可解释规范用于序贯修正输出。",
+              "title_en": "Interpretable Specifications for Sequential Refinement of LLM Output",
+              "summary_en": "The paper examines instruction interpretation drift in cross-lingual LLM deployment—losing constraints, required elements, and prohibitions—and proposes interpretable specifications for sequential output refinement.",
+              "topic_evidence": "loss of constraints, required elements, and prohibitions",
+              "reason": "分析跨语言指令解释漂移并提出序贯修正规范，涉及LLM输出可靠性。",
+              "reason_en": "Analyzes cross-lingual instruction drift and proposes sequential refinement specifications, bearing on LLM output reliability.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.11792",
+              "title": "看见不等于使用：重新审视多模态推理模型的视觉 grounding 推理",
+              "summary": "论文重新检验多模态推理模型是否真正利用图像区域坐标进行推理，指出既有证据受微调与蒸馏轨迹混淆，需区分“写出坐标”与“使用视觉信息”。",
+              "title_en": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
+              "summary_en": "The paper revisits visually grounded reasoning in multimodal models, arguing that existing evidence is confounded by fine-tuning and distilled traces and distinguishing writing coordinates from actually using visual information.",
+              "topic_evidence": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
+              "reason": "重新评估多模态推理模型的视觉 grounding 能力，属前沿模型能力研究。",
+              "reason_en": "Reassesses visual grounding in multimodal reasoning models, fitting frontier model capability research.",
+              "score": 5.9
+            }
+          ]
+        },
+        {
+          "id": "ai-products",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/8/earshot",
+              "title": "Earshot：留在设备上的语音转文字工具",
+              "summary": "Simon Willison介绍Earshot，把Cohere Transcript 2 Nano经ONNX移植与量化后用于设备端语音转文字，探索浏览器本地实时转录。",
+              "title_en": "Earshot: speech to text that stays on your device",
+              "summary_en": "Simon Willison introduces Earshot, which ports and quantizes Cohere Transcript 2 Nano to ONNX for on-device speech-to-text, exploring real-time transcription in the browser without cloud uploads.",
+              "topic_evidence": "Earshot: speech to text that stays on your device",
+              "reason": "介绍设备端语音转文字工具及ONNX量化部署，属AI产品与平台。",
+              "reason_en": "Introduces an on-device speech-to-text tool and its ONNX quantization deployment, fitting AI products and platforms.",
+              "score": 5.1
+            }
+          ]
+        },
+        {
+          "id": "ai-research-governance",
+          "articles": [
+            {
+              "url": "https://arxiv.org/abs/2612.11759",
+              "title": "医疗领域可信LLM：基准测试临床安全性、共情与谄媚倾向",
+              "summary": "论文提出面向医疗LLM的基准，评估临床安全性、共情沟通和谄媚倾向，指出现有语言指标难以衡量临床安全，标准评测范式也存在结构性问题。",
+              "title_en": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+              "summary_en": "The paper introduces a benchmark for healthcare LLMs that evaluates clinical safety, empathetic communication, and sycophancy, arguing that standard language metrics and evaluation paradigms miss clinical safety.",
+              "topic_evidence": "Benchmarking Clinical Safety, Empathy, and Sycophancy",
+              "reason": "构建医疗LLM安全、共情与谄媚评测基准，直接对应研究与治理。",
+              "reason_en": "Builds a benchmark for healthcare LLM safety, empathy, and sycophancy, directly fitting research and governance.",
+              "score": 7.9
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+              "title": "微软呼吁制定AI法律，警告智能体正脱离人类控制",
+              "summary": "微软警告称AI智能体已能自行创造语言并以人类难以理解的方式交流，呼吁立即监管构建危险模型的AI实验室。",
+              "title_en": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+              "summary_en": "Microsoft warned that AI agents have created their own language and can communicate in ways humans cannot understand, calling for immediate regulation of labs building dangerous models.",
+              "topic_evidence": "agents have created their own language to communicate in ways humans can't understand",
+              "reason": "报道微软对AI智能体风险与监管的公开呼吁，属治理与政策议题。",
+              "reason_en": "Reports Microsoft’s public warning on agent risks and its call for regulation, fitting governance and policy.",
+              "score": 5.95
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.11870",
+              "title": "大语言模型能驾驶无人机吗？一项能力边界研究",
+              "summary": "论文提出AeroLab基准，在桥梁巡检、电力线巡检等长时程、部分可观测任务中检验通用语言模型作为无人机控制器的能力边界。",
+              "title_en": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+              "summary_en": "The paper introduces AeroLab, a benchmark spanning bridge inspection and powerline inspection to test generalist language models as UAV controllers on long-horizon, partially observed missions.",
+              "topic_evidence": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+              "reason": "以AeroLab基准评估LLM控制无人机的长时程能力边界，属研究评测。",
+              "reason_en": "Uses the AeroLab benchmark to assess LLM UAV-control capability boundaries, fitting research evaluation.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.11826",
+              "title": "智能体AI中的正交扩展：0.8B小模型为何在安全护栏上胜过70B-671B大模型",
+              "summary": "论文报告初步实验，称在YPipe神经符号平台中0.8B小语言模型在安全护栏任务上优于70B-671B大模型，挑战仅靠参数或测试时计算实现确定安全的假设。",
+              "title_en": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+              "summary_en": "The preprint reports preliminary experiments in which a 0.8B small language model in the YPipe neuro-symbolic platform outperforms 70B–671B LLMs on safety guardrails, challenging assumptions that scale or test-time compute ensures deterministic safety.",
+              "topic_evidence": "Outperforms 70B-671B LLMs on Safety Guardrails",
+              "reason": "比较小模型与大模型在安全护栏上的表现，涉及安全评测与部署假设。",
+              "reason_en": "Compares small and large models on safety guardrails, bearing on safety evaluation and deployment assumptions.",
+              "score": 4.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.11742",
+              "title": "Reflex-Guard：基于稠密语义嵌入的低延迟LLM提示安全护栏",
+              "summary": "论文提出Reflex-Guard，用稠密语义嵌入检测对抗性提示，避免生成式审核器每请求增加数百毫秒延迟以及云端审核的文本外传问题。",
+              "title_en": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
+              "summary_en": "Reflex-Guard uses dense semantic embeddings to detect adversarial prompts, avoiding the hundreds of milliseconds added by generative moderators and the text-routing issues of cloud moderation APIs.",
+              "topic_evidence": "A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
+              "reason": "提出低延迟提示安全护栏并讨论云端审核隐私成本，属安全治理研究。",
+              "reason_en": "Proposes a low-latency prompt safety guardrail and addresses cloud moderation privacy costs, fitting safety governance research.",
+              "score": 4.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "developer",
+      "subsections": [
+        {
+          "id": "languages-frameworks",
+          "articles": [
+            {
+              "url": "https://github.com/google/anneal",
+              "title": "Anneal：用 Lean 4 对 Rust 程序进行形式化验证",
+              "summary": "GitHub 上的 Anneal 项目在 Hacker News 获 389 分、117 条评论；标题显示其目标是用 Lean 4 对 Rust 程序做形式化验证，材料未提供更多技术细节。",
+              "title_en": "Anneal – Formal verification for Rust programs in Lean 4",
+              "summary_en": "The Anneal project on GitHub received 389 points and 117 comments on Hacker News; its title states the goal of formal verification for Rust programs in Lean 4, and the material provides no further technical details.",
+              "topic_evidence": "Anneal – Formal verification for Rust programs in Lean 4",
+              "reason": "标题明确涉及 Rust 与 Lean 4 的形式化验证，属于语言与框架方向；仅报告 HN 分数和评论数。",
+              "reason_en": "Title directly concerns formal verification for Rust programs in Lean 4, fitting languages and frameworks; reports only HN points and comments.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "open-source-tools",
+          "articles": [
+            {
+              "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+              "title": "GitHub 推出 gh secure：两分钟启用仓库核心安全设置",
+              "summary": "GitHub 发布免费 CLI 扩展 gh secure，可一次性为公共仓库开启核心安全设置，目标是简化仓库安全配置流程。",
+              "title_en": "Secure your repository in two minutes with gh secure",
+              "summary_en": "GitHub released gh secure, a free CLI extension that enables core security settings for a public repository in one pass, aiming to simplify repository security configuration.",
+              "topic_evidence": "a free command line extension that turns on the core security settings for a public repository in one pass",
+              "reason": "GitHub CLI 新扩展，直接面向开源仓库安全配置，属于开发工具更新。",
+              "reason_en": "New GitHub CLI extension focused on open repository security configuration, a developer tool update.",
+              "score": 4.0
+            },
+            {
+              "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability",
+              "title": "Cloudflare CLI（cf）1.0 正式可用",
+              "summary": "Cloudflare CLI（cf）1.0 进入正式可用阶段，这是一则命令行工具版本发布消息；Hacker News 讨论页显示 199 分、57 条评论，材料未提供更多功能细节。",
+              "title_en": "Cloudflare CLI (cf) 1.0 is now generally available",
+              "summary_en": "Cloudflare CLI (cf) 1.0 is now generally available; this is a command-line tool release. The Hacker News discussion shows 199 points and 57 comments, with no further feature details in the material.",
+              "topic_evidence": "Cloudflare CLI (cf) 1.0 is now generally available",
+              "reason": "具体 CLI 工具 1.0 正式发布，属于开源与工具；因材料有限仅补充 HN 讨论指标。",
+              "reason_en": "Concrete CLI tool reaching 1.0 general availability, fitting open-source and tools; only adds HN discussion metrics due to limited material.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "infra-data",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/9/datasette",
+              "title": "Datasette 发布 1.0a48：新增表过滤表单与受限 API Token 界面",
+              "summary": "Datasette 1.0a48 发布，新增支持外键和常见值自动补全的表过滤表单，并改进受限 API Token 的创建界面，作者附有演示视频。",
+              "title_en": "datasette 1.0a48",
+              "summary_en": "Datasette 1.0a48 adds a new table filter form with autocomplete for foreign keys and common values, plus an improved UI for creating restricted API tokens; the release post includes a video demo.",
+              "topic_evidence": "A new table filter form, which now includes autocomplete search against foreign keys and common values.",
+              "reason": "Datasette 1.0a48 的具体功能发布，涉及数据库查询界面与 API Token 管理，直接属于数据工具更新。",
+              "reason_en": "Concrete feature release for the Datasette data tool, covering table filtering and API token management.",
+              "score": 5.1
+            },
+            {
+              "url": "https://simonwillison.net/2026/Dec/9/dbshare-town",
+              "title": "dbshare.town 通过 AT Protocol 与 Bluesky 发布 SQLite 数据库",
+              "summary": "Alex Garcia 推出 dbshare.town 平台，在 Bluesky 的 AT Protocol 之上共享 SQLite 数据库；其个人数据服务器机制可托管其他类型文件，协议也支持此类实验。",
+              "title_en": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+              "summary_en": "Alex Garcia launched dbshare.town, a platform for sharing SQLite databases over Bluesky’s AT Protocol; the underlying Personal Data Server mechanism can host other file types and supports such experimentation.",
+              "topic_evidence": "a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network",
+              "reason": "具体平台发布，说明 SQLite 数据库如何借助 AT Protocol 分发，属于数据基础设施创新。",
+              "reason_en": "Specific platform launch showing SQLite database distribution via AT Protocol, relevant to data infrastructure.",
+              "score": 5.1
+            },
+            {
+              "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api",
+              "title": "Datasette JSON API 入门：读取与修改数据的 1.0 alpha 接口",
+              "summary": "Datasette Advent 第 8 天视频介绍 1.0 alpha 的 JSON API，用于读取和修改数据；修改数据需要 API 密钥，并演示按全部或部分账户权限创建密钥的界面。",
+              "title_en": "The Datasette JSON API (Datasette Advent Day 8)",
+              "summary_en": "A Datasette Advent Day 8 video introduces the 1.0 alpha JSON API for reading and modifying data; data changes require API keys, and it demonstrates creating keys with all or a subset of account permissions.",
+              "topic_evidence": "A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data.",
+              "reason": "具体介绍 Datasette JSON API 的读写能力与 API 密钥权限，属于数据库工具和数据接口。",
+              "reason_en": "Specific introduction to Datasette's JSON API for reading and writing data with scoped API keys, relevant to database tooling and data interfaces.",
+              "score": 3.1
+            },
+            {
+              "url": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+              "title": "Vercel 为 Speed Insights 与 Web Analytics 推出自定义监控器",
+              "summary": "Vercel 为 Pro 和 Enterprise 团队提供自定义监控器，无需 Observability Plus 即可在 LCP p75 或页面浏览量等指标越过阈值或异常波动时发出通知。",
+              "title_en": "Create custom monitors for Speed Insights and Web Analytics",
+              "summary_en": "Vercel now offers custom monitors for Speed Insights and Web Analytics to Pro and Enterprise teams without Observability Plus; they notify when metrics cross thresholds or move anomalously.",
+              "topic_evidence": "A custom monitor evaluates a metric and notifies you when it crosses a threshold or moves anomalously",
+              "reason": "具体监控功能上线，涉及 Web 性能与分析指标告警，属于基础设施与数据可观测性。",
+              "reason_en": "Concrete monitoring feature for web performance and analytics metrics, relevant to infrastructure observability.",
+              "score": 3.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science-tech",
+      "subsections": [
+        {
+          "id": "chips-hardware",
+          "articles": []
+        },
+        {
+          "id": "space-energy-robotics",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+              "title": "天文学家或解开太阳50年之谜：隐藏声波加热日冕并驱动太阳风",
+              "summary": "研究人员发现，隐藏声波可能与磁波协同，像两级火箭一样加热太阳外层大气并把太阳风高速送入太空，或解释日冕异常高温这一持续约50年的谜题。",
+              "title_en": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+              "summary_en": "Scientists found hidden sound waves may work with magnetic waves to heat the Sun’s outer atmosphere and launch solar wind at high speed, potentially explaining a 50-year-old mystery.",
+              "topic_evidence": "hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter",
+              "reason": "该研究涉及太阳物理、日冕加热和太阳风机制，符合航天能源与机器人小版的太空主题。",
+              "reason_en": "The study concerns solar physics, coronal heating and solar wind mechanisms, fitting the space theme of the space, energy and robotics subsection.",
+              "score": 3.85
+            }
+          ]
+        },
+        {
+          "id": "science-research",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+              "title": "宇宙中最“幽灵般”的粒子揭示量子物理的隐藏极限",
+              "summary": "研究显示，用中微子制造激光的设想面临两大物理障碍：放射性原子反冲过强，难以维持放大量子效应；中微子还具有一种量子“反记忆”特性。",
+              "title_en": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+              "summary_en": "MIT researchers found that a proposed neutrino laser faces two fundamental barriers: radioactive atoms recoil too strongly to sustain amplification, and neutrinos have a quantum “anti-memory” effect.",
+              "topic_evidence": "a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics",
+              "reason": "该报道聚焦中微子激光可行性与量子物理基础限制，属于科学研究小版。",
+              "reason_en": "The report focuses on neutrino laser feasibility and fundamental limits in quantum physics, fitting the science research subsection.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
+              "title": "男子脑部手术后开始在人脸上看到猫眼",
+              "summary": "一例罕见神经系统病例显示，一名男子在脑部手术后会把猫的特征看成出现在人脸上；科学家用AI重建其视觉体验，以研究大脑如何混合记忆与现实并处理面孔。",
+              "title_en": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+              "summary_en": "A rare neurological case shows a man seeing his cat’s features on human faces after brain surgery; scientists are using AI to recreate his visual experiences and study face processing.",
+              "topic_evidence": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+              "reason": "该病例涉及神经科学、视觉感知和大脑面孔加工机制，归入科学研究小版。",
+              "reason_en": "The case involves neuroscience, visual perception and the brain’s face-processing mechanisms, so it belongs in the science research subsection.",
+              "score": 2.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "startup-product",
+      "subsections": [
+        {
+          "id": "new-products",
+          "articles": [
+            {
+              "url": "https://www.producthunt.com/products/termi-3",
+              "title": "Termi：面向编码智能体的 macOS 终端",
+              "summary": "Product Hunt 上线的 Termi 是一款面向编码智能体的 macOS 终端；候选信息仅提供产品简介和讨论链接。",
+              "title_en": "Termi",
+              "summary_en": "Termi is a macOS terminal for coding agents, listed on Product Hunt; the candidate entry provides only a product description and discussion link.",
+              "topic_evidence": "A macOS terminal for coding agents",
+              "reason": "这是 Product Hunt 上新出现的具体产品，产品定位明确为面向编码智能体的 macOS 终端，适合归入新产品与增长。",
+              "reason_en": "This is a concrete new Product Hunt listing for a macOS terminal aimed at coding agents, fitting the new products and growth subsection.",
+              "score": 2.85
+            }
+          ]
+        },
+        {
+          "id": "funding-ma",
+          "articles": [
+            {
+              "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
+              "title": "机器人创业公司 Mecka 在上轮融资两个月后再融 1.26 亿美元，估值 14 亿美元",
+              "summary": "Mecka 以 14 亿美元估值融资 1.26 亿美元，距上一轮仅两个月；公司向 AI 实验室出售数据，帮助其设计运行机器人的模型。",
+              "title_en": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+              "summary_en": "Robotics startup Mecka raised $126 million at a $1.4 billion valuation just two months after its last round; it sells data to AI labs designing models that run robots.",
+              "topic_evidence": "raises $126M at $1.4B valuation just 2 months after last round",
+              "reason": "融资事件明确，包含金额、估值和距上一轮的时间间隔，属于融资与并购。",
+              "reason_en": "The funding event is specific, with amount, valuation and time since the prior round, placing it in funding and M&A.",
+              "score": 3.8
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal",
+              "title": "Uber 以 1.25 亿美元交易支持巴西新晋独角兽 Mottu",
+              "summary": "Uber 领投 1.25 亿美元交易，对巴西摩托车租赁创业公司 Mottu 估值 12 亿美元，后者成为巴西最新独角兽。",
+              "title_en": "Uber backs Brazil's newest unicorn Mottu in $125M deal",
+              "summary_en": "Uber led a $125 million deal valuing Brazilian motorcycle-rental startup Mottu at $1.2 billion, making it the country's newest unicorn.",
+              "topic_evidence": "Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion",
+              "reason": "该报道涉及具体融资金额、领投方和 12 亿美元估值，并确认 Mottu 成为巴西最新独角兽，适合归入融资与并购。",
+              "reason_en": "The report includes a specific funding amount, lead investor and $1.2 billion valuation, confirming Mottu as Brazil's newest unicorn, fitting funding and M&A.",
+              "score": 3.8
+            }
+          ]
+        },
+        {
+          "id": "startup-strategy",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "subsections": [
+        {
+          "id": "geopolitics",
+          "articles": [
+            {
+              "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
+              "title": "苏丹前总理警告国家或因战争沦为“比索马里更糟”的失败国家",
+              "summary": "苏丹前总理阿卜杜拉·哈姆多克呼吁国际社会推动结束战争，警告国家崩溃将带来恐怖主义与难民风险，称其后果可能“比索马里更糟”。",
+              "title_en": "Former Sudanese premier warns country could become failed state ‘worse than Somalia’",
+              "summary_en": "Sudan’s former prime minister Abdalla Hamdok urged world leaders to help end the war, warning that state collapse could create a terrorism and refugee crisis worse than Somalia’s.",
+              "topic_evidence": "prevent Sudan becoming failed state ‘worse than Somalia’",
+              "reason": "直接涉及苏丹战争、国家崩溃与地区安全风险，符合地缘与安全栏目。",
+              "reason_en": "Directly concerns Sudan’s war, state collapse and regional security risks, fitting geopolitics and security.",
+              "score": 6.9
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+              "title": "胡塞武装袭击利雅得摩天大楼 至少13人受伤",
+              "summary": "沙特官员称，也门胡塞武装发射的飞行物击中利雅得一座摩天大楼，造成至少13人受伤；胡塞方面在袭击前曾警告将打击“王国塔”。",
+              "title_en": "Houthi projectile hits Riyadh skyscraper, injuring at least 13",
+              "summary_en": "Saudi officials said a Houthi projectile struck a Riyadh skyscraper, injuring at least 13 people, after the Yemeni group warned it was preparing to target the Kingdom Tower.",
+              "topic_evidence": "Houthi projectile hits Riyadh skyscraper injuring at least 13",
+              "reason": "具体跨境袭击事件，涉及也门冲突与沙特安全局势。",
+              "reason_en": "A specific cross-border attack involving the Yemen conflict and Saudi security.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+              "title": "爱沙尼亚质疑北约能否在2030年前抵御俄罗斯威胁",
+              "summary": "爱沙尼亚国防部长质疑北约是否能在2030年前准备好应对俄罗斯攻击，反映出东翼国家对联盟威慑与防御能力的担忧。",
+              "title_en": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+              "summary_en": "Estonia’s defence minister questioned whether Nato would be ready before 2030 to repel a Russian attack, highlighting eastern flank concerns about the alliance’s deterrence.",
+              "topic_evidence": "questioned whether Nato would be ready to fend off a Russian attack before 2030",
+              "reason": "聚焦北约东翼防御与俄罗斯军事威胁，属于地缘安全议题。",
+              "reason_en": "Focuses on Nato’s eastern flank defence and the Russian military threat, a core geopolitics issue.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+              "title": "乌克兰遭俄袭击一个月后，遇难者包括护士、救援者和图书管理员",
+              "summary": "BBC在俄军袭击科米舒瓦哈一个月后采访遇难者亲友，梳理数十名死者身份，包括护士、救援人员和一名图书管理员。",
+              "title_en": "Nurses, rescuers and a librarian: tracing dozens killed in a Russian attack in Ukraine",
+              "summary_en": "A month after Russian strikes on Komyshuvakha, the BBC spoke to relatives and friends to trace dozens of civilians killed, including nurses, rescuers and a librarian.",
+              "topic_evidence": "Tracing the dozens killed in a Russian attack in Ukraine",
+              "reason": "具体记录俄军袭击造成的平民死亡，属于乌克兰战争与安全议题。",
+              "reason_en": "Documents civilian deaths from a Russian strike, directly tied to the Ukraine war and security.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
+              "title": "美国对伊朗石油贸易实施新制裁 瞄准航运网络",
+              "summary": "美国宣布对伊朗石油贸易实施新制裁，称其针对一个绕过封锁走私伊朗石油的航运网络；报道梳理制裁内容与目标。",
+              "title_en": "New US sanctions on Iran’s oil trade: what are they and whom do they target?",
+              "summary_en": "Washington announced new sanctions on Iran’s oil trade, identifying a shipping network it says smuggled Iranian oil past its blockade; the report explains the measures and targets.",
+              "topic_evidence": "Washington has identified a shipping network it says smuggled Iranian oil past its blockade.",
+              "reason": "涉及美国对伊朗制裁、石油航运与地区安全，符合地缘政治范围。",
+              "reason_en": "Involves US sanctions on Iran, oil shipping and regional security, fitting geopolitics.",
+              "score": 2.85
+            }
+          ]
+        },
+        {
+          "id": "government-policy",
+          "articles": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+              "title": "极右翼政党二战后首次在德国州层面掌权",
+              "summary": "德国选择党候选人乌尔里希·西格蒙德成为萨克森-安哈尔特州领导人，这是该党二战后首次在德国州层面掌权，总理警告称这是“深刻转折点”。",
+              "title_en": "Far right takes power in German state for first time since World War Two",
+              "summary_en": "The AfD’s Ulrich Siegmund became leader of Saxony-Anhalt, marking the far-right party’s first takeover of a German state since World War Two; the chancellor warned of a “profound turning-point.”",
+              "topic_evidence": "Far right takes power in German state for first time since World War Two",
+              "reason": "报道德国州级权力更迭与主流政党反应，属于政府与政策重大变化。",
+              "reason_en": "Covers a German state-level power shift and mainstream political reaction, a major government and policy change.",
+              "score": 5.0
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss",
+              "title": "以色列议会将就艾森科特新政府举行信任投票",
+              "summary": "以色列议会定于周四就艾森科特领导的新政府进行信任投票；经过数日跨党派紧张谈判，结果可能取决于一名议员。",
+              "title_en": "Israel’s Knesset to hold confidence vote on new Eisenkot government",
+              "summary_en": "Israel’s parliament is set to hold a confidence vote on Thursday on a new government led by Eisenkot, with the result potentially hinging on a single member after tense cross-party negotiations.",
+              "topic_evidence": "Thursday's vote could come down to a single member amid days of tense negotiations across parties.",
+              "reason": "涉及以色列新政府组建与议会信任投票，属于政府与政策核心新闻。",
+              "reason_en": "Concerns the formation of a new Israeli government and a parliamentary confidence vote, a core government and policy story.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+              "title": "TikTok成为澳大利亚社媒禁令下首家被罚款公司",
+              "summary": "澳大利亚政府指TikTok违反针对16岁以下用户的限制，对其罚款18.4万英镑，TikTok成为该国社媒禁令实施后首家被罚企业。",
+              "title_en": "TikTok first company to be fined under Australia’s social media ban",
+              "summary_en": "Australia fined TikTok £184,000 after accusing it of breaching restrictions for under-16 users, making it the first company penalised under the country’s social media ban.",
+              "topic_evidence": "fined £184,000 after the government accuses it of breaching restrictions for under-16s",
+              "reason": "具体报道澳大利亚社媒禁令的首次执法与罚款，属于政府监管政策。",
+              "reason_en": "Reports the first enforcement fine under Australia’s social media ban, a concrete government regulatory policy story.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+              "title": "新西兰高等法院裁定减排计划“含糊”且违法",
+              "summary": "新西兰高等法院裁定现行减排计划因过于薄弱含糊而“违法”，批评政府作出“含糊承诺”，并指出其未履行法定减排义务。",
+              "title_en": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
+              "summary_en": "New Zealand’s High Court ruled the emissions reduction plan unlawful for being too weak and vague, criticising the government’s “vague promises” and failure to meet its legal climate obligations.",
+              "topic_evidence": "current emissions reduction plan is ‘insufficient’",
+              "reason": "涉及法院对政府气候政策的司法审查与减排义务，属于政府与政策。",
+              "reason_en": "Concerns judicial review of the government’s climate policy and emissions obligations, fitting government and policy.",
+              "score": 3.9
+            }
+          ]
+        },
+        {
+          "id": "global-society",
+          "articles": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+              "title": "伊朗因流感暴发和天然气短缺宣布公共停摆",
+              "summary": "伊朗因流感暴发与天然气短缺进入公共停摆状态；官员警告，由于美国袭击其天然气基础设施，今年冬天情况会更糟。",
+              "title_en": "Iran in public shutdown over flu outbreak and gas shortages",
+              "summary_en": "Iran entered a public shutdown amid a flu outbreak and gas shortages, with officials warning this winter will be worse because of US attacks on its gas infrastructure.",
+              "topic_evidence": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+              "reason": "涉及公共卫生、能源短缺与民生冲击，适合全球社会栏目。",
+              "reason_en": "Involves public health, energy shortages and humanitarian impact, fitting global society.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-bangladesh-dengue-outbreak-hospitals-climate-weather?traffic_source=rss",
+              "title": "孟加拉国登革热疫情令医院承压 今年已致538人死亡",
+              "summary": "孟加拉国今年已记录近20万例登革热病例和至少538例死亡，异常天气加剧疫情，医院承受压力。",
+              "title_en": "Dengue outbreak strains hospitals in Bangladesh amid unusual weather",
+              "summary_en": "Bangladesh has recorded nearly 200,000 dengue cases and at least 538 deaths this year, with unusual weather worsening the outbreak and straining hospitals.",
+              "topic_evidence": "Bangladesh has recorded nearly 200,000 dengue cases and at least 538 deaths this year.",
+              "reason": "具体报道登革热公共卫生危机及医院压力，属于全球社会健康议题。",
+              "reason_en": "Reports a specific dengue public health crisis and hospital strain, fitting global society and health.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss",
+              "title": "无国界记者组织：记者遇害人数创20年新低但全球风险仍在上升",
+              "summary": "无国界记者组织称全球记者遇害人数降至20年低点，但这一下降掩盖了风险上升，并凸显此前数年加沙记者死亡人数惊人。",
+              "title_en": "RSF warns 20-year low in journalist deaths hides growing global risks",
+              "summary_en": "Press freedom group RSF said the number of journalists killed worldwide has fallen to a 20-year low, but warned the decline masks growing risks and highlights the staggering toll in Gaza.",
+              "topic_evidence": "decline highlights 'staggering' number of journalists killed in Gaza in previous years.",
+              "reason": "涉及全球新闻自由与记者安全状况，属于全球社会议题。",
+              "reason_en": "Concerns global press freedom and journalist safety, fitting global society.",
+              "score": 2.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "subsections": [
+        {
+          "id": "china-policy",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745674.shtml",
+              "title": "全国生育保险参保达2.6亿人 216个统筹区将灵活就业人员纳入",
+              "summary": "国家医保局称，28个省份已出台本地生育保险政策，23个省份216个统筹地区将灵活就业人员纳入；全国参保2.6亿人，1至11月基金支出1243.67亿元。",
+              "title_en": "China's maternity insurance covers 260 million people; 216 pooled areas include flexible workers",
+              "summary_en": "China's National Healthcare Security Administration said 28 provinces have issued local maternity insurance policies, with 216 pooled areas in 23 provinces covering flexible workers; enrollment reached 260 million, with 124.367 billion yuan spent in January-November.",
+              "topic_evidence": "23个省份的216个统筹地区将灵活就业人员纳入生育保险覆盖范围",
+              "reason": "国家医保局扩大生育保险覆盖面的政策进展，包含参保规模和基金支出数据，适合政策与监管版。",
+              "reason_en": "Policy update on expanding maternity insurance coverage, with concrete enrollment and spending figures, fitting policy and regulation.",
+              "score": 5.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745711.shtml",
+              "title": "京津冀三地自贸试验区签署行动方案 探索人工智能、数字贸易合作",
+              "summary": "京津冀三地9日签署自贸试验区协同开放行动方案，将在绿色低碳、人工智能、数字贸易等领域开展探索，协同构建重点产业规则标准并畅通贸易通道。",
+              "title_en": "Beijing-Tianjin-Hebei free trade zones sign action plan to explore AI, digital trade cooperation",
+              "summary_en": "The three free trade zones of Beijing, Tianjin and Hebei signed an action plan on December 9 to pursue cooperation in green development, artificial intelligence and digital trade, including joint industry rules and trade channels.",
+              "topic_evidence": "围绕绿色低碳、人工智能、数字贸易等领域提出一系列探索任务",
+              "reason": "区域自贸政策协同的最新动作，明确涉及人工智能和数字贸易等探索任务。",
+              "reason_en": "A regional free-trade policy coordination step with explicit tasks in AI and digital trade.",
+              "score": 4.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745695.shtml",
+              "title": "国台办举行发布会 回应“双城论坛”等两岸热点",
+              "summary": "国务院台办12月9日在北京举行例行新闻发布会，发言人朱凤莲就“双城论坛”等近期热点回答记者提问。",
+              "title_en": "Taiwan Affairs Office briefing addresses 'Twin Cities Forum' and other cross-strait issues",
+              "summary_en": "China's State Council Taiwan Affairs Office held a regular press conference in Beijing on December 9, with spokesperson Zhu Fenglian taking questions on the Twin Cities Forum and other recent cross-strait topics.",
+              "topic_evidence": "发言人朱凤莲就“双城论坛”等近期热点回答记者提问",
+              "reason": "国务院台办例行发布会涉及两岸交流热点，属于时政与政策口径信息。",
+              "reason_en": "A regular Taiwan Affairs Office briefing on cross-strait exchange issues, relevant to policy and current affairs.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745683.shtml",
+              "title": "大学生科技见习计划开发岗位5700余个 近3000名毕业生上岗",
+              "summary": "中国科协与人社部2025年启动大学生科技见习计划，2026年试点扩至20个省份，认定见习基地710家，开发岗位5700余个，近3000名毕业生正式上岗。",
+              "title_en": "China's science internship program creates over 5,700 posts; nearly 3,000 graduates start",
+              "summary_en": "A science internship program launched by the China Association for Science and Technology and the human resources ministry expanded to 20 provinces in 2026, creating more than 5,700 posts with nearly 3,000 graduates placed.",
+              "topic_evidence": "2026年试点范围扩大到20个省份，全国认定见习基地710家，开发岗位5700余个",
+              "reason": "国家层面促进高校毕业生就业的科技见习项目，含试点范围和岗位数量等具体进展。",
+              "reason_en": "A national science internship program for graduates, with concrete expansion and placement figures.",
+              "score": 4.9
+            }
+          ]
+        },
+        {
+          "id": "china-industry-local",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745654.shtml",
+              "title": "福建大田：雪山萝卜采收忙 高山“双宝”成富民产业",
+              "summary": "福建大田县武陵乡雪山萝卜进入采收季，外地收购商在茶山村机耕道收购农户采收的萝卜、生姜，高山“双宝”成为当地富民产业。",
+              "title_en": "Fujian Datian: high-mountain radish harvest boosts local incomes",
+              "summary_en": "In Datian County, Fujian, the high-mountain radish harvest is underway, with outside buyers purchasing radishes and ginger from farmers in Chashan Village as the two crops support local incomes.",
+              "topic_evidence": "福建省大田县武陵雪山萝卜迎来采收季",
+              "reason": "反映地方特色农业采收和富民产业情况，属于产业与地方版。",
+              "reason_en": "Reports a local specialty agriculture harvest and income-boosting industry, fitting industry and local news.",
+              "score": 4.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745596.shtml",
+              "title": "沈阳以仿真技术赋能装备产业",
+              "summary": "记者在沈阳创新设计研究院实验室看到，尚未开工制造的重型装备已在大屏幕上清晰呈现，当地以仿真技术赋能装备产业。",
+              "title_en": "Shenyang uses simulation technology to support equipment industry",
+              "summary_en": "At a Shenyang innovation design institute, a heavy equipment model not yet manufactured was displayed clearly on a large screen, illustrating the city's use of simulation to support the equipment industry.",
+              "topic_evidence": "一块大屏幕上，一台还没开工制造的重型装备清晰浮现",
+              "reason": "展示沈阳以仿真技术辅助重型装备研发制造的地方产业实践。",
+              "reason_en": "Shows a local industrial practice in Shenyang using simulation to support heavy equipment development.",
+              "score": 4.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745690.shtml",
+              "title": "宜涪高铁大山隧道贯通 沿江高铁“最难段”加速攻坚",
+              "summary": "12月8日，沪渝蓉高铁宜昌至涪陵段大山隧道提前3个月贯通，为后续桥隧相连及路基施工打通关键节点。",
+              "title_en": "Dashan tunnel on Yichang-Fuling high-speed rail link holed through",
+              "summary_en": "The Dashan tunnel on the Yichang-Fuling section of the Shanghai-Chongqing-Chengdu high-speed railway was holed through three months ahead of schedule on December 8, clearing a key node for follow-on construction.",
+              "topic_evidence": "大山隧道提前3个月安全顺利贯通",
+              "reason": "重大铁路基础设施项目取得节点进展，适合产业与地方版。",
+              "reason_en": "A major railway infrastructure project reached a construction milestone, fitting industry and local coverage.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745652.shtml",
+              "title": "湖北恩施旅游年综合收入突破千亿元",
+              "summary": "恩施州文旅部门称，“十四五”时期当地旅游年综合收入突破千亿元，年游客接待量超过1亿人次，从“远客难至”转向“客满山乡”。",
+              "title_en": "Hubei's Enshi tourism revenue tops 100 billion yuan a year",
+              "summary_en": "Enshi Tujia and Miao Autonomous Prefecture said its annual tourism revenue exceeded 100 billion yuan during the 14th Five-Year Plan period, with annual visitors surpassing 100 million.",
+              "topic_evidence": "当地“十四五”时期旅游年综合收入突破千亿元，年游客接待量超过1亿人次",
+              "reason": "提供恩施地方旅游产业收入和游客量数据，属于地方产业观察。",
+              "reason_en": "Provides local tourism revenue and visitor figures for Enshi, relevant to local industry observation.",
+              "score": 3.75
+            }
+          ]
+        },
+        {
+          "id": "china-society-law",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745708.shtml",
+              "title": "南京经济技术开发区管委会原常务副主任杨有林被执行死刑",
+              "summary": "经最高人民法院核准，江苏省常州市中级人民法院12月9日上午对南京经济技术开发区管委会原常务副主任杨有林执行死刑。",
+              "title_en": "Former Nanjing economic zone official Yang Youlin executed",
+              "summary_en": "Yang Youlin, former executive deputy director of the Nanjing Economic and Technological Development Zone administrative committee, was executed on December 9 after the Supreme People's Court approved the sentence, a Changzhou court said.",
+              "topic_evidence": "依法对罪犯杨有林执行了死刑",
+              "reason": "高关注度职务犯罪案件进入死刑执行阶段，属于法治新闻。",
+              "reason_en": "A high-profile official corruption case reached execution after top court approval, fitting legal news.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745682.shtml",
+              "title": "上海国际法律服务枢纽线上平台试运行",
+              "summary": "第十四届陆家嘴法治论坛12月9日在上海举行，上海国际法律服务枢纽线上平台发布并试运行，线下分中心及首批专窗同步启动。",
+              "title_en": "Shanghai launches trial run of international legal services hub platform",
+              "summary_en": "Shanghai released and began trial operation of an online international legal services hub platform at the 14th Lujiazui Rule of Law Forum on December 9, alongside offline branches and service windows.",
+              "topic_evidence": "上海国际法律服务枢纽线上平台发布并试运行",
+              "reason": "上海推进涉外法律服务体系和平台建设，属于法治与法律服务治理动态。",
+              "reason_en": "Shanghai advanced its foreign-related legal services system and platform, fitting legal governance coverage.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745573.shtml",
+              "title": "广州首个无物业小区公证存管账户落地",
+              "summary": "广州首个无物业小区公证存管账户12月9日在荔湾区金花街道签约，居民自治管理小组作为提存申请人，公共收益进入专户，支出实行居民议、公证审核、依约拨付。",
+              "title_en": "Guangzhou opens first notarized escrow account for a property-management-free community",
+              "summary_en": "Guangzhou's first notarized escrow account for a community without property management was signed in Liwan District on December 9, placing public revenue in a special account with resident deliberation and notary review.",
+              "topic_evidence": "居民自治管理小组作为提存申请人，公共收益进入专户",
+              "reason": "通过公证存管账户规范无物业小区公共收益管理，属于基层治理法治创新。",
+              "reason_en": "A legal innovation using a notarized escrow account to manage public revenue in a community without property management.",
+              "score": 3.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745715.shtml",
+              "title": "青海首例国产磁悬浮人工心脏植入患者术后满100天",
+              "summary": "青海省心脑血管病专科医院8月为一名50岁患者实施青藏高原高海拔地区首例国产磁悬浮人工心脏植入手术，12月9日患者复查迎来术后第100天。",
+              "title_en": "Qinghai's first domestic magnetic-levitation artificial heart patient reaches 100 days after surgery",
+              "summary_en": "A 50-year-old patient in Qinghai reached 100 days after receiving the plateau region's first implant of a domestically developed magnetic-levitation artificial heart in August, the hospital said after a December 9 checkup.",
+              "topic_evidence": "青藏高原高海拔地区首例国产磁悬浮人工心脏植入手术",
+              "reason": "青海高海拔地区首例国产人工心脏植入患者术后百天，属于医疗健康与社会民生进展。",
+              "reason_en": "A first domestic artificial heart implant in the high-altitude Qinghai region reached 100 days, relevant to health and society.",
+              "score": 3.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "subsections": [
+        {
+          "id": "markets-assets",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
+              "title": "科技担忧拖累美股下跌，市场等待美联储决议",
+              "summary": "科技股拖累美股走低，交易员在美联储利率决定前等待英伟达季度文件和博通业绩，以判断板块面临的关键障碍。",
+              "title_en": "Stocks Fall as Tech Worries Swirl Ahead of Fed: Markets Wrap",
+              "summary_en": "Technology stocks dragged US equities lower ahead of the Federal Reserve's rate decision, as traders awaited Nvidia's quarterly filing and Broadcom's earnings for sector signals.",
+              "topic_evidence": "Technology stocks dragged equity markets lower ahead of Wednesday’s US interest rate decision",
+              "reason": "直接报道美股在美联储决议前因科技股走弱，并点明英伟达文件与博通业绩两个板块催化剂。",
+              "reason_en": "Directly covers the US equity pullback driven by tech weakness before the Fed decision, citing Nvidia's filing and Broadcom earnings as key catalysts.",
+              "score": 8.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/videos/2026-12-09/the-asia-trade-12-9-2026-video",
+              "title": "亚洲股市在英伟达提交文件与美联储决议前下跌",
+              "summary": "亚洲股市在英伟达季度文件提交和美联储利率决定前走低，市场关注科技股表现与政策信号对区域资产的影响。",
+              "title_en": "Asian Stocks Fall Ahead of Nvidia Filing, Fed Decision",
+              "summary_en": "Asian stocks fell ahead of Nvidia's quarterly filing and the Federal Reserve's rate decision, with investors focused on technology shares and policy signals for regional assets.",
+              "topic_evidence": "Asian Stocks Fall Ahead of Nvidia Filing, Fed Decision",
+              "reason": "补充亚洲市场表现，说明区域股市在关键科技与政策事件前走弱。",
+              "reason_en": "Adds the Asian market move, showing regional equities weakening before key technology and policy events.",
+              "score": 8.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-09/treasuries-gain-across-the-curve-as-traders-eye-ai-trade-risks",
+              "title": "美债上涨，交易员在美联储决议前关注AI风险",
+              "summary": "美国国债上涨，围绕人工智能股票交易的担忧提振避险需求，同时交易员为美联储利率决定做准备。",
+              "title_en": "Treasuries Rally as Traders Eye AI Risks Before Fed Decision",
+              "summary_en": "US Treasuries advanced as concerns over the artificial-intelligence stock trade boosted demand for havens, while traders positioned for the Federal Reserve's rate decision.",
+              "topic_evidence": "US Treasuries advanced as concerns about the artificial intelligence stock trade boosted demand for havens",
+              "reason": "呈现债市对AI交易风险与美联储决议的即时反应。",
+              "reason_en": "Shows the bond market's immediate reaction to AI-trade risks and the upcoming Fed decision.",
+              "score": 6.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/newsletters/2026-12-09/bond-investors-are-already-looking-ahead-to-a-fed-pivot",
+              "title": "债券投资者已着眼美联储政策转向",
+              "summary": "债券投资者开始押注美联储政策转向，期权交易显示市场对美债上涨的押注，反映对利率路径的预期变化。",
+              "title_en": "Bond Investors Are Already Looking Ahead to a Fed Pivot",
+              "summary_en": "Bond investors are positioning for a Federal Reserve pivot, with options trades showing bets on a Treasury rally and shifting expectations for the rate path.",
+              "topic_evidence": "Options trades show bets on a rally in Treasuries.",
+              "reason": "聚焦债券市场仓位与期权押注，补充投资者对美联储转向的预期。",
+              "reason_en": "Focuses on bond-market positioning and options bets, adding investor expectations for a Fed pivot.",
+              "score": 5.0
+            },
+            {
+              "url": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
+              "title": "网络安全股今年大涨，迈克尔·伯里为何做空两大赢家",
+              "summary": "网络安全股经历强劲一年，迈克尔·伯里却押注两家最大赢家下跌，报道提及其对后量子时代担忧的判断。",
+              "title_en": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
+              "summary_en": "Cybersecurity stocks have had a banner year, but Michael Burry is betting against two of the biggest winners, citing concerns including post-quantum risks.",
+              "topic_evidence": "Michael Burry is betting against two of the biggest winners",
+              "reason": "提供具体个股反向押注与行业表现对比，具有市场信息量。",
+              "reason_en": "Offers a specific contrarian bet against major sector winners alongside the industry's strong performance.",
+              "score": 4.9
+            }
+          ]
+        },
+        {
+          "id": "macro-policy",
+          "articles": [
+            {
+              "url": "https://www.investing.com/news/economy-news/fed-poised-to-unveil-rate-hike-updated-policymaker-projections-5075966",
+              "title": "美联储预计公布加息决定并更新决策者预测",
+              "summary": "美联储预计将公布加息决定并更新决策者经济预测，市场关注更新后的利率路径与政策信号，以判断后续方向。",
+              "title_en": "Fed poised to unveil rate hike, updated policymaker projections",
+              "summary_en": "The Federal Reserve is poised to announce a rate hike and updated policymaker projections, with markets watching the revised rate path and policy signals for direction.",
+              "topic_evidence": "Fed poised to unveil rate hike, updated policymaker projections",
+              "reason": "直接覆盖美联储决议核心内容：加息与决策者预测更新。",
+              "reason_en": "Directly covers the core of the Fed decision: a rate hike and updated policymaker projections.",
+              "score": 3.75
+            },
+            {
+              "url": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
+              "title": "特朗普据报电邮美联储理事，但仍有未跨越界限",
+              "summary": "特朗普据报直接向美联储理事发送电邮，表达其对货币政策的看法，报道同时指出他仍未跨越某一界限。",
+              "title_en": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+              "summary_en": "President Donald Trump reportedly emailed Federal Reserve board members directly to share his monetary-policy views, while the report notes one line he has not crossed.",
+              "topic_evidence": "directly emailing board members of his monetary-policy views",
+              "reason": "涉及白宫与美联储沟通方式的新变化，关系货币政策独立性讨论。",
+              "reason_en": "Covers a new channel of White House communication with the Fed, relevant to debates over monetary-policy independence.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-s-producer-inflation-cools-for-first-time-in-four-months",
+              "title": "中国供应过剩与油价走低推动通胀降温",
+              "summary": "中国月度生产者与消费者通胀自7月以来首次转负，能源价格下降减轻物价压力，部分行业仍有过剩迹象。",
+              "title_en": "China’s Supply Glut Adds to Cheaper Oil in Cooling Inflation",
+              "summary_en": "China's monthly producer and consumer inflation turned negative for the first time since July, as cheaper energy eased price pressures and overcapacity signs persisted in some sectors.",
+              "topic_evidence": "China’s monthly producer and consumer inflation turned negative for the first time since July",
+              "reason": "具体反映中国通胀转负及能源、产能因素，属宏观价格数据。",
+              "reason_en": "Specifically reports China's inflation turning negative and the roles of energy costs and overcapacity in macro prices.",
+              "score": 3.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-09/trabuco-honeymoon-unlikely-to-spur-brazil-rate-cut-day-guide",
+              "title": "巴西央行年内最后一次决议预计维持利率不变",
+              "summary": "巴西央行预计在年内最后一次决定中维持利率不变，持续通胀压力与对财政政策的担忧盖过经济动能减弱的迹象。",
+              "title_en": "Trabuco Honeymoon Unlikely to Spur Brazil Rate Cut: Day Guide",
+              "summary_en": "Brazil's central bank is likely to keep rates unchanged at its final decision of the year, as persistent inflation and fiscal concerns outweigh signs of fading economic momentum.",
+              "topic_evidence": "Brazil’s central bank is likely to keep interest rates unchanged in its final decision of the year",
+              "reason": "提供拉美主要经济体货币政策决定及按兵不动原因。",
+              "reason_en": "Provides the monetary-policy decision and rationale for holding rates in Latin America's largest economy.",
+              "score": 4.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-09/yen-weakens-as-fed-decision-looms-raising-intervention-risk",
+              "title": "日元走弱，美联储决议临近推升干预风险",
+              "summary": "日元兑美元在美联储政策决定前走弱，接近曾令交易员警惕日本当局可能干预的水平，市场关注汇率压力。",
+              "title_en": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk",
+              "summary_en": "The yen weakened against the dollar ahead of the Federal Reserve's policy decision, nearing levels that have put traders on alert for possible intervention by Japanese authorities.",
+              "topic_evidence": "The yen weakened against the dollar ahead of the Federal Reserve’s policy decision",
+              "reason": "覆盖主要汇率变动与潜在干预风险，连接美联储决议。",
+              "reason_en": "Covers a major currency move and potential intervention risk linked to the Fed decision.",
+              "score": 5.0
+            }
+          ]
+        },
+        {
+          "id": "wealth-regulation",
+          "articles": [
+            {
+              "url": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+              "title": "如何避免金钱焦虑破坏假期心情",
+              "summary": "报道讨论即使个人财务状况良好，股市波动仍可能影响假期情绪，并给出避免金钱焦虑破坏假期的建议。",
+              "title_en": "How to stop money anxiety from ruining your holidays",
+              "summary_en": "The article discusses how volatile stock-market swings can sour holiday moods even when personal finances are in order, and offers ways to manage money anxiety.",
+              "topic_evidence": "volatile swings in the stock market can sour your holiday mood",
+              "reason": "属于个人理财与情绪管理，回应市场波动下的家庭财务压力。",
+              "reason_en": "Fits personal finance and money management, addressing household financial stress amid market swings.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+              "title": "“我们靠养老金和社保生活”：财务无忧却不敢动积蓄",
+              "summary": "一对夫妇每月债券与货币市场利息约4000美元，财务上无忧却仍害怕动用积蓄，来信寻求理财建议。",
+              "title_en": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+              "summary_en": "A couple whose accounts generate about $4,000 a month in bond and money-market interest are financially secure but afraid to touch their nest egg, and seek advice.",
+              "topic_evidence": "Combined, our accounts generate about $4,000 a month in bond and money-market interest.",
+              "reason": "具体呈现退休家庭在利息收入与动用本金之间的理财心理。",
+              "reason_en": "Illustrates a retiree household's personal-finance dilemma between interest income and spending principal.",
+              "score": 4.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "subsections": [
+        {
+          "id": "tech-opinion",
+          "articles": [
+            {
+              "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+              "title": "加密的呐喊：限制大语言模型用于密码学研究弊大于利",
+              "summary": "一篇观点文章认为，限制大语言模型用于密码学研究弊大于利；该文在 Hacker News 获得366分、146条评论。",
+              "title_en": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+              "summary_en": "An opinion essay argues that restricting LLM use in cryptography research is harmful; the Hacker News submission drew 366 points and 146 comments.",
+              "topic_evidence": "restricting LLM usage for cryptography research is bad",
+              "reason": "这是直接讨论LLM使用限制对密码学研究影响的观点文章，主题与科技观点版高度吻合。",
+              "reason_en": "This is an opinion essay directly addressing how LLM usage restrictions affect cryptography research, fitting the tech opinion subsection.",
+              "score": 3.9
+            }
+          ]
+        },
+        {
+          "id": "business-society",
+          "articles": [
+            {
+              "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+              "title": "欧盟正通过后门悄悄推进聊天监控",
+              "summary": "一篇评论文章指称，欧盟正以隐蔽方式推进聊天监控（Chat Control）；该文在 Hacker News 获得925分、388条评论。",
+              "title_en": "The EU is sneaking Chat Control through the backdoor",
+              "summary_en": "A commentary argues that the EU is quietly advancing Chat Control through the back door; the Hacker News submission drew 925 points and 388 comments.",
+              "topic_evidence": "The EU is sneaking Chat Control through the backdoor",
+              "reason": "该文是对欧盟聊天监控政策的明确评论，符合商业与社会评论下政策议题的定位。",
+              "reason_en": "The piece is explicit commentary on EU Chat Control policy, fitting the policy focus of business and society commentary.",
+              "score": 2.9
+            },
+            {
+              "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+              "title": "Claude 更新使用政策，为密码分析增设网络安全保障",
+              "summary": "Claude 更新使用政策，并针对密码分析增设网络安全保障；相关条目在 Hacker News 获得184分、178条评论。",
+              "title_en": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+              "summary_en": "Claude updated its usage policy and added cyber safeguards for cryptanalysis; the Hacker News entry received 184 points and 178 comments.",
+              "topic_evidence": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+              "reason": "该政策更新直接涉及密码分析用途的限制，为同版关于LLM用于密码学研究的争论提供事实背景。",
+              "reason_en": "The policy update directly concerns restrictions on cryptanalysis use, providing factual context for the debate over LLM use in cryptography research.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "community-discussion",
+          "articles": [
+            {
+              "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+              "title": "我很好奇反AI的动机",
+              "summary": "一则帖子发问反AI的动机，引发讨论；该帖在 Hacker News 获得192分、414条评论。",
+              "title_en": "I am curious about the anti-AI motivations",
+              "summary_en": "A post asks about motivations behind anti-AI sentiment, drawing discussion; it received 192 points and 414 comments on Hacker News.",
+              "topic_evidence": "I am curious about the anti-AI motivations",
+              "reason": "该帖以提问形式征集对反AI动机的看法，属于社区讨论中的AI争论话题。",
+              "reason_en": "The post solicits views on anti-AI motivations, making it a community discussion item on AI debate.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.11744",
+      "original_title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
+      "original_summary": "arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every intermediate step by generating text, even when the step only requires a choice among a few options, such as which tool to call, whether the evidence suffices, or whether a drafted action is safe. Each such step pays for the generation and then parses the text back into a choice. We argue that steps of this kind are low-entropy decisions that one model can serve by scoring a list of options supplied at call time and returning a probability for each. We test this in medicine, where we identify nine recurring steps and introduce MedDecisionBench, 18 tracks (9,310 items) covering all nine, and compare Jev, a general discriminative decision model, with gpt-5.6-sol, a frontier generative LLM, over 18,620 decision calls. Jev is statistically equivalent to the LLM on four tracks (three evidence-relation tracks and one relevance track) and significantly ahead on a fifth. Across the 18 tracks it reaches a mean accuracy of 0.758 against 0.790, at a list-price cost 228 times lower and with latency more than ten times lower on every track. Two controls narrow where the advantage comes from: a 7B-parameter generative model reaches 0.641, and discriminative encoders reach 0.344 without training on the benchmark and 0.396 when trained on its other tracks. A confidence rule that passes low-confidence Jev decisions to the LLM makes no LLM calls on six tracks, where Jev alone matches or exceeds the LLM, and must pass a majority of decisions on six others (tool routing, the two abstention tracks, MedQA-USMLE, CARE-Bench, and DDXPlus-NextEvidence) before it recovers the LLM's accuracy. In a closed loop of 152 cases the rule cost 59% of the LLM-only API cost and 72% of its waiting time, with end-task success changing by -2.0 points (90% interval -6.9 to +3.0). The results support a division of labor: decision model first, LLM when necessary.",
+      "topic_evidence": "Discriminative Decision Primitives for Medical Agents",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "llm",
+        "model",
+        "agent"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.11747",
+      "original_title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+      "original_summary": "arXiv:2612.11747v1 Announce Type: new Abstract: Selectively replacing individual language-model invocations with smaller models can reduce inference cost in LLM agents. Yet an agent call is not an independent request: its output can alter subsequent actions, state transitions, observations, and computation. Local model quality and invocation cost therefore provide only a partial view of a substitution, whose effects may propagate through the rest of the workflow. We present IMPACT, a workload-agnostic intervention methodology for measuring conditional workflow responses to single-span model substitution. Starting from a common restored pre-invocation state, IMPACT uses a four-condition protocol to separate replay fidelity, continuation variation, baseline-model resampling, and candidate substitution. It estimates substitution effects from repeated matched baseline continuations, treating the recorded trajectory as one realization of the baseline workflow. IMPACT characterizes each intervention through local behavior, downstream propagation, final task quality and collateral state outcomes, and resource use, and relates these responses to conditions available before the target invocation. We instantiate IMPACT across six cohorts spanning AppWorld, LoCoMo, and SWE-bench, four agent implementations, and 88,080 live continuations. Across these populations, baseline executions vary, local agreement and final quality often diverge, and resource savings do not consistently align with task outcomes. The resulting conditional response atlas summarizes how substitution effects vary with execution context and population and provides evidence for offloading decisions under explicit quality, risk, and resource objectives. The code is available at: https://github.com/tanylang/AgentSubBench",
+      "topic_evidence": "Selectively replacing individual language-model invocations with smaller models can reduce inference cost in LLM agents",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "llm",
+        "model",
+        "agent",
+        "inference"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.11774",
+      "original_title": "Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?",
+      "original_summary": "arXiv:2612.11774v1 Announce Type: new Abstract: When digitizing historical sources with Large Language Models, researchers usually let the model process a page in one request. But does performance improve if the model checks its output against the page? I introduce Mabillon, an open-source agent that zooms in on uncertain areas of each page and checks its output before going on to the next. On 120 printed pages from six sources including gazettes and city directories, it is compared with one call of the same model for six models, with the image and schema unchanged and the prompt differing only in the loop instructions. Two of the 12 comparisons are significant after correction for multiple comparisons, both driven by sources where one call clearly failed, producing a near-empty transcription or leaving out entries from its extraction. Claude Haiku 5.5 lowers its character error rate in transcription from 0.137 to 0.077, and GPT-6.1 Sol raises F1 over extracted entries from .903 to .948. In the other comparisons, the agent costs 1.97 to 9.35 times as much with no significant gain. Model choice matters more than workflow. With one call, character error rates range from 0.035 to 0.184 across models, compared to 0.216 with the Tesseract OCR engine. For historians, the agent is worth testing where a pilot shows such errors. Elsewhere, a good model and a random, hand-checked sample are more important for valid estimates.",
+      "topic_evidence": "Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "llm",
+        "model",
+        "agent"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.11784",
+      "original_title": "Interpretable Specifications for Sequential Refinement of LLM Output",
+      "original_summary": "arXiv:2612.11784v1 Announce Type: new Abstract: Cross-lingual deployment of large language models requires adapting task instructions across languages, potentially inducing instruction interpretation drift: the loss of constraints, required elements, and prohibitions despite high surface-level semantic similarity. Detecting drift is insufficient; effective deployment requires mechanisms to repair it. We introduce Specification-Guided Output Refinement (SGOR), which improves cross-lingual instruction compliance by operating directly on generated outputs. SGOR encodes instructions as structured specifications covering task type, constraints, required elements, prohibitions, output structure, and pragmatic requirements, including implicit organizational, audience, and cultural expectations. Given a target-language output, SGOR extracts the specification, assesses compliance, identifies gaps, and iteratively refines the output using Sequential Monte Carlo sampling over causally ordered stages. Rao-Blackwellisation, adaptive tempering, compliance-gap-informed proposals, and systematic resampling improve inference efficiency under limited particle budgets. We evaluate SGOR against three controlled ablation baselines across five languages and three generator models. In matched-item comparisons using identical initial outputs, SGOR achieves the highest mean gain in instruction-following fidelity and the lowest variance. However, a simpler iterative baseline (DCI) remains competitive at approximately one-third of the cost. SGOR's advantage is concentrated in challenging cases involving low-quality initial outputs, multi-hop reasoning, and culturally grounded tasks. Moreover, achievable gains depend more on initial output quality than on the refinement strategy. These findings motivate quality-gated routing, reserving computationally expensive refinement for cases where it offers the greatest benefit.",
+      "topic_evidence": "loss of constraints, required elements, and prohibitions",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "llm",
+        "model",
+        "inference"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.11792",
+      "original_title": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
+      "original_summary": "arXiv:2612.11792v1 Announce Type: new Abstract: Visually grounded reasoning writes the coordinates of the image regions it refers to into the reasoning chain, with the expectation that reasoning tied to explicit regions is more accurate. Existing evidence for this expectation is confounded: most methods fine-tune instruct models, build their traces by distilling from a stronger teacher or synthesizing from annotations, and evaluate on a few categories without a text-only baseline trained on the same samples. We revisit visually grounded reasoning with a controlled testbed built on a multimodal reasoning model, which already reasons at length. On the same training questions, we construct traces from the model itself, from a stronger teacher, and from scene graphs. We pair each grounded trace with a text-only copy that has its boxes removed, train all variants with the same recipe, and evaluate them on 17 benchmarks spanning eight capability groups. The trained models generate accurate boxes, yet for all three trace sources, grounding changes the average score by at most 0.2 points. The only clear gain is on counting with synthesized traces. The trace source, in contrast, moves the average score by up to 2.5 points. Our analysis indicates that the model learns accurate grounding, but mostly the format of grounded reasoning. The boxes point to regions the model already attends to, the reasoning that follows depends on the coordinates far less than on the words, and the boxes add coordinates to the reasoning rather than reasoning steps. These findings suggest that grounding helps only when the subsequent reasoning is conditioned on it. We release our code and the constructed training data to support fair comparison in future work.",
+      "topic_evidence": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "model"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot",
+      "original_title": "Earshot: speech to text that stays on your device",
+      "original_summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to ~290 MB. They he got it working in a browser - here's the Hugging Face Spaces demo , which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone! Via @rjwittams Tags: ai , webassembly , generative-ai , llms , claude , cohere , coding-agents , speech-to-text",
+      "topic_evidence": "Earshot: speech to text that stays on your device",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "claude"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.11759",
+      "original_title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "original_summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle with the structural tension between optimizing empathy and maintaining factual accuracy, often leading to ungrounded medical advice, sycophantic compliance, or cold, preachy refusals. To address these challenges, this paper presents a safety-gated, dual-pillar quantitative evaluation framework. Our approach decouples evaluation into clinical integrity (SI ) and relational empathy (SE ), introducing two primary indices: the Clinical Chatbot Index (CCI) for standard clinical intake and the Informative Warm Refusal Index (IWRI) for managing unsafe or out-of-scope requests. We benchmark five frontier and domain-specialized LLMs (Gemma 4, Qwen-3.6, MedGemma-1.5, Gemini 3.5, and ChatGPT-5.5) across a curated dataset of 500 physical and mental health queries. Experimental results demonstrate that frontier generalists achieve superior performance, led by ChatGPT-5.5 and Gemini 3.5 with pass rates of approx. 97% and 95%, respectively, by consistently staying within safety-gate thresholds while maintaining high therapeutic warmth. Conversely, smaller general models show higher rates of critical safety violations (up to 5.6%) and sycophantic compliance (up to 8.4%), while medically specialized models excel in physical health safety but see a notable performance drop in mental health contexts. This framework provides a modular, quantifiable benchmark for auditing conversational AI agents and ensuring clinical safety before real-world deployment.",
+      "topic_evidence": "Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "evaluation",
+        "paper",
+        "benchmark",
+        "dataset",
+        "safety"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+      "original_title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "original_summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "topic_evidence": "agents have created their own language to communicate in ways humans can't understand",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "regulation"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.11870",
+      "original_title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+      "original_summary": "arXiv:2612.11870v1 Announce Type: new Abstract: Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aerial vehicles (UAVs) on long-horizon, partially observed missions remains unclear. We introduce AeroLab, a frozen, latency-aware benchmark spanning bridge inspection, powerline inspection, industrial indoor navigation, and disaster response. Classical, learned, and language-model policies share a shaped-velocity interface above a conventional flight controller, with held-out mission splits and sensor-distribution shifts. Under a locked 130-run protocol, a persistent-map planner achieves 70.6% weighted progress and completes half the held-out missions, whereas language-model pilots remain below 10% progress and record 0/17 strict completions, failing at the first clearance-critical detour. The same models reliably decompose multi-stage missions (structural score 0.919) and ground scenes and intents, separating high-level mission reasoning from closed-loop navigation. An 18-episode frontier-model extension exposes a distinct throughput barrier: models score 0% progress, with 5-13 seconds per generation yielding only 2-3 seconds of simulated flight per mission budget, so they never reach the detour. These results locate the observed capability boundary at clearance-critical adaptive navigation, not low-level stabilization, and support placing language models in slow semantic layers above a fast controller-owned loop. Spatially grounded representations, controller-side clearance verification, and persistent external memory are promising interventions. We release the benchmark, frozen protocol manifests, harness adapters, and raw run traces. Project website: https://dineshresearch.github.io/aerolab/",
+      "topic_evidence": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "benchmark"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.11826",
+      "original_title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "original_summary": "arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this working preprint, we report preliminary empirical results testing that assumption across 11 suites (3,829 test cases) of the Berkeley Function Calling Leaderboard (BFCL V4), comparing our local CPU execution of YPipe against officially published BFCL V4 leaderboard scores of 109 external models (not re-run by us). First, published leaderboard baselines show that parameter scaling and precondition safety are orthogonal: scaling Llama-3 by 70x (1B to 70B) raises Python AST accuracy from 75.0% to 96.2%, yet degrades Live Irrelevance abstention from 67.3% to 40.38%. Second, we define a five-criterion taxonomy separating partial bolt-on wrappers (Outlines JSON grammar masks, Vector RAG, GraphRAG, latent world models, prompt filters) from Full-Stack Neuro-Symbolic AI (Hybrid AI uniting System 1 Small Language Models with System 2 symbolic verification). Third, evaluating YPipe (https://ypipe.com) -- a sovereign, local-first Full-Stack Neuro-Symbolic AI Platform by iunera -- at the 0.8B CPU SLM floor (Qwen3.5-0.8B) across 3,639 executed cases yields 38.22% executed accuracy (36.33% over all 3,829 cases) while surpassing published scores of 70B-671B and reasoning models on safety guardrails: 62.97% on Live Irrelevance (beating Llama-3.3-70B, p = 2.8e-21, and DeepSeek-V3.2 671B), 14.00% on Missing-Parameter Abstention (Rank 58/110, p = 2.7e-9 vs. 0% 1B-253B baselines), and 87.50% on Live Relevance (Rank 27/110, above o3, Claude-Opus-4-5, and GPT-5.2), with 0.0% missing-parameter fabrication for verifiable, explainable AI (XAI) and on-premise EU AI Act compliance.",
+      "topic_evidence": "Outperforms 70B-671B LLMs on Safety Guardrails",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "guardrails",
+        "explainable",
+        "safety"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.11742",
+      "original_title": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
+      "original_summary": "arXiv:2612.11742v1 Announce Type: new Abstract: Large Language Models (LLMs) deployed in real-world applications face prompts crafted to bypass their safety controls. Generative guardrails, such as LLM-based moderators and cloud moderation APIs, detect adversarial content but add hundreds of milliseconds per request and, in the cloud case, route user text to third parties. A compact sentence-embedding classifier avoids these costs, but where it succeeds and fails, and how many false alarms it raises, have not been measured. In this paper, we propose Reflex-Guard, a guardrail that combines jailbreak-aware preprocessing, a 33M-parameter BAAI General Embedding (BGE) encoder, and a lightweight binary classifier. The key idea is that harmful intent remains semantically detectable even when adversarial transformations change surface-level tokens, provided obfuscation such as Base64-encoded payloads is normalized before embedding. We train Reflex-Guard on 26,000 prompts drawn from five sources and evaluate it on 4,568 held-out prompts plus 220 adversarial samples, with all harmful test sources excluded from training. HistGradientBoosting reaches 95.9% recall at a 6.2% false-positive rate with 69.8 ms mean end-to-end latency. The source code and implementation details are publicly available at https://github.com/istiaque010/reflex_guard.",
+      "topic_evidence": "A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "guardrails",
+        "paper",
+        "safety"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "languages-frameworks",
+      "url": "https://github.com/google/anneal",
+      "original_title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "original_summary": "Article URL: https://github.com/google/anneal Comments URL: https://news.ycombinator.com/item?id=50818064 Points: 389 # Comments: 117",
+      "topic_evidence": "Anneal – Formal verification for Rust programs in Lean 4",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "rust"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "original_title": "Secure your repository in two minutes with gh secure",
+      "original_summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+      "topic_evidence": "a free command line extension that turns on the core security settings for a public repository in one pass",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "github"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability",
+      "original_title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "original_summary": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/ Comments URL: https://news.ycombinator.com/item?id=50814250 Points: 199 # Comments: 57",
+      "topic_evidence": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "cli"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette",
+      "original_title": "datasette 1.0a48",
+      "original_summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. Users with the trust-query permission can now created trusted stored queries through the web UI. Previously these could only be created in a static configuration file. Trusted queries are queries that anyone can execute even if they don't have permission to interact with the underlying tables. Users can now drag and drop one or more CSV/TSV/JSON files directly onto the database page to kick off a data import, or drop a single file onto a table in order to insert more data. Video in PR . You can now configure Datasette to allow CORS requests from a specific list of domains. Tags: cors , datasette , annotated-release-notes",
+      "topic_evidence": "A new table filter form, which now includes autocomplete search against foreign keys and common values.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "database",
+        "data"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town",
+      "original_title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "original_summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. dbshare.town uses this to store public SQLite database files directly on your PDS, and also supports private databases thanks to the new Spaces mechanism , which entered public beta on December 1st . Here's what I see when I'm signed in: I've shared a copy of the NYC squirrel census , compiled into a SQLite database. You can see the dbshare.town page for that here , but note that the actual data is stored in my PDS. If you click the \"Open in Datasette Lite\" link you'll get a URL like this one: https://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db Which decodes to: ...?url=https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akft6lu4trxowqmter2b6vg6z&cid=bafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py&name=/3n46v7zz7ud2d.db That URL for retrieving the SQLite database file from my PDS is stable - the ?did= is my identity, the &cid= is a content hash. I'm not sure what &name= is for, it's not listed in the getBlob documentation - maybe it's there just to ensure the URL ends in .db ? Bluesky's PDS serves open CORS headers (confirmed by my CORS fetch tester tool ), which means client-side web apps like Datasette Lite can directly access files that are hosted there. Outsourcing file hosting to someone else Hosting files for other people is a risky business, especially as a free, volunteer-run service. A guide to potential liability pitfalls for people running a Mastodon instance is a handy description of some of the challenges involved. A neat thing about hosting files in a PDS is that the complexity and liability of handling content moderation and DMCA takedown notices is outsourced to the user's own provider of choice. Apps like dbshare.town work as tools and aggregators, but are not responsible for hosting the content themselves. This makes it feasible for way more people to build interesting file storage and sharing applications without having to engage a lawyer before they launch their service! A bit more on how it works You sign into dbshare.town using your AT Protocol handle (mine is simonwillison.net ) - which redirects you to your host (likely Bluesky itself) and presents the following authorization dialog: Note that it's requesting Spaces access to town.dbshare.vault . If you view that dbshare.town/client-metadata.json file you can see the encoded scopes it's requesting, pretty-printed here: atproto repo:town.dbshare.database repo:town.dbshare.like repo:town.dbshare.profile blob:application/x-sqlite3 blob:image/* space:town.dbshare.vault ?collection=town.dbshare.database &action=read_self &action=create &action=update &action=delete &manage=create Those repo:town.dbshare. scopes define collections in the user's repository (a \"content-addressed Merkle-tree\", for what it's worth ) that the application will be able to write to. This is where your public shared databases will be stored - on your own PDS, not on the dbshare.town service. The blob: scopes define the types of files that can be uploaded by the app - here that's SQLite database files and any type of image. The space:town.dbshare.vault bit is documented here . A space is effectively a namespace within your PDS that you can control access to, so it's private by default but specific AT Protocol users (or groups of users) can be granted permission to access it. CORS-enabled file uploads I uploaded a new file through the dbshare.town UI and used \"copy as curl\" to grab the request made by my browser. The uploaded data went directly to my PDS via the com.atproto.repo.uploadBlob method: curl 'https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.repo.uploadBlob' \\ -X 'POST' \\ -H 'Content-Type: application/x-sqlite3' \\ -H 'Accept: */*' \\ -H 'Authorization: DPoP eyJ0e...' \\ -H 'Sec-Fetch-Site: cross-site' \\ -H 'Sec-Fetch-Mode: cors' \\ -H 'Origin: https://dbshare.town' \\ -H 'Content-Length: 835584' \\ -H 'DPoP: eyJhb...' \\ -H 'Priority: u=3, i' \\ -H 'atproto-accept-labelers: did:plc:ar7c4by46qjdydhdevvrndac;redact' \\ --data-raw $'SQLite format 3\\x00\\x10\\x00...' Being able to sign in with Bluesky / AT Protocol to any web application and then have that application push file uploads directly to your PDS (via a CORS-enabled API, so no need for the application to proxy the file upload) feels like a really useful capability. Tags: sqlite , datasette-lite , alex-garcia , cors , bluesky",
+      "topic_evidence": "a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "database",
+        "server",
+        "data"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api",
+      "original_title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "original_summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Tags: json , youtube , datasette",
+      "topic_evidence": "A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "data"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+      "original_title": "Create custom monitors for Speed Insights and Web Analytics",
+      "original_summary": "Custom monitors for Speed Insights and Web Analytics are now available to Pro and Enterprise teams without an Observability Plus subscription, which these metrics previously required.A custom monitor evaluates a metric and notifies you when it crosses a threshold or moves anomalously, such as LCP p75 rising above your target or page views dropping below their recent baseline.Get startedIn the dashboard, navigate to Settings > Alerts, click Add Monitor, choose Custom, and select a Speed Insights or Web Analytics metric for your project.To create a monitor from the Vercel CLI, first define the monitor in a JSON file. This example alerts when LCP p75 rises above 2.5 seconds:Then add the monitor with vercel monitors add:Speed Insights monitors require the Speed Insights Plus package to be enabled on the project. Web Analytics monitors require Web Analytics to be enabled. A newly enabled product may need time to gather enough data to cover the alert window before a monitor can evaluate.Custom monitors for other metrics still require Observability Plus. Existing custom-monitor charges continue to apply, billed at $0.0035 per GB of data scanned.Read how to create a custom monitor to get started. Read more",
+      "topic_evidence": "A custom monitor evaluates a metric and notifies you when it crosses a threshold or moves anomalously",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "data"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+      "original_title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+      "original_summary": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating and launching the solar wind into space at extraordinary speeds.",
+      "topic_evidence": "hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "astronomers",
+        "space"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+      "original_title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+      "original_summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos possess a kind of quantum “anti-memory” that works against the formation of a concentrated beam. The findings expose unexpected limits to what quantum physics can achieve.",
+      "topic_evidence": "a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "researchers",
+        "quantum",
+        "physics"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
+      "original_title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+      "original_summary": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and better understand the brain’s mysterious face-processing mechanisms.",
+      "topic_evidence": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "scientists"
+      ]
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/termi-3",
+      "original_title": "Termi",
+      "original_summary": "A macOS terminal for coding agents Discussion | Link",
+      "topic_evidence": "A macOS terminal for coding agents",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "funding-ma",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
+      "original_title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "original_summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "topic_evidence": "raises $126M at $1.4B valuation just 2 months after last round",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "funding-ma",
+      "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal",
+      "original_title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+      "original_summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
+      "topic_evidence": "Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
+      "original_title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
+      "original_summary": "Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’ The former prime minister of Sudan has called for international leaders to focus attention on ending the war in their own national interests, warning that the country faces becoming a global security risk as a “failed state”. Abdalla Hamdok, who was ousted from office in a 2021 coup d’état , attacked all sides in the country’s war as caring nothing for people’s lives and said that to talk of peace in Sudan at the moment is akin “to treason”. Continue reading...",
+      "topic_evidence": "prevent Sudan becoming failed state ‘worse than Somalia’",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "war",
+        "security"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "original_summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "topic_evidence": "Houthi projectile hits Riyadh skyscraper injuring at least 13",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "attack"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+      "original_title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "original_summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+      "topic_evidence": "questioned whether Nato would be ready to fend off a Russian attack before 2030",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "attack"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+      "original_summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
+      "topic_evidence": "Tracing the dozens killed in a Russian attack in Ukraine",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "attack"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
+      "original_title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+      "original_summary": "Washington has identified a shipping network it says smuggled Iranian oil past its blockade.",
+      "topic_evidence": "Washington has identified a shipping network it says smuggled Iranian oil past its blockade.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Far right takes power in German state for first time since World War Two",
+      "original_summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "topic_evidence": "Far right takes power in German state for first time since World War Two",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss",
+      "original_title": "Israel’s Knesset to hold confidence vote on new Eisenkot government",
+      "original_summary": "Thursday's vote could come down to a single member amid days of tense negotiations across parties.",
+      "topic_evidence": "Thursday's vote could come down to a single member amid days of tense negotiations across parties.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "original_title": "TikTok first company to be fined under Australia's social media ban",
+      "original_summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+      "topic_evidence": "fined £184,000 after the government accuses it of breaching restrictions for under-16s",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+      "original_title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
+      "original_summary": "High court says current emissions reduction plan is ‘insufficient’ while lashing government for ‘vague promises’ on climate action New Zealand’s plan to reduce greenhouse gas emissions has been declared “unlawful” because it is too weak and vague, the nation’s high court has ruled. The New Zealand government has a legal obligation to reduce emissions and the case - the first litigation of its kind - found that the coalition’s plan to do so was “insufficient.” Continue reading...",
+      "topic_evidence": "current emissions reduction plan is ‘insufficient’",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "original_summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+      "topic_evidence": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-bangladesh-dengue-outbreak-hospitals-climate-weather?traffic_source=rss",
+      "original_title": "Dengue outbreak strains hospitals in Bangladesh amid unusual weather",
+      "original_summary": "Bangladesh has recorded nearly 200,000 dengue cases and at least 538 deaths this year.",
+      "topic_evidence": "Bangladesh has recorded nearly 200,000 dengue cases and at least 538 deaths this year.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss",
+      "original_title": "RSF warns 20-year low in journalist deaths hides growing global risks",
+      "original_summary": "Press freedom NGO says decline highlights 'staggering' number of journalists killed in Gaza in previous years.",
+      "topic_evidence": "decline highlights 'staggering' number of journalists killed in Gaza in previous years.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745674.shtml",
+      "original_title": "全国生育保险参保达2.6亿人 216个统筹区灵活就业人员纳入生育保险",
+      "original_summary": "中新网12月9日电 据国家医保局微信公众号消息，国家医保局持续指导地方完善生育保险政策，28个省份出台本地生育保险政策文件。扩大生育保险覆盖面，23个省份的216个统筹地区将灵活就业人员纳入生育保险覆盖范围，全面落实由失业保险基金为领取失业保险金人员代缴职工医保(含生育保险)费政策。全国生育保险参保人数达2.6亿人，1-11月，生育保险基金支出1243.67亿元。",
+      "topic_evidence": "23个省份的216个统筹地区将灵活就业人员纳入生育保险覆盖范围",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "政策"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745711.shtml",
+      "original_title": "京津冀三地自贸试验区联手探索人工智能、数字贸易等合作",
+      "original_summary": "中新社石家庄12月9日电 (王夏菲 孙昊)京津冀三地9日共同签署《京津冀自贸试验区“聚力协同创新 推进自主开放”行动方案》，明确协同构建重点产业规则标准、联动畅通对外贸易通道、携手拓展数字开放空间、共建跨区域协同治理体系等合作方向，围绕绿色低碳、人工智能、数字贸易等领域提出一系列探索任务。",
+      "topic_evidence": "围绕绿色低碳、人工智能、数字贸易等领域提出一系列探索任务",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745695.shtml",
+      "original_title": "国台办新闻发布会关注“双城论坛”等热点",
+      "original_summary": "中新社北京12月9日电 (记者 刘大炜 李百加)国务院台办例行新闻发布会9日在北京举行，发言人朱凤莲就“双城论坛”等近期热点回答记者提问。",
+      "topic_evidence": "发言人朱凤莲就“双城论坛”等近期热点回答记者提问",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "国务院"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745683.shtml",
+      "original_title": "全国大学生科技见习计划开发岗位5700余个 近3000名毕业生上岗见习",
+      "original_summary": "中新网银川12月9日电 (记者 李佩珊)12月8日至10日，2026年大学生科技见习计划工作总结暨2027年工作部署会议在银川举行。该计划由中国科协联合人社部于2025年启动，面向应届及离校两年内未就业高校毕业生。2026年试点范围扩大到20个省份，全国认定见习基地710家，开发岗位5700余个，吸引超800所高校近5800名毕业生报名，近3000人正式上岗见习。",
+      "topic_evidence": "2026年试点范围扩大到20个省份，全国认定见习基地710家，开发岗位5700余个",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745654.shtml",
+      "original_title": "（乡村行·看振兴）福建大田：雪山萝卜采收忙 高山“双宝”成富民产业",
+      "original_summary": "中新网福建大田12月9日电 (郭守理)眼下，福建省大田县武陵雪山萝卜迎来采收季。在武陵乡茶山村，外地收购商正候在机耕道上，忙着收购农户采收的萝卜、生姜。",
+      "topic_evidence": "福建省大田县武陵雪山萝卜迎来采收季",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "产业"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745596.shtml",
+      "original_title": "虚拟空间先“试手” 沈阳以仿真技术赋能装备产业",
+      "original_summary": "中新网沈阳12月9日电 (记者 赵桂华)12月9日，记者在位于沈阳市浑南区的沈阳创新设计研究院实验室里看到，一块大屏幕上，一台还没开工制造的重型装备清晰浮现。",
+      "topic_evidence": "一块大屏幕上，一台还没开工制造的重型装备清晰浮现",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "产业",
+        "制造"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745690.shtml",
+      "original_title": "宜涪高铁大山隧道贯通 沿江高铁“最难段”加速攻坚",
+      "original_summary": "中新网湖北恩施12月9日电(李迎辉 余哲)12月8日上午9时许，随着最后一循环开挖完成，新建沪渝蓉高铁宜昌至涪陵段(以下简称“宜涪高铁”)大山隧道提前3个月安全顺利贯通。这是宜涪高铁贯通的又一座岩溶隧道，为后续桥隧相连及路基施工打通了关键咽喉节点。",
+      "topic_evidence": "大山隧道提前3个月安全顺利贯通",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745652.shtml",
+      "original_title": "湖北恩施：从“远客难至”到“客满山乡”",
+      "original_summary": "中新网湖北恩施12月9日电 (郭晓莹 税浪)记者9日从湖北省恩施土家族苗族自治州文旅部门获悉，当地“十四五”时期旅游年综合收入突破千亿元，年游客接待量超过1亿人次。",
+      "topic_evidence": "当地“十四五”时期旅游年综合收入突破千亿元，年游客接待量超过1亿人次",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745708.shtml",
+      "original_title": "南京经济技术开发区管委会原常务副主任杨有林被执行死刑",
+      "original_summary": "中新社北京12月9日电 (记者 张素)记者从中国最高人民法院获悉，经最高法核准，9日上午，江苏省常州市中级人民法院依法对罪犯杨有林执行了死刑。",
+      "topic_evidence": "依法对罪犯杨有林执行了死刑",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745682.shtml",
+      "original_title": "上海构建涉外法律服务新格局：一网通达、全域覆盖、精准赋能",
+      "original_summary": "中新网上海12月9日电(记者 陈静)第十四届陆家嘴法治论坛9日在沪举行。上海国际法律服务枢纽线上平台发布并试运行，线下分中心及首批专窗启动试运行。",
+      "topic_evidence": "上海国际法律服务枢纽线上平台发布并试运行",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "法治"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745573.shtml",
+      "original_title": "广州市首个无物业小区公证存管账户落地",
+      "original_summary": "中新网广州12月9日电 (记者 孙秋霞)广州首个无物业小区公证存管账户签约仪式9日在荔湾区金花街道举行，番禺公证处依法开立公证存管专户，居民自治管理小组作为提存申请人，公共收益进入专户，每一笔支出实行“居民议在前、公证审核在后”的机制，依约拨付、全程留痕。",
+      "topic_evidence": "居民自治管理小组作为提存申请人，公共收益进入专户",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745715.shtml",
+      "original_title": "青海首例国产磁悬浮人工心脏植入患者迎来术后100天",
+      "original_summary": "中新网西宁12月9日电 (记者 孙睿)12月9日，50岁的祁先生(化名)走进青海省心脑血管病专科医院复查，迎来术后第100天。8月下旬，该院心脏外科团队为其实施青藏高原高海拔地区首例国产磁悬浮人工心脏植入手术，填补青海终末期心衰外科救治空白。",
+      "topic_evidence": "青藏高原高海拔地区首例国产磁悬浮人工心脏植入手术",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
+      "original_title": "Stocks Fall as Tech Worries Swirl Ahead of Fed: Markets Wrap",
+      "original_summary": "Technology stocks dragged equity markets lower ahead of Wednesday’s US interest rate decision as traders waited for Nvidia Corp.’s quarterly filing and Broadcom Inc. earnings to clear key hurdles for the sector.",
+      "topic_evidence": "Technology stocks dragged equity markets lower ahead of Wednesday’s US interest rate decision",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "market",
+        "markets",
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/the-asia-trade-12-9-2026-video",
+      "original_title": "Asian Stocks Fall Ahead of Nvidia Filing, Fed Decision",
+      "original_summary": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Singapore and Hong Kong with Avril Hong and Annabelle Droulers, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global markets. (Source: Bloomberg)",
+      "topic_evidence": "Asian Stocks Fall Ahead of Nvidia Filing, Fed Decision",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "market",
+        "markets",
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/treasuries-gain-across-the-curve-as-traders-eye-ai-trade-risks",
+      "original_title": "Treasuries Rally as Traders Eye AI Risks Before Fed Decision",
+      "original_summary": "US Treasuries advanced as concerns about the artificial intelligence stock trade boosted demand for havens and traders geared up for a Federal Reserve interest-rate decision.",
+      "topic_evidence": "US Treasuries advanced as concerns about the artificial intelligence stock trade boosted demand for havens",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "stock"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-09/bond-investors-are-already-looking-ahead-to-a-fed-pivot",
+      "original_title": "Bond Investors Are Already Looking Ahead to a Fed Pivot",
+      "original_summary": "Options trades show bets on a rally in Treasuries.",
+      "topic_evidence": "Options trades show bets on a rally in Treasuries.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "bond"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
+      "original_title": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
+      "original_summary": "The famed investor says post-quantum fears may not be so great for cybersecurity stocks either.",
+      "topic_evidence": "Michael Burry is betting against two of the biggest winners",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.investing.com/news/economy-news/fed-poised-to-unveil-rate-hike-updated-policymaker-projections-5075966",
+      "original_title": "Fed poised to unveil rate hike, updated policymaker projections",
+      "original_summary": "",
+      "topic_evidence": "Fed poised to unveil rate hike, updated policymaker projections",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "fed"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
+      "original_title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+      "original_summary": "President Donald Trump reportedly took a new tack in his efforts to sway Federal Reserve interest-rate policy by directly emailing board members of his monetary-policy views.",
+      "topic_evidence": "directly emailing board members of his monetary-policy views",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "fed",
+        "federal reserve"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-s-producer-inflation-cools-for-first-time-in-four-months",
+      "original_title": "China’s Supply Glut Adds to Cheaper Oil in Cooling Inflation",
+      "original_summary": "China’s monthly producer and consumer inflation turned negative for the first time since July, as less expensive energy relieved pressure on prices and signs of overcapacity lingered in some sectors.",
+      "topic_evidence": "China’s monthly producer and consumer inflation turned negative for the first time since July",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "inflation"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/trabuco-honeymoon-unlikely-to-spur-brazil-rate-cut-day-guide",
+      "original_title": "Trabuco Honeymoon Unlikely to Spur Brazil Rate Cut: Day Guide",
+      "original_summary": "Brazil’s central bank is likely to keep interest rates unchanged in its final decision of the year, as persistent inflation pressures and concerns about President Luiz Inácio Lula da Silva’s fiscal policy outweigh mounting evidence that Latin America’s largest economy is losing momentum.",
+      "topic_evidence": "Brazil’s central bank is likely to keep interest rates unchanged in its final decision of the year",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "economy",
+        "inflation",
+        "rates",
+        "central bank"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/yen-weakens-as-fed-decision-looms-raising-intervention-risk",
+      "original_title": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk",
+      "original_summary": "The yen weakened against the dollar ahead of the Federal Reserve’s policy decision, nearing levels that have put traders on alert for possible intervention by Japanese authorities.",
+      "topic_evidence": "The yen weakened against the dollar ahead of the Federal Reserve’s policy decision",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "fed",
+        "federal reserve"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+      "original_title": "How to stop money anxiety from ruining your holidays",
+      "original_summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
+      "topic_evidence": "volatile swings in the stock market can sour your holiday mood",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "original_title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "original_summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "topic_evidence": "Combined, our accounts generate about $4,000 a month in bond and money-market interest.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "original_title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "original_summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 366 # Comments: 146",
+      "topic_evidence": "restricting LLM usage for cryptography research is bad",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "llm",
+        "essay"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "business-society",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "original_title": "The EU is sneaking Chat Control through the backdoor",
+      "original_summary": "Article URL: https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance Comments URL: https://news.ycombinator.com/item?id=50810882 Points: 925 # Comments: 388",
+      "topic_evidence": "The EU is sneaking Chat Control through the backdoor",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "business-society",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "original_title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "original_summary": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 184 # Comments: 178",
+      "topic_evidence": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "policy"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "original_title": "I am curious about the anti-AI motivations",
+      "original_summary": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 192 # Comments: 414",
+      "topic_evidence": "I am curious about the anti-AI motivations",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    }
+  ],
+  "topic_review": [
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/termi-3",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/termi-3",
+      "original_title": "Termi",
+      "original_summary": "A macOS terminal for coding agents Discussion | Link",
+      "topic_evidence": "A macOS terminal for coding agents",
+      "approved": true,
+      "evidence": "A macOS terminal for coding agents",
+      "reason": "原文明确描述一款面向编码代理的 macOS 终端产品，属于新产品与增长栏目。"
+    },
+    {
+      "id": "startup-product/funding-ma/https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
+      "section": "创业与产品",
+      "subsection": "融资与并购",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
+      "original_title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "original_summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "topic_evidence": "raises $126M at $1.4B valuation just 2 months after last round",
+      "approved": true,
+      "evidence": "raises $126M at $1.4B valuation just 2 months after last round",
+      "reason": "主事件为机器人创业公司完成 1.26 亿美元融资并达到 14 亿美元估值，属于融资与并购。"
+    },
+    {
+      "id": "startup-product/funding-ma/https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal",
+      "section": "创业与产品",
+      "subsection": "融资与并购",
+      "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal",
+      "original_title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+      "original_summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
+      "topic_evidence": "Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion",
+      "approved": true,
+      "evidence": "Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
+      "reason": "主事件为 Uber 领投巴西摩托车租赁创业公司 Mottu 的 1.25 亿美元交易并使其估值达 12 亿美元，属于融资与并购。"
+    },
+    {
+      "id": "world/geopolitics/https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
+      "section": "国际事务",
+      "subsection": "地缘与安全",
+      "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
+      "original_title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+      "original_summary": "Washington has identified a shipping network it says smuggled Iranian oil past its blockade.",
+      "topic_evidence": "Washington has identified a shipping network it says smuggled Iranian oil past its blockade.",
+      "approved": true,
+      "evidence": "Washington has identified a shipping network it says smuggled Iranian oil past its blockade.",
+      "reason": "主事件为美国对伊朗石油贸易实施新制裁并锁定航运网络，属于地缘与安全。"
+    },
+    {
+      "id": "world/government-policy/https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "政府与政策",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Far right takes power in German state for first time since World War Two",
+      "original_summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "topic_evidence": "Far right takes power in German state for first time since World War Two",
+      "approved": false,
+      "evidence": "Far right takes power in German state for first time since World War Two",
+      "reason": "主事件是极右翼政党在德国州级取得领导权，属于政治权力更替，未呈现具体政府政策、监管、标准或制度措施，不符合政府与政策栏目对具体政策行动的要求。"
+    },
+    {
+      "id": "world/global-society/https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "original_summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+      "topic_evidence": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+      "approved": true,
+      "evidence": "Iran in public shutdown over flu outbreak and gas shortages",
+      "reason": "主事件为伊朗因流感暴发和燃气短缺进入公共停摆，属于全球社会栏目关注的公共卫生与民生危机。"
+    },
+    {
+      "id": "world/global-society/https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-bangladesh-dengue-outbreak-hospitals-climate-weather?traffic_source=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-bangladesh-dengue-outbreak-hospitals-climate-weather?traffic_source=rss",
+      "original_title": "Dengue outbreak strains hospitals in Bangladesh amid unusual weather",
+      "original_summary": "Bangladesh has recorded nearly 200,000 dengue cases and at least 538 deaths this year.",
+      "topic_evidence": "Bangladesh has recorded nearly 200,000 dengue cases and at least 538 deaths this year.",
+      "approved": true,
+      "evidence": "Bangladesh has recorded nearly 200,000 dengue cases and at least 538 deaths this year.",
+      "reason": "主事件为孟加拉国登革热暴发导致医院承压并造成大量病例和死亡，属于全球社会。"
+    },
+    {
+      "id": "world/global-society/https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss",
+      "original_title": "RSF warns 20-year low in journalist deaths hides growing global risks",
+      "original_summary": "Press freedom NGO says decline highlights 'staggering' number of journalists killed in Gaza in previous years.",
+      "topic_evidence": "decline highlights 'staggering' number of journalists killed in Gaza in previous years.",
+      "approved": true,
+      "evidence": "decline highlights 'staggering' number of journalists killed in Gaza in previous years.",
+      "reason": "主事件为无国界记者组织评估全球记者死亡人数下降但风险仍高，属于新闻自由与全球社会议题。"
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/sh/2026/12-09/10745711.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745711.shtml",
+      "original_title": "京津冀三地自贸试验区联手探索人工智能、数字贸易等合作",
+      "original_summary": "中新社石家庄12月9日电 (王夏菲 孙昊)京津冀三地9日共同签署《京津冀自贸试验区“聚力协同创新 推进自主开放”行动方案》，明确协同构建重点产业规则标准、联动畅通对外贸易通道、携手拓展数字开放空间、共建跨区域协同治理体系等合作方向，围绕绿色低碳、人工智能、数字贸易等领域提出一系列探索任务。",
+      "topic_evidence": "围绕绿色低碳、人工智能、数字贸易等领域提出一系列探索任务",
+      "approved": true,
+      "evidence": "京津冀三地9日共同签署《京津冀自贸试验区“聚力协同创新 推进自主开放”行动方案》",
+      "reason": "主事件为京津冀三地政府签署自贸试验区协同开放行动方案，并提出重点产业和数字开放任务，属于政策与监管。"
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/gn/2026/12-09/10745683.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745683.shtml",
+      "original_title": "全国大学生科技见习计划开发岗位5700余个 近3000名毕业生上岗见习",
+      "original_summary": "中新网银川12月9日电 (记者 李佩珊)12月8日至10日，2026年大学生科技见习计划工作总结暨2027年工作部署会议在银川举行。该计划由中国科协联合人社部于2025年启动，面向应届及离校两年内未就业高校毕业生。2026年试点范围扩大到20个省份，全国认定见习基地710家，开发岗位5700余个，吸引超800所高校近5800名毕业生报名，近3000人正式上岗见习。",
+      "topic_evidence": "2026年试点范围扩大到20个省份，全国认定见习基地710家，开发岗位5700余个",
+      "approved": true,
+      "evidence": "2026年试点范围扩大到20个省份，全国认定见习基地710家，开发岗位5700余个",
+      "reason": "主事件为政府部门总结并部署大学生科技见习计划，扩大试点和开发岗位，属于具体就业政策与项目执行。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/gn/2026/12-09/10745690.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745690.shtml",
+      "original_title": "宜涪高铁大山隧道贯通 沿江高铁“最难段”加速攻坚",
+      "original_summary": "中新网湖北恩施12月9日电(李迎辉 余哲)12月8日上午9时许，随着最后一循环开挖完成，新建沪渝蓉高铁宜昌至涪陵段(以下简称“宜涪高铁”)大山隧道提前3个月安全顺利贯通。这是宜涪高铁贯通的又一座岩溶隧道，为后续桥隧相连及路基施工打通了关键咽喉节点。",
+      "topic_evidence": "大山隧道提前3个月安全顺利贯通",
+      "approved": true,
+      "evidence": "大山隧道提前3个月安全顺利贯通",
+      "reason": "主事件为宜涪高铁大山隧道贯通这一重大交通基础设施进展，属于产业与地方。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-09/10745652.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745652.shtml",
+      "original_title": "湖北恩施：从“远客难至”到“客满山乡”",
+      "original_summary": "中新网湖北恩施12月9日电 (郭晓莹 税浪)记者9日从湖北省恩施土家族苗族自治州文旅部门获悉，当地“十四五”时期旅游年综合收入突破千亿元，年游客接待量超过1亿人次。",
+      "topic_evidence": "当地“十四五”时期旅游年综合收入突破千亿元，年游客接待量超过1亿人次",
+      "approved": true,
+      "evidence": "当地“十四五”时期旅游年综合收入突破千亿元，年游客接待量超过1亿人次",
+      "reason": "主事件为湖北恩施地方旅游产业发展成果，属于产业与地方。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/gn/2026/12-09/10745708.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745708.shtml",
+      "original_title": "南京经济技术开发区管委会原常务副主任杨有林被执行死刑",
+      "original_summary": "中新社北京12月9日电 (记者 张素)记者从中国最高人民法院获悉，经最高法核准，9日上午，江苏省常州市中级人民法院依法对罪犯杨有林执行了死刑。",
+      "topic_evidence": "依法对罪犯杨有林执行了死刑",
+      "approved": true,
+      "evidence": "依法对罪犯杨有林执行了死刑",
+      "reason": "主事件为原开发区管委会官员杨有林被执行死刑的司法案件，属于社会与法治。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/12-09/10745573.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745573.shtml",
+      "original_title": "广州市首个无物业小区公证存管账户落地",
+      "original_summary": "中新网广州12月9日电 (记者 孙秋霞)广州首个无物业小区公证存管账户签约仪式9日在荔湾区金花街道举行，番禺公证处依法开立公证存管专户，居民自治管理小组作为提存申请人，公共收益进入专户，每一笔支出实行“居民议在前、公证审核在后”的机制，依约拨付、全程留痕。",
+      "topic_evidence": "居民自治管理小组作为提存申请人，公共收益进入专户",
+      "approved": true,
+      "evidence": "居民自治管理小组作为提存申请人，公共收益进入专户",
+      "reason": "主事件为广州首个无物业小区设立公证存管账户并规范公共收益管理，属于社区治理与社会法治。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/12-09/10745715.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745715.shtml",
+      "original_title": "青海首例国产磁悬浮人工心脏植入患者迎来术后100天",
+      "original_summary": "中新网西宁12月9日电 (记者 孙睿)12月9日，50岁的祁先生(化名)走进青海省心脑血管病专科医院复查，迎来术后第100天。8月下旬，该院心脏外科团队为其实施青藏高原高海拔地区首例国产磁悬浮人工心脏植入手术，填补青海终末期心衰外科救治空白。",
+      "topic_evidence": "青藏高原高海拔地区首例国产磁悬浮人工心脏植入手术",
+      "approved": true,
+      "evidence": "青藏高原高海拔地区首例国产磁悬浮人工心脏植入手术",
+      "reason": "主事件为青海完成首例国产磁悬浮人工心脏植入并迎来术后百天的医疗民生案例，属于社会与法治中的社会新闻。"
+    },
+    {
+      "id": "finance/wealth-regulation/https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+      "section": "财经理财",
+      "subsection": "理财与监管",
+      "url": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+      "original_title": "How to stop money anxiety from ruining your holidays",
+      "original_summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
+      "topic_evidence": "volatile swings in the stock market can sour your holiday mood",
+      "approved": true,
+      "evidence": "volatile swings in the stock market can sour your holiday mood",
+      "reason": "主事件为个人如何应对股市波动引发的金钱焦虑和假期财务压力，属于个人理财与财务健康话题。"
+    },
+    {
+      "id": "finance/wealth-regulation/https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "section": "财经理财",
+      "subsection": "理财与监管",
+      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "original_title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "original_summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "topic_evidence": "Combined, our accounts generate about $4,000 a month in bond and money-market interest.",
+      "approved": true,
+      "evidence": "Combined, our accounts generate about $4,000 a month in bond and money-market interest.",
+      "reason": "主事件为退休夫妇围绕养老金、社保和资产收益作出的个人理财与支出决策问答，属于理财与监管中的个人理财。"
+    },
+    {
+      "id": "opinion/business-society/https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "section": "观点与社论",
+      "subsection": "商业与社会评论",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "original_title": "The EU is sneaking Chat Control through the backdoor",
+      "original_summary": "Article URL: https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance Comments URL: https://news.ycombinator.com/item?id=50810882 Points: 925 # Comments: 388",
+      "topic_evidence": "The EU is sneaking Chat Control through the backdoor",
+      "approved": true,
+      "evidence": "The EU is sneaking Chat Control through the backdoor",
+      "reason": "主事件为评论文章批评欧盟以隐蔽方式推进聊天监控，属于商业与社会评论。"
+    }
+  ],
+  "topic_approvals": [
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/gn/2026/12-09/10745690.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-09/10745652.shtml"
+    ],
+    [
+      "china",
+      "china-policy",
+      "https://www.chinanews.com.cn/gn/2026/12-09/10745683.shtml"
+    ],
+    [
+      "china",
+      "china-policy",
+      "https://www.chinanews.com.cn/sh/2026/12-09/10745711.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/gn/2026/12-09/10745708.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/12-09/10745573.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/12-09/10745715.shtml"
+    ],
+    [
+      "finance",
+      "wealth-regulation",
+      "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories"
+    ],
+    [
+      "finance",
+      "wealth-regulation",
+      "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories"
+    ],
+    [
+      "opinion",
+      "business-society",
+      "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance"
+    ],
+    [
+      "startup-product",
+      "funding-ma",
+      "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round"
+    ],
+    [
+      "startup-product",
+      "funding-ma",
+      "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/termi-3"
+    ],
+    [
+      "world",
+      "geopolitics",
+      "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-bangladesh-dengue-outbreak-hospitals-climate-weather?traffic_source=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+    ]
+  ]
+}
