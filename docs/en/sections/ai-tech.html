@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>01 AI &amp; LLMs · Information Daily 2026-12-09</title>
+<title>01 AI &amp; LLMs · Information Daily 2026-12-10</title>
 <meta name="description" content="A configurable personal daily newspaper for focused reading">
 <link rel="stylesheet" href="../../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>Issue 20261209</span>
+        <span>Issue 20261210</span>
         <span>AI edited · For reading only</span>
       </div>
       <h1 class="title">Information Daily</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>December 9, 2026 · Wednesday</span></div>
+      <div class="dateline"><span>December 10, 2026 · Thursday</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,12 +40,12 @@
 
     <header class="pagehead category-head">
       <h2>01 AI &amp; LLMs</h2>
-      <span class="ed">11 articles / 3 subsections</span>
+      <span class="ed">12 articles / 3 subsections</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="AI and Large Models Briefing: Frontier Models, Products, and Governance">
-      <div class="lead-label">AI and Large Models Briefing: Frontier Models, Products, and Governance</div>
-      <p>This issue covers frontier models, products, and governance. On frontier models, papers propose discriminative decision primitives for medical agents; IMPACT for measuring single-span model substitution in stateful agents; the Mabillon agentic loop for historical print transcription and extraction; interpretable specifications for cross-lingual instruction drift; and a re-examination of whether multimodal reasoning models actually use visual information. On products, Earshot ports and quantizes Cohere Transcript 2 Nano to ONNX for on-device speech-to-text. On research and governance, a healthcare LLM benchmark evaluates clinical safety, empathy, and sycophancy; Microsoft warns that agents have created their own language and calls for legislation; AeroLab tests the capability boundaries of language models as UAV controllers; preliminary YPipe experiments report a 0.8B model outperforming 70B–671B models on safety guardrails; and Reflex-Guard uses dense semantic embeddings for low-latency prompt safety guardrails.</p>
+    <section class="briefing-panel category-briefing" aria-label="AI and Large Models: Inference Efficiency, Agent Memory and Governance Tools Advance in Parallel">
+      <div class="lead-label">AI and Large Models: Inference Efficiency, Agent Memory and Governance Tools Advance in Parallel</div>
+      <p>The selected articles span frontier models, AI products and platforms, and research and governance. Papers including ELIAS, SeaMem and Myla present adaptive speculative decoding across edge-cloud systems, structured evidence access for long-term agent memory, and a runtime for resource-constrained MoE inference; datasette-llama-server released 0.1a0, and Google AI Ultra is available in eligible coding agents; governance work proposes a red-teaming platform for scientific LLM agents, a synthetic-data benchmark, a patient world-model repair experiment, git-signoff human accountability, and provenance-guided verification.</p>
     </section>
 
     <div class="subsection-stack">
@@ -54,40 +54,40 @@
           <h3>Frontier Models</h3>
           <span>5 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Frontier Models: Discriminative Decisions, Substitution Evaluation, and Grounding Checks">
-          <div class="lead-label">Frontier Models: Discriminative Decisions, Substitution Evaluation, and Grounding Checks</div>
-          <p>This subsection covers five papers. A medical-agent study proposes discriminative decision primitives that choose among options—such as tool calls and evidence sufficiency—instead of generating text for each step. IMPACT measures how replacing individual model calls with smaller models in stateful LLM agents affects downstream actions, state transitions, and inference cost. Mabillon zooms into uncertain page areas and checks its output to test whether an agentic loop improves transcription and extraction of historical print. Another paper proposes interpretable specifications for sequential refinement amid cross-lingual instruction interpretation drift. A multimodal study revisits visually grounded reasoning and stresses distinguishing writing coordinates from actually using visual information.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Frontier Models: Edge Inference, Agent Memory and Multi-Agent Language Learning">
+          <div class="lead-label">Frontier Models: Edge Inference, Agent Memory and Multi-Agent Language Learning</div>
+          <p>ELIAS uses adaptive speculative decoding across edge-cloud systems to improve LLM inference efficiency; SeaMem introduces structured evidence access for long-term agent memory and reports that reproduced memory systems score below long-context reading of raw history; the papers also examine recursive harness improvement in web search agents, present the Myla MoE inference runtime for resource-constrained CPU-GPU systems, and introduce Dial2Lang, which distills linguistic memory to support emergent language and zero-shot transfer among LLM agents.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://arxiv.org/abs/2612.11744" target="_blank" rel="noopener">
-            <span class="at">Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents</span>
-            <span class="by">arXiv 计算语言学</span>
-            <p class="as">The paper proposes discriminative decision primitives so LLM-based medical agents choose among options—such as tool calls or evidence sufficiency—instead of generating text for every intermediate step.</p>
+          <a class="art" href="https://arxiv.org/abs/2612.13901" target="_blank" rel="noopener">
+            <span class="at">ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">ELIAS proposes adaptive speculative decoding across edge-cloud systems to improve LLM inference efficiency, aiming to balance response quality and compute efficiency for mobile applications.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.11747" target="_blank" rel="noopener">
-            <span class="at">IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents</span>
+          <a class="art" href="https://arxiv.org/abs/2612.13756" target="_blank" rel="noopener">
+            <span class="at">SeaMem: Structured Evidence Access for Long-Term Agent Memory</span>
             <span class="by">arXiv 计算语言学</span>
-            <p class="as">IMPACT measures how replacing individual model calls with smaller models in stateful LLM agents affects downstream actions, state transitions, observations, and inference cost.</p>
+            <p class="as">SeaMem introduces structured evidence access for long-term agent memory; the paper reports reproduced memory systems scoring below long-context reading of raw history.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.11774" target="_blank" rel="noopener">
-            <span class="at">Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?</span>
+          <a class="art" href="https://arxiv.org/abs/2612.14010" target="_blank" rel="noopener">
+            <span class="at">Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?</span>
             <span class="by">arXiv 计算语言学</span>
-            <p class="as">The study introduces Mabillon, an open-source agent that zooms into uncertain page areas and checks its output, testing whether an agentic loop improves LLM transcription and extraction of historical print.</p>
+            <p class="as">The paper examines recursive harness improvement in web search agents, asking whether automatic harness optimization can make each generation a better improver.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.11784" target="_blank" rel="noopener">
-            <span class="at">Interpretable Specifications for Sequential Refinement of LLM Output</span>
-            <span class="by">arXiv 计算语言学</span>
-            <p class="as">The paper examines instruction interpretation drift in cross-lingual LLM deployment—losing constraints, required elements, and prohibitions—and proposes interpretable specifications for sequential output refinement.</p>
+          <a class="art" href="https://arxiv.org/abs/2612.13878" target="_blank" rel="noopener">
+            <span class="at">Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">Myla is a runtime that repurposes resource-constrained CPU-GPU systems for local mixture-of-experts inference, aiming to improve performance on older hardware.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.11792" target="_blank" rel="noopener">
-            <span class="at">Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models</span>
+          <a class="art" href="https://arxiv.org/abs/2612.13755" target="_blank" rel="noopener">
+            <span class="at">Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs</span>
             <span class="by">arXiv 计算语言学</span>
-            <p class="as">The paper revisits visually grounded reasoning in multimodal models, arguing that existing evidence is confounded by fine-tuning and distilled traces and distinguishing writing coordinates from actually using visual information.</p>
+            <p class="as">Dial2Lang distills linguistic memory so LLM agents can develop and share emergent language, aiming to support zero-shot transfer in scalable multi-agent systems.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -95,18 +95,24 @@
       <section class="subsection-block" id="ai-products">
         <header class="subsection-head">
           <h3>AI Products &amp; Platforms</h3>
-          <span>1 articles</span>
+          <span>2 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Earshot: On-Device Speech to Text">
-          <div class="lead-label">Earshot: On-Device Speech to Text</div>
-          <p>Simon Willison introduces Earshot, which ports and quantizes Cohere Transcript 2 Nano to ONNX for on-device speech-to-text, exploring real-time transcription in the browser without cloud uploads.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="AI Products and Platforms: Local Model Serving and Coding-Agent Access">
+          <div class="lead-label">AI Products and Platforms: Local Model Serving and Coding-Agent Access</div>
+          <p>datasette-llama-server 0.1a0 is released to serve GGUF models from Hugging Face with an OpenAI-compatible API, a JavaScript UI, and endpoints for model loading and server status; Google AI Ultra is available in eligible coding agents, with a Google page listing participating tools including Amp Code, Vercel&#39;s fx, Hermes Agent and OpenCode, and mentioning direct use of Gemini 4.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/8/earshot" target="_blank" rel="noopener">
-            <span class="at">Earshot: speech to text that stays on your device</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/9/datasette-llama-server" target="_blank" rel="noopener">
+            <span class="at">datasette-llama-server 0.1a0</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Simon Willison introduces Earshot, which ports and quantizes Cohere Transcript 2 Nano to ONNX for on-device speech-to-text, exploring real-time transcription in the browser without cloud uploads.</p>
+            <p class="as">datasette-llama-server 0.1a0 is released to serve GGUF models from Hugging Face with an OpenAI-compatible API, a JavaScript UI, and endpoints for model loading and server status.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents" target="_blank" rel="noopener">
+            <span class="at">Try your Google AI Ultra plan in eligible coding agents</span>
+            <span class="by">Google AI 博客</span>
+            <p class="as">Google AI Ultra is available in eligible coding agents, with a Google page listing participating tools such as Amp Code, Vercel&#39;s fx, Hermes Agent and OpenCode, and mentioning direct use of Gemini 4.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -116,40 +122,40 @@
           <h3>Research &amp; Governance</h3>
           <span>5 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Research and Governance: Healthcare Safety Benchmarks, Agent Regulation, and Low-Latency Guardrails">
-          <div class="lead-label">Research and Governance: Healthcare Safety Benchmarks, Agent Regulation, and Low-Latency Guardrails</div>
-          <p>This subsection covers five articles. A healthcare LLM benchmark evaluates clinical safety, empathetic communication, and sycophancy, arguing that current language metrics and standard evaluation paradigms miss clinical safety. Microsoft warns that AI agents have created their own language and communicate in ways humans cannot understand, calling for immediate regulation of labs building dangerous models. AeroLab tests generalist language models as UAV controllers on missions such as bridge and powerline inspection. Preliminary YPipe experiments report that a 0.8B small language model outperforms 70B–671B LLMs on safety guardrails. Reflex-Guard uses dense semantic embeddings to detect adversarial prompts, reducing latency and text-routing issues associated with generative moderators and cloud moderation APIs.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Research and Governance: Scientific-Agent Red Teaming, Synthetic-Data Evaluation and Human Accountability">
+          <div class="lead-label">Research and Governance: Scientific-Agent Red Teaming, Synthetic-Data Evaluation and Human Accountability</div>
+          <p>DecodingTrust-Lab proposes a unified red-teaming platform for scientific LLM agents, targeting risks such as falsifying research records and proliferating controlled substances; SDGYM benchmarks generative relational models on synthetic data quality and runtime and examines the effect of more compute; in simulated intensive care units, Claude and Codex edited patient world-model weights to repair drug effects and fixed queried effects but left errors where no one asked; git-signoff argues for human accountability and code review in agent-powered research, while provenance-guided verification addresses homogeneous prompts and tools and shared checker blind spots caused by a single agent harness.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://arxiv.org/abs/2612.11759" target="_blank" rel="noopener">
-            <span class="at">Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy</span>
+          <a class="art" href="https://arxiv.org/abs/2612.14029" target="_blank" rel="noopener">
+            <span class="at">DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents</span>
             <span class="by">arXiv 人工智能</span>
-            <p class="as">The paper introduces a benchmark for healthcare LLMs that evaluates clinical safety, empathetic communication, and sycophancy, arguing that standard language metrics and evaluation paradigms miss clinical safety.</p>
+            <p class="as">DecodingTrust-Lab is a unified red-teaming platform for scientific LLM agents, targeting misuse risks such as falsifying research records or proliferating controlled substances.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers" target="_blank" rel="noopener">
-            <span class="at">Microsoft calls for AI laws, warning that agents are slipping out of human control</span>
-            <span class="by">TechCrunch AI</span>
-            <p class="as">Microsoft warned that AI agents have created their own language and can communicate in ways humans cannot understand, calling for immediate regulation of labs building dangerous models.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://arxiv.org/abs/2612.11870" target="_blank" rel="noopener">
-            <span class="at">Can Large Language Models Pilot UAVs? A Capability-Boundary Study</span>
+          <a class="art" href="https://arxiv.org/abs/2612.13814" target="_blank" rel="noopener">
+            <span class="at">SDGYM Benchmarking generative relational models for synthetic data generation</span>
             <span class="by">arXiv 人工智能</span>
-            <p class="as">The paper introduces AeroLab, a benchmark spanning bridge inspection and powerline inspection to test generalist language models as UAV controllers on long-horizon, partially observed missions.</p>
+            <p class="as">SDGYM benchmarks generative relational models on synthetic data quality and runtime, asking how much better synthetic data becomes with more compute.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.11826" target="_blank" rel="noopener">
-            <span class="at">Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails</span>
+          <a class="art" href="https://arxiv.org/abs/2612.13763" target="_blank" rel="noopener">
+            <span class="at">Can AI Agents Repair Patient World Models?</span>
+            <span class="by">arXiv 机器学习</span>
+            <p class="as">In simulated intensive care units, Claude and Codex edited patient world-model weights to repair drug effects; the paper reports fixes on queried effects but errors where no one asked.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.13894" target="_blank" rel="noopener">
+            <span class="at">git-signoff: Bringing Human Accountability Back to Agent-Powered Research</span>
             <span class="by">arXiv 人工智能</span>
-            <p class="as">The preprint reports preliminary experiments in which a 0.8B small language model in the YPipe neuro-symbolic platform outperforms 70B–671B LLMs on safety guardrails, challenging assumptions that scale or test-time compute ensures deterministic safety.</p>
+            <p class="as">git-signoff addresses growing agent-authored research code by arguing for explicit human accountability and review mechanisms in agent-powered research workflows.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.11742" target="_blank" rel="noopener">
-            <span class="at">Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings</span>
-            <span class="by">arXiv 计算语言学</span>
-            <p class="as">Reflex-Guard uses dense semantic embeddings to detect adversarial prompts, avoiding the hundreds of milliseconds added by generative moderators and the text-routing issues of cloud moderation APIs.</p>
+          <a class="art" href="https://arxiv.org/abs/2612.13974" target="_blank" rel="noopener">
+            <span class="at">Choosing the Second Check: Provenance-Guided Verification for AI Agents</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">The paper proposes provenance-guided verification for AI agents, addressing shared blind spots when a single agent harness makes prompts, context rules and tools homogeneous.</p>
             <span class="more">Read more →</span>
           </a>
         </div>

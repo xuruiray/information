@@ -1,0 +1,2205 @@
+{
+  "date": "2026-12-10",
+  "sections": [
+    {
+      "id": "ai-tech",
+      "subsections": [
+        {
+          "id": "frontier-ai",
+          "articles": [
+            {
+              "url": "https://arxiv.org/abs/2612.13901",
+              "title": "ELIAS：在边缘-云协同中通过自适应推测解码实现高效 LLM 推理",
+              "summary": "论文提出 ELIAS，在边缘-云协同环境中用自适应推测解码提升 LLM 推理效率，试图兼顾移动应用响应质量与计算效率。",
+              "title_en": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+              "summary_en": "ELIAS proposes adaptive speculative decoding across edge-cloud systems to improve LLM inference efficiency, aiming to balance response quality and compute efficiency for mobile applications.",
+              "topic_evidence": "adaptive speculative decoding",
+              "reason": "直接提出 LLM 推理加速方法，属于前沿模型中的推理效率进展。",
+              "reason_en": "Presents a concrete LLM inference acceleration method relevant to frontier-model inference efficiency.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.13756",
+              "title": "SeaMem：面向长期代理记忆的结构化证据访问",
+              "summary": "论文提出 SeaMem，为长期代理设计结构化证据访问记忆系统，并报告现有记忆系统在复现中低于长上下文直接阅读的表现。",
+              "title_en": "SeaMem: Structured Evidence Access for Long-Term Agent Memory",
+              "summary_en": "SeaMem introduces structured evidence access for long-term agent memory; the paper reports reproduced memory systems scoring below long-context reading of raw history.",
+              "topic_evidence": "Structured Evidence Access for Long-Term Agent Memory",
+              "reason": "针对长期代理记忆提出结构化证据访问，属于代理能力与长期记忆研究。",
+              "reason_en": "Introduces structured evidence access for long-term agent memory, directly addressing agent memory capability.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.14010",
+              "title": "改进“改进器”：网络搜索代理中会出现递归框架改进吗？",
+              "summary": "论文研究网页搜索代理的递归框架改进（RHI），考察自动框架优化能否让每一代代理成为更好的改进器。",
+              "title_en": "Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?",
+              "summary_en": "The paper examines recursive harness improvement in web search agents, asking whether automatic harness optimization can make each generation a better improver.",
+              "topic_evidence": "Recursive Harness Improvement (RHI)",
+              "reason": "评估网页搜索代理能否递归改进自身框架，直接考察代理自我改进能力。",
+              "reason_en": "Evaluates whether web-search agents can recursively improve their own harnesses, a concrete agent self-improvement study.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.13878",
+              "title": "Myla：在资源受限 MoE 推理中最大化精简硬件产出",
+              "summary": "论文提出 Myla 运行时，将资源受限的 CPU-GPU 系统用于本地 MoE 推理，以提升旧硬件上的推理吞吐与可用性。",
+              "title_en": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+              "summary_en": "Myla is a runtime that repurposes resource-constrained CPU-GPU systems for local mixture-of-experts inference, aiming to improve performance on older hardware.",
+              "topic_evidence": "Resource-Constrained MoE Inference",
+              "reason": "面向资源受限硬件的 MoE 推理运行时，涉及模型推理系统优化。",
+              "reason_en": "Optimizes MoE inference on resource-constrained hardware, relevant to model inference systems.",
+              "score": 4.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.13755",
+              "title": "Dial2Lang：为 LLM 涌现语言与零样本迁移蒸馏语言记忆",
+              "summary": "论文提出 Dial2Lang，通过蒸馏语言记忆让 LLM 代理发展并共享涌现语言，以支持可扩展多代理系统中的零样本迁移。",
+              "title_en": "Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs",
+              "summary_en": "Dial2Lang distills linguistic memory so LLM agents can develop and share emergent language, aiming to support zero-shot transfer in scalable multi-agent systems.",
+              "topic_evidence": "develop and share emergent language",
+              "reason": "研究 LLM 多代理涌现语言与零样本迁移，属于代理能力的前沿探索。",
+              "reason_en": "Studies emergent language and zero-shot transfer among LLM agents, relevant to frontier agent capabilities.",
+              "score": 5.9
+            }
+          ]
+        },
+        {
+          "id": "ai-products",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
+              "title": "datasette-llama-server 0.1a0 发布",
+              "summary": "该工具 0.1a0 版发布，可加载 Hugging Face 的 GGUF 模型，提供 OpenAI 兼容 API、JavaScript 界面及模型加载和状态检查接口。",
+              "title_en": "datasette-llama-server 0.1a0",
+              "summary_en": "datasette-llama-server 0.1a0 is released to serve GGUF models from Hugging Face with an OpenAI-compatible API, a JavaScript UI, and endpoints for model loading and server status.",
+              "topic_evidence": "serve any GGUF model from Hugging Face with an OpenAI-compatible API",
+              "reason": "发布可本地服务 GGUF 模型的开源工具，具备明确产品/平台更新信息。",
+              "reason_en": "A concrete release that serves GGUF models with an OpenAI-compatible API and server controls.",
+              "score": 6.1
+            },
+            {
+              "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+              "title": "Google AI Ultra 计划可在符合条件的编程代理中使用",
+              "summary": "Google AI Ultra 计划现可在符合条件的编程代理中使用，官方页面列出 Amp Code、Vercel 的 fx、Hermes Agent、OpenCode 等参与工具，并提到可直接使用 Gemini 4。",
+              "title_en": "Try your Google AI Ultra plan in eligible coding agents",
+              "summary_en": "Google AI Ultra is available in eligible coding agents, with a Google page listing participating tools such as Amp Code, Vercel's fx, Hermes Agent and OpenCode, and mentioning direct use of Gemini 4.",
+              "topic_evidence": "Use Gemini 4 directly in participating coding agents",
+              "reason": "Google 公布 AI Ultra 在编程代理中的可用范围，属于 AI 产品平台更新。",
+              "reason_en": "Google details AI Ultra availability in coding agents, a concrete AI product/platform update.",
+              "score": 6.1
+            }
+          ]
+        },
+        {
+          "id": "ai-research-governance",
+          "articles": [
+            {
+              "url": "https://arxiv.org/abs/2612.14029",
+              "title": "DecodingTrust-Lab：面向科学 LLM 代理的统一红队测试平台",
+              "summary": "论文提出 DecodingTrust-Lab，一个面向科学 LLM 代理的统一红队测试平台，关注伪造研究记录、扩散受控物质等潜在滥用风险。",
+              "title_en": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+              "summary_en": "DecodingTrust-Lab is a unified red-teaming platform for scientific LLM agents, targeting misuse risks such as falsifying research records or proliferating controlled substances.",
+              "topic_evidence": "A Unified Red-Teaming Platform for Scientific LLM Agents",
+              "reason": "提出面向科学 LLM 代理的红队测试平台，直接对应 AI 安全评估与治理。",
+              "reason_en": "Presents a red-teaming platform for scientific LLM agents, directly relevant to safety evaluation and governance.",
+              "score": 6.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.13814",
+              "title": "SDGYM：面向合成数据生成的生成式关系模型基准",
+              "summary": "SDGYM 基准从合成数据质量和运行时间两方面评估生成式关系模型，并考察增加计算投入能在多大程度上提升合成数据质量。",
+              "title_en": "SDGYM Benchmarking generative relational models for synthetic data generation",
+              "summary_en": "SDGYM benchmarks generative relational models on synthetic data quality and runtime, asking how much better synthetic data becomes with more compute.",
+              "topic_evidence": "synthetic data quality and runtime",
+              "reason": "提供合成数据生成模型的质量与运行时间基准，属于数据集/评测研究。",
+              "reason_en": "Provides a benchmark for synthetic relational data quality and runtime, fitting dataset/evaluation research.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.13763",
+              "title": "AI 代理能修复患者世界模型吗？",
+              "summary": "论文在模拟重症监护病房中让 Claude 和 Codex 通过编辑患者世界模型权重来修复药物效应，发现它们能回答被问及的问题，却会在未被询问处留下错误。",
+              "title_en": "Can AI Agents Repair Patient World Models?",
+              "summary_en": "In simulated intensive care units, Claude and Codex edited patient world-model weights to repair drug effects; the paper reports fixes on queried effects but errors where no one asked.",
+              "topic_evidence": "Claude and Codex edited trained models",
+              "reason": "通过 Claude 与 Codex 编辑患者世界模型权重，评估代理模型编辑的可靠性边界。",
+              "reason_en": "Uses Claude and Codex to edit patient world-model weights, testing reliability limits of agent model editing.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.13894",
+              "title": "git-signoff：让人类问责回归代理驱动的研究",
+              "summary": "论文提出 git-signoff，针对编码代理撰写越来越多研究代码的情况，主张在代理驱动研究中保留明确的人类问责与代码审查机制。",
+              "title_en": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+              "summary_en": "git-signoff addresses growing agent-authored research code by arguing for explicit human accountability and review mechanisms in agent-powered research workflows.",
+              "topic_evidence": "Bringing Human Accountability Back to Agent-Powered Research",
+              "reason": "讨论代理生成研究代码时的人类问责与审查机制，属于 AI 研究治理。",
+              "reason_en": "Addresses human accountability and review for agent-authored research code, fitting AI research governance.",
+              "score": 4.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.13974",
+              "title": "选择第二道检查：面向 AI 代理的来源引导验证",
+              "summary": "论文提出面向 AI 代理的来源引导验证方法，针对同一代理框架导致系统提示与工具集同质化、检查器共享盲点的问题。",
+              "title_en": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+              "summary_en": "The paper proposes provenance-guided verification for AI agents, addressing shared blind spots when a single agent harness makes prompts, context rules and tools homogeneous.",
+              "topic_evidence": "Provenance-Guided Verification for AI Agents",
+              "reason": "针对代理同质化导致的共享盲点提出来源引导验证，属于代理可靠性与评测治理。",
+              "reason_en": "Proposes provenance-guided verification for shared agent blind spots, relevant to agent reliability and evaluation governance.",
+              "score": 4.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "developer",
+      "subsections": [
+        {
+          "id": "open-source-tools",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
+              "title": "Datasette 插件 datasette-llama-server-mac 发布 1.1.1a0",
+              "summary": "该插件封装 llama.cpp 最新编译的 macOS 版 llama-server 二进制，开发者可用一条 uvx 命令启动 Datasette、Datasette Agent 与 llama-server 组合。",
+              "title_en": "datasette-llama-server-mac 1.1.1a0",
+              "summary_en": "The plugin bundles the latest compiled macOS binary of llama-server from llama.cpp, letting developers start a Datasette, Datasette Agent and llama-server combination with a single uvx command.",
+              "topic_evidence": "bundles the latest complied macOS binary of llama-server from llama.cpp",
+              "reason": "这是具体的开源插件版本发布，且给出可复现的一条命令启动方式，直接属于开发工具与开源发布。",
+              "reason_en": "A concrete open-source plugin release with a reproducible one-command launch path, directly fitting developer tools and open-source releases.",
+              "score": 4.1
+            }
+          ]
+        },
+        {
+          "id": "infra-data",
+          "articles": [
+            {
+              "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
+              "title": "GitHub 2026 年 11 月可用性报告：发生五起服务降级事件",
+              "summary": "GitHub 发布 2026 年 11 月可用性报告，称当月共发生五起事件，导致 GitHub 多项服务出现性能下降。",
+              "title_en": "GitHub availability report: November 2026",
+              "summary_en": "GitHub's November 2026 availability report says the platform experienced five incidents during the month that resulted in degraded performance across GitHub services.",
+              "topic_evidence": "we experienced five incidents that resulted in degraded performance across GitHub services",
+              "reason": "报告给出具体月份、事件数量和影响范围，属于平台基础设施可用性与性能议题。",
+              "reason_en": "The report provides a specific month, incident count and impact scope, fitting platform infrastructure availability and performance.",
+              "score": 4.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science-tech",
+      "subsections": [
+        {
+          "id": "chips-hardware",
+          "articles": []
+        },
+        {
+          "id": "space-energy-robotics",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+              "title": "NASA“欧罗巴快帆”飞掠地球，拍下红外观测与新月形地球",
+              "summary": "NASA“欧罗巴快帆”在前往木星的飞掠中拍摄地球红外图像和新月形影像，并借地球引力加速，同时测试未来探测欧罗巴冰壳的能力。",
+              "title_en": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+              "summary_en": "NASA’s Europa Clipper captured infrared and crescent views of Earth during a flyby that accelerated its trip to Jupiter and tested instruments for studying Europa’s icy shell.",
+              "topic_evidence": "captured spectacular infrared and crescent views of Earth",
+              "reason": "候选直接涉及NASA欧罗巴快帆深空任务、地球飞掠和仪器测试，符合航天小版。",
+              "reason_en": "Directly covers NASA’s Europa Clipper deep-space mission, Earth flyby and instrument testing, fitting the space subsection.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+              "title": "机器人潜艇在马里亚纳海沟发现最深海底火山喷发证据",
+              "summary": "一次马里亚纳海沟考察发现迄今最深的爆炸性海底火山喷发证据；科学家在通常不利岩浆形成的位置找到火山岩。",
+              "title_en": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
+              "summary_en": "A Mariana Trench expedition found evidence of the deepest explosive underwater volcanic eruptions recorded, with volcanic rocks discovered where magma formation is generally considered unlikely.",
+              "topic_evidence": "deepest explosive underwater volcanic eruptions ever recorded",
+              "reason": "报道机器人潜艇在马里亚纳海沟发现最深爆炸性海底火山喷发证据，兼具机器人与地球科学要素。",
+              "reason_en": "Reports a robot submarine finding the deepest explosive underwater volcanic eruption evidence in the Mariana Trench, combining robotics and earth science.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+              "title": "天文学家发现首个已知“消失行星”",
+              "summary": "天文学家发现首个已知“消失行星”：一颗炽热巨行星受未观测邻居引力影响，轨道被显著倾斜，未来数十年可能无法再通过凌星法观测。",
+              "title_en": "Astronomers discover the first known “disappearing planet”",
+              "summary_en": "Astronomers have found the first known “disappearing planet,” a scorching giant whose orbit is being tilted by an unseen neighbor and may stay hidden from transit observations for decades.",
+              "topic_evidence": "first known “disappearing planet”",
+              "reason": "报道天文学家发现首个已知“消失行星”，属于具体天文发现，适合航天与科学版面。",
+              "reason_en": "Reports astronomers discovering the first known “disappearing planet,” a concrete astronomical finding suitable for the space and science subsection.",
+              "score": 2.85
+            }
+          ]
+        },
+        {
+          "id": "science-research",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+              "title": "现代汽车排放更清洁，但尾气仍含意外毒性成分",
+              "summary": "研究发现清洁汽车技术存在权衡：整体排放下降时，潜在有害化学物质在尾气中的占比可能上升；某款混合动力车在特定驾驶条件下毒性污染物更多。",
+              "title_en": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
+              "summary_en": "Researchers found a trade-off in cleaner vehicles: as total emissions fall, potentially harmful chemicals can make up a larger share of exhaust, with one hybrid producing more toxic pollutants in specific driving conditions.",
+              "topic_evidence": "as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust",
+              "reason": "基于具体车辆排放研究，报告清洁技术权衡和混合动力车毒性差异，属于科学研究。",
+              "reason_en": "Based on a specific vehicle-emissions study, it reports a clean-technology trade-off and toxicity differences in a hybrid, fitting science research.",
+              "score": 4.8
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+              "title": "光照调控让螺旋藻成为可持续维生素B12来源",
+              "summary": "科学家通过调控光照条件，将螺旋藻转化为可提供生物活性维生素B12的可持续来源，水平可与牛肉相比，或有助于应对全球超过十亿人的营养缺乏。",
+              "title_en": "A popular superfood could help fight vitamin B12 deficiency",
+              "summary_en": "By manipulating light, scientists turned spirulina into a sustainable source of biologically active vitamin B12 comparable to beef, potentially helping address a deficiency affecting over a billion people.",
+              "topic_evidence": "transformed spirulina into a sustainable source of biologically active vitamin B12",
+              "reason": "报道通过光照调控提升螺旋藻维生素B12的具体实验进展，属于生物与健康研究。",
+              "reason_en": "Reports a concrete experimental advance in using light to boost vitamin B12 in spirulina, fitting biology and health research.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
+              "title": "AI分析40万条Reddit帖子，发现Ozempic等药物潜在副作用",
+              "summary": "科学家用AI分析超过40万条Reddit帖子，发现Ozempic、Wegovy等药物使用者报告月经不规律、发冷、潮热等症状，部分可能未在临床试验中充分体现。",
+              "title_en": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+              "summary_en": "Using AI to analyze more than 400,000 Reddit posts, scientists found reports of menstrual irregularities, chills, hot flashes and other symptoms among users of Ozempic, Wegovy and similar drugs that may be underrepresented in trials.",
+              "topic_evidence": "analyze more than 400,000 Reddit posts",
+              "reason": "用AI分析社交媒体报告药物潜在副作用，属于医学与健康研究，不归AI模型版。",
+              "reason_en": "Uses AI to analyze social-media reports of potential drug side effects, fitting medical and health research rather than AI model coverage.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
+              "title": "下一代减重药Retatrutide尚未获批，灰色市场已现安全疑问",
+              "summary": "研究团队用AI分析近15万条Reddit帖子和评论，发现人们在灰色市场获取未获批的下一代减重药Retatrutide，并报告与临床试验不同的症状模式。",
+              "title_en": "The next big weight-loss drug is already raising unexpected safety questions",
+              "summary_en": "Researchers used AI to analyze nearly 150,000 Reddit posts and comments, finding unapproved Retatrutide obtained through the gray market and reported symptom patterns that differ from clinical trials.",
+              "topic_evidence": "analyze nearly 150,000 Reddit posts and comments",
+              "reason": "涉及未获批减重药灰色市场及AI辅助分析症状，属于药物安全研究。",
+              "reason_en": "Covers gray-market access to an unapproved weight-loss drug and AI-assisted symptom analysis, fitting drug-safety research.",
+              "score": 2.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "startup-product",
+      "subsections": [
+        {
+          "id": "new-products",
+          "articles": [
+            {
+              "url": "https://www.producthunt.com/products/dicta-2",
+              "title": "Dicta：本地听写工具，支持语音触发自定义操作",
+              "summary": "Product Hunt 收录本地听写工具 Dicta，简介称其支持用语音触发自定义操作。页面仅提供讨论链接，未披露更多功能或用户数据。",
+              "title_en": "Dicta",
+              "summary_en": "Product Hunt lists Dicta, described as a local dictation tool with voice triggers for custom actions. The listing includes a discussion link and no further details on features or usage.",
+              "topic_evidence": "Local dictation with voice triggers for custom actions",
+              "reason": "标题和简介直接描述本地听写与自定义语音操作，属于新产品；只报告已提供的产品简介和讨论链接，不补充未披露信息。",
+              "reason_en": "The title and blurb directly describe local dictation with custom voice actions, fitting new products; only the provided product description and discussion link are reported.",
+              "score": 70
+            }
+          ]
+        },
+        {
+          "id": "funding-ma",
+          "articles": []
+        },
+        {
+          "id": "startup-strategy",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "subsections": [
+        {
+          "id": "geopolitics",
+          "articles": [
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+              "title": "英国部长：苏丹战争中把饥饿当武器是“对人类共同人性的冒犯”",
+              "summary": "英国非洲事务部长麦肯齐·麦克尼尔在审阅苏丹冲突报告后表示，以饥饿作为战争武器是“对人类共同人性的冒犯”，调查称平民被蓄意施加饥饿。",
+              "title_en": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+              "summary_en": "UK Africa minister Kirsty McNeill said after reviewing a report on Sudan that using starvation as a weapon of war is an “affront to our shared humanity,” with investigators describing hunger as a deliberate tactic against civilians.",
+              "topic_evidence": "use of starvation as a weapon of war in Sudan",
+              "reason": "直接涉及苏丹战争手段与平民人道处境，属于地缘与安全。",
+              "reason_en": "Directly concerns war tactics and civilian harm in Sudan, fitting geopolitics and security.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+              "title": "中国展示蜂群无人机、无人隐身战机和机器人士兵，寻求缩小对美差距",
+              "summary": "中国在本周重要航展上集中展示解放军装备，包括反潜直升机、无人战斗机、各类无人机和作战人形机器人，显示其军事技术进展。",
+              "title_en": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+              "summary_en": "China displayed submarine-hunting helicopters, uncrewed fighter jets, drones and combat humanoid robots at a major airshow this week, showcasing military technological advances as Beijing seeks to narrow the gap with the US.",
+              "topic_evidence": "swarm drones, uncrewed stealth fighters and robot soldiers",
+              "reason": "涉及中国军事技术展示与中美军力竞争，属安全与地缘政治。",
+              "reason_en": "Covers China’s military technology display and US-China military competition, fitting security and geopolitics.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/10/whats-behind-growing-us-ukraine-tensions?traffic_source=rss",
+              "title": "美乌紧张关系加剧的背景",
+              "summary": "半岛电视台分析美乌紧张关系加剧，称泽连斯基认为特朗普缺乏结束战争的意愿，同时特朗普正接近俄罗斯。",
+              "title_en": "What’s behind growing US-Ukraine tensions?",
+              "summary_en": "Al Jazeera examines rising US-Ukraine tensions, saying President Zelenskyy believes Trump lacks the will to end the war as the US leader moves closer to Russia.",
+              "topic_evidence": "growing US-Ukraine tensions",
+              "reason": "涉及俄乌战争、美乌关系与外交走向，直接属于地缘与安全。",
+              "reason_en": "Involves the Russia-Ukraine war, US-Ukraine relations and diplomacy, directly fitting geopolitics and security.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+              "title": "美国证实FBI局长卡什·帕特尔曾未经宣布访问俄罗斯",
+              "summary": "美国司法部长布兰奇证实FBI局长帕特尔曾访问俄罗斯；此前一架美国飞机在莫斯科出现引发传闻。",
+              "title_en": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+              "summary_en": "US Attorney General Todd Blanche confirmed FBI Director Kash Patel made an unannounced visit to Russia after a US plane seen in Moscow sparked rumours.",
+              "topic_evidence": "FBI Director Kash Patel made unannounced Russia visit",
+              "reason": "涉及美俄安全与外交互动，属于地缘与安全。",
+              "reason_en": "Concerns US-Russia security and diplomatic interaction, fitting geopolitics and security.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+              "title": "尼日利亚学校遭武装分子袭击，一名教师被杀、25名学生被绑架",
+              "summary": "尼日利亚一所学校遭枪手袭击，教师被杀、25名学生被绑走；事件加剧外界对当地学童安全的担忧。",
+              "title_en": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+              "summary_en": "Gunmen killed a teacher and abducted 25 students in a raid on a Nigerian school, the latest kidnapping heightening concerns about schoolchildren’s safety in the country.",
+              "topic_evidence": "Gunmen kill teacher and abduct 25 students",
+              "reason": "涉及武装袭击与绑架，属于安全议题。",
+              "reason_en": "Involves an armed attack and abduction, fitting security coverage.",
+              "score": 3.0
+            }
+          ]
+        },
+        {
+          "id": "government-policy",
+          "articles": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+              "title": "以色列议会预计批准新政府，艾森科特将取代内塔尼亚胡出任总理",
+              "summary": "以色列议会周四就甘迪·艾森科特领导的新政府进行信任投票，他只需简单多数即可取代以色列任职最久的现任总理。",
+              "title_en": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+              "summary_en": "Israel’s parliament is expected to approve a new government led by Gadi Eisenkot on Thursday; he needs only a simple majority in the confidence vote to replace Netanyahu as prime minister.",
+              "topic_evidence": "Eisenkot replacing Netanyahu as PM",
+              "reason": "以色列政府更替是重要国际政治事件，属于政府与政策。",
+              "reason_en": "Israel’s government change is a major international political event, fitting government and policy.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+              "title": "英国内政部史无前例禁止所有厄立特里亚人访问英国",
+              "summary": "英国内政部禁止所有厄立特里亚人访问英国，此前厄立特里亚政府拒绝接收罪犯和被拒庇护申请者，难民组织表示担忧。",
+              "title_en": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+              "summary_en": "The UK Home Office has banned all Eritreans from visiting Britain after Eritrea refused to take back criminals and rejected asylum seekers, prompting concern from a refugee organisation.",
+              "topic_evidence": "Home Office bans all Eritreans from visiting UK",
+              "reason": "涉及英国签证与移民政策，属于政府与政策。",
+              "reason_en": "Concerns UK visa and immigration policy, fitting government and policy.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+              "title": "智利民众转向反对以选举压倒性胜利上台的极右翼总统",
+              "summary": "智利总统何塞·安东尼奥·卡斯特上任八个月后民调大跌，民众不满燃油价格上涨和公共开支削减。",
+              "title_en": "Chileans turn on far-right president who took power after election landslide",
+              "summary_en": "Eight months after his landslide election victory, Chilean President José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cuts.",
+              "topic_evidence": "José Antonio Kast’s poll ratings have plunged",
+              "reason": "涉及民选总统支持率变化与政策反应，属于政府与政策。",
+              "reason_en": "Covers a elected president’s falling approval and policy backlash, fitting government and policy.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next?traffic_source=rss",
+              "title": "德国极右翼选择党已在一个州执政，接下来会怎样？",
+              "summary": "德国极右翼政党选择党（AfD）现已进入州政府，专家将不满与剥夺感列为推动其势力上升的因素。",
+              "title_en": "Germany’s far-right AfD now has a state government: What’s next?",
+              "summary_en": "Germany’s far-right AfD now has a state government; experts cite resentment and deprivation as factors driving the party’s surge, Al Jazeera reports.",
+              "topic_evidence": "Germany’s far-right AfD now has a state government",
+              "reason": "涉及德国党派政治与州政府权力变化，属于政府与政策。",
+              "reason_en": "Concerns German party politics and a state government power shift, fitting government and policy.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+              "title": "阿联酋被指因苏丹武器走私关联“欺凌”联合国调查员",
+              "summary": "文件显示，阿联酋试图“欺凌”一名发现该国与苏丹武器走私路线有关的联合国调查员，这使阿联酋外交官努赛贝竞选联合国领导职位再起争议。",
+              "title_en": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+              "summary_en": "Documents show the UAE tried to “bully” a UN investigator who found evidence linking the Gulf state to an arms smuggling route into Sudan, raising fresh controversy over Lana Nusseibeh’s bid to lead the UN.",
+              "topic_evidence": "UAE ‘tried to bully’ UN investigator",
+              "reason": "涉及联合国调查、武器走私与外交争议，属于政府与政策。",
+              "reason_en": "Involves a UN investigation, arms smuggling and diplomatic controversy, fitting government and policy.",
+              "score": 3.9
+            }
+          ]
+        },
+        {
+          "id": "global-society",
+          "articles": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+              "title": "肯尼亚首都若降雨失败，可能在2027年4月前缺水",
+              "summary": "内罗毕水务公司警告，若降雨持续失败，肯尼亚首都可能在2027年4月前面临“零水日”，并已开始对居民实施新的限水措施。",
+              "title_en": "Kenya's capital risks running out of water by April 2027 if rains fail",
+              "summary_en": "Nairobi Water has warned of “Day Zero” and introduced new rationing for residents, saying Kenya’s capital risks running out of water by April 2027 if rains fail.",
+              "topic_evidence": "risks running out of water by April 2027",
+              "reason": "涉及城市供水、气候风险与居民生活，属于全球社会。",
+              "reason_en": "Concerns urban water supply, climate risk and residents’ daily life, fitting global society.",
+              "score": 3.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "subsections": [
+        {
+          "id": "china-policy",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746454.shtml",
+              "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+              "summary": "中央经济工作会议12月9日至10日在北京举行，习近平出席会议并发表重要讲话，会议指出我国经济稳健前行、动能向新、结构向优态势更趋明显。",
+              "title_en": "Central Economic Work Conference Held in Beijing, Xi Jinping Delivers Important Speech",
+              "summary_en": "The Central Economic Work Conference was held in Beijing on Dec 9-10. Xi Jinping attended and delivered an important speech, noting that China's economy is moving steadily with new growth drivers and improved structure.",
+              "topic_evidence": "中央经济工作会议12月9日至10日在北京举行",
+              "reason": "中央经济工作会议是判断来年政策方向的关键会议，涉及宏观经济政策部署。",
+              "reason_en": "The Central Economic Work Conference is key to next year's policy direction and macroeconomic deployment.",
+              "score": 2.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746404.shtml",
+              "title": "中央财政安排5.23亿元支持畜牧业平稳越冬",
+              "summary": "财政部会同农业农村部下达中央财政农业生产防灾救灾资金5.23亿元，重点支持内蒙古、西藏、青海等8个牧区省区开展越冬饲草料储备，对购买调运饲草料给予补助。",
+              "title_en": "Central Finance Allocates 523 Million Yuan to Support Livestock Production Through Winter",
+              "summary_en": "The Ministry of Finance and the Ministry of Agriculture and Rural Affairs allocated 523 million yuan for disaster relief, focusing on eight pastoral provinces including Inner Mongolia, Tibet and Qinghai to stock forage and subsidize purchases and transport.",
+              "topic_evidence": "中央财政农业生产防灾救灾资金5.23亿元",
+              "reason": "具体财政支持措施，涉及牧区越冬生产保障。",
+              "reason_en": "Specific fiscal support measure for pastoral areas' winter production.",
+              "score": 2.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746469.shtml",
+              "title": "甘肃转向常态化帮扶 健全防止返贫致贫机制",
+              "summary": "甘肃作为昔日脱贫攻坚任务最重的省份之一，转向常态化帮扶后，将健全常态化防止返贫致贫机制，更加注重开发式帮扶，保持帮扶政策总体稳定，守住不发生规模性返贫底线。",
+              "title_en": "Gansu Shifts to Regular Assistance, Improves Mechanisms to Prevent Return to Poverty",
+              "summary_en": "Gansu, once among provinces with the heaviest poverty alleviation tasks, is shifting to regular assistance, improving mechanisms to prevent return to poverty, emphasizing development-oriented aid and keeping policies stable.",
+              "topic_evidence": "健全常态化防止返贫致贫机制",
+              "reason": "反映脱贫攻坚向乡村振兴过渡中的政策衔接。",
+              "reason_en": "Reflects policy transition from poverty alleviation to rural revitalization.",
+              "score": 4.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746470.shtml",
+              "title": "山东“十五五”交通建设提速 打造综合交通运输新格局",
+              "summary": "山东计划在“十五五”期间加快建设现代化高质量综合立体交通网，推进一体化融合、安全化提升、数智化升级、绿色化转型，力争率先基本建成交通强省和交通强国省域示范区。",
+              "title_en": "Shandong to Accelerate Transport Construction in 15th Five-Year Plan, Build Integrated Transport Network",
+              "summary_en": "Shandong plans to accelerate a modern, high-quality integrated transport network during the 15th Five-Year Plan, advancing integration, safety, digital upgrading and green transition to become a transport strong province.",
+              "topic_evidence": "“十五五”期间，山东将加快建设现代化高质量综合立体交通网",
+              "reason": "地方“十五五”交通规划，体现基础设施投资方向。",
+              "reason_en": "Local 15th Five-Year Plan transport planning, showing infrastructure investment direction.",
+              "score": 3.9
+            }
+          ]
+        },
+        {
+          "id": "china-industry-local",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746467.shtml",
+              "title": "世界首个350兆瓦级压缩空气储能电站在山东并网发电",
+              "summary": "12月10日，世界首个350兆瓦级压缩空气储能电站“能储一号”山东泰安项目首次并网成功，打通350兆瓦压缩空气储能全套技术路线，为长时储能工程化、规模化应用提供样本。",
+              "title_en": "World's First 350MW Compressed Air Energy Storage Station Connects to Grid in Shandong",
+              "summary_en": "The world's first 350-megawatt compressed air energy storage station, the Tai'an project in Shandong, successfully connected to the grid on Dec 10, paving the way for long-duration energy storage at scale.",
+              "topic_evidence": "世界首个350兆瓦级压缩空气储能电站",
+              "reason": "全球首个该规模压缩空气储能项目并网，具技术示范意义。",
+              "reason_en": "World's first such scale project connected to grid, significant for technology demonstration.",
+              "score": 4.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746391.shtml",
+              "title": "AI助广西融安金桔出海 从种植到分选实现智能化",
+              "summary": "2026境外媒体融安行活动启动，15家境外媒体走进广西融安，了解金桔产业从田间种植到分选“体检”的AI应用，助力融安金桔拓展海外市场。",
+              "title_en": "AI Helps Rong'an Kumquats from Guangxi Go Global, from Planting to Sorting",
+              "summary_en": "Fifteen overseas media outlets visited Rong'an in Guangxi to learn how AI is applied from field planting to sorting inspections in the kumquat industry, helping the fruit reach overseas markets.",
+              "topic_evidence": "AI助广西融安金桔出海",
+              "reason": "展示AI在地方农业产业中的实际应用和出海助力。",
+              "reason_en": "Shows practical AI application in local agriculture and export support.",
+              "score": 4.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746471.shtml",
+              "title": "上海小洋山北作业区西段-I码头投产 年新增通过能力150万标箱",
+              "summary": "12月10日，上海洋山深水港区小洋山北作业区西段-I码头投产，岸线约840米，拥有4个2万吨级集装箱泊位，30台自动化港机运行，年新增通过能力150万标箱。",
+              "title_en": "New Terminal at Shanghai's Xiaoyangshan North Operation Area Starts Operation, Adding 1.5 Million TEU Capacity",
+              "summary_en": "The west section I terminal at Xiaoyangshan North Operation Area of Yangshan Deep-Water Port started operation on Dec 10, with 840 meters of shoreline, four container berths and 30 automated cranes, adding 1.5 million TEU annually.",
+              "topic_evidence": "每年新增通过能力150万标箱",
+              "reason": "上海国际航运中心重要基础设施投产，提升集装箱吞吐能力。",
+              "reason_en": "Key infrastructure for Shanghai International Shipping Center, increasing container capacity.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746493.shtml",
+              "title": "廖涛：迈向专利强国要让纸面权利变成市场价值",
+              "summary": "中国知识产权研究会副理事长廖涛表示，中国已是专利大国，迈向专利强国核心是推动专利从纸面权利转变为市场价值，让科研成果赋能产业发展。",
+              "title_en": "Liao Tao: Becoming a Patent Power Requires Turning Paper Rights into Market Value",
+              "summary_en": "Liao Tao, vice chairman of the China Intellectual Property Society, said China is a patent giant but becoming a patent power requires turning paper rights into market value and enabling research to empower industry.",
+              "topic_evidence": "推动专利从纸面权利转变为市场价值",
+              "reason": "关于专利转化与产业发展的政策/产业观点。",
+              "reason_en": "Viewpoint on patent commercialization and industrial development.",
+              "score": 5.9
+            }
+          ]
+        },
+        {
+          "id": "china-society-law",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746475.shtml",
+              "title": "青藏高原首个国家中医区域医疗中心即将开诊",
+              "summary": "12月10日，青海省政府新闻办举行吹风会，天津中医药大学第一附属医院青海医院（国家中医区域医疗中心）即将开诊，为青藏高原首个，位于海东市河湟新区。",
+              "title_en": "First National Traditional Chinese Medicine Regional Medical Center on Qinghai-Tibet Plateau to Open",
+              "summary_en": "The Qinghai Hospital of the First Teaching Hospital of Tianjin University of TCM, the first national TCM regional medical center on the Qinghai-Tibet Plateau, is about to open in Haidong's Hehuang New Area.",
+              "topic_evidence": "青藏高原首个国家中医区域医疗中心即将开诊",
+              "reason": "区域医疗中心建设，涉及医疗资源布局和民生。",
+              "reason_en": "Regional medical center construction, involving healthcare resource distribution and public welfare.",
+              "score": 3.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746420.shtml",
+              "title": "福建明溪首次记录中华秋沙鸭影像 印证湿地生态向好",
+              "summary": "12月10日，福建明溪县林业局、君子峰国家级自然保护区管理局及爱鸟协会监测人员，在保护区内发现并拍摄到一对中华秋沙鸭，这是明溪县首次清晰记录到该物种。",
+              "title_en": "Fujian Mingxi Records Chinese Merganser for First Time, Showing Improving Wetland Ecology",
+              "summary_en": "Monitoring staff in Mingxi County, Fujian, discovered and photographed a pair of Chinese mergansers in the Junzifeng National Nature Reserve on Dec 10, the county's first clear record of the species.",
+              "topic_evidence": "首次清晰记录到该物种",
+              "reason": "生态保护成效的具体记录，涉及生物多样性。",
+              "reason_en": "Concrete record of ecological protection results and biodiversity.",
+              "score": 3.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746506.shtml",
+              "title": "海南万宁发布暴雨红色预警 部分镇学校停课",
+              "summary": "12月10日19时27分，万宁市气象台将暴雨橙色预警升级为红色，和乐镇12小时降雨232毫米，未来6小时多个镇仍有30至80毫米降水，相关镇学校停课。",
+              "title_en": "Hainan Wanning Issues Red Rainstorm Warning, Schools in Some Towns Suspended",
+              "summary_en": "Wanning in Hainan upgraded its rainstorm warning to red on Dec 10 evening. Hele Town recorded 232 mm of rain in 12 hours, with 30-80 mm more expected in several towns; schools in affected towns are suspended.",
+              "topic_evidence": "暴雨红色预警信号",
+              "reason": "突发气象灾害预警，涉及公共安全和学校停课。",
+              "reason_en": "Sudden meteorological disaster warning, involving public safety and school closures.",
+              "score": 2.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746422.shtml",
+              "title": "大兴安岭阿木尔林业局遭遇-41.9℃低温 筑牢民生保障线",
+              "summary": "12月10日7时52分，漠河阿木尔国家气象站监测显示，阿木尔林业局气温降至-41.9℃，创当地今年入冬以来最低气温极值，林业局采取措施保障林区民生。",
+              "title_en": "Amuer Forestry Bureau in Greater Khingan Hit by -41.9°C, Strengthens Livelihood Support",
+              "summary_en": "The Amuer Forestry Bureau in Mohe recorded -41.9°C at 7:52 am on Dec 10, the lowest this winter, and has taken measures to protect residents' livelihoods in the forest area.",
+              "topic_evidence": "气温降至-41.9℃",
+              "reason": "极端低温天气对林区民生的影响和应对。",
+              "reason_en": "Impact of extreme cold on forest area livelihoods and response measures.",
+              "score": 3.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "subsections": [
+        {
+          "id": "markets-assets",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+              "title": "CPI数据强化1月美联储加息押注，股市下跌",
+              "summary": "最新通胀报告强化华尔街对美联储将在1月继续加息的押注，主要股指下跌，债券涨势停滞。",
+              "title_en": "Stocks Fall as CPI Fuels Bets on January Fed Hike: Markets Wrap",
+              "summary_en": "The latest inflation report reinforced Wall Street bets that the Federal Reserve will keep raising rates, sending stocks lower and stalling a bond rally.",
+              "topic_evidence": "Stocks Fall as CPI Fuels Bets on January Fed Hike",
+              "reason": "直接反映CPI数据如何影响股市与美联储加息预期，属于市场与资产。",
+              "reason_en": "Directly captures how CPI data shaped stocks and Fed rate-hike expectations.",
+              "score": 12.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-10/brazil-debuts-in-panda-bond-market-in-push-to-diversify-funding",
+              "title": "巴西首次发行熊猫债，筹资45亿元以分散融资",
+              "summary": "巴西在中国境内市场首次发行债券，筹资45亿元人民币（约6.74亿美元），为其自卢拉再次当选以来重返国际债务市场，并推进借款来源多元化。",
+              "title_en": "Brazil Debuts in Panda Bond Market in Push to Diversify Funding",
+              "summary_en": "Brazil raised 4.5 billion yuan ($674 million) in its first Panda bond sale, returning to international debt markets since President Lula’s reelection and diversifying its borrowing.",
+              "topic_evidence": "Brazil raised 4.5 billion yuan ($674 million) in its first-ever bond sale",
+              "reason": "涉及主权发行人在中国熊猫债市场的首次融资，属于债券市场动态。",
+              "reason_en": "Covers a sovereign issuer’s debut in China’s Panda bond market and funding diversification.",
+              "score": 6.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
+              "title": "12月10日油市最新消息与分析",
+              "summary": "布伦特原油在清淡交易中接近每桶90美元，强劲供应前景和美元走强抵消了中东袭击升级的担忧。",
+              "title_en": "Latest Oil Market News and Analysis for Dec. 10",
+              "summary_en": "Brent crude traded near $90 a barrel in thin trading as a robust supply outlook and a stronger dollar offset fears over escalating attacks in the Middle East.",
+              "topic_evidence": "Brent oil traded near $90 a barrel amid thin trading",
+              "reason": "提供原油价格、供应和地缘风险的最新市场信息。",
+              "reason_en": "Provides current oil price, supply and geopolitical risk signals.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+              "title": "博通股价上涨：公司预计营收翻倍，分析师关注神秘客户",
+              "summary": "博通给出乐观营收预测，此前其AI芯片业务最新季度增长245%，分析师同时讨论其未披露身份的大客户。",
+              "title_en": "Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
+              "summary_en": "Broadcom issued an upbeat revenue forecast after its AI-chip revenue grew 245% in the latest quarter, while analysts weighed in on its undisclosed mystery client.",
+              "topic_evidence": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth",
+              "reason": "涉及芯片公司业绩指引和AI芯片收入增长，属于个股与市场动态。",
+              "reason_en": "Covers chipmaker guidance and AI-chip revenue growth as a stock-market story.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+              "title": "Adobe因2027年营收展望疲弱股价下跌",
+              "summary": "Adobe对2027年营收的疲弱展望拖累股价，其营收预测和增长率被投资者视为警示信号，市场担忧软件制造商增长放缓。",
+              "title_en": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower.",
+              "summary_en": "Adobe’s weak 2027 revenue outlook sent its stock lower, with the software maker’s projections and growth rate seen as red flags for investors.",
+              "topic_evidence": "Adobe’s weak 2027 revenue outlook sends the stock lower",
+              "reason": "涉及软件公司业绩展望及其股价反应，属于市场与资产。",
+              "reason_en": "Covers software earnings outlook and resulting stock move.",
+              "score": 3.9
+            }
+          ]
+        },
+        {
+          "id": "macro-policy",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/warsh-pitches-fed-s-interest-rate-move-as-a-hike-for-main-street",
+              "title": "沃什将美联储加息称为“面向主街”的行动",
+              "summary": "美联储主席沃什表示，在货币政策收紧之际，他并不“过度关注”股市，并将此次加息描述为有利于普通民众。",
+              "title_en": "Warsh Pitches Fed’s Interest-Rate Move as a Hike for Main Street",
+              "summary_en": "Fed Chairman Warsh said he is not “terribly focused” on stock markets as US monetary policy tightens, pitching the rate move as a hike for Main Street.",
+              "topic_evidence": "Chairman says he’s not ‘terribly focused’ on stock markets",
+              "reason": "涉及美联储主席对加息与股市的表态，属于货币政策沟通。",
+              "reason_en": "Covers the Fed chair’s comments on rate hikes and stock markets.",
+              "score": 6.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-reaffirms-pledges-to-cut-rates-maintain-fiscal-deficit",
+              "title": "AI改变中国经济考量，政策重心转向就业风险",
+              "summary": "中国在中央经济工作会议上强调风险防范，承诺加大就业改善和AI治理力度，同时坚持以制造业和技术为中心的增长模式。",
+              "title_en": "AI Shifts China’s Economic Calculus With Focus Now on Job Risks",
+              "summary_en": "China signaled a focus on risk prevention at its top economic meeting, pledging more efforts on employment and AI governance while retaining a manufacturing- and technology-centered growth model.",
+              "topic_evidence": "China signaled a focus on risk prevention at the Communist Party’s top meeting",
+              "reason": "涉及中国最高经济会议对就业、AI治理和增长模式的部署，属于宏观政策。",
+              "reason_en": "Covers China’s top economic meeting on jobs, AI governance and growth model.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-10/us-consumer-prices-fall-0-1-on-cheaper-gas-core-gauge-eases",
+              "title": "美国11月CPI下降0.1%，核心通胀放缓",
+              "summary": "美国11月消费者价格因汽油价格下跌而回落，为仍受持续通胀困扰的美国人带来一些缓解，核心CPI也有所缓和。",
+              "title_en": "US Consumer Prices Fall 0.1% on Cheaper Gas, Core CPI Eases",
+              "summary_en": "US consumer prices fell in November on cheaper gasoline, offering some relief to Americans grappling with persistent inflation, while the core gauge eased.",
+              "topic_evidence": "US consumer prices declined in November on cheaper gasoline",
+              "reason": "提供美国11月CPI与核心通胀的具体变化，属于宏观通胀数据。",
+              "reason_en": "Reports the November US CPI and core inflation changes.",
+              "score": 3.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-staff-ask-if-lagarde-disclosed-talks-over-her-switch-to-wef",
+              "title": "欧洲央行员工质询拉加德是否披露转任世界经济论坛的谈判",
+              "summary": "欧洲央行员工希望了解即将离任的行长拉加德是否在内部披露其转任世界经济论坛的计划，称她似乎是在公务会议期间谈判了此次转任。",
+              "title_en": "ECB Staff Ask If Lagarde Disclosed Talks Over Her Switch to WEF",
+              "summary_en": "ECB staff want to know whether outgoing President Lagarde disclosed her planned move to the World Economic Forum internally, saying she appears to have negotiated the switch during official meetings.",
+              "topic_evidence": "ECB staff want to know whether outgoing President Christine Lagarde disclosed her planned move",
+              "reason": "涉及欧洲央行行长转任世界经济论坛的披露争议，属于央行治理。",
+              "reason_en": "Covers disclosure questions around the ECB president’s move to WEF.",
+              "score": 3.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-10/egypt-inflation-quickens-for-first-time-since-july-on-war-impact",
+              "title": "埃及通胀因伊朗战争冲击回升，当局上调燃料价格",
+              "summary": "埃及11月通胀数月来首次加快，当局周四将主要燃料产品价格上调约10%，显示伊朗战争外溢效应再度冲击经济。",
+              "title_en": "Egypt Vies With Fresh Iran War Price Shock That Forces Fuel Hike",
+              "summary_en": "Egypt’s inflation quickened in November for the first time in months, and authorities raised major fuel prices by about 10% on Thursday, highlighting spillovers from the Iran war.",
+              "topic_evidence": "inflation quickening in November for the first time in months",
+              "reason": "涉及埃及通胀、燃料价格与伊朗战争外溢影响，属于宏观价格与政策。",
+              "reason_en": "Covers Egypt inflation, fuel-price hikes and Iran-war spillovers.",
+              "score": 3.95
+            }
+          ]
+        },
+        {
+          "id": "wealth-regulation",
+          "articles": [
+            {
+              "url": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories",
+              "title": "国会质询英伟达CEO之际，这些议员被估为该公司股票最大持有者",
+              "summary": "一些美国众议员和参议员持有这家芯片公司价值数百万美元的股票，相关持股在国会质询英伟达CEO之际受到关注。",
+              "title_en": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
+              "summary_en": "Some US representatives and senators hold millions of dollars in Nvidia stock, drawing attention as Congress grills the chip company’s CEO.",
+              "topic_evidence": "Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.",
+              "reason": "涉及国会议员持有英伟达股票及国会质询，属于财富与监管议题。",
+              "reason_en": "Covers lawmakers’ Nvidia holdings amid congressional scrutiny.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.investing.com/news/stock-market-news/goldman-sachs-hits-green-finance-target-four-years-early-eyes-1-trillion-5079615",
+              "title": "高盛提前四年实现绿色金融目标，瞄准1万亿美元",
+              "summary": "高盛宣布提前四年达到绿色金融目标，并将下一阶段目标瞄准1万亿美元，继续布局绿色融资业务。",
+              "title_en": "Goldman Sachs hits green finance target four years early, eyes $1 trillion",
+              "summary_en": "Goldman Sachs said it hit its green-finance target four years early and is now eyeing $1 trillion, continuing to expand its green financing business.",
+              "topic_evidence": "Goldman Sachs hits green finance target four years early, eyes $1 trillion",
+              "reason": "涉及高盛绿色金融目标和融资规模，属于金融机构业务动态。",
+              "reason_en": "Covers Goldman Sachs’ green-finance target and financing scale.",
+              "score": 3.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "subsections": [
+        {
+          "id": "tech-opinion",
+          "articles": [
+            {
+              "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium",
+              "title": "Cloudflare 称被迫从比利时撤出 1.1.1.1",
+              "summary": "Cloudflare 博客称因比利时方面要求撤出 1.1.1.1 服务；Hacker News 讨论获 563 分、329 条评论。",
+              "title_en": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+              "summary_en": "Cloudflare's blog says it was forced to withdraw its 1.1.1.1 service from Belgium; the Hacker News post drew 563 points and 329 comments.",
+              "topic_evidence": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+              "reason": "Cloudflare 官方博客讨论 1.1.1.1 在比利时的撤出，属于技术政策与基础设施评论，HN 讨论活跃。",
+              "reason_en": "Cloudflare's official blog addresses the withdrawal of 1.1.1.1 in Belgium, fitting tech-policy and infrastructure commentary with active HN discussion.",
+              "score": 2.9
+            },
+            {
+              "url": "https://olo-desktop.com/",
+              "title": "Olo：受 BeOS 启发的 Linux 完整桌面",
+              "summary": "Olo 项目网站展示一款面向 Linux 的完整桌面，设计精神源自 BeOS；Hacker News 获 501 分、241 条评论。",
+              "title_en": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+              "summary_en": "The Olo project site presents a complete Linux desktop inspired by BeOS; its Hacker News post received 501 points and 241 comments.",
+              "topic_evidence": "A whole desktop for Linux, in the spirit of BeOS",
+              "reason": "Olo 是 Linux 桌面软件项目，契合技术观点小版对操作系统与软件设计的关注。",
+              "reason_en": "Olo is a Linux desktop software project, fitting the tech-opinion subsection's focus on operating systems and software design.",
+              "score": 2.9
+            },
+            {
+              "url": "https://github.com/facebookresearch/universal-brain",
+              "title": "Meta 发布通用大脑模型：一个编码器适配五类脑设备",
+              "summary": "Meta 研究仓库发布通用大脑模型，称用一个编码器覆盖五类脑设备，训练数据达 11.3 万小时；HN 获 279 分。",
+              "title_en": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+              "summary_en": "Meta's research repository introduces a universal brain model that uses one encoder for five brain devices, trained on 113,000 hours of data; HN scored 279 points.",
+              "topic_evidence": "one encoder for five brain devices, 113k hours",
+              "reason": "该研究仓库涉及 AI 与脑机接口模型设计，属于技术观点可讨论的方法与架构话题。",
+              "reason_en": "The research repository concerns AI and brain-computer interface model design, a methods-and-architecture topic suitable for tech opinion.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "business-society",
+          "articles": [
+            {
+              "url": "https://hyperknot.com/blog/github-sponsors-fee-bug",
+              "title": "GitHub Sponsors 对 1000 美元捐款收取 1000 美元费用",
+              "summary": "一篇博客称 GitHub Sponsors 在一笔 1000 美元捐款中收取了 1000 美元费用；Hacker News 讨论获 1061 分、206 条评论。",
+              "title_en": "GitHub Sponsors took a $1k fee on a $1k donation",
+              "summary_en": "A blog post says GitHub Sponsors took a $1,000 fee on a $1,000 donation; the Hacker News discussion received 1,061 points and 206 comments.",
+              "topic_evidence": "GitHub Sponsors took a $1k fee on a $1k donation",
+              "reason": "该博客涉及平台赞助费用与开发者经济，属于商业与社会评论中的平台治理话题。",
+              "reason_en": "The blog concerns platform sponsorship fees and developer economics, fitting business-and-society commentary on platform governance.",
+              "score": 2.9
+            },
+            {
+              "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments",
+              "title": "Apple 测试因设备付款逾期锁定 iPhone 应用",
+              "summary": "报道称 Apple 正在测试在设备付款逾期时锁定 iPhone 应用；Hacker News 讨论获 130 分、75 条评论。",
+              "title_en": "Apple tests locking iPhone apps over missed device payments",
+              "summary_en": "A report says Apple is testing locking iPhone apps when device payments are missed; the Hacker News post received 130 points and 75 comments.",
+              "topic_evidence": "Apple tests locking iPhone apps over missed device payments",
+              "reason": "该消息涉及设备分期付款与平台控制权，属于商业与社会评论中的消费者政策话题。",
+              "reason_en": "The item concerns device installment payments and platform control, fitting business-and-society commentary on consumer policy.",
+              "score": 2.9
+            },
+            {
+              "url": "https://maccus.fr/en/theta-danish-social-network",
+              "title": "丹麦非营利 Facebook 替代品两天内完成两年用户目标",
+              "summary": "报道称丹麦一个非营利 Facebook 替代品在两天内完成了原定两年的用户目标；Hacker News 讨论获 376 分、177 条评论。",
+              "title_en": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+              "summary_en": "A report says a Danish nonprofit Facebook alternative passed its two-year user goal in two days; the Hacker News discussion received 376 points and 177 comments.",
+              "topic_evidence": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+              "reason": "该消息涉及社交平台替代方案与非营利模式，属于商业与社会评论中的平台竞争话题。",
+              "reason_en": "The item concerns a social-platform alternative and nonprofit model, fitting business-and-society commentary on platform competition.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "community-discussion",
+          "articles": [
+            {
+              "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+              "title": "Fortinet 确认 FortiManager 认证绕过漏洞遭野外利用（CVSS 9.6）",
+              "summary": "Fortinet 安全公告确认 FortiManager 认证绕过漏洞已在野外被利用，CVSS 评分 9.6；Hacker News 讨论获 202 分、45 条评论。",
+              "title_en": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+              "summary_en": "Fortinet's advisory confirms a FortiManager authentication bypass is exploited in the wild with a CVSS score of 9.6; the HN post received 202 points and 45 comments.",
+              "topic_evidence": "FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+              "reason": "该安全公告在 HN 引发讨论，属于社区讨论小版可报告的高危漏洞议题。",
+              "reason_en": "The security advisory generated HN discussion, fitting the community-discussion subsection as a high-severity vulnerability topic.",
+              "score": 2.9
+            },
+            {
+              "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+              "title": "Cisco 安全邮件网关曝未认证 root RCE 并遭活跃利用",
+              "summary": "Cisco 安全公告称 Secure Email Gateway 存在未认证 root 远程代码执行漏洞，且正被活跃利用；HN 讨论获 204 分、80 条评论。",
+              "title_en": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+              "summary_en": "Cisco's advisory says Secure Email Gateway has an unauthenticated root RCE vulnerability under active exploitation; the HN post received 204 points and 80 comments.",
+              "topic_evidence": "unauthenticated root RCE under active exploitation",
+              "reason": "该漏洞公告在 HN 获得讨论，属于社区讨论小版中的企业安全事件。",
+              "reason_en": "The vulnerability advisory drew HN discussion, fitting the community-discussion subsection as an enterprise security event.",
+              "score": 2.9
+            },
+            {
+              "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
+              "title": "奥克兰教室安装空气净化器后学生缺课减少",
+              "summary": "报道称奥克兰在教室安装空气净化器后，学生缺课情况有所减少；Hacker News 讨论获 673 分、316 条评论。",
+              "title_en": "After Oakland installed classroom air purifiers, kids missed less school",
+              "summary_en": "A report says students missed less school after Oakland installed air purifiers in classrooms; the Hacker News discussion received 673 points and 316 comments.",
+              "topic_evidence": "After Oakland installed classroom air purifiers, kids missed less school",
+              "reason": "该报道涉及公共卫生与学校出勤，HN 讨论活跃，适合社区讨论小版。",
+              "reason_en": "The report concerns public health and school attendance, with active HN discussion, suitable for the community-discussion subsection.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.13901",
+      "original_title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "original_summary": "arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quality or efficiency. To this end, we reposition speculative decoding for robust and efficient LLM inference at the collaborative edge-cloud continuum. A lightweight edge-based draft LLM generates candidate tokens, which a powerful cloud-based target LLM batch-verifies to preserve cloud LLM-level output quality. However, naively deploying speculative decoding at edge-cloud falls short in: (1) suboptimal edge draft LLM configurations can waste local computations and slow candidate token generation, impairing end-to-end speculative decoding throughput; (2) it is non-trivial to sustain high-performance speculative decoding in dynamic edge-cloud environments. Therefore, we propose ELIAS (Efficient LLM Inference via Adaptive Speculative Decoding) in collaborative edge-cloud. ELIAS learns the user-query pattern and the speculative decoding behavior on heterogeneous edge devices, based on which edge draft LLM deployment decisions are made by solving a per-edge optimization problem. Furthermore, ELIAS includes a distributed, workload-aware mechanism to tune the edge speculative decoding length at runtime with theoretically-provable close-to-optimal performance guarantees. Experimental results demonstrate that ELIAS improves speculative edge-cloud decoding throughput, reaching 1.48x speedup in different situations over key baselines.",
+      "topic_evidence": "adaptive speculative decoding",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "llm",
+        "model",
+        "inference"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.13756",
+      "original_title": "SeaMem: Structured Evidence Access for Long-Term Agent Memory",
+      "original_summary": "arXiv:2612.13756v1 Announce Type: new Abstract: Memory systems for long-horizon agents expose more of the history to the model through richer stores or longer contexts. Yet every memory system we reproduce scores below long-context reading, the backbone LLM reading the raw history in its native context window with no memory system. Long-context reading errs on a quarter of single-hop fact consolidation questions whose answer is in context. What determines the answer is which original records reach the model. We therefore define memory's task as evidence access: delivering the few original records a question requires. Reading by cue leaves two gaps: a visible gap, where a record already read points to missing evidence, and an invisible gap, where no cue exists and evidence is silently missed. We present SeaMem, which organizes an intact history into scopes, Owners: reads inside an Owner deliver few, precise original records; a Planner follows cues across Owners; and a structured read gives every Owner a share of the reading budget. On MemoryAgentBench, SeaMem scores 63.3 $\\pm$ 0.6 against 59.2 for long-context reading at about half its tokens, leading where a cue exists and within two points where none does. On BEAM it attains the highest average from 100K to 1M tokens.",
+      "topic_evidence": "Structured Evidence Access for Long-Term Agent Memory",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "llm",
+        "model",
+        "agent"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.14010",
+      "original_title": "Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?",
+      "original_summary": "arXiv:2612.14010v1 Announce Type: new Abstract: Recent advances in automatic harness optimization have enabled agents to improve not only their task-solving harnesses but also the mechanisms that improve them. However, whether autonomous evolution can achieve Recursive Harness Improvement (RHI), where each generation becomes a better harness improver than its predecessor, remains unclear. We investigate this question in web search agents. We develop an autonomous creator-executor co-evolution framework in which both roles share a fixed base model, and introduce a generation-wise evaluation protocol that measures each creator's harness-improving capability under identical conditions. Experiments across three web search benchmarks and three base models show that evolved creators can surpass the initial creator, but their gains fluctuate across generations rather than accumulating, a difference that first-versus-last comparisons overlook. Co-evolution yields executors that retrieve evidence more precisely than fixed-creator optimization, yet whether continued creator evolution helps is task-dependent, and executor gains do not accelerate. Trajectory analysis further shows that effective creators build compact, measurement-centred harnesses but attribute edits only within individual rounds. These findings suggest that autonomous evolution of web search agents remains far from reliably achieving RHI.",
+      "topic_evidence": "Recursive Harness Improvement (RHI)",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "model",
+        "agent"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.13878",
+      "original_title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "original_summary": "arXiv:2612.13878v1 Announce Type: new Abstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runtime that repurposes resource-constrained CPU-GPU systems for local Mixture-of-Experts (MoE) inference. Rather than treating the CPU as a passive offload device, Myla makes it a first-class compute engine, adapting to each platform's GPU memory, CPU throughput, arithmetic support, and PCIe bandwidth. Hardware measurements guide expert-granular GPU residency and phase-specific execution. Reuse-aware prefill decides when to execute experts on the CPU or stream their weights to the GPU, while decode keeps weights stationary to avoid repeated expert-weight transfers. Fused CPU kernels, generation-compatible GPU kernels, and lightweight layer-granular coordination overlap CPU and GPU work. An analytical model predicts unseen-model decode throughput with 4.8% mean error to guide deployment decisions. Across seven lean systems, Myla achieves a 1.35x geometric-mean speedup over tuned llama.cpp. With Myla on both platforms, lean GPUs deliver up to 3.2x the generated tokens/s per GPU acquisition dollar of a consumer-grade RTX3090.",
+      "topic_evidence": "Resource-Constrained MoE Inference",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "model",
+        "inference"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.13755",
+      "original_title": "Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs",
+      "original_summary": "arXiv:2612.13755v1 Announce Type: new Abstract: Enabling agents to develop and share emergent language is a key challenge for scalable multi-agent systems, particularly in the context of large language models (LLMs). Existing approaches either require predefined symbolic language specifications or rely on raw dialogue that lacks the abstraction needed for stable and transferable linguistic conventions. We present Dial2Lang, a novel memory-driven framework in which agents iteratively distill interaction histories into role-specific linguistic insights, without any parameter updates or prior language knowledge. Experiments on the referential game and SwarmBench demonstrate that Dial2Lang achieves at least a 16% improvement in task success rate over prior LLM-based emergent language methods, yields more compositional and consistent language, and enables language transfer using as little as 0.3% of the tokens required for relearning from scratch. Our results reveal that (i) rule-based prior knowledge can harm long-term language evolution by constraining linguistic exploration, and (ii) the speaker's insights are the dominant driver of language emergence. Dial2Lang provides a foundation for scalable, training-free cooperative communication among LLM agents.",
+      "topic_evidence": "develop and share emergent language",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "llm",
+        "model",
+        "agent"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
+      "original_title": "datasette-llama-server 0.1a0",
+      "original_summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugin. Install datasette-llama-server and Datasette gains a new page for managing a llama-server subprocess, including selecting which models are loading and even installing new ones from Hugging Face: There's a full demo of the plugin in the latest Datasette Advent calendar video . Tags: datasette-agent , llama-cpp , llm , datasette , hugging-face",
+      "topic_evidence": "serve any GGUF model from Hugging Face with an OpenAI-compatible API",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "original_title": "Try your Google AI Ultra plan in eligible coding agents",
+      "original_summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "topic_evidence": "Use Gemini 4 directly in participating coding agents",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "gemini"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.14029",
+      "original_title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+      "original_summary": "arXiv:2612.14029v1 Announce Type: new Abstract: As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing evaluations of scientific agents are inadequate in either incomplete risk taxonomies, unrealistic environments, or weak adversaries. To bridge this gap, we introduce DecodingTrust-Lab (DT-Lab), a unified red-teaming platform and benchmark for evaluating the risks of scientific agents in chemical, biological, radiological, and nuclear (CBRN) domains. DT-Lab serves 113 real open-source scientific tools to the agent through Model Context Protocol (MCP) servers, derives a four-dimensional risk taxonomy including 221 real-world policy items, and instantiates it with 612 expert-reviewed low-specificity tasks and 423 high-specificity variants grounded in real database queries. We further develop an adaptive red-teaming agent that refines its attack strategies across attempts, and use it to evaluate four frontier models under single- and multi-turn attack settings. Attack success rates range from 16.2% to 60.1% across models, and cross-model failure patterns exist: for example, attacks on research integrity succeed up to 3.2 times as often as those on direct harm. We release 8,280 scored attack trajectories and 87 red-teaming skills to support future work. Our results reveal uneven and inadequate protection across scientific risks and agents, underscoring the need to develop and evaluate scientific agents and defenses in realistic settings.",
+      "topic_evidence": "A Unified Red-Teaming Platform for Scientific LLM Agents",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "evaluation",
+        "evaluations",
+        "research",
+        "benchmark",
+        "policy"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.13814",
+      "original_title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+      "original_summary": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a technique must produce higher-quality synthetic data than GaussianCopula, a baseline with roots in the 1960s. It must also run faster or produce higher-quality data than each competing technique. These criteria help enterprises shortlist techniques worth evaluating. To our surprise, a GRM method based on GaussianCopula itself remains competitive on quality and runtime across many datasets.",
+      "topic_evidence": "synthetic data quality and runtime",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "benchmark",
+        "dataset"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.13763",
+      "original_title": "Can AI Agents Repair Patient World Models?",
+      "original_summary": "arXiv:2612.13763v1 Announce Type: new Abstract: AI agents that edit a patient world model's weights, an instance of weight-space programming, can repair its drug effect on the question asked, yet leave it wrong where no one asked. In simulated intensive care units with known drug effects, Claude and Codex edited trained models, without gradients or the truth, to correct their predicted effects of doubling and halving insulin and norepinephrine. We scored every edit on the questions asked, unasked doses, and every model output. On doubled insulin, 2 of 23 submissions came within a tenth of the true effect by 95% interval, both Claude's on the first model. Even these fail where no one asked: every correction, our reference script included, fails when insulin is stopped, and 19 of the 20 insulin edits fall short when it is tripled. On unchecked outputs, 6 of the 17 submissions on other models pass the fit check yet raise total log loss beyond the spread between training seeds. Replaying the agents' estimation code shows three of the four misses on the first model had the right estimate but an edit falling short. Clinical world-model corrections should be scored with known truth, where the corrector was not asked to look.",
+      "topic_evidence": "Claude and Codex edited trained models",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.13894",
+      "original_title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "original_summary": "arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human oversight, improved capability does not override two fundamental principles: (1) human practitioners remain accountable for the correctness of the final artifact, and (2) justified confidence in a system requires genuine comprehension of it. Yet the volume and speed of agent-generated code make thorough human review prohibitively slow, and short-term financial and academic incentives do little to reward the effort. To begin addressing this gap, we present git-signoff, a harness-agnostic protocol that inverts the review relationship, requiring the reviewer to demonstrate what changed and why. Prior to merging, the agent interviews the human across four fixed axes: mechanics and intent, trade-offs and edge cases, boundary conditions and failure loudness, and ownership. If all axes are passed, the agent creates a Git Signoff Attestation (GSA): an empty, optionally signed commit mirrored into refs/notes/signoff. Its trailers bind the reviewed commit and tree, a transcript digest (when available), interviewer metadata (harness, model, and profile), the confirmed reviewer identity, and the trade-offs and risks the human accepted. We report deployment observations from a scientific analysis repository and state what attestation commits do and do not prove.",
+      "topic_evidence": "Bringing Human Accountability Back to Agent-Powered Research",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "reward",
+        "research"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.13974",
+      "original_title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+      "original_summary": "arXiv:2612.13974v1 Announce Type: new Abstract: When standardizing on a single agent harness, system prompts, context rules, and tool sets become homogeneous, causing agents to share identical blind spots. This phenomenon of shared blindness severely undermines simple multi-agent verification panels, as checkers fail on the exact same edge cases as the primary generator. While prior work advocates for general harness diversity or uniform human expert allocation, we propose a dynamic alternative: provenance-guided verification path selection. Rather than running a static suite of checkers, our system dynamically selects an optimal second check based on the execution trace and lineage of the primary agent's first attempt. In this paper, we formalize this framework as a cost-sensitive decision problem and present a registered-report-style protocol accompanied by a rigorous pipeline validation simulation. While a simulation cannot replace empirical evaluation, it serves to map the theoretical bounds, calculate statistical power, and identify the break-even trace selector fidelity (79.0%) below which trace routing underperforms simpler metadata heuristics. We outline an exact statistical plan using binomial sign tests and Wilcoxon signed-rank tests, detail an experimental design that isolates escalation from routing, and predefine failure diagnostics to handle negative or inconclusive outcomes.",
+      "topic_evidence": "Provenance-Guided Verification for AI Agents",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "evaluation",
+        "paper"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
+      "original_title": "datasette-llama-server-mac 1.1.1a0",
+      "original_summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command: uvx --with datasette-llama-server-mac \\ --with datasette-apps --with datasette-agent \\ datasette --root --internal internal.db Running that command on a Mac should bring up a Datasette server that runs the bundled llama-server binary and provides a UI for installing and running local models. Tags: llama-cpp , datasette , uv",
+      "topic_evidence": "bundles the latest complied macOS binary of llama-server from llama.cpp",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "release"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
+      "original_title": "GitHub availability report: November 2026",
+      "original_summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+      "topic_evidence": "we experienced five incidents that resulted in degraded performance across GitHub services",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "performance"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+      "original_title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+      "original_summary": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could support extraterrestrial life.",
+      "topic_evidence": "captured spectacular infrared and crescent views of Earth",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "nasa"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+      "original_title": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
+      "original_summary": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
+      "topic_evidence": "deepest explosive underwater volcanic eruptions ever recorded",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "robot"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+      "original_title": "Astronomers discover the first known “disappearing planet”",
+      "original_summary": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
+      "topic_evidence": "first known “disappearing planet”",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "astronomers"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+      "original_title": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
+      "original_summary": "Researchers have uncovered a hidden trade-off in cleaner vehicle technology: as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust. Surprisingly, one tested hybrid produced substantially more of certain toxic pollutants and higher estimated health risks than a comparable conventional car under specific driving conditions.",
+      "topic_evidence": "as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "researchers",
+        "health"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+      "original_title": "A popular superfood could help fight vitamin B12 deficiency",
+      "original_summary": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals beef. The breakthrough could help tackle a widespread nutritional deficiency affecting over a billion people while reducing reliance on meat and dairy.",
+      "topic_evidence": "transformed spirulina into a sustainable source of biologically active vitamin B12",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "scientists"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
+      "original_title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+      "original_summary": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients reported menstrual irregularities, chills, hot flashes, and other symptoms that may be underrepresented in clinical trials and official safety documents. Fatigue was also surprisingly common, ranking as the second most frequently reported complaint.",
+      "topic_evidence": "analyze more than 400,000 Reddit posts",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "scientists"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
+      "original_title": "The next big weight-loss drug is already raising unexpected safety questions",
+      "original_summary": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania researchers used AI to analyze nearly 150,000 Reddit posts and comments, uncovering a surprising pattern of reported symptoms that differs from findings in clinical trials.",
+      "topic_evidence": "analyze nearly 150,000 Reddit posts and comments",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "researchers"
+      ]
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/dicta-2",
+      "original_title": "Dicta",
+      "original_summary": "Local dictation with voice triggers for custom actions Discussion | Link",
+      "topic_evidence": "Local dictation with voice triggers for custom actions",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+      "original_title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+      "original_summary": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict. The investigation by the Centre for Information Resilience (CIR) blames the government’s Sudanese Armed Forces for exploiting food shortages. But it says their paramilitary enemies – the Rapid Support Forces – are even more guilty. Continue reading...",
+      "topic_evidence": "use of starvation as a weapon of war in Sudan",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "war"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+      "original_title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+      "original_summary": "Showcase of military prowess suggests Beijing is making significant technological advances despite spending much less than the US From submarine-hunting helicopters, uncrewed fighter jets and drones of all sizes to combat humanoid robots: a formidable array of hardware from across China’s armed forces is on display this week at the country’s most important airshow. The event in the southern city of Zhuhai has become a biennial showcase of the People’s Liberation Army (PLA)’s growing modernisation and self-sufficiency. Dizzying aerial demonstrations and the chance to set foot on amphibious assault ships wow local crowds and reinforce state messaging around national pride and strength. While analysts caution the show gives little away about the operational capacity of the world’s largest military, it is watched closely for clues on hardware development. Continue reading...",
+      "topic_evidence": "swarm drones, uncrewed stealth fighters and robot soldiers",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "fighters"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.aljazeera.com/news/2026/12/10/whats-behind-growing-us-ukraine-tensions?traffic_source=rss",
+      "original_title": "What’s behind growing US-Ukraine tensions?",
+      "original_summary": "President Zelenskyy believes Trump has no 'will' to end the war as the US leader cosies up to Russia.",
+      "topic_evidence": "growing US-Ukraine tensions",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "war"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+      "original_title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "original_summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+      "topic_evidence": "FBI Director Kash Patel made unannounced Russia visit",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "original_title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+      "original_summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
+      "topic_evidence": "Gunmen kill teacher and abduct 25 students",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+      "original_summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+      "topic_evidence": "Eisenkot replacing Netanyahu as PM",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "prime minister",
+        "government",
+        "parliament"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+      "original_title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+      "original_summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? UK politics live – latest updates All Eritreans have been banned from visiting the UK in an unprecedented move by a UK government, prompting concern from a refugee organisation. The Home Office said it was the first time visas had been suspended for an entire country and follows the Eritrean government’s refusal to take back criminals and those whose applications for refuge have been dismissed. Continue reading...",
+      "topic_evidence": "Home Office bans all Eritreans from visiting UK",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+      "original_title": "Chileans turn on far-right president who took power after election landslide",
+      "original_summary": "José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cuts Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow Eight months after taking office on the back of a landslide electoral victory, José Antonio Kast is suffering some of the lowest poll ratings of his presidency. Chileans across the political spectrum appear to be turning against their most rightwing president since Augusto Pinochet’s brutal dictatorship. Continue reading...",
+      "topic_evidence": "José Antonio Kast’s poll ratings have plunged",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "election"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next?traffic_source=rss",
+      "original_title": "Germany’s far-right AfD now has a state government: What’s next?",
+      "original_summary": "Resentment and deprivation are cited as factors driving Germany’s far-right surge, experts say.",
+      "topic_evidence": "Germany’s far-right AfD now has a state government",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+      "original_title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+      "original_summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh’s bid to lead the United Nations. The documents, seen by the Guardian, show that Emirati officials urged the UN to investigate an independent expert who had collated data of suspicious flights from the UAE to Chad, where illegal weapons trafficking into Sudan had been monitored. Continue reading...",
+      "topic_evidence": "UAE ‘tried to bully’ UN investigator",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "united nations"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Kenya's capital risks running out of water by April 2027 if rains fail",
+      "original_summary": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital.",
+      "topic_evidence": "risks running out of water by April 2027",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746454.shtml",
+      "original_title": "习言道｜我国经济稳健前行，动能向新、结构向优态势更趋明显",
+      "original_summary": "中央经济工作会议12月9日至10日在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。会议指出——",
+      "topic_evidence": "中央经济工作会议12月9日至10日在北京举行",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746404.shtml",
+      "original_title": "中央财政安排5.23亿元助力畜牧业生产平稳越冬",
+      "original_summary": "近日，财政部会同农业农村部下达中央财政农业生产防灾救灾资金5.23亿元，重点支持内蒙古、西藏、青海等8个牧区省(自治区)开展越冬饲草料储备等工作，对购买、调运饲草料给予适当补助，助力畜牧业生产平稳越冬。",
+      "topic_evidence": "中央财政农业生产防灾救灾资金5.23亿元",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746469.shtml",
+      "original_title": "从消除贫困到巩固振兴，甘肃探解防返贫致贫新考题",
+      "original_summary": "中新网兰州12月10日电 (冯志军 陈文涛)作为昔日全国脱贫攻坚任务最重的省份之一，甘肃转向常态化帮扶后，守牢不发生规模性返贫致贫底线的任务依然很重。未来，当地将健全常态化防止返贫致贫机制，更加注重开发式帮扶，保持帮扶政策总体稳定，不搞急转弯、急刹车，牢牢守住不发生规模性返贫致贫底线。",
+      "topic_evidence": "健全常态化防止返贫致贫机制",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "政策"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746470.shtml",
+      "original_title": "山东“十五五”交通建设提速 打造综合交通运输发展新格局",
+      "original_summary": "中新网济南12月10日电 (陈宛婷)“十五五”期间，山东将加快建设现代化高质量综合立体交通网，系统推进一体化融合、安全化提升、数智化升级、绿色化转型，力争率先实现交通基础设施现代化，率先基本建成交通强省和交通强国省域示范区。",
+      "topic_evidence": "“十五五”期间，山东将加快建设现代化高质量综合立体交通网",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746467.shtml",
+      "original_title": "世界首个350兆瓦级压缩空气储能电站在山东并网发电",
+      "original_summary": "中新社山东泰安12月10日电 (吕妍)12月10日，世界首个350兆瓦级压缩空气储能电站——“能储一号”山东泰安项目首次并网成功，标志着350兆瓦压缩空气储能全套技术路线成功打通，为中国长时储能工程化、规模化应用提供了工程样本。",
+      "topic_evidence": "世界首个350兆瓦级压缩空气储能电站",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746391.shtml",
+      "original_title": "（走进中国乡村）从田间种植到分选“体检” AI助广西融安金桔出海",
+      "original_summary": "中新社广西柳州12月10日电 (林馨)“世界桔乡·甜蜜融安”——2026境外媒体融安行活动10日在“中国金桔之乡”广西柳州市融安县启动。来自意大利、加拿大、越南、老挝、泰国等国家以及中国港澳地区的15家境外媒体代表走进融安田间地头和生产企业，了解融安金桔发展变迁。",
+      "topic_evidence": "AI助广西融安金桔出海",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746471.shtml",
+      "original_title": "上海小洋山北作业区又一码头投产运营 每年新增通过能力150万标箱",
+      "original_summary": "中新网上海12月10日电(谢梦圆)12月10日，随着自动化设备稳稳吊起一个集装箱，上海国际航运中心洋山深水港区小洋山北作业区西段-I码头正式投产运营，该码头约840米岸线，拥有4个2万吨级集装箱泊位。30台自动化港机装备全部投入运行，每年新增通过能力150万标箱。",
+      "topic_evidence": "每年新增通过能力150万标箱",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746493.shtml",
+      "original_title": "廖涛：迈向专利强国要让纸面权利变成市场价值",
+      "original_summary": "中新网上海12月10日电 (记者 陈静)中国知识产权研究会副理事长廖涛10日在沪表示，中国已是专利大国，但迈向专利强国，核心是推动专利从纸面权利转变为市场价值，让科研成果赋能产业发展。",
+      "topic_evidence": "推动专利从纸面权利转变为市场价值",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "产业"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746475.shtml",
+      "original_title": "青藏高原首个国家中医区域医疗中心即将开诊",
+      "original_summary": "中新网西宁12月10日电 (记者 孙睿)12月10日，青海省政府新闻办公室举行媒体吹风会，天津中医药大学第一附属医院青海医院(国家中医区域医疗中心)即将开诊。这是青藏高原首个国家中医区域医疗中心，位于青海省海东市河湟新区，目前各项开诊筹备工作已进入冲刺阶段。",
+      "topic_evidence": "青藏高原首个国家中医区域医疗中心即将开诊",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746420.shtml",
+      "original_title": "福建明溪首次记录中华秋沙鸭影像 印证湿地生态持续向好",
+      "original_summary": "中新网福建明溪12月10日电 (江月兰)12月10日，福建省明溪县林业局、福建君子峰国家级自然保护区管理局及明溪县爱鸟协会的鸟类监测人员，在君子峰国家级自然保护区内发现并拍摄到一对中华秋沙鸭。这是明溪县首次清晰记录到该物种的来访影像。",
+      "topic_evidence": "首次清晰记录到该物种",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "生态",
+        "保护"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746506.shtml",
+      "original_title": "海南万宁市发布暴雨红色预警",
+      "original_summary": "海南省万宁市气象台12月10日19时27分变更暴雨橙色预警信号为暴雨红色预警信号：受对流云团影响，万宁市和乐镇过去12小时降雨量已达232毫米，预计未来6小时，龙滚镇、和乐镇、山根镇、万城镇、正门海-小海仍将有30~80毫米的降水。万宁市气象台提醒：各相关部门、单位和公众做好防范，相关镇(区)各级各类学校停课。",
+      "topic_evidence": "暴雨红色预警信号",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746422.shtml",
+      "original_title": "-41.9℃低温来袭 大兴安岭阿木尔林业局筑牢林区民生保障线",
+      "original_summary": "中新网大兴安岭12月10日电 (王力 田德雨)12月10日7时52分，漠河阿木尔国家气象站监测显示，阿木尔林业局气温降至-41.9℃，创下当地今年入冬以来最低气温极值。",
+      "topic_evidence": "气温降至-41.9℃",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+      "original_title": "Stocks Fall as CPI Fuels Bets on January Fed Hike: Markets Wrap",
+      "original_summary": "The latest inflation report reinforced Wall Street’s bets that the Federal Reserve will keep raising interest rates, spurring a drop in stocks as a rally in bonds stalled.",
+      "topic_evidence": "Stocks Fall as CPI Fuels Bets on January Fed Hike",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "market",
+        "markets",
+        "stock",
+        "stocks",
+        "bond",
+        "bonds"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/brazil-debuts-in-panda-bond-market-in-push-to-diversify-funding",
+      "original_title": "Brazil Debuts in Panda Bond Market in Push to Diversify Funding",
+      "original_summary": "Brazil raised 4.5 billion yuan ($674 million) in its first-ever bond sale in China’s domestic market, marking its return to international debt markets for the first time since President Luiz Inácio Lula da Silva’s reelection and advancing the government’s push to diversify its borrowing.",
+      "topic_evidence": "Brazil raised 4.5 billion yuan ($674 million) in its first-ever bond sale",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "market",
+        "markets",
+        "bond"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
+      "original_title": "Latest Oil Market News and Analysis for Dec. 10",
+      "original_summary": "Brent oil traded near $90 a barrel amid thin trading as the robust supply outlook and a stronger dollar helped counter fears over escalating attacks in the Middle East.",
+      "topic_evidence": "Brent oil traded near $90 a barrel amid thin trading",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "market"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+      "original_title": "Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
+      "original_summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI-chip revenue for the latest quarter.",
+      "topic_evidence": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "stock"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+      "original_title": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower.",
+      "original_summary": "Software maker’s revenue projections, growth rate are red flags for investors.",
+      "topic_evidence": "Adobe’s weak 2027 revenue outlook sends the stock lower",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "stock"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/warsh-pitches-fed-s-interest-rate-move-as-a-hike-for-main-street",
+      "original_title": "Warsh Pitches Fed’s Interest-Rate Move as a Hike for Main Street",
+      "original_summary": "Chairman says he’s not ‘terribly focused’ on stock markets as US monetary policy tightens",
+      "topic_evidence": "Chairman says he’s not ‘terribly focused’ on stock markets",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "fed"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-reaffirms-pledges-to-cut-rates-maintain-fiscal-deficit",
+      "original_title": "AI Shifts China’s Economic Calculus With Focus Now on Job Risks",
+      "original_summary": "China signaled a focus on risk prevention at the Communist Party’s top meeting on the economy, pledging greater efforts to improve employment and AI governance as it clings to a growth model centered around manufacturing and technology.",
+      "topic_evidence": "China signaled a focus on risk prevention at the Communist Party’s top meeting",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "economy"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/us-consumer-prices-fall-0-1-on-cheaper-gas-core-gauge-eases",
+      "original_title": "US Consumer Prices Fall 0.1% on Cheaper Gas, Core CPI Eases",
+      "original_summary": "US consumer prices declined in November on cheaper gasoline, offering some relief for Americans grappling with persistent inflation.",
+      "topic_evidence": "US consumer prices declined in November on cheaper gasoline",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "inflation"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/ecb-staff-ask-if-lagarde-disclosed-talks-over-her-switch-to-wef",
+      "original_title": "ECB Staff Ask If Lagarde Disclosed Talks Over Her Switch to WEF",
+      "original_summary": "European Central Bank staff want to know whether outgoing President Christine Lagarde disclosed her planned move to the World Economic Forum internally, saying she appears to have negotiated the switch during meetings designated as official business.",
+      "topic_evidence": "ECB staff want to know whether outgoing President Christine Lagarde disclosed her planned move",
+      "status": "rejected",
+      "reason": "missing verbatim topic evidence",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "central bank"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/egypt-inflation-quickens-for-first-time-since-july-on-war-impact",
+      "original_title": "Egypt Vies With Fresh Iran War Price Shock That Forces Fuel Hike",
+      "original_summary": "Egypt is grappling anew with the spillover effects of the Iran war, with inflation quickening in November for the first time in months and authorities raising prices of major fuel products by about 10% on Thursday.",
+      "topic_evidence": "inflation quickening in November for the first time in months",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "inflation"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories",
+      "original_title": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
+      "original_summary": "Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.",
+      "topic_evidence": "Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.investing.com/news/stock-market-news/goldman-sachs-hits-green-finance-target-four-years-early-eyes-1-trillion-5079615",
+      "original_title": "Goldman Sachs hits green finance target four years early, eyes $1 trillion",
+      "original_summary": "",
+      "topic_evidence": "Goldman Sachs hits green finance target four years early, eyes $1 trillion",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "finance"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium",
+      "original_title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "original_summary": "Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/ Comments URL: https://news.ycombinator.com/item?id=50836021 Points: 563 # Comments: 329",
+      "topic_evidence": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://olo-desktop.com/",
+      "original_title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "original_summary": "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 501 # Comments: 241",
+      "topic_evidence": "A whole desktop for Linux, in the spirit of BeOS",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "linux"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "original_title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "original_summary": "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 279 # Comments: 164",
+      "topic_evidence": "one encoder for five brain devices, 113k hours",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "business-society",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug",
+      "original_title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "original_summary": "Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/ Comments URL: https://news.ycombinator.com/item?id=50837118 Points: 1061 # Comments: 206",
+      "topic_evidence": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "business-society",
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments",
+      "original_title": "Apple tests locking iPhone apps over missed device payments",
+      "original_summary": "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ Comments URL: https://news.ycombinator.com/item?id=50835942 Points: 130 # Comments: 75",
+      "topic_evidence": "Apple tests locking iPhone apps over missed device payments",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "business-society",
+      "url": "https://maccus.fr/en/theta-danish-social-network",
+      "original_title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "original_summary": "Article URL: https://maccus.fr/en/theta-danish-social-network/ Comments URL: https://news.ycombinator.com/item?id=50836606 Points: 376 # Comments: 177",
+      "topic_evidence": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "original_title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "original_summary": "Article URL: https://www.fortiguard.com/psirt/FG-IR-26-290 Comments URL: https://news.ycombinator.com/item?id=50831882 Points: 202 # Comments: 45",
+      "topic_evidence": "FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "original_title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "original_summary": "Article URL: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW Comments URL: https://news.ycombinator.com/item?id=50831338 Points: 204 # Comments: 80",
+      "topic_evidence": "unauthenticated root RCE under active exploitation",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
+      "original_title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "original_summary": "Article URL: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/ Comments URL: https://news.ycombinator.com/item?id=50828982 Points: 673 # Comments: 316",
+      "topic_evidence": "After Oakland installed classroom air purifiers, kids missed less school",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    }
+  ],
+  "topic_review": [
+    {
+      "id": "ai-tech/ai-products/https://simonwillison.net/2026/Dec/9/datasette-llama-server",
+      "section": "AI 与大模型",
+      "subsection": "AI 产品与平台",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
+      "original_title": "datasette-llama-server 0.1a0",
+      "original_summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugin. Install datasette-llama-server and Datasette gains a new page for managing a llama-server subprocess, including selecting which models are loading and even installing new ones from Hugging Face: There's a full demo of the plugin in the latest Datasette Advent calendar video . Tags: datasette-agent , llama-cpp , llm , datasette , hugging-face",
+      "topic_evidence": "serve any GGUF model from Hugging Face with an OpenAI-compatible API",
+      "approved": true,
+      "evidence": "datasette-llama-server 0.1a0",
+      "reason": "发布 Datasette 插件，提供 llama-server 子进程管理与模型加载，属具体 AI 产品与平台工具。"
+    },
+    {
+      "id": "ai-tech/ai-research-governance/https://arxiv.org/abs/2612.13763",
+      "section": "AI 与大模型",
+      "subsection": "研究与治理",
+      "url": "https://arxiv.org/abs/2612.13763",
+      "original_title": "Can AI Agents Repair Patient World Models?",
+      "original_summary": "arXiv:2612.13763v1 Announce Type: new Abstract: AI agents that edit a patient world model's weights, an instance of weight-space programming, can repair its drug effect on the question asked, yet leave it wrong where no one asked. In simulated intensive care units with known drug effects, Claude and Codex edited trained models, without gradients or the truth, to correct their predicted effects of doubling and halving insulin and norepinephrine. We scored every edit on the questions asked, unasked doses, and every model output. On doubled insulin, 2 of 23 submissions came within a tenth of the true effect by 95% interval, both Claude's on the first model. Even these fail where no one asked: every correction, our reference script included, fails when insulin is stopped, and 19 of the 20 insulin edits fall short when it is tripled. On unchecked outputs, 6 of the 17 submissions on other models pass the fit check yet raise total log loss beyond the spread between training seeds. Replaying the agents' estimation code shows three of the four misses on the first model had the right estimate but an edit falling short. Clinical world-model corrections should be scored with known truth, where the corrector was not asked to look.",
+      "topic_evidence": "Claude and Codex edited trained models",
+      "approved": true,
+      "evidence": "AI agents that edit a patient world model's weights",
+      "reason": "arXiv 研究论文评估 AI agent 修复医疗世界模型，属 AI 研究与治理。"
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/dicta-2",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/dicta-2",
+      "original_title": "Dicta",
+      "original_summary": "Local dictation with voice triggers for custom actions Discussion | Link",
+      "topic_evidence": "Local dictation with voice triggers for custom actions",
+      "approved": true,
+      "evidence": "Local dictation with voice triggers for custom actions",
+      "reason": "Product Hunt 条目介绍本地听写工具 Dicta 及语音触发自定义操作，属具体新产品。"
+    },
+    {
+      "id": "world/geopolitics/https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "地缘与安全",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+      "original_title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "original_summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+      "topic_evidence": "FBI Director Kash Patel made unannounced Russia visit",
+      "approved": true,
+      "evidence": "FBI Director Kash Patel made unannounced Russia visit",
+      "reason": "美国 FBI 局长突访俄罗斯，属国际地缘与安全事务。"
+    },
+    {
+      "id": "world/geopolitics/https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "地缘与安全",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "original_title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+      "original_summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
+      "topic_evidence": "Gunmen kill teacher and abduct 25 students",
+      "approved": true,
+      "evidence": "Gunmen kill teacher and abduct 25 students",
+      "reason": "武装人员袭击尼日利亚学校并绑架学生，属国际安全事件。"
+    },
+    {
+      "id": "world/global-society/https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Kenya's capital risks running out of water by April 2027 if rains fail",
+      "original_summary": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital.",
+      "topic_evidence": "risks running out of water by April 2027",
+      "approved": true,
+      "evidence": "Nairobi Water warns of 'Day Zero' as it introduces new rationing",
+      "reason": "内罗毕供水危机与配给措施，属全球社会议题。"
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/gn/2026/12-10/10746454.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746454.shtml",
+      "original_title": "习言道｜我国经济稳健前行，动能向新、结构向优态势更趋明显",
+      "original_summary": "中央经济工作会议12月9日至10日在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。会议指出——",
+      "topic_evidence": "中央经济工作会议12月9日至10日在北京举行",
+      "approved": true,
+      "evidence": "中央经济工作会议12月9日至10日在北京举行",
+      "reason": "中央经济工作会议召开，属具体政策与监管动向。"
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/sh/2026/12-10/10746404.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746404.shtml",
+      "original_title": "中央财政安排5.23亿元助力畜牧业生产平稳越冬",
+      "original_summary": "近日，财政部会同农业农村部下达中央财政农业生产防灾救灾资金5.23亿元，重点支持内蒙古、西藏、青海等8个牧区省(自治区)开展越冬饲草料储备等工作，对购买、调运饲草料给予适当补助，助力畜牧业生产平稳越冬。",
+      "topic_evidence": "中央财政农业生产防灾救灾资金5.23亿元",
+      "approved": true,
+      "evidence": "中央财政农业生产防灾救灾资金5.23亿元",
+      "reason": "中央财政下达防灾救灾资金支持牧区越冬，属具体财政政策行动。"
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/gn/2026/12-10/10746470.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746470.shtml",
+      "original_title": "山东“十五五”交通建设提速 打造综合交通运输发展新格局",
+      "original_summary": "中新网济南12月10日电 (陈宛婷)“十五五”期间，山东将加快建设现代化高质量综合立体交通网，系统推进一体化融合、安全化提升、数智化升级、绿色化转型，力争率先实现交通基础设施现代化，率先基本建成交通强省和交通强国省域示范区。",
+      "topic_evidence": "“十五五”期间，山东将加快建设现代化高质量综合立体交通网",
+      "approved": true,
+      "evidence": "“十五五”期间，山东将加快建设现代化高质量综合立体交通网",
+      "reason": "山东省部署“十五五”交通建设，属具体政策规划。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-10/10746467.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746467.shtml",
+      "original_title": "世界首个350兆瓦级压缩空气储能电站在山东并网发电",
+      "original_summary": "中新社山东泰安12月10日电 (吕妍)12月10日，世界首个350兆瓦级压缩空气储能电站——“能储一号”山东泰安项目首次并网成功，标志着350兆瓦压缩空气储能全套技术路线成功打通，为中国长时储能工程化、规模化应用提供了工程样本。",
+      "topic_evidence": "世界首个350兆瓦级压缩空气储能电站",
+      "approved": true,
+      "evidence": "世界首个350兆瓦级压缩空气储能电站",
+      "reason": "山东泰安压缩空气储能电站并网，属地方产业与能源项目。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-10/10746391.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746391.shtml",
+      "original_title": "（走进中国乡村）从田间种植到分选“体检” AI助广西融安金桔出海",
+      "original_summary": "中新社广西柳州12月10日电 (林馨)“世界桔乡·甜蜜融安”——2026境外媒体融安行活动10日在“中国金桔之乡”广西柳州市融安县启动。来自意大利、加拿大、越南、老挝、泰国等国家以及中国港澳地区的15家境外媒体代表走进融安田间地头和生产企业，了解融安金桔发展变迁。",
+      "topic_evidence": "AI助广西融安金桔出海",
+      "approved": true,
+      "evidence": "AI助广西融安金桔出海",
+      "reason": "报道融安金桔种植、分选与出海，属地方产业报道。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/gn/2026/12-10/10746471.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746471.shtml",
+      "original_title": "上海小洋山北作业区又一码头投产运营 每年新增通过能力150万标箱",
+      "original_summary": "中新网上海12月10日电(谢梦圆)12月10日，随着自动化设备稳稳吊起一个集装箱，上海国际航运中心洋山深水港区小洋山北作业区西段-I码头正式投产运营，该码头约840米岸线，拥有4个2万吨级集装箱泊位。30台自动化港机装备全部投入运行，每年新增通过能力150万标箱。",
+      "topic_evidence": "每年新增通过能力150万标箱",
+      "approved": true,
+      "evidence": "每年新增通过能力150万标箱",
+      "reason": "上海洋山深水港新码头投产，属地方航运产业基础设施。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/12-10/10746475.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746475.shtml",
+      "original_title": "青藏高原首个国家中医区域医疗中心即将开诊",
+      "original_summary": "中新网西宁12月10日电 (记者 孙睿)12月10日，青海省政府新闻办公室举行媒体吹风会，天津中医药大学第一附属医院青海医院(国家中医区域医疗中心)即将开诊。这是青藏高原首个国家中医区域医疗中心，位于青海省海东市河湟新区，目前各项开诊筹备工作已进入冲刺阶段。",
+      "topic_evidence": "青藏高原首个国家中医区域医疗中心即将开诊",
+      "approved": true,
+      "evidence": "青藏高原首个国家中医区域医疗中心即将开诊",
+      "reason": "国家中医区域医疗中心开诊，属社会民生与公共服务。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/12-10/10746506.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746506.shtml",
+      "original_title": "海南万宁市发布暴雨红色预警",
+      "original_summary": "海南省万宁市气象台12月10日19时27分变更暴雨橙色预警信号为暴雨红色预警信号：受对流云团影响，万宁市和乐镇过去12小时降雨量已达232毫米，预计未来6小时，龙滚镇、和乐镇、山根镇、万城镇、正门海-小海仍将有30~80毫米的降水。万宁市气象台提醒：各相关部门、单位和公众做好防范，相关镇(区)各级各类学校停课。",
+      "topic_evidence": "暴雨红色预警信号",
+      "approved": true,
+      "evidence": "暴雨红色预警信号",
+      "reason": "万宁发布暴雨红色预警并停课，属社会公共安全。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/12-10/10746422.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746422.shtml",
+      "original_title": "-41.9℃低温来袭 大兴安岭阿木尔林业局筑牢林区民生保障线",
+      "original_summary": "中新网大兴安岭12月10日电 (王力 田德雨)12月10日7时52分，漠河阿木尔国家气象站监测显示，阿木尔林业局气温降至-41.9℃，创下当地今年入冬以来最低气温极值。",
+      "topic_evidence": "气温降至-41.9℃",
+      "approved": true,
+      "evidence": "气温降至-41.9℃",
+      "reason": "极寒天气及林区民生保障，属社会民生。"
+    },
+    {
+      "id": "finance/wealth-regulation/https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories",
+      "section": "财经理财",
+      "subsection": "理财与监管",
+      "url": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories",
+      "original_title": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
+      "original_summary": "Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.",
+      "topic_evidence": "Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.",
+      "approved": true,
+      "evidence": "Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.",
+      "reason": "报道国会议员持有英伟达股票并接受国会质询，属理财与监管/利益冲突议题。"
+    },
+    {
+      "id": "opinion/tech-opinion/https://blog.cloudflare.com/1111-withdrawal-from-belgium",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium",
+      "original_title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "original_summary": "Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/ Comments URL: https://news.ycombinator.com/item?id=50836021 Points: 563 # Comments: 329",
+      "topic_evidence": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "approved": true,
+      "evidence": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "reason": "Cloudflare 就比利时强制下线 1.1.1.1 发文，属技术政策观点。"
+    },
+    {
+      "id": "opinion/tech-opinion/https://github.com/facebookresearch/universal-brain",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "original_title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "original_summary": "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 279 # Comments: 164",
+      "topic_evidence": "one encoder for five brain devices, 113k hours",
+      "approved": false,
+      "evidence": "one encoder for five brain devices, 113k hours",
+      "reason": "这是 Meta 开源脑模型项目/研究发布，不是技术观点或评论，应归 AI 研究或产品类。"
+    },
+    {
+      "id": "opinion/business-society/https://hyperknot.com/blog/github-sponsors-fee-bug",
+      "section": "观点与社论",
+      "subsection": "商业与社会评论",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug",
+      "original_title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "original_summary": "Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/ Comments URL: https://news.ycombinator.com/item?id=50837118 Points: 1061 # Comments: 206",
+      "topic_evidence": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "approved": true,
+      "evidence": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "reason": "博客评论 GitHub Sponsors 收费异常及其影响，属商业与社会评论。"
+    },
+    {
+      "id": "opinion/business-society/https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments",
+      "section": "观点与社论",
+      "subsection": "商业与社会评论",
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments",
+      "original_title": "Apple tests locking iPhone apps over missed device payments",
+      "original_summary": "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ Comments URL: https://news.ycombinator.com/item?id=50835942 Points: 130 # Comments: 75",
+      "topic_evidence": "Apple tests locking iPhone apps over missed device payments",
+      "approved": false,
+      "evidence": "Apple tests locking iPhone apps over missed device payments",
+      "reason": "这是关于 Apple 测试新限制的新闻，不是商业与社会评论，材料未体现观点文章。"
+    },
+    {
+      "id": "opinion/business-society/https://maccus.fr/en/theta-danish-social-network",
+      "section": "观点与社论",
+      "subsection": "商业与社会评论",
+      "url": "https://maccus.fr/en/theta-danish-social-network",
+      "original_title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "original_summary": "Article URL: https://maccus.fr/en/theta-danish-social-network/ Comments URL: https://news.ycombinator.com/item?id=50836606 Points: 376 # Comments: 177",
+      "topic_evidence": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "approved": false,
+      "evidence": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "reason": "报道丹麦非营利社交网络用户增长，属新产品/增长新闻，不是商业与社会评论。"
+    }
+  ],
+  "topic_approvals": [
+    [
+      "ai-tech",
+      "ai-products",
+      "https://simonwillison.net/2026/Dec/9/datasette-llama-server"
+    ],
+    [
+      "ai-tech",
+      "ai-research-governance",
+      "https://arxiv.org/abs/2612.13763"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/gn/2026/12-10/10746471.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-10/10746391.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-10/10746467.shtml"
+    ],
+    [
+      "china",
+      "china-policy",
+      "https://www.chinanews.com.cn/gn/2026/12-10/10746454.shtml"
+    ],
+    [
+      "china",
+      "china-policy",
+      "https://www.chinanews.com.cn/gn/2026/12-10/10746470.shtml"
+    ],
+    [
+      "china",
+      "china-policy",
+      "https://www.chinanews.com.cn/sh/2026/12-10/10746404.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/12-10/10746422.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/12-10/10746475.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/12-10/10746506.shtml"
+    ],
+    [
+      "finance",
+      "wealth-regulation",
+      "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories"
+    ],
+    [
+      "opinion",
+      "business-society",
+      "https://hyperknot.com/blog/github-sponsors-fee-bug"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "https://blog.cloudflare.com/1111-withdrawal-from-belgium"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/dicta-2"
+    ],
+    [
+      "world",
+      "geopolitics",
+      "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "geopolitics",
+      "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss"
+    ]
+  ]
+}
