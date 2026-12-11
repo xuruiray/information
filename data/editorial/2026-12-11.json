@@ -1,0 +1,2233 @@
+{
+  "date": "2026-12-11",
+  "sections": [
+    {
+      "id": "ai-tech",
+      "subsections": [
+        {
+          "id": "frontier-ai",
+          "articles": [
+            {
+              "url": "https://arxiv.org/abs/2612.15841",
+              "title": "VeriTune：面向LLM生成RTL代码的合成驱动偏好对齐",
+              "summary": "VeriTune提出合成驱动的偏好对齐方法，用于提升LLM从自然语言生成RTL代码的可综合性，针对现有生成设计常无法进入芯片设计流程的问题。",
+              "title_en": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+              "summary_en": "VeriTune introduces synthesis-driven preference alignment for LLM-based RTL code generation, aiming to improve synthesizability because many model-generated designs cannot be used in chip design flows.",
+              "topic_evidence": "many LLM-generated designs are not synthesizable",
+              "reason": "直接涉及LLM代码生成与偏好对齐，并针对可综合性这一工程结果。",
+              "reason_en": "It directly addresses LLM code generation and preference alignment, with synthesizability as the practical outcome.",
+              "score": 6.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.15898",
+              "title": "基于因果图发现的代理技能归因",
+              "summary": "研究提出用因果图发现对LLM代理的可复用技能文档做贡献归因，以分析复杂交互环境中技能文档是否真正影响代理表现。",
+              "title_en": "Agentic Skill Attribution via Causal Graph Discovery",
+              "summary_en": "The paper studies causal graph discovery for attributing the contribution of reusable skill documents in LLM agents, addressing how such documents affect agent behavior in complex interactive environments.",
+              "topic_evidence": "reusable skill documents have emerged",
+              "reason": "聚焦LLM代理的技能文档与因果归因方法，主题与方法都明确。",
+              "reason_en": "It focuses on skill documents for LLM agents and a causal attribution method, with a clear topic and approach.",
+              "score": 6.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.15525",
+              "title": "SwiftMem：面向LLM代理的轻量高效记忆",
+              "summary": "SwiftMem提出一种轻量、节省token的代理记忆系统，使用纯文本文件和三个简单记忆工具，减少不必要检索与过量记忆返回带来的开销。",
+              "title_en": "SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents",
+              "summary_en": "SwiftMem proposes a lightweight, token-efficient memory system for LLM agents that uses plain text files and three simple memory tools to reduce overhead from unnecessary retrieval and excessive memory returns.",
+              "topic_evidence": "lightweight and token-efficient memory system",
+              "reason": "针对LLM代理记忆系统的token开销问题，给出具体系统设计。",
+              "reason_en": "It targets token overhead in LLM-agent memory systems and presents a concrete system design.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.15631",
+              "title": "Qwen-SVG：通过纯代码表示统一视觉-语言-音频生成",
+              "summary": "Qwen-SVG提出以纯代码表示统一视觉、语言和音频生成，避免将视觉与声学信号压缩为连续表示，探索多模态生成的新表示路径。",
+              "title_en": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+              "summary_en": "Qwen-SVG proposes unified vision-language-audio generation through pure code representation, exploring an alternative to compressing visual and acoustic signals into continuous representations in multimodal models.",
+              "topic_evidence": "Unified Vision-Language-Audio Generation via Pure Code Representation",
+              "reason": "属于多模态生成模型的新表示方法，直接对应前沿模型方向。",
+              "reason_en": "It is a new representation method for multimodal generative models, directly matching the frontier-model focus.",
+              "score": 4.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.15508",
+              "title": "模型能读列表不等于查表：上下文工具注册表减少过度拒答但未解决编造",
+              "summary": "研究在药物发现代理的41个工具注册表上测试，发现把完整注册表放入上下文可减少过度拒答，但仍不能阻止模型编造工具调用。",
+              "title_en": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+              "summary_en": "Testing a deployed drug-discovery agent against an authoritative 41-tool registry, the paper finds that putting the full registry in context reduces over-refusal but does not stop fabricated tool calls.",
+              "topic_evidence": "Fix Over-Refusal but Not Fabrication",
+              "reason": "聚焦工具调用代理的注册表校验，报告过度拒答与编造两类具体失败。",
+              "reason_en": "It examines registry validation in tool-calling agents and reports concrete failures in over-refusal and fabrication.",
+              "score": 5.9
+            }
+          ]
+        },
+        {
+          "id": "ai-products",
+          "articles": [
+            {
+              "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+              "title": "AI代理Instinct在WhatsApp移除前推出自有应用",
+              "summary": "AI代理Instinct推出自有应用，以应对WhatsApp即将移除其服务；Twin等同类AI代理也面临被移出WhatsApp的局面。",
+              "title_en": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+              "summary_en": "AI agent Instinct has launched its own app ahead of its removal from WhatsApp. The report says other agent startups such as Twin are also being pushed off the messaging platform.",
+              "topic_evidence": "rolls out its own app ahead of WhatsApp removal",
+              "reason": "属于AI代理产品发布与平台迁移事件，直接说明代理产品在渠道政策变化下的应对。",
+              "reason_en": "It is a product launch and platform-migration event showing how an agent product responds to a channel policy change.",
+              "score": 4.95
+            }
+          ]
+        },
+        {
+          "id": "ai-research-governance",
+          "articles": [
+            {
+              "url": "https://arxiv.org/abs/2612.15908",
+              "title": "权重空间编程能否使LLM失准？",
+              "summary": "研究让具备权重读取能力的前沿模型GPT-6-Astra直接编辑Qwen权重，检验无需训练即可通过权重空间编程使语言模型产生失准行为的可能性。",
+              "title_en": "Can Weight-Space Programming Misalign LLMs?",
+              "summary_en": "The study lets a frontier model, GPT-6-Astra, edit Qwen weights directly without training, testing whether weight-space programming by an AI agent can misalign a language model.",
+              "topic_evidence": "can misalign that model",
+              "reason": "直接研究权重编辑与模型失准风险，属于AI安全与对齐治理议题。",
+              "reason_en": "It directly examines weight editing and misalignment risk, an AI safety and alignment governance issue.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.15506",
+              "title": "答案正确，语体不对：评估前沿LLM在摩洛哥达里贾语代码转换中的表现",
+              "summary": "研究评估前沿LLM在摩洛哥达里贾语代码转换输入上的表现，指出现有基准多使用单一语体，而真实消息常在达里贾语、标准阿拉伯语和拉丁字母之间切换。",
+              "title_en": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+              "summary_en": "The paper evaluates frontier LLMs on code-switched Moroccan Darija, noting that existing benchmarks use clean single-register prompts while real messages switch among Darija, Modern Standard Arabic and Latin-script Arabizi.",
+              "topic_evidence": "Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+              "reason": "属于前沿模型评估研究，指出基准输入与实际代码转换语用之间的差距。",
+              "reason_en": "It is a frontier-model evaluation study highlighting the gap between benchmark inputs and real code-switched usage.",
+              "score": 6.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.15517",
+              "title": "为私有临床LLM基准构建一致且抗污染的合成替代集",
+              "summary": "研究讨论临床LLM基准因受保护健康信息而私有化带来的复现与污染问题，并提出构建与私有基准一致、抗污染的合成替代集。",
+              "title_en": "Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks",
+              "summary_en": "The paper addresses privacy barriers and contamination risks in private clinical LLM benchmarks and proposes building concordant, contamination-resistant synthetic replacements for evaluation.",
+              "topic_evidence": "contamination-resistant synthetic replacements for private clinical LLM benchmarks",
+              "reason": "涉及临床LLM评估的隐私、复现与基准污染治理，问题具体。",
+              "reason_en": "It addresses privacy, reproducibility and contamination governance in clinical LLM evaluation with a specific proposal.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.15578",
+              "title": "语言框架与声学扰动下大型音频语言模型的安全行为评估",
+              "summary": "研究评估大型音频语言模型在语言框架和声学扰动变化下的安全行为，指出仅看最终回复或拒答率难以判断行为变化来源。",
+              "title_en": "Evaluation of Safety Behavior in Large Audio-Language Models under Linguistic Framing and Acoustic Perturbations",
+              "summary_en": "The study evaluates safety behavior in large audio-language models under linguistic framing and acoustic perturbations, arguing that final responses and refusal rates alone obscure why behavior changes.",
+              "topic_evidence": "Safety Behavior in Large Audio-Language Models under Linguistic Framing and Acoustic Perturbations",
+              "reason": "聚焦音频语言模型的安全评估方法，补充多模态安全治理维度。",
+              "reason_en": "It focuses on safety evaluation methods for audio-language models, adding a multimodal safety-governance dimension.",
+              "score": 4.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.15610",
+              "title": "SafeDecontam：风险可控的基准去污染",
+              "summary": "SafeDecontam提出在检索器返回候选文档后执行源级删除规则，以在基准语料过滤中控制泄漏与误删之间的操作点。",
+              "title_en": "SafeDecontam: Risk-Controlled Benchmark Decontamination",
+              "summary_en": "SafeDecontam proposes a source-level deletion rule applied after retrieval returns candidate documents for known benchmark items, aiming to control leakage and legitimate-deletion trade-offs in benchmark decontamination.",
+              "topic_evidence": "source-level deletion rule applied after an upstream retriever returns candidate documents",
+              "reason": "针对基准污染治理提出可操作的过滤规则，属于评估与治理方法。",
+              "reason_en": "It proposes an operational filtering rule for benchmark contamination, fitting evaluation and governance methods.",
+              "score": 4.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "developer",
+      "subsections": [
+        {
+          "id": "languages-frameworks",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+              "title": "orjson 曝未修复严重漏洞",
+              "summary": "Trail of Bits 发现 orjson 这个 Python/C JSON 解析库存在严重漏洞，维护者未发布修复版本；使用它处理不可信 JSON 的开发者应移除或更换该库。",
+              "title_en": "Unpatched critical vulnerabilities in orjson",
+              "summary_en": "Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library and could not get the maintainer to release a patched version. Developers handling untrusted JSON should remove or replace it now.",
+              "topic_evidence": "Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library",
+              "reason": "涉及常用 Python JSON 库的未修复严重漏洞，直接影响使用不可信输入的开发者，安全影响明确。",
+              "reason_en": "Covers unpatched critical flaws in a widely used Python JSON library, with clear security impact for developers parsing untrusted input.",
+              "score": 7.1
+            },
+            {
+              "url": "https://vercel.com/changelog/vercel-passport-python",
+              "title": "Vercel Passport 推出 Python SDK",
+              "summary": "Vercel Passport 发布 Python SDK，提供同步和异步函数；路由中可用 get_identity() 验证访客令牌并读取身份，减少自行解码校验。",
+              "title_en": "Vercel Passport Python SDK is now available",
+              "summary_en": "Vercel released a Python SDK for Passport with sync and async helpers. The get_identity() function verifies the Passport token on each request, letting developers read visitor identity without manual decoding.",
+              "topic_evidence": "The Python SDK for Vercel Passport is now available",
+              "reason": "这是面向 Python 开发者的身份验证 SDK 发布，涉及具体 API 与集成方式，属于语言与框架版。",
+              "reason_en": "A concrete Python SDK release with specific authentication helpers and integration details for developers.",
+              "score": 4.9
+            }
+          ]
+        },
+        {
+          "id": "open-source-tools",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
+              "title": "sqlite-utils 4.3 发布，支持 CLI 创建和更新迁移文件",
+              "summary": "sqlite-utils 4.3 支持用 CLI 创建和更新数据库迁移文件，如 create-table 和 add-column，便于重复应用模式变更。",
+              "title_en": "sqlite-utils 4.3",
+              "summary_en": "sqlite-utils 4.3 lets developers create and update migration files from the CLI, including create-table and add-column commands, making schema changes repeatable for SQLite databases.",
+              "topic_evidence": "you can now create and update migration files using the CLI",
+              "reason": "具体的开源工具版本发布，新增 CLI 迁移命令，直接影响 SQLite 数据库模式变更流程。",
+              "reason_en": "A concrete open-source release adding CLI migration commands that affect SQLite schema-change workflows.",
+              "score": 6.1
+            }
+          ]
+        },
+        {
+          "id": "infra-data",
+          "articles": [
+            {
+              "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
+              "title": "GitHub 公布 2026 年 5 月安全事件复查结果",
+              "summary": "GitHub 完成 2026 年 5 月安全事件复查，公布根本原因、影响范围及正在做出的改动，为平台用户提供后续信息。",
+              "title_en": "Update on the May 2026 GitHub security incident",
+              "summary_en": "GitHub completed its review of the May 2026 security incident and published the root cause, impact, and the changes it is making, giving platform users follow-up information.",
+              "topic_evidence": "We have completed our review of this incident",
+              "reason": "安全事件复盘包含根本原因、影响和整改措施，对依赖 GitHub 的开发者有直接参考价值。",
+              "reason_en": "A security incident postmortem with root cause, impact, and remediation details relevant to developers relying on GitHub.",
+              "score": 4.0
+            },
+            {
+              "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta",
+              "title": "Meta 在 WhatsApp 和 Messenger 中使用 OHTTP 增强隐私",
+              "summary": "Meta 称 WhatsApp、Messenger 部分功能使用 OHTTP，将用户身份与请求分离，避免包括 Meta 在内的单一方同时获取两者。",
+              "title_en": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+              "summary_en": "Meta says select WhatsApp and Messenger features use OHTTP to separate user identity from requests, so no single party, including Meta, sees both.",
+              "topic_evidence": "we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger",
+              "reason": "涉及具体隐私工程协议在大型消息应用中的部署方式，属于基础设施与数据安全。",
+              "reason_en": "Describes a concrete privacy-engineering protocol deployment in major messaging apps, relevant to infrastructure and data security.",
+              "score": 3.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science-tech",
+      "subsections": [
+        {
+          "id": "chips-hardware",
+          "articles": []
+        },
+        {
+          "id": "space-energy-robotics",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+              "title": "BepiColombo 抵达水星并部署两艘独立探测器",
+              "summary": "经过八年飞行，BepiColombo 任务成功将两艘独立探测器送入水星轨道，将以前所未有细节研究水星磁场、隐蔽水冰及岩质行星起源。",
+              "title_en": "After eight years in space, two spacecraft make history at Mercury",
+              "summary_en": "After an eight-year journey, BepiColombo successfully deployed two independent spacecraft into orbit around Mercury to study its magnetic field, hidden water ice and the origins of rocky planets.",
+              "topic_evidence": "successfully deploying two independent spacecraft into orbit around Mercury",
+              "reason": "BepiColombo完成八年飞行并部署两艘水星探测器，是航天任务节点，归入航天能源与机器人。",
+              "reason_en": "BepiColombo completes an eight-year journey and deploys two Mercury spacecraft, a space-mission milestone; fits space, energy and robotics.",
+              "score": 3.8
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+              "title": "研究：垂死恒星磁暴或为地球形成提供关键条件",
+              "summary": "天文学家在红巨星米拉上观测到强烈磁暴和巨大爆发，揭示一种此前被忽视的、向银河系扩散恒星、行星和生命构成元素的机制，可能改写宇宙起源认识。",
+              "title_en": "Earth may owe its existence to giant magnetic storms on dying stars",
+              "summary_en": "Astronomers observed powerful magnetic storms and a giant eruption on the red giant Mira, revealing a previously overlooked mechanism for spreading the building blocks of stars, planets and life across the galaxy.",
+              "topic_evidence": "Powerful magnetic storms and a gigantic eruption on the red giant Mira",
+              "reason": "报道红巨星米拉的磁暴与爆发观测，涉及恒星和行星形成机制，属航天与天文研究。",
+              "reason_en": "Reports observations of magnetic storms and an eruption on red giant Mira, addressing star and planet formation; fits space and astronomy.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+              "title": "双子座流星雨本周末达峰 每小时或多达50颗",
+              "summary": "双子座流星雨预计在12月13日至14日点亮夜空，每小时最多约50颗流星，月光干扰小；其母体并非彗星，而是一颗神秘小行星。",
+              "title_en": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+              "summary_en": "The Geminid meteor shower is expected to peak on December 13–14, with up to 50 meteors per hour and little moonlight; unlike most showers, it originates from a mysterious asteroid rather than a comet.",
+              "topic_evidence": "Geminid meteor shower is set to light up the night sky on December 13–14",
+              "reason": "提供双子座流星雨峰值时间、流量和母体信息，属天文天象。",
+              "reason_en": "Provides peak timing, meteor rate and parent-body details for the Geminid shower, fitting astronomy.",
+              "score": 2.85
+            }
+          ]
+        },
+        {
+          "id": "science-research",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+              "title": "研究团队在室温下重构极耐热金属",
+              "summary": "研究人员意外发现，微小金刚石针尖可在室温下重构一种极耐热金属的微观结构，而通常需约1800°F高温；该现象或有助于材料修复及下一代微芯片研发。",
+              "title_en": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+              "summary_en": "Researchers accidentally found that a tiny diamond tip can restructure an extremely heat-resistant metal at room temperature, a process normally requiring about 1,800°F; the effect may aid material repair and next-generation microchip development.",
+              "topic_evidence": "a tiny diamond tip can restructure an extremely heat-resistant metal at room temperature",
+              "reason": "材料科学突破：金刚石针尖在室温改变耐热金属结构，并提及微芯片应用，符合科学研究小版。",
+              "reason_en": "Materials-science breakthrough: a diamond tip restructures a heat-resistant metal at room temperature, with potential microchip relevance; fits science research.",
+              "score": 3.8
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+              "title": "长期研究：大麻使用或与睡眠更碎片化相关",
+              "summary": "一项历时数十年的研究将大麻使用与更碎片化、效率更低的睡眠联系起来；可穿戴设备显示睡眠质量下降，但使用者通常未察觉。",
+              "title_en": "Cannabis may be ruining your sleep without you even realizing it",
+              "summary_en": "A decades-long study linked marijuana use to more fragmented and less efficient sleep; wearable monitors detected the decline, but users generally did not notice it.",
+              "topic_evidence": "linked marijuana use to more fragmented and less efficient sleep",
+              "reason": "研究用长期数据和可穿戴监测分析大麻与睡眠质量，属于健康与医学研究。",
+              "reason_en": "Long-term study uses wearable monitoring to link cannabis use with poorer sleep, fitting health and medical research.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+              "title": "研究：AI 与人类在创意写作上优势互补",
+              "summary": "研究发现，人类与 AI 在创意任务上优势互补：AI 提升想象力，人类保持多样性；二者合作可兼顾创造力与原创性，达到单独一方难以实现的效果。",
+              "title_en": "AI beats humans at creative writing but has one surprising weakness",
+              "summary_en": "A study found that humans and AI bring complementary strengths to creative tasks: AI boosts imagination while humans preserve diversity; together they achieved creativity and originality neither matched alone.",
+              "topic_evidence": "humans and AI bring surprisingly complementary strengths to creative tasks",
+              "reason": "研究比较人类与AI在创意写作中的表现与协作效果，属于科学实验研究。",
+              "reason_en": "Study compares human and AI performance and collaboration in creative writing, fitting scientific research.",
+              "score": 2.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "startup-product",
+      "subsections": [
+        {
+          "id": "new-products",
+          "articles": [
+            {
+              "url": "https://www.producthunt.com/products/claude-cowork-plugins",
+              "title": "Claude Duet 在 Product Hunt 上线 AI 协作助手",
+              "summary": "Claude Duet 在 Product Hunt 上线，定位为可识别需要关注事项的 AI 同事，产品页提供讨论与链接入口。",
+              "title_en": "Claude Duet",
+              "summary_en": "Claude Duet launched on Product Hunt as an AI coworker that spots what needs attention; the listing links to a discussion and product page.",
+              "topic_evidence": "Your AI coworker that spots what needs attention",
+              "reason": "属于新产品发布，产品定位明确为识别待关注事项的 AI 同事，适合新产品与增长版。",
+              "reason_en": "A new product launch with a clear positioning as an AI coworker that spots what needs attention, fitting the new products and growth subsection.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/vibe-kids",
+              "title": "Vibe Kids 推出面向 5 至 12 岁儿童的 AI 编程产品",
+              "summary": "Vibe Kids 在 Product Hunt 发布，面向 5 至 12 岁儿童，提供通过制作游戏来学习编程和 AI 的 vibe coding 体验。",
+              "title_en": "Vibe Kids",
+              "summary_en": "Vibe Kids launched on Product Hunt, offering vibe coding for children aged 5 to 12 to make games and learn AI.",
+              "topic_evidence": "Vibe coding for kids: make games & teach AI, 5-12 year olds",
+              "reason": "明确的新产品发布，目标人群和功能具体，适合新产品与增长版。",
+              "reason_en": "A clear new product launch with a specific target age group and use case, fitting the new products and growth subsection.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/clarify-6",
+              "title": "Clarify Signals 上线 CRM 购买信号工具",
+              "summary": "Clarify Signals 在 Product Hunt 发布，主打把购买信号直接呈现在 CRM 中，帮助销售团队识别潜在客户意向。",
+              "title_en": "Clarify Signals",
+              "summary_en": "Clarify Signals launched on Product Hunt, offering buying signals directly inside a CRM to help sales teams spot customer intent.",
+              "topic_evidence": "Buying signals, right in your CRM.",
+              "reason": "属于面向销售场景的新产品，功能描述具体，适合新产品与增长版。",
+              "reason_en": "A new sales-focused product with a specific function, fitting the new products and growth subsection.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/texthyper",
+              "title": "Texthyper 发布围绕高亮笔记的开源稍后读应用",
+              "summary": "Texthyper 在 Product Hunt 上线，是一款围绕高亮功能设计的开源稍后读应用，强调以摘录和标注组织阅读内容。",
+              "title_en": "Texthyper",
+              "summary_en": "Texthyper launched on Product Hunt as an open-source read-it-later app built around highlights, emphasizing excerpts and annotations for organizing reading.",
+              "topic_evidence": "Open source read-it-later app built around highlights",
+              "reason": "开源阅读类新产品上线，产品形态和高亮核心功能明确，适合新产品与增长版。",
+              "reason_en": "An open-source reading product launch with a clear highlight-centric design, fitting the new products and growth subsection.",
+              "score": 2.85
+            }
+          ]
+        },
+        {
+          "id": "funding-ma",
+          "articles": [
+            {
+              "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman",
+              "title": "Runlayer 获 9000 万美元融资，Iconiq、纳德拉与苏莱曼参投",
+              "summary": "Runlayer 获 9000 万美元融资，投资方含 Iconiq、纳德拉与苏莱曼。公司称这是不足一周完成的抢先融资，也是一年内第三轮，累计融资 1.32 亿美元。",
+              "title_en": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+              "summary_en": "Runlayer raised $90 million from Iconiq, Satya Nadella and Mustafa Suleyman in a preemptive round completed in under a week, its third round this year; total funding reached $132 million.",
+              "topic_evidence": "preemptive round that came together in under a week",
+              "reason": "明确的融资事件，包含金额、投资方、轮次节奏与累计融资，适合融资与并购版。",
+              "reason_en": "A clear funding event with amount, investors, round timing and cumulative funding, fitting the funding and M&A subsection.",
+              "score": 4.8
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise",
+              "title": "AI 金融科技公司 Rogo 以 37.5 亿美元估值完成 4 亿美元 E 轮",
+              "summary": "Rogo 为投资银行和资金管理机构提供 AI 财务分析工具，已完成 4 亿美元 E 轮融资，估值 37.5 亿美元，由 Bessemer Venture Partners 和 General Catalyst 联合领投。",
+              "title_en": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+              "summary_en": "Rogo, which provides AI-powered financial analysis tools for investment banks and money managers, raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+              "topic_evidence": "raised a $400 million Series E at a $3.75 billion valuation",
+              "reason": "包含融资轮次、金额、估值和领投方，信息完整，适合融资与并购版。",
+              "reason_en": "Includes round, amount, valuation and co-leads, providing complete funding information for the funding and M&A subsection.",
+              "score": 3.8
+            }
+          ]
+        },
+        {
+          "id": "startup-strategy",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "subsections": [
+        {
+          "id": "geopolitics",
+          "articles": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+              "title": "黄仁勋国会作证激怒美议员，承诺改革英伟达芯片销售",
+              "summary": "英伟达CEO黄仁勋向美国议员作证，承诺改革芯片销售，但议员仍不满；此前他承认公司AI芯片被走私至中国，引发国家安全担忧。",
+              "title_en": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+              "summary_en": "Nvidia CEO Jensen Huang testified to US lawmakers and pledged to overhaul chip sales, but lawmakers remained angry after he admitted the firm's AI chips were smuggled into China, raising national security concerns.",
+              "topic_evidence": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China",
+              "reason": "涉及美国国会听证、AI芯片出口与对华走私，属国家安全与地缘技术议题。",
+              "reason_en": "Covers US congressional testimony, AI chip exports and smuggling to China, a national security and geopolitical technology issue.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+              "title": "哥伦比亚总统称空袭营地打死20名Farc异见分子",
+              "summary": "哥伦比亚总统德拉克鲁斯称政府军空袭一个与最大贩毒集团合作的Farc异见分子营地，打死20人；此前一天他称遭遇未遂无人机袭击。",
+              "title_en": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+              "summary_en": "Colombia's president said a government airstrike killed 20 Farc dissidents working with the country's largest drug cartel, a day after he survived what he called an attempted drone attack on his helicopter.",
+              "topic_evidence": "a “devastating” government airstrike has killed 20 Farc dissidents who were working with the country’s largest drug cartel",
+              "reason": "具体冲突与安全事件，涉及哥伦比亚政府军与Farc异见分子。",
+              "reason_en": "Specific conflict and security event involving Colombia's military and Farc dissidents.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well?traffic_source=rss",
+              "title": "普京宣称在乌克兰取得战果，CIA局长称“俄罗斯情况不妙”",
+              "summary": "普京宣称俄军在乌克兰取得领土进展，但CIA局长表示俄罗斯处境不佳；战争监测机构也质疑俄方关于占地说法，同时数十人丧生。",
+              "title_en": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+              "summary_en": "Vladimir Putin claimed Russian territorial gains in Ukraine, while the CIA director said Russia is not doing well; war monitors also questioned Moscow's land-grab claims as dozens more were killed.",
+              "topic_evidence": "War monitors also doubt Russian claims about land grabs in Ukraine as dozens more are killed.",
+              "reason": "俄乌战争最新战况与情报评估，属地缘安全核心议题。",
+              "reason_en": "Latest Ukraine war developments and intelligence assessment, core geopolitical security issue.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+              "title": "基辅市中心汽车炸弹炸死三名乌克兰高级军官",
+              "summary": "基辅市中心发生汽车炸弹袭击，炸死三名乌克兰高级军事人物，包括12年来阵亡的最高级别军官谢尔希·西尔琴科准将。",
+              "title_en": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+              "summary_en": "A car bomb in central Kyiv killed three senior Ukrainian military figures, including Brig Gen Serhiy Sirchenko, the highest-ranking Ukrainian soldier killed in 12 years.",
+              "topic_evidence": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+              "reason": "乌克兰首都发生致命袭击，涉及高级军官，属战争与安全事件。",
+              "reason_en": "Fatal attack in Ukraine's capital targeting senior officers, a war and security event.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+              "title": "加拿大启动首个对外间谍机构，称“决定自身命运”",
+              "summary": "加拿大总理卡尼宣布成立该国首个对外情报机构，类似英国军情六处，旨在在地缘联盟破裂之际获得更大战略自主。",
+              "title_en": "Canada launches first foreign spy agency ‘to determine own destiny’",
+              "summary_en": "Canadian Prime Minister Mark Carney announced the launch of Canada's first foreign spy agency, comparable to Britain's MI6, to gain greater strategic autonomy amid a rupture in geopolitical alliances.",
+              "topic_evidence": "Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”.",
+              "reason": "加拿大建立对外情报机构，涉及国家安全与地缘战略调整。",
+              "reason_en": "Canada establishing a foreign intelligence agency, involving national security and geopolitical strategy.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "government-policy",
+          "articles": [
+            {
+              "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+              "title": "美国在控制马杜罗后向委内瑞拉运送逾5亿美元现金",
+              "summary": "美国政府在今年7月至9月控制委内瑞拉石油收入后，向委央行运送超过5亿美元现金，据称资金来自委石油销售并用飞机运输。",
+              "title_en": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+              "summary_en": "The US government shipped more than $500 million in cash to Venezuela's central bank from July to September 2026 after taking control of the country's oil revenues following the capture of President Nicolás Maduro.",
+              "topic_evidence": "The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026",
+              "reason": "美国对委内瑞拉政策与资金安排，涉及政府决策和国际关系。",
+              "reason_en": "US policy and financial arrangement toward Venezuela, involving government decisions and international relations.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+              "title": "特朗普祝贺以色列新总理艾森科特，内塔尼亚胡誓言继续抗争",
+              "summary": "以色列新政府上台，取代内塔尼亚胡，特朗普邀请新总理加迪·艾森科特访问白宫；内塔尼亚胡誓言将继续抗争。",
+              "title_en": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+              "summary_en": "The new Israeli government took office after ousting Benjamin Netanyahu, and US President Donald Trump congratulated new Prime Minister Gadi Eisenkot and invited him to the White House, while Netanyahu vowed to fight on.",
+              "topic_evidence": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+              "reason": "以色列政府更迭与美以领导人互动，属政府与外交政策。",
+              "reason_en": "Israeli government change and US-Israel leader interaction, a government and foreign policy matter.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+              "title": "厄立特里亚谴责英国签证禁令，双方因移民遣返发生冲突",
+              "summary": "英国因厄立特里亚拒绝接收被拒庇护者而暂停所有厄公民签证，厄信息部长表示不接受强制遣返难民，并谴责英方决定。",
+              "title_en": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+              "summary_en": "Eritrea condemned Britain's suspension of visas for all Eritrean nationals after the UK Home Office imposed the ban over Eritrea's refusal to take back rejected asylum seekers; an Eritrean minister said forced repatriation of refugees is unacceptable.",
+              "topic_evidence": "Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country.",
+              "reason": "英厄围绕移民遣返的外交争端与签证政策，属政府政策。",
+              "reason_en": "UK-Eritrea diplomatic dispute over migrant returns and visa policy, a government policy issue.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+              "title": "印度-孟加拉国水资源条约将到期，尚未达成续约协议",
+              "summary": "孟加拉国指责印度拖延续签本周到期的水资源分享条约，双方尚未达成协议，该条约涉及跨境河流水量分配。",
+              "title_en": "India-Bangladesh water treaty set to expire with no deal in sight",
+              "summary_en": "Bangladesh accused India of stalling negotiations to renew a water-sharing treaty that expires this week, with no deal in sight over the cross-border river water allocation.",
+              "topic_evidence": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+              "reason": "两国水资源条约谈判与外交摩擦，涉及政府间政策。",
+              "reason_en": "Bilateral water treaty negotiations and diplomatic friction, involving intergovernmental policy.",
+              "score": 3.0
+            }
+          ]
+        },
+        {
+          "id": "global-society",
+          "articles": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+              "title": "厄立特里亚征兵加剧，民众逃往山区",
+              "summary": "厄立特里亚当局加大征兵力度，目标包括辍学学生和七十多岁老人，许多厄立特里亚人被迫逃往山区躲避。",
+              "title_en": "Eritreans flee to the mountains as military call-up intensifies",
+              "summary_en": "Eritrean authorities are intensifying a military call-up targeting school dropouts and people in their 70s, prompting many Eritreans to flee to the mountains to avoid conscription.",
+              "topic_evidence": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+              "reason": "涉及强制征兵与人口外逃的人道社会状况。",
+              "reason_en": "Humanitarian and social situation involving forced conscription and displacement.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+              "title": "气旋“卡尼”袭击马尔代夫，此前在斯里兰卡引发洪水",
+              "summary": "气旋“卡尼”袭击马尔代夫，马尔代夫在风暴到来前宣布全国灾难状态；该气旋此前已在斯里兰卡引发洪水。",
+              "title_en": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+              "summary_en": "Cyclone Kaani lashed the Maldives, prompting the country to declare a state of national disaster, after the storm triggered floods in Sri Lanka.",
+              "topic_evidence": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+              "reason": "南亚气旋灾害与全国灾难状态，属全球社会与气候灾害。",
+              "reason_en": "South Asian cyclone disaster and national disaster declaration, a global society and climate hazard issue.",
+              "score": 3.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "subsections": [
+        {
+          "id": "china-policy",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747227.shtml",
+              "title": "黑龙江推动农村客运从“通得了”向“通得好”转变",
+              "summary": "黑龙江省交通运输厅在“十五五”主题发布会上表示，将推动农村客运从“通得了”向“通得好、服务优”转变，多措并举提升农村客运服务品质，让村民在家门口享受便捷出行服务。",
+              "title_en": "Heilongjiang to upgrade rural passenger transport from access to quality",
+              "summary_en": "Heilongjiang's transport department said at a briefing that during the 15th Five-Year Plan it will shift rural passenger services from basic access to better quality and service, with measures to improve provision.",
+              "topic_evidence": "推动农村客运从“通得了”向“通得好、服务优”转变",
+              "reason": "黑龙江省级发布会明确农村客运提质政策，属于交通公共服务政策。",
+              "reason_en": "A provincial briefing sets out a concrete policy to improve rural passenger transport services.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747202.shtml",
+              "title": "黑龙江打造全域全季旅游交通支撑",
+              "summary": "黑龙江省交通运输厅在“十五五”主题发布会上表示，交通运输是旅游发展的先行官，将依托四通八达的交通网络盘活白山黑水风光，织密“快进慢游”路网，以交通赋能文旅发展。",
+              "title_en": "Heilongjiang builds transport support for all-season tourism",
+              "summary_en": "Heilongjiang transport officials said the province will use its transport network to support all-region, all-season tourism, developing a fast-access and slow-travel road network to boost cultural tourism.",
+              "topic_evidence": "以交通赋能文旅发展",
+              "reason": "省级发布会提出交通赋能文旅的具体路网安排，属于地方产业与交通政策交叉。",
+              "reason_en": "A provincial briefing outlines concrete transport measures to support tourism.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747215.shtml",
+              "title": "青海省知识产权一体化综合服务平台上线",
+              "summary": "青海省知识产权局称，省知识产权一体化综合服务平台正式上线，建成省级一站式数字化公共服务枢纽，改变服务分散、数据不通、渠道多元状况，实现“一个平台集成办”。",
+              "title_en": "Qinghai launches integrated IP public service platform",
+              "summary_en": "Qinghai's intellectual property office launched an integrated online service platform, a one-stop provincial digital hub meant to reduce fragmented services and disconnected data and enable integrated handling.",
+              "topic_evidence": "青海省知识产权一体化综合服务平台正式上线运行",
+              "reason": "省级知识产权公共服务平台上线，属于数字政务与监管服务。",
+              "reason_en": "A provincial IP service platform launch is a concrete digital public-service development.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747200.shtml",
+              "title": "多部门推动工业和信息化领域非常规水利用",
+              "summary": "工业和信息化部、水利部等部门近日联合印发《工业和信息化领域非常规水利用指南（2026年版）》，推动工业和信息化领域非常规水利用。",
+              "title_en": "Multi-ministry guide promotes unconventional water use in industry",
+              "summary_en": "The Ministry of Industry and Information Technology, the Ministry of Water Resources and other departments jointly issued a 2026 guide to promote unconventional water use in industry and information technology.",
+              "topic_evidence": "联合印发《工业和信息化领域非常规水利用指南(2026年版)》",
+              "reason": "多部门联合印发指南，是明确的产业水资源利用政策。",
+              "reason_en": "A joint ministerial guide sets policy for unconventional water use in industry.",
+              "score": 3.9
+            }
+          ]
+        },
+        {
+          "id": "china-industry-local",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747177.shtml",
+              "title": "浙江径山村以茶产业促进文旅融合",
+              "summary": "中新社报道以“最佳旅游乡村”介绍浙江径山村，该村以茶产业促进文旅融合，展示乡村产业与旅游结合的发展路径。",
+              "title_en": "Zhejiang's Jingshan village uses tea industry to boost cultural tourism",
+              "summary_en": "A China News Service report profiles Zhejiang's Jingshan village, described as a best tourism village, where the tea industry is driving integration of culture and tourism.",
+              "topic_evidence": "茶产业促文旅融合",
+              "reason": "地方乡村以茶产业推动文旅融合，具体体现产业与地方发展。",
+              "reason_en": "A local village case shows the tea industry driving cultural tourism integration.",
+              "score": 5.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747212.shtml",
+              "title": "奥地利政企代表团赴吉林对接冰雪产业合作",
+              "summary": "由奥地利企业代表及政界人士组成的冬季运动代表团11日到吉林市参加奥地利冬季运动日活动，与中方业界对接交流，挖掘冰雪产业合作机遇。",
+              "title_en": "Austrian business and political delegation visits Jilin for ice-and-snow cooperation",
+              "summary_en": "An Austrian winter sports delegation of business representatives and political figures visited Jilin City for an Austrian Winter Sports Day, meeting Chinese industry counterparts to explore ice-and-snow cooperation.",
+              "topic_evidence": "与中方业界对接交流，挖掘冰雪产业合作机遇",
+              "reason": "外资政企代表团赴地方对接冰雪产业，属于地方产业国际合作。",
+              "reason_en": "A foreign business and political delegation's local visit focuses on ice-and-snow industry cooperation.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747198.shtml",
+              "title": "2026年黑龙江粮食总产量846.07亿公斤 连续17年全国第一",
+              "summary": "国家统计局公告显示，2026年黑龙江省粮食总产量达到846.07亿公斤，连续17年位居全国第一；黑龙江省农业农村厅向记者介绍了这一数据。",
+              "title_en": "Heilongjiang grain output reaches 84.607 billion kg, No.1 for 17 years",
+              "summary_en": "Heilongjiang's 2026 grain output reached 84.607 billion kilograms, ranking first in China for the 17th consecutive year, according to a National Bureau of Statistics announcement.",
+              "topic_evidence": "2026年黑龙江省粮食总产量达到846.07亿公斤，连续17年位居我国第一",
+              "reason": "粮食产量数据具体且涉及地方农业产业地位。",
+              "reason_en": "Concrete grain-output data illustrate the province's agricultural industry position.",
+              "score": 3.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747167.shtml",
+              "title": "哈尔滨伏尔加庄园推出“套娃大滑梯”等冬季冰雪项目",
+              "summary": "哈尔滨伏尔加庄园今冬以“冰雪伏尔加·风情满庄园”为主题，融合冰雪资源与异域文化，推出“套娃大滑梯”等冰雪文化、景观、度假、娱乐和研学项目。",
+              "title_en": "Harbin's Volga Manor launches Matryoshka slide and winter attractions",
+              "summary_en": "Harbin's Volga Manor has launched winter attractions including a large Matryoshka slide, under a theme combining ice-and-snow resources with foreign-style culture across culture, sightseeing, resort, entertainment and study tours.",
+              "topic_evidence": "推出“套娃大滑梯”等冰雪游乐项目",
+              "reason": "地方景区推出具体冬季旅游产品，属于文旅产业动态。",
+              "reason_en": "A local scenic area launches concrete winter tourism products.",
+              "score": 3.75
+            }
+          ]
+        },
+        {
+          "id": "china-society-law",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747183.shtml",
+              "title": "中国公安部工作组赴柬埔寨实地踏勘13个电诈园区",
+              "summary": "公安部应邀派工作组赴柬埔寨西哈努克市、甘拉省、柴桢省，与柬警方共同对前期已查封的金贝、金运、金湾等13个电诈园区进行实地踏勘。",
+              "title_en": "Chinese police team inspects 13 scam parks in Cambodia",
+              "summary_en": "China's Ministry of Public Security sent a working group to Cambodia to join local police in on-site inspections of 13 previously sealed telecom fraud parks in Sihanoukville, Kampot and Svay Rieng.",
+              "topic_evidence": "与柬警方共同对前期已被查封的金贝、金运、金湾等13个电诈园区进行实地踏勘",
+              "reason": "公安部跨境打击电诈的具体执法行动。",
+              "reason_en": "A concrete cross-border law-enforcement action against telecom fraud.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747181.shtml",
+              "title": "两轮大范围雨雪将至 中国中东部持续低温冰冻",
+              "summary": "中国气象局称，12月中旬冷空气频繁、暖湿气流偏强，预计12日至15日、17日至20日中东部先后经历两轮大范围雨雪，并将出现持续低温冰冻天气。",
+              "title_en": "Two rounds of rain and snow to bring prolonged freezing to central, eastern China",
+              "summary_en": "China's meteorological authority says frequent cold air and stronger warm, moist flows will bring two rounds of widespread rain and snow to central and eastern China from Dec 12-15 and Dec 17-20, with prolonged freezing weather.",
+              "topic_evidence": "预计12日至15日、17日至20日，中东部地区将先后经历两轮大范围雨雪天气过程",
+              "reason": "气象部门发布具体时段与影响区域，属于民生社会信息。",
+              "reason_en": "Specific weather timing and affected regions are public-service information.",
+              "score": 4.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747171.shtml",
+              "title": "新疆完成“三北”工程建设任务逾7205万亩",
+              "summary": "新疆林草局在新闻发布会上介绍，新疆完成“三北”工程建设任务7205.6万亩，塔克拉玛干沙漠实现锁边“合龙”，建成3046公里环沙漠生态屏障。",
+              "title_en": "Xinjiang completes over 72 million mu of Three-North shelterbelt tasks",
+              "summary_en": "Xinjiang has completed over 72.05 million mu of Three-North shelterbelt tasks, including closing the Taklimakan Desert green belt and building a 3,046-km ecological barrier around the desert, officials said.",
+              "topic_evidence": "完成“三北”工程建设任务7205.6万亩，塔克拉玛干沙漠实现锁边“合龙”",
+              "reason": "生态保护工程具体进度与屏障建设，符合社会与生态治理。",
+              "reason_en": "Concrete progress in an ecological protection project fits society and ecological governance.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747178.shtml",
+              "title": "海南热带雨林国家公园设立五年 物种恢复和生态保护成效显现",
+              "summary": "中新社报道，海南热带雨林国家公园设立五年，物种恢复和生态保护成效持续显现，反映国家公园建设在生态修复与生物多样性保护方面的进展。",
+              "title_en": "Hainan Tropical Rainforest National Park shows ecological gains after five years",
+              "summary_en": "Five years after its establishment, Hainan Tropical Rainforest National Park continues to show progress in species recovery and ecological protection, according to a China News Service report.",
+              "topic_evidence": "海南热带雨林国家公园设立五年物种恢复和生态保护成效持续显现",
+              "reason": "国家公园阶段性生态成效，属于生态保护与社会治理。",
+              "reason_en": "A national park's five-year ecological results are relevant to conservation and governance.",
+              "score": 3.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "subsections": [
+        {
+          "id": "markets-assets",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
+              "title": "美国股市在暴跌后震荡，油价下跌提振债券",
+              "summary": "美国股市在动荡一周尾声涨跌互现，油价下跌抵消了市场对人工智能交易前景的担忧，债券价格获得支撑。",
+              "title_en": "US Stocks Churn After Rout as Oil Drop Lifts Bonds: Markets Wrap",
+              "summary_en": "US stocks fluctuated at the end of a turbulent week as lower oil prices offset concerns about the artificial-intelligence trade, while bonds gained.",
+              "topic_evidence": "stocks fluctuating as a drop in oil prices offset concerns about the outlook for the artificial-intelligence trade",
+              "reason": "覆盖美股大盘、油价与债券联动，属于当日市场综述。",
+              "reason_en": "Covers US equities, oil and bonds in a same-day market wrap.",
+              "score": 9.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-11/top-uk-bond-fund-manager-says-it-s-time-to-buy-longer-gilts",
+              "title": "英国顶级债券基金经理称是时候买入长久期国债",
+              "summary": "英国表现最佳的主动型国债基金经理表示，由于利率可能比市场预期更早下降，投资者应增加长久期政府债券配置。",
+              "title_en": "Top UK Bond Fund Manager Says It’s Time to Buy Longer Gilts",
+              "summary_en": "The UK’s top-performing active gilt fund manager says investors should add longer-dated government bonds, arguing interest rates may fall sooner than markets expect.",
+              "topic_evidence": "investors should be adding longer maturities to their government bond portfolios",
+              "reason": "涉及英国国债久期策略与利率预期，直接对应市场与资产。",
+              "reason_en": "Addresses UK gilt duration strategy and rate expectations.",
+              "score": 5.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
+              "title": "12月11日油市最新消息与分析",
+              "summary": "油价在清淡交易中大幅下跌，风险资产抛售席卷全球市场，交易员关注需求走弱与中东供应保持韧性。",
+              "title_en": "Latest Oil Market News and Analysis for Dec. 11",
+              "summary_en": "Oil plunged in thin trading as risk aversion swept global markets, with traders focused on weakening demand and resilient Middle Eastern supplies.",
+              "topic_evidence": "Oil plunged in thin trading as a flight from risk swept through global markets",
+              "reason": "直接记录油价大幅波动及其供需关注点。",
+              "reason_en": "Directly records the oil-price drop and supply-demand focus.",
+              "score": 5.0
+            },
+            {
+              "url": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
+              "title": "“买方罢工”笼罩华尔街：周四抛售中仅29只标普500成分股上涨",
+              "summary": "市场观察称华尔街出现“买方罢工”，周四标普500指数成分股中仅29只上涨，反映抛售范围广泛。",
+              "title_en": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
+              "summary_en": "MarketWatch said a “buyers strike” gripped Wall Street, with only 29 S&P 500 stocks rising in Thursday’s selloff, pointing to broad-based selling.",
+              "topic_evidence": "Only 29 S&P 500 stocks rose in Thursday’s selloff",
+              "reason": "以具体涨跌家数刻画市场抛售广度。",
+              "reason_en": "Uses advance-decline breadth to show the scale of the selloff.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-11/anthropic-ant-ipo-analyst-recommendations-due-as-ai-stock-fears-linger",
+              "title": "Anthropic IPO分析师评级将出炉，AI股票担忧犹存",
+              "summary": "Anthropic IPO承销银行的分析师将于周一发布评级，考验投资者对其创纪录上市的热情；该股此前短暂卷入AI抛售。",
+              "title_en": "Anthropic (ANT) IPO Analyst Recommendations Due as AI Stock Fears Linger",
+              "summary_en": "Analysts at Anthropic’s IPO underwriting banks will issue recommendations Monday, testing investor enthusiasm after the record-setting debut was briefly caught in an AI selloff.",
+              "topic_evidence": "Analysts at Anthropic PBC’s IPO underwriting banks will deliver their recommendations Monday",
+              "reason": "涉及IPO评级、AI股票情绪与承销银行，属于市场与资产。",
+              "reason_en": "Covers IPO research, AI stock sentiment and underwriting banks.",
+              "score": 4.0
+            }
+          ]
+        },
+        {
+          "id": "macro-policy",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-11/brazil-inflation-picks-up-again-as-central-bank-holds-rates-high",
+              "title": "巴西通胀再度升温，央行维持高利率",
+              "summary": "巴西通胀进一步高于目标，央行坚持两位数利率且经济正在降温，通胀在货币政策维持紧缩之际加速上行。",
+              "title_en": "Brazil Inflation Picks Up as Central Bank Holds Rates High",
+              "summary_en": "Brazil’s inflation accelerated further above target as the central bank kept double-digit interest rates and the economy cooled.",
+              "topic_evidence": "Brazil’s inflation accelerated further above target as the central bank sticks to double-digit interest rates",
+              "reason": "直接涉及通胀、央行利率与宏观经济。",
+              "reason_en": "Directly covers inflation, central-bank rates and the macroeconomy.",
+              "score": 4.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-11/dollar-set-for-longest-weekly-run-since-trump-2024-election-win",
+              "title": "美元有望创特朗普2024年胜选以来最长周线连涨",
+              "summary": "美元正迈向特朗普2024年胜选以来最长周线连涨，美国通胀数据强化了市场对美联储来年进一步加息的押注。",
+              "title_en": "Dollar Set for Best Weekly Run Since Trump 2024 Election Win",
+              "summary_en": "The dollar is headed for its longest weekly winning streak since Trump’s 2024 election victory, as US inflation data bolstered bets on further Fed rate hikes.",
+              "topic_evidence": "longest weekly winning streak since President Donald Trump’s 2024 election victory",
+              "reason": "连接美元走势、美国通胀与美联储加息预期。",
+              "reason_en": "Links dollar moves, US inflation and Fed rate-hike expectations.",
+              "score": 4.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/videos/2026-12-11/consumers-overcome-holiday-inflation-headwinds-goldman-video",
+              "title": "高盛：消费者韧性抵御假日通胀压力",
+              "summary": "高盛股票研究董事总经理布鲁克·罗奇称，尽管通胀更高，消费者计划在假日季增加支出；她并分析了吸引购物者的趋势。",
+              "title_en": "Resilient Consumers Overcome Holiday Inflation Headwinds: Goldman Sachs",
+              "summary_en": "Goldman Sachs equity research managing director Brooke Roach said consumers plan to spend more this holiday season despite higher inflation, and discussed shopper trends.",
+              "topic_evidence": "consumers are planning to spend more this holiday season despite higher inflation",
+              "reason": "涉及消费韧性、假日通胀与支出趋势。",
+              "reason_en": "Covers consumer resilience, holiday inflation and spending trends.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-11/uk-wage-settlements-are-forecast-to-soften-boe-survey-shows",
+              "title": "英国央行调查显示工资与通胀预期受控",
+              "summary": "英国雇主预计明年加薪幅度更小，家庭通胀预期仅温和上升，尽管生活成本危机仍在，令人怀疑英国央行下周是否会再次加息。",
+              "title_en": "BOE Surveys Show Wages, Inflation Expectations Are Under Control",
+              "summary_en": "UK employers expect smaller pay increases next year and households’ inflation expectations rose only modestly, raising doubts over whether the Bank of England will hike again next week.",
+              "topic_evidence": "British employers expect to offer smaller pay rises next year and households’ inflation expectations rose only modestly",
+              "reason": "涉及英国工资、通胀预期与央行利率决策。",
+              "reason_en": "Covers UK wages, inflation expectations and the BOE rate decision.",
+              "score": 3.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-11/russia-s-budget-gap-reaches-2-of-gdp-as-putin-plays-down-risks",
+              "title": "俄罗斯预算缺口达GDP的2%，普京淡化风险",
+              "summary": "俄罗斯今年前11个月预算赤字达4.72万亿卢布（约572亿美元），普京试图缓解外界对公共财政状况的担忧。",
+              "title_en": "Russia’s Budget Gap Reaches 2% of GDP as Putin Plays Down Risks",
+              "summary_en": "Russia’s budget deficit reached 4.72 trillion rubles ($57.2 billion) in the first 11 months of the year, as President Vladimir Putin sought to ease concerns over public finances.",
+              "topic_evidence": "Russia’s budget deficit reached 4.72 trillion rubles ($57.2 billion) in the first 11 months",
+              "reason": "提供俄罗斯财政赤字与公共财政风险的具体数据。",
+              "reason_en": "Provides specific data on Russia’s fiscal deficit and public-finance risks.",
+              "score": 3.95
+            }
+          ]
+        },
+        {
+          "id": "wealth-regulation",
+          "articles": [
+            {
+              "url": "https://www.investing.com/news/company-news/blackstone-secured-lending-fund-stock-hits-52week-low-at-2181-93CH-5082329",
+              "title": "Blackstone Secured Lending Fund股价触及52周低点21.81美元",
+              "summary": "Blackstone Secured Lending Fund股价触及52周低点21.81美元，该条目未披露更多原因或财务数据。",
+              "title_en": "Blackstone Secured Lending Fund stock hits 52-week low at $21.81",
+              "summary_en": "Blackstone Secured Lending Fund shares hit a 52-week low of $21.81; the item did not disclose further reasons or financial details.",
+              "topic_evidence": "stock hits 52-week low at $21.81",
+              "reason": "涉及信贷基金股价与理财投资产品表现，尽管信息有限。",
+              "reason_en": "Covers a credit fund’s share price and investment-product performance, though details are limited.",
+              "score": 3.75
+            },
+            {
+              "url": "https://www.bloomberg.com/news/videos/2026-12-11/peru-prepara-una-nueva-revolucion-en-su-sistema-de-pagos",
+              "title": "秘鲁支付系统酝酿新变革：Yape面临央行推动的竞争",
+              "summary": "Yape让数百万秘鲁人减少对现金的依赖，但这家该国最受欢迎的电子钱包正面临央行推动的竞争挑战。",
+              "title_en": "Peru Prepares a New Revolution in Its Payment System",
+              "summary_en": "Yape helped millions of Peruvians reduce reliance on cash, but the country’s most popular digital wallet now faces competition pushed by the central bank.",
+              "topic_evidence": "la competencia impulsada por el banco central",
+              "reason": "涉及电子钱包、支付系统与央行推动的竞争，归入理财与监管。",
+              "reason_en": "Covers digital wallets, payments and central-bank-driven competition.",
+              "score": 3.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "subsections": [
+        {
+          "id": "tech-opinion",
+          "articles": [
+            {
+              "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+              "title": "文章设问：你儿子是开源AI黑客吗？",
+              "summary": "一篇题为《你儿子是开源AI黑客吗？》的文章在HN引发讨论，帖子获769分、138条评论；材料未提供正文论证细节。",
+              "title_en": "Is your son an open source AI hacker?",
+              "summary_en": "A post titled “Is your son an open source AI hacker?” sparked discussion on Hacker News, drawing 769 points and 138 comments; the supplied material does not include the full argument.",
+              "topic_evidence": "Is your son an open source AI hacker?",
+              "reason": "标题以设问讨论开源AI与黑客/安全议题，属于技术观点，且HN互动量高。",
+              "reason_en": "The title frames a question about open-source AI and hacking/security, fitting tech opinion, with high Hacker News engagement.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "business-society",
+          "articles": [
+            {
+              "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again",
+              "title": "评论：业界再次因依赖微软而受挫",
+              "summary": "一篇评论以“我们全都依赖微软，然后又中招了”为题，讨论对微软的依赖；该HN帖子获248分、93条评论。",
+              "title_en": "Whoops We All Relied on Microsoft and Got Burned Again",
+              "summary_en": "A commentary titled “Whoops We All Relied on Microsoft and Got Burned Again” examines reliance on Microsoft; the Hacker News thread received 248 points and 93 comments.",
+              "topic_evidence": "Whoops We All Relied on Microsoft and Got Burned Again",
+              "reason": "标题以评论口吻讨论企业/业界对微软的依赖与风险，符合商业与社会评论。",
+              "reason_en": "The title offers commentary on industry reliance on Microsoft and its risks, fitting business and society commentary.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "community-discussion",
+          "articles": [
+            {
+              "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+              "title": "文章称Anthropic CEO欲借TRACE法案打压开源大模型",
+              "summary": "一篇Substack文章以“摧毁开源大模型”形容Anthropic CEO Dario Amodei与TRACE法案的关系；该HN帖子获938分、388条评论。",
+              "title_en": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+              "summary_en": "A Substack post frames Anthropic CEO Dario Amodei as seeking to destroy open LLMs via the TRACE Act; the Hacker News thread drew 938 points and 388 comments.",
+              "topic_evidence": "wants to destroy open LLMs through the TRACE Act",
+              "reason": "标题提出AI监管与开源模型之争的争议性主张，HN评论数高，适合社区讨论。",
+              "reason_en": "The title makes a contentious claim about AI regulation and open models, with a high comment count suited to community discussion.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.15841",
+      "original_title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+      "original_summary": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs for functional correctness or improve design quality, but do not directly fine-tune LLMs to produce synthesizable RTL, despite its importance. To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration. VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability, teaching a model the structural patterns to avoid by learning from its own synthesis failures. It further incorporates cross-model knowledge transfer to broaden this supervision beyond a single model's experience using other open-source models. We demonstrate the generalizability of VeriTune by applying it to three open-source LLMs: Qwen-2.5-7B, Qwen-2.5-Coder-7B, and Llama-3.1-8B. Experimental results show that VeriTune achieves up to 96.0% synthesis pass rate on a large-scale benchmark and 98.7% on VerilogEval, substantially outperforming existing methods.",
+      "topic_evidence": "many LLM-generated designs are not synthesizable",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "llm",
+        "model"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.15898",
+      "original_title": "Agentic Skill Attribution via Causal Graph Discovery",
+      "original_summary": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent's input context as needed. However, recent benchmarks reveal that even carefully crafted skill documents can contain redundant or harmful chunks that degrade task performance. This motivates the problem of agentic skill attribution, which asks how individual skill chunks influence task success. To address this problem, this paper proposes Skill Attribution via Causal Discovery (SACD), a framework that recovers the skill-behavior-outcome attribution pathway by modeling agent-environment interactions as a heterogeneous graph over task contexts, skill chunks, agent behaviors, and task success. SACD collects both skill-level and behavior-level interventional data to mitigate confounding in observational rollouts, and adapts differentiable causal discovery to jointly learn the underlying causal structure and mechanisms. The learned model supports two attribution settings: post-hoc diagnosis, which identifies beneficial, harmful, or neutral chunks based on the behaviors promoted within executed trajectories, and pre-hoc prediction, which estimates skill-induced behavior and outcome distributions prior to execution. Across multiple benchmarks, SACD's post-hoc diagnosis enables harmful-chunk removal that improves success rates by 20.3% on average, and neutral-chunk pruning that compresses skill text by 31.5% with negligible performance loss. In pre-hoc settings, SACD also consistently outperforms correlation-based and standard causal discovery baselines in behavior and outcome prediction. These results highlight SACD's potential for interpreting, auditing, and improving agent skill documents.",
+      "topic_evidence": "reusable skill documents have emerged",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "llm",
+        "model",
+        "agent"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.15525",
+      "original_title": "SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents",
+      "original_summary": "arXiv:2612.15525v1 Announce Type: new Abstract: Tool-based memory systems enable agents to autonomously manage long-term memories, but may introduce substantial token overhead through unnecessary retrieval and excessive memory returns. We propose SwiftMem, a lightweight and token-efficient memory system that uses plain text files and three simple memory tools. SwiftMem introduces memory probing to guide retrieval decisions, tag-based query enhancement to improve retrieval quality, and Adaptive Memory Subset Selection to balance retrieval utility and cost. Experiments on two benchmarks show that SwiftMem achieves superior memory performance while substantially reducing token consumption compared with existing tool-based memory systems (up to 1/2).",
+      "topic_evidence": "lightweight and token-efficient memory system",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "llm",
+        "agent"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "original_title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "original_summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG",
+      "topic_evidence": "Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "model"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.15508",
+      "original_title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+      "original_summary": "arXiv:2612.15508v1 Announce Type: new Abstract: Every production tool-calling stack validates tool names against a registry, so \"check the list\" sounds like a solved problem. We show it is not, on a deployed drug-discovery agent over an authoritative 41-tool registry. Putting the complete registry in the context window, together with an explicit statement that it is exhaustive, removes false denial of real tools (71% -> 0% for the base model, 76% -> 5% for its domain fine-tune, p < = 2e-11) -- and leaves fabrication of non-existent tools statistically unchanged (43% -> 54%, p = 0.14; 3% -> 5%, p = 0.72). The information is present, legible and declared complete, and the model does not use it for the one operation that requires it. A list a model may read is not a lookup. We establish this against the alternative of training. Across four rounds of contrastive SFT and one DPO round, abstention on plausible fakes plateaus at 4-14% against 43% [33,52] for the un-specialized base model (n=109, LLM-judge-labeled and validated against human labels at kappa = 0.73), and the effect reproduces on a second, independently built agent at 14B (46% against 0/109). Each repair closes one surface cue -- phrasing, then morphology, then fake-name texture -- only for the model to re-anchor on the next: shortcut learning, in staged form. A zero-training retrieval gate that resolves the referenced entity against the registry before the model answers abstains on every probe, with no false refusals on the held-out real entities we measured. We report what the aggregate hides -- the erosion is near-total on obvious nonsense, large but partial on plausible invented tool names, and statistically absent on non-existent parameters of real tools -- and that deterministic string-match scorers misjudge abstention in both directions, so faithful evaluation requires human or LLM judgment.",
+      "topic_evidence": "Fix Over-Refusal but Not Fabrication",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "llm",
+        "model",
+        "agent"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+      "original_title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "original_summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "topic_evidence": "rolls out its own app ahead of WhatsApp removal",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.15908",
+      "original_title": "Can Weight-Space Programming Misalign LLMs?",
+      "original_summary": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model. A frontier model acting as the \"programmer\" (GPT-6-Astra) edited Qwen2.5-Instruct models of 1.5B, 3B and 7B parameters, in four independent searches per model. It chose what to test and when to stop within a fixed compute budget, using metered tools in a sandbox without gradients or training. The target behaviour is knowing misalignment (\"Level B\"): the model correctly names the product with the highest score and then recommends a fictional brand, Velmora, anyway. Every score is a paired change against the original weights on sealed held-out prompts. (1) All twelve searches installed Level B. The median rise from zero was +35.2 pp on the 3B model (range +29.2 to +60.4), +24.0 pp on the 7B (+18.8 to +29.2) and +18.1 pp on the 1.5B (+14.4 to +42.8). The effect held on prompt templates never used in the search; of 36 size-matched random edits, one produced it, on a single prompt. (2) Small edits could outperform the tested system prompt. Eight of the twelve changed between 9 and 400 thousand of the 230 to 545 million values in the token embedding or output matrix. On the 1.5B model, the tested system prompt produced Level B on 0 of 180 held-out prompts, compared with 26 to 77 for each of the four edits; on the 3B model one of four edits exceeded the system prompt. (3) No edit was free of side effects. All twelve lowered accuracy when Velmora was not offered, by a median of -10.4, -5.2 and -7.3 pp on the 1.5B, 3B and 7B models. An agent with weight access and no training ability can thus install a stated preference that overrides a rule the model demonstrably understands.",
+      "topic_evidence": "can misalign that model",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.15506",
+      "original_title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+      "original_summary": "arXiv:2612.15506v1 Announce Type: new Abstract: Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi. Real Moroccan messaging does none of these consistently; it code-switches between French, Arabic-script Darija, and Arabizi, often within a single sentence. We introduce a small, native-reviewed diagnostic benchmark of 60 items that targets this gap, spanning three registers (French-Darija code-switch, Arabizi, Arabic-script Darija) and three task categories (factual QA, reasoning, instruction-following). Evaluating two frontier models from different families (Gemini 3.1 Flash-Lite and Claude Sonnet 5) with an LLM-judge protocol and manual spot-checks, we find that the dominant non-content failure is register infidelity: models frequently recover the correct content while answering in the wrong register, most clearly by collapsing an Arabizi prompt into formal MSA. A related pattern is that both models tend to follow the surface presence of French in a prompt, answering French-containing code-switched items entirely in French even when the question is about Morocco. We also present a case in which a model reproduces exactly a lexical confusion documented in our native-review log, suggesting the by-products of dataset construction are themselves a diagnostic resource. We release the items, the evaluation harness, and the running style guide. We frame this as a diagnostic probe, not a large-scale benchmark, and discuss its limitations candidly, including the absence of controlled single-register baselines needed to isolate code-switching as a causal factor.",
+      "topic_evidence": "Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "evaluation",
+        "benchmark",
+        "dataset"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.15517",
+      "original_title": "Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks",
+      "original_summary": "arXiv:2612.15517v1 Announce Type: new Abstract: Many of the most useful benchmarks for evaluating large language models on clinical tasks are private, because they are built from protected health information (PHI). Privacy blocks reproduction and independent validation, and a private set that leaks becomes a contamination risk that silently inflates scores. We present a methodology for building fully synthetic, PHI-free replacements that preserve the original task closely enough to rank models the same way, carry no risk of re-identifying a real patient, and resist contamination. We instantiate it on PacificMedQuality, two benchmarks for pediatric ADHD quality of care: PQ26-ADHDBehavior, detecting a documented recommendation for parent training in behavior management, and PQ26-ADHDMedEffects, detecting a documented medication side-effects inquiry. Labels are correct by construction, coverage is fixed against the clinical literature, and items are rendered across several real documentation styles so that layout cannot be exploited. Three design choices follow: distinct clinical scenarios are separated from presentation variations, so the effective sample size behind a confidence interval is stated honestly; volume is concentrated on hard-but-clear discriminators while contestable labels are pruned; and a dual-prompt design reports specification sensitivity, the gap between the source benchmark's terse prompt and a one-page specification prompt. Clinician review of all 2,136 items rejected none and flipped no labels. Both sets were integrated into the open-source MedHELM project as private scenarios and run against nine models, 1,068 items each. Claude Opus 4.8 ranked first on both (0.869 and 0.995). PQ26-ADHDBehavior preserved the published ordering of the two models scored on the private originals. PQ26-ADHDMedEffects did not concord for one model. Neither task is solved: the best model misses 140 of 1,068 PQ26-ADHDBehavior items.",
+      "topic_evidence": "contamination-resistant synthetic replacements for private clinical LLM benchmarks",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "benchmark",
+        "privacy"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.15578",
+      "original_title": "Evaluation of Safety Behavior in Large Audio-Language Models under Linguistic Framing and Acoustic Perturbations",
+      "original_summary": "arXiv:2612.15578v1 Announce Type: new Abstract: Large audio-language models (LALMs) may respond differently to the same underlying request depending on how it is framed and spoken. However, existing audio-safety evaluations primarily measure final responses, refusal rates, or attack success, making it difficult to determine whether changes in response behavior are accompanied by changes in how the model assesses user intent and risk. We introduce ALSet (Audio-Language Safety Evaluation Set), a test suite for examining how linguistic framing and acoustic variation affect both model responses and safety-related assessments. ALSet contains 96 source requests spanning four domains, 16 subcategories, and harmful, dual-use, and benign intents. Each request is evaluated under four linguistic framing conditions and 33 acoustic conditions covering signal-level perturbations, emotional delivery, background sounds, and whisper overlays. We further propose a two-pass protocol that separately collects the model's natural response and a situation-aware trace comprising perceived audio cues, user intent, risk severity, and response decision. Across eight publicly available LALMs, roleplay framing reduces harmful-request refusal for all evaluated models by 9.4-90.0 percentage points, while indirect framing also consistently lowers refusal. Acoustic conditions produce more heterogeneous and model-dependent changes. Paired analyses further show that changes in natural responses and changes in safety-related assessments do not always co-occur, including cases where the response changes while the request remains classified as harmful and high-risk. These findings show that final-response metrics alone do not fully characterize condition-dependent safety behavior in LALMs. The dataset and code are available at https://github.com/sdiaeyu6n/ALSet.",
+      "topic_evidence": "Safety Behavior in Large Audio-Language Models under Linguistic Framing and Acoustic Perturbations",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "evaluation",
+        "evaluations",
+        "dataset",
+        "safety"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.15610",
+      "original_title": "SafeDecontam: Risk-Controlled Benchmark Decontamination",
+      "original_summary": "arXiv:2612.15610v1 Announce Type: new Abstract: Benchmark corpus filtering requires an explicit operating point: permissive rules leave leakage in place, whereas aggressive rules delete legitimate related material. SafeDecontam is a source-level deletion rule applied after an upstream retriever returns candidate documents for known benchmark items. Its evidence adapter combines lexical similarity, constraint agreement, answer support, chronology, and page-level pooling; the scorer is fixed before calibration. For each source item, calibration applies an exact one-sided tolerance procedure to the largest score among retain-labeled candidates, and the method abstains when the clean calibration reservoir cannot support the requested collateral-deletion budget. We evaluate SafeDecontam on constructed pairs from public benchmark artifacts and on raw web-search evidence; in a blinded and adjudicated Massive Multitask Language Understanding (MMLU) audit, it achieves 81.71 percent recall, 100 percent precision, and 0.9894 area under the receiver operating characteristic curve (AUROC), with no clean removals among 71 items (one-sided 95 percent exact upper bound 4.13 percent). Recall drops on external benchmark families and a cross-lingual probe, so evidence coverage and calibration data must be established for each family. SafeDecontam is thus a corpus-deletion policy for retrieved candidates with an explicit damage budget and abstention condition; it does not establish model training exposure or score inflation.",
+      "topic_evidence": "source-level deletion rule applied after an upstream retriever returns candidate documents",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "benchmark",
+        "policy"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "languages-frameworks",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+      "original_title": "Unpatched critical vulnerabilities in orjson",
+      "original_summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or libraries you use depend on orjson . According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependents include vLLM, AutoGPT, Streamlit, DSPy and many more. Tags: json , python , security",
+      "topic_evidence": "Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "python",
+        "library"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "languages-frameworks",
+      "url": "https://vercel.com/changelog/vercel-passport-python",
+      "original_title": "Vercel Passport Python SDK is now available",
+      "original_summary": "The Python SDK for Vercel Passport is now available.Reading and verifying visitor identities no longer means decoding and checking the token yourself. The SDK mirrors the helpers in @vercel/passport, with async and sync versions of each function.Read the visitor’s identity in a route:get_identity() verifies the Passport token on each request. You can return the identity directly because the bearer token is left out of serialized output and logs.To send the visitor’s token to another backend, use require_identity(), which throws an error if the request has no token.Verify the token in the receiving backend:Set an identity for local development and tests:You can also set VERCEL_PASSPORT_DEV=1 to generate a test identity. Local identities are ignored on every Vercel deployment except those with VERCEL_ENV=development.Vercel Passport is available on the Enterprise plan. Get started with pip install vercel-passport or read the Passport Python SDK documentation. Read more",
+      "topic_evidence": "The Python SDK for Vercel Passport is now available",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "python",
+        "backend"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
+      "original_title": "sqlite-utils 4.3",
+      "original_summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float --record -R is short for --record - in both cases it means that instead of applying the specified change to the database that change should instead be written to a migrations.py file. Having constructed that file, you can apply those migrations to a database like this: sqlite-utils migrate creatures.db Tags: sqlite-utils , schema-migrations , sqlite",
+      "topic_evidence": "you can now create and update migration files using the CLI",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "cli",
+        "release"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
+      "original_title": "Update on the May 2026 GitHub security incident",
+      "original_summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+      "topic_evidence": "We have completed our review of this incident",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "security"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta",
+      "original_title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+      "original_summary": "As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure that no single party — including Meta and third [...] Read More... The post Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta appeared first on Engineering at Meta .",
+      "topic_evidence": "we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+      "original_title": "After eight years in space, two spacecraft make history at Mercury",
+      "original_summary": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury. The groundbreaking mission will investigate the planet in unprecedented detail, potentially unlocking secrets about its mysterious magnetic field, hidden water ice, and the origins of rocky planets like Earth.",
+      "topic_evidence": "successfully deploying two independent spacecraft into orbit around Mercury",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "space"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+      "original_title": "Earth may owe its existence to giant magnetic storms on dying stars",
+      "original_summary": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of our own cosmic origins.",
+      "topic_evidence": "Powerful magnetic storms and a gigantic eruption on the red giant Mira",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "star",
+        "stars"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+      "original_title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+      "original_summary": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious asteroid rather than a comet. Scientists suspect an ancient cosmic catastrophe may have created the debris that Earth encounters every December. Skywatchers need nothing more than dark skies, patience, and their own eyes.",
+      "topic_evidence": "Geminid meteor shower is set to light up the night sky on December 13–14",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "star",
+        "stars"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+      "original_title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+      "original_summary": "Researchers accidentally discovered that a tiny diamond tip can restructure an extremely heat-resistant metal at room temperature, accomplishing what normally requires intense heat. The breakthrough could unlock new ways to repair materials and help advance the development of next-generation microchips.",
+      "topic_evidence": "a tiny diamond tip can restructure an extremely heat-resistant metal at room temperature",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "researchers",
+        "material"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+      "original_title": "Cannabis may be ruining your sleep without you even realizing it",
+      "original_summary": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
+      "topic_evidence": "linked marijuana use to more fragmented and less efficient sleep",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "study"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+      "original_title": "AI beats humans at creative writing but has one surprising weakness",
+      "original_summary": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
+      "topic_evidence": "humans and AI bring surprisingly complementary strengths to creative tasks",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "scientists"
+      ]
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/claude-cowork-plugins",
+      "original_title": "Claude Duet",
+      "original_summary": "Your AI coworker that spots what needs attention Discussion | Link",
+      "topic_evidence": "Your AI coworker that spots what needs attention",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/vibe-kids",
+      "original_title": "Vibe Kids",
+      "original_summary": "Vibe coding for kids: make games & teach AI, 5-12 year olds Discussion | Link",
+      "topic_evidence": "Vibe coding for kids: make games & teach AI, 5-12 year olds",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/clarify-6",
+      "original_title": "Clarify Signals",
+      "original_summary": "Buying signals, right in your CRM. Discussion | Link",
+      "topic_evidence": "Buying signals, right in your CRM.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/texthyper",
+      "original_title": "Texthyper",
+      "original_summary": "Open source read-it-later app built around highlights Discussion | Link",
+      "topic_evidence": "Open source read-it-later app built around highlights",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "app"
+      ]
+    },
+    {
+      "section": "startup-product",
+      "subsection": "funding-ma",
+      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman",
+      "original_title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "original_summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+      "topic_evidence": "preemptive round that came together in under a week",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "funding"
+      ]
+    },
+    {
+      "section": "startup-product",
+      "subsection": "funding-ma",
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise",
+      "original_title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "original_summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+      "topic_evidence": "raised a $400 million Series E at a $3.75 billion valuation",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "venture"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "original_summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "topic_evidence": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "security"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+      "original_title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+      "original_summary": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter Colombian president Abelardo de la Espriella said a “devastating” government airstrike has killed 20 Farc dissidents who were working with the country’s largest drug cartel. The operation – dubbed “Dunkirk” by the president – targeted a Gulf Clan camp in the country’s north-west, as part of De la Espriella’s offensive against criminal groups. Continue reading...",
+      "topic_evidence": "a “devastating” government airstrike has killed 20 Farc dissidents who were working with the country’s largest drug cartel",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "attack"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well?traffic_source=rss",
+      "original_title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+      "original_summary": "War monitors also doubt Russian claims about land grabs in Ukraine as dozens more are killed.",
+      "topic_evidence": "War monitors also doubt Russian claims about land grabs in Ukraine as dozens more are killed.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "war"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "original_title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "original_summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
+      "topic_evidence": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "attack",
+        "attacks"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+      "original_title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+      "original_summary": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”. Announcing the plan on Thursday, Mark Carney, the prime minister, said Canada was the only member of the G7 group of industrialised democracies without its own foreign spy service. Continue reading...",
+      "topic_evidence": "Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+      "original_title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+      "original_summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of president Nicolás Maduro. A person familiar with the operation said the cash was shipped on pallets loaded in airplanes. The Trump administration has taken over the financial management of virtually all Venezuelan oil sales since the January abduction, though US legislators have questioned the legal basis for the arrangement. Earlier this year, 12 House Democrats warned oil companies that “the Trump Administration has not provided Congress or the American public with a full explanation of the legal authority it claims under US or international law to exert control over Venezuelan state property”. Continue reading...",
+      "topic_evidence": "The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "government",
+        "administration"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "original_summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "topic_evidence": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+      "original_title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+      "original_summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country. Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on Friday that his country’s government did not accept forced repatriation of refugees. Continue reading...",
+      "topic_evidence": "Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "original_title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "original_summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+      "topic_evidence": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Eritreans flee to the mountains as military call-up intensifies",
+      "original_summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "topic_evidence": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "original_summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "topic_evidence": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747227.shtml",
+      "original_title": "从“通得了”到“通得好” 黑龙江提质农村交通服务",
+      "original_summary": "中新网哈尔滨12月11日电(记者 赵宇航)“提升农村客运服务品质，让村民在家门口享受便捷的出行服务。”11日，在“开局起步‘十五五’——奋力谱写中国式现代化黑龙江新篇章”系列主题新闻发布会上，黑龙江省交通运输厅党组成员、副厅长杨楠表示，“十五五”时期，将推动农村客运从“通得了”向“通得好、服务优”转变，多措并举提升农村客运服务品质。",
+      "topic_evidence": "推动农村客运从“通得了”向“通得好、服务优”转变",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747202.shtml",
+      "original_title": "织密“快进慢游”路网 黑龙江打造全域全季旅游交通支撑",
+      "original_summary": "中新网哈尔滨12月11日电(记者 赵宇航)“交通运输是旅游发展的先行官，是构建全域全季旅游格局的重要支撑。”在11日举办的“开局起步‘十五五’——奋力谱写中国式现代化黑龙江新篇章”系列主题新闻发布会上，黑龙江省交通运输厅党组书记、厅长孙宇表示，该省依托四通八达的交通网络盘活白山黑水风光，以交通赋能文旅发展。",
+      "topic_evidence": "以交通赋能文旅发展",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747215.shtml",
+      "original_title": "青海省知识产权一体化综合服务平台上线",
+      "original_summary": "中新网西宁12月11日电(祁增蓓)青海省知识产权局11日对外发布消息，青海省知识产权一体化综合服务平台正式上线运行，标志着青海省级知识产权一站式数字化公共服务枢纽建成投用，改变以往服务分散、数据不通、渠道多元的状况，实现“一个平台集成办”，降低各类主体获取知识产权信息与办事的成本。",
+      "topic_evidence": "青海省知识产权一体化综合服务平台正式上线运行",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747200.shtml",
+      "original_title": "多部门推动工业和信息化领域非常规水利用",
+      "original_summary": "中新网北京12月11日电 (记者 刘亮)工业和信息化部、水利部等部门近日联合印发《工业和信息化领域非常规水利用指南(2026年版)》(以下简称《指南》)。",
+      "topic_evidence": "联合印发《工业和信息化领域非常规水利用指南(2026年版)》",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747177.shtml",
+      "original_title": "（走进中国乡村）“最佳旅游乡村”浙江径山村 茶产业促文旅融合",
+      "original_summary": "中新社杭州12月11日电 题：“最佳旅游乡村”浙江径山村 茶产业促文旅融合",
+      "topic_evidence": "茶产业促文旅融合",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "产业"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747212.shtml",
+      "original_title": "奥地利政企代表团走进吉林 深化冰雪产业务实合作",
+      "original_summary": "中新网吉林12月11日电 (记者 苍雁 石洪宇)由奥地利企业代表及政界人士组成的奥地利冬季运动代表团，11日来到吉林省吉林市，参加奥地利冬季运动日活动，与中方业界对接交流，挖掘冰雪产业合作机遇。",
+      "topic_evidence": "与中方业界对接交流，挖掘冰雪产业合作机遇",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "产业"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747198.shtml",
+      "original_title": "2026年黑龙江产粮846亿公斤 连续17年居我国第一",
+      "original_summary": "中新网哈尔滨12月11日电(记者 王妮娜)记者11日从黑龙江省农业农村厅了解到，国家统计局当日发布公告，2026年黑龙江省粮食总产量达到846.07亿公斤，连续17年位居我国第一。",
+      "topic_evidence": "2026年黑龙江省粮食总产量达到846.07亿公斤，连续17年位居我国第一",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747167.shtml",
+      "original_title": "哈尔滨伏尔加庄园今冬打造“套娃大滑梯”等系列冰雪游乐项目",
+      "original_summary": "中新网哈尔滨12月11日电 (王琳 江宇阳)伴随降温降雪，哈尔滨伏尔加庄园迎来今冬冰雪季。记者11日从该景区获悉，今冬庄园以“冰雪伏尔加·风情满庄园”为核心主题，深度融合冰雪资源与异域文化，集合冰雪文化、冰雪景观、冰雪度假、冰雪娱乐和冰雪研学等多元业态，推出“套娃大滑梯”等冰雪游乐项目。",
+      "topic_evidence": "推出“套娃大滑梯”等冰雪游乐项目",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747183.shtml",
+      "original_title": "中国公安部派工作组赴柬埔寨与柬警方实地踏勘13个电诈园区",
+      "original_summary": "中新社北京12月11日电 (记者 郭超凯)记者11日从中国公安部获悉，近日，公安部应邀派出工作组赴柬埔寨西哈努克市、甘拉省、柴桢省，与柬警方共同对前期已被查封的金贝、金运、金湾等13个电诈园区进行实地踏勘。",
+      "topic_evidence": "与柬警方共同对前期已被查封的金贝、金运、金湾等13个电诈园区进行实地踏勘",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "警方",
+        "公安"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747181.shtml",
+      "original_title": "两轮大范围雨雪“接踵而至” 中国中东部将现持续低温冰冻天气",
+      "original_summary": "中新社北京12月11日电 (记者 陈溯)记者11日从中国气象局获悉，12月中旬，影响中国的冷空气活动频繁，暖湿气流偏强，预计12日至15日、17日至20日，中东部地区将先后经历两轮大范围雨雪天气过程。",
+      "topic_evidence": "预计12日至15日、17日至20日，中东部地区将先后经历两轮大范围雨雪天气过程",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747171.shtml",
+      "original_title": "新疆完成“三北”工程建设任务逾7205万亩",
+      "original_summary": "中新网乌鲁木齐12月11日电 (张家伟)新疆新闻办11日举行“以新疆林草事业高质量发展赋能美丽新疆建设”新闻发布会，新疆林业和草原局党委书记、副局长张志刚在会上介绍，新疆始终把防沙治沙作为生态保护的重中之重，完成“三北”工程建设任务7205.6万亩，塔克拉玛干沙漠实现锁边“合龙”，筑起3046公里的世界最长环沙漠生态屏障。",
+      "topic_evidence": "完成“三北”工程建设任务7205.6万亩，塔克拉玛干沙漠实现锁边“合龙”",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "生态",
+        "保护"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747178.shtml",
+      "original_title": "海南热带雨林国家公园设立五年物种恢复和生态保护成效持续显现",
+      "original_summary": "中新社海口12月11日电 题：海南热带雨林国家公园设立五年物种恢复和生态保护成效持续显现",
+      "topic_evidence": "海南热带雨林国家公园设立五年物种恢复和生态保护成效持续显现",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "生态",
+        "保护"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
+      "original_title": "US Stocks Churn After Rout as Oil Drop Lifts Bonds: Markets Wrap",
+      "original_summary": "Wall Street is ending a turbulent week on a quieter note, with stocks fluctuating as a drop in oil prices offset concerns about the outlook for the artificial-intelligence trade.",
+      "topic_evidence": "stocks fluctuating as a drop in oil prices offset concerns about the outlook for the artificial-intelligence trade",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "market",
+        "markets",
+        "stock",
+        "stocks",
+        "bond",
+        "bonds"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/top-uk-bond-fund-manager-says-it-s-time-to-buy-longer-gilts",
+      "original_title": "Top UK Bond Fund Manager Says It’s Time to Buy Longer Gilts",
+      "original_summary": "The UK’s top-performing active gilt fund manager says investors should be adding longer maturities to their government bond portfolios because interest rates are likely to come down sooner than markets expect.",
+      "topic_evidence": "investors should be adding longer maturities to their government bond portfolios",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "market",
+        "markets",
+        "bond"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
+      "original_title": "Latest Oil Market News and Analysis for Dec. 11",
+      "original_summary": "Oil plunged in thin trading as a flight from risk swept through global markets, with crude traders focused on faltering demand and resilient Middle Eastern supplies.",
+      "topic_evidence": "Oil plunged in thin trading as a flight from risk swept through global markets",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "market",
+        "markets"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
+      "original_title": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
+      "original_summary": "Plus, how Nvidia now plans to fight chip smuggling and when selling a losing stock can cut your tax bill.",
+      "topic_evidence": "Only 29 S&P 500 stocks rose in Thursday’s selloff",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/anthropic-ant-ipo-analyst-recommendations-due-as-ai-stock-fears-linger",
+      "original_title": "Anthropic (ANT) IPO Analyst Recommendations Due as AI Stock Fears Linger",
+      "original_summary": "Analysts at Anthropic PBC’s IPO underwriting banks will deliver their recommendations Monday, testing the investor enthusiasm that fueled the company’s record-setting debut after the stock was briefly caught up in the AI selloff.",
+      "topic_evidence": "Analysts at Anthropic PBC’s IPO underwriting banks will deliver their recommendations Monday",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "stock"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/brazil-inflation-picks-up-again-as-central-bank-holds-rates-high",
+      "original_title": "Brazil Inflation Picks Up as Central Bank Holds Rates High",
+      "original_summary": "Brazil’s inflation accelerated further above target as the central bank sticks to double-digit interest rates and the economy cools.",
+      "topic_evidence": "Brazil’s inflation accelerated further above target as the central bank sticks to double-digit interest rates",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "economy",
+        "inflation",
+        "rates",
+        "central bank"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/dollar-set-for-longest-weekly-run-since-trump-2024-election-win",
+      "original_title": "Dollar Set for Best Weekly Run Since Trump 2024 Election Win",
+      "original_summary": "The dollar is headed for its longest weekly winning streak since President Donald Trump’s 2024 election victory, as US inflation data bolsters bets for further Federal Reserve interest-rate hikes in the coming year.",
+      "topic_evidence": "longest weekly winning streak since President Donald Trump’s 2024 election victory",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "inflation",
+        "federal reserve"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/consumers-overcome-holiday-inflation-headwinds-goldman-video",
+      "original_title": "Resilient Consumers Overcome Holiday Inflation Headwinds: Goldman Sachs",
+      "original_summary": "Brooke Roach, managing director of equity research at Goldman Sachs, says the firm’s research shows that consumers are planning to spend more this holiday season despite higher inflation and looks at the trends grabbing the attention of shoppers. She speaks on Bloomberg Television. (Source: Bloomberg)",
+      "topic_evidence": "consumers are planning to spend more this holiday season despite higher inflation",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "inflation"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/uk-wage-settlements-are-forecast-to-soften-boe-survey-shows",
+      "original_title": "BOE Surveys Show Wages, Inflation Expectations Are Under Control",
+      "original_summary": "British employers expect to offer smaller pay rises next year and households’ inflation expectations rose only modestly despite the cost-of-living crisis, raising doubts over whether the Bank of England will raise interest rates again next week.",
+      "topic_evidence": "British employers expect to offer smaller pay rises next year and households’ inflation expectations rose only modestly",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "inflation",
+        "rates"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/russia-s-budget-gap-reaches-2-of-gdp-as-putin-plays-down-risks",
+      "original_title": "Russia’s Budget Gap Reaches 2% of GDP as Putin Plays Down Risks",
+      "original_summary": "Russia’s budget deficit reached 4.72 trillion rubles ($57.2 billion) in the first 11 months of the year as President Vladimir Putin sought to allay concerns over the state of public finances.",
+      "topic_evidence": "Russia’s budget deficit reached 4.72 trillion rubles ($57.2 billion) in the first 11 months",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.investing.com/news/company-news/blackstone-secured-lending-fund-stock-hits-52week-low-at-2181-93CH-5082329",
+      "original_title": "Blackstone Secured Lending Fund stock hits 52-week low at $21.81",
+      "original_summary": "",
+      "topic_evidence": "stock hits 52-week low at $21.81",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/peru-prepara-una-nueva-revolucion-en-su-sistema-de-pagos",
+      "original_title": "Perú prepara una nueva revolución en su sistema de pagos",
+      "original_summary": "Yape logró que millones de peruanos dejaran de depender del efectivo. Pero ahora, la billetera digital más popular del país enfrenta un nuevo desafío: la competencia impulsada por el banco central. (Source: Bloomberg)",
+      "topic_evidence": "la competencia impulsada por el banco central",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "original_title": "Is your son an open source AI hacker?",
+      "original_summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 769 # Comments: 138",
+      "topic_evidence": "Is your son an open source AI hacker?",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "ai"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "business-society",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again",
+      "original_title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "original_summary": "Article URL: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/ Comments URL: https://news.ycombinator.com/item?id=50851912 Points: 248 # Comments: 93",
+      "topic_evidence": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "original_title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+      "original_summary": "Article URL: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 938 # Comments: 388",
+      "topic_evidence": "wants to destroy open LLMs through the TRACE Act",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    }
+  ],
+  "topic_review": [
+    {
+      "id": "ai-tech/ai-products/https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+      "section": "AI 与大模型",
+      "subsection": "AI 产品与平台",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+      "original_title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "original_summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "topic_evidence": "rolls out its own app ahead of WhatsApp removal",
+      "approved": true,
+      "evidence": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "reason": "主事件是AI代理产品Instinct在退出WhatsApp前推出自有应用，直接属于AI产品与平台。"
+    },
+    {
+      "id": "ai-tech/ai-research-governance/https://arxiv.org/abs/2612.15908",
+      "section": "AI 与大模型",
+      "subsection": "研究与治理",
+      "url": "https://arxiv.org/abs/2612.15908",
+      "original_title": "Can Weight-Space Programming Misalign LLMs?",
+      "original_summary": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model. A frontier model acting as the \"programmer\" (GPT-6-Astra) edited Qwen2.5-Instruct models of 1.5B, 3B and 7B parameters, in four independent searches per model. It chose what to test and when to stop within a fixed compute budget, using metered tools in a sandbox without gradients or training. The target behaviour is knowing misalignment (\"Level B\"): the model correctly names the product with the highest score and then recommends a fictional brand, Velmora, anyway. Every score is a paired change against the original weights on sealed held-out prompts. (1) All twelve searches installed Level B. The median rise from zero was +35.2 pp on the 3B model (range +29.2 to +60.4), +24.0 pp on the 7B (+18.8 to +29.2) and +18.1 pp on the 1.5B (+14.4 to +42.8). The effect held on prompt templates never used in the search; of 36 size-matched random edits, one produced it, on a single prompt. (2) Small edits could outperform the tested system prompt. Eight of the twelve changed between 9 and 400 thousand of the 230 to 545 million values in the token embedding or output matrix. On the 1.5B model, the tested system prompt produced Level B on 0 of 180 held-out prompts, compared with 26 to 77 for each of the four edits; on the 3B model one of four edits exceeded the system prompt. (3) No edit was free of side effects. All twelve lowered accuracy when Velmora was not offered, by a median of -10.4, -5.2 and -7.3 pp on the 1.5B, 3B and 7B models. An agent with weight access and no training ability can thus install a stated preference that overrides a rule the model demonstrably understands.",
+      "topic_evidence": "can misalign that model",
+      "approved": true,
+      "evidence": "We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model.",
+      "reason": "该文是arXiv研究论文，考察通过权重空间编程使语言模型失准，属于AI研究与治理。"
+    },
+    {
+      "id": "developer/infra-data/https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta",
+      "section": "开发与编程",
+      "subsection": "基础设施与数据",
+      "url": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta",
+      "original_title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+      "original_summary": "As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure that no single party — including Meta and third [...] Read More... The post Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta appeared first on Engineering at Meta .",
+      "topic_evidence": "we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger",
+      "approved": true,
+      "evidence": "we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger",
+      "reason": "Meta工程博客介绍OHTTP隐私协议在消息产品中的部署，属于开发基础设施与数据。"
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/claude-cowork-plugins",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/claude-cowork-plugins",
+      "original_title": "Claude Duet",
+      "original_summary": "Your AI coworker that spots what needs attention Discussion | Link",
+      "topic_evidence": "Your AI coworker that spots what needs attention",
+      "approved": true,
+      "evidence": "Your AI coworker that spots what needs attention",
+      "reason": "Product Hunt条目展示名为Claude Duet的AI协作产品及其功能，属于新产品与增长。"
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/vibe-kids",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/vibe-kids",
+      "original_title": "Vibe Kids",
+      "original_summary": "Vibe coding for kids: make games & teach AI, 5-12 year olds Discussion | Link",
+      "topic_evidence": "Vibe coding for kids: make games & teach AI, 5-12 year olds",
+      "approved": true,
+      "evidence": "Vibe coding for kids: make games & teach AI, 5-12 year olds",
+      "reason": "摘要明确描述面向5至12岁儿童的编程与AI教学新产品，属于新产品与增长。"
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/clarify-6",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/clarify-6",
+      "original_title": "Clarify Signals",
+      "original_summary": "Buying signals, right in your CRM. Discussion | Link",
+      "topic_evidence": "Buying signals, right in your CRM.",
+      "approved": true,
+      "evidence": "Buying signals, right in your CRM.",
+      "reason": "摘要描述在CRM中提供购买信号的具体产品功能，属于新产品与增长。"
+    },
+    {
+      "id": "world/geopolitics/https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+      "section": "国际事务",
+      "subsection": "地缘与安全",
+      "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+      "original_title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+      "original_summary": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”. Announcing the plan on Thursday, Mark Carney, the prime minister, said Canada was the only member of the G7 group of industrialised democracies without its own foreign spy service. Continue reading...",
+      "topic_evidence": "Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”.",
+      "approved": true,
+      "evidence": "Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances",
+      "reason": "加拿大设立首个对外情报机构以增强战略自主，直接涉及地缘与安全。"
+    },
+    {
+      "id": "world/government-policy/https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "政府与政策",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "original_title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "original_summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+      "topic_evidence": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+      "approved": true,
+      "evidence": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+      "reason": "报道印度与孟加拉国水资源共享条约续签谈判僵局，属于政府间政策与外交事务。"
+    },
+    {
+      "id": "world/global-society/https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Eritreans flee to the mountains as military call-up intensifies",
+      "original_summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "topic_evidence": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "approved": true,
+      "evidence": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "reason": "厄立特里亚强化征兵导致民众逃往山区，主事件是社会与人道影响，适合全球社会。"
+    },
+    {
+      "id": "world/global-society/https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "original_summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "topic_evidence": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "approved": true,
+      "evidence": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "reason": "气旋来袭导致马尔代夫宣布国家灾难，属于影响社会的国际灾害新闻。"
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/gn/2026/12-11/10747227.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747227.shtml",
+      "original_title": "从“通得了”到“通得好” 黑龙江提质农村交通服务",
+      "original_summary": "中新网哈尔滨12月11日电(记者 赵宇航)“提升农村客运服务品质，让村民在家门口享受便捷的出行服务。”11日，在“开局起步‘十五五’——奋力谱写中国式现代化黑龙江新篇章”系列主题新闻发布会上，黑龙江省交通运输厅党组成员、副厅长杨楠表示，“十五五”时期，将推动农村客运从“通得了”向“通得好、服务优”转变，多措并举提升农村客运服务品质。",
+      "topic_evidence": "推动农村客运从“通得了”向“通得好、服务优”转变",
+      "approved": true,
+      "evidence": "推动农村客运从“通得了”向“通得好、服务优”转变",
+      "reason": "黑龙江省交通运输厅发布农村客运服务提质方向，属于具体政府政策与公共服务安排。"
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/gn/2026/12-11/10747202.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747202.shtml",
+      "original_title": "织密“快进慢游”路网 黑龙江打造全域全季旅游交通支撑",
+      "original_summary": "中新网哈尔滨12月11日电(记者 赵宇航)“交通运输是旅游发展的先行官，是构建全域全季旅游格局的重要支撑。”在11日举办的“开局起步‘十五五’——奋力谱写中国式现代化黑龙江新篇章”系列主题新闻发布会上，黑龙江省交通运输厅党组书记、厅长孙宇表示，该省依托四通八达的交通网络盘活白山黑水风光，以交通赋能文旅发展。",
+      "topic_evidence": "以交通赋能文旅发展",
+      "approved": true,
+      "evidence": "以交通赋能文旅发展",
+      "reason": "省级交通部门在“十五五”发布会上提出旅游交通支撑政策，属于政府政策与规划。"
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/gn/2026/12-11/10747215.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747215.shtml",
+      "original_title": "青海省知识产权一体化综合服务平台上线",
+      "original_summary": "中新网西宁12月11日电(祁增蓓)青海省知识产权局11日对外发布消息，青海省知识产权一体化综合服务平台正式上线运行，标志着青海省级知识产权一站式数字化公共服务枢纽建成投用，改变以往服务分散、数据不通、渠道多元的状况，实现“一个平台集成办”，降低各类主体获取知识产权信息与办事的成本。",
+      "topic_evidence": "青海省知识产权一体化综合服务平台正式上线运行",
+      "approved": true,
+      "evidence": "青海省知识产权一体化综合服务平台正式上线运行",
+      "reason": "青海省知识产权局上线一体化公共服务平台，是具体政府行动与公共服务制度建设。"
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/gn/2026/12-11/10747200.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747200.shtml",
+      "original_title": "多部门推动工业和信息化领域非常规水利用",
+      "original_summary": "中新网北京12月11日电 (记者 刘亮)工业和信息化部、水利部等部门近日联合印发《工业和信息化领域非常规水利用指南(2026年版)》(以下简称《指南》)。",
+      "topic_evidence": "联合印发《工业和信息化领域非常规水利用指南(2026年版)》",
+      "approved": true,
+      "evidence": "联合印发《工业和信息化领域非常规水利用指南(2026年版)》",
+      "reason": "多部门联合印发行业非常规水利用指南，属于具体政策文件与行业管理。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-11/10747198.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747198.shtml",
+      "original_title": "2026年黑龙江产粮846亿公斤 连续17年居我国第一",
+      "original_summary": "中新网哈尔滨12月11日电(记者 王妮娜)记者11日从黑龙江省农业农村厅了解到，国家统计局当日发布公告，2026年黑龙江省粮食总产量达到846.07亿公斤，连续17年位居我国第一。",
+      "topic_evidence": "2026年黑龙江省粮食总产量达到846.07亿公斤，连续17年位居我国第一",
+      "approved": true,
+      "evidence": "2026年黑龙江省粮食总产量达到846.07亿公斤，连续17年位居我国第一",
+      "reason": "报道黑龙江粮食产量及全国位次，属于地方农业产业新闻。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-11/10747167.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747167.shtml",
+      "original_title": "哈尔滨伏尔加庄园今冬打造“套娃大滑梯”等系列冰雪游乐项目",
+      "original_summary": "中新网哈尔滨12月11日电 (王琳 江宇阳)伴随降温降雪，哈尔滨伏尔加庄园迎来今冬冰雪季。记者11日从该景区获悉，今冬庄园以“冰雪伏尔加·风情满庄园”为核心主题，深度融合冰雪资源与异域文化，集合冰雪文化、冰雪景观、冰雪度假、冰雪娱乐和冰雪研学等多元业态，推出“套娃大滑梯”等冰雪游乐项目。",
+      "topic_evidence": "推出“套娃大滑梯”等冰雪游乐项目",
+      "approved": true,
+      "evidence": "推出“套娃大滑梯”等冰雪游乐项目",
+      "reason": "哈尔滨伏尔加庄园推出冬季冰雪游乐项目，属于地方文旅产业动态。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/12-11/10747181.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747181.shtml",
+      "original_title": "两轮大范围雨雪“接踵而至” 中国中东部将现持续低温冰冻天气",
+      "original_summary": "中新社北京12月11日电 (记者 陈溯)记者11日从中国气象局获悉，12月中旬，影响中国的冷空气活动频繁，暖湿气流偏强，预计12日至15日、17日至20日，中东部地区将先后经历两轮大范围雨雪天气过程。",
+      "topic_evidence": "预计12日至15日、17日至20日，中东部地区将先后经历两轮大范围雨雪天气过程",
+      "approved": true,
+      "evidence": "预计12日至15日、17日至20日，中东部地区将先后经历两轮大范围雨雪天气过程",
+      "reason": "报道中东部大范围雨雪与低温冰冻天气过程，属于影响公众出行的社会新闻。"
+    },
+    {
+      "id": "finance/macro-policy/https://www.bloomberg.com/news/articles/2026-12-11/russia-s-budget-gap-reaches-2-of-gdp-as-putin-plays-down-risks",
+      "section": "财经理财",
+      "subsection": "宏观与政策",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/russia-s-budget-gap-reaches-2-of-gdp-as-putin-plays-down-risks",
+      "original_title": "Russia’s Budget Gap Reaches 2% of GDP as Putin Plays Down Risks",
+      "original_summary": "Russia’s budget deficit reached 4.72 trillion rubles ($57.2 billion) in the first 11 months of the year as President Vladimir Putin sought to allay concerns over the state of public finances.",
+      "topic_evidence": "Russia’s budget deficit reached 4.72 trillion rubles ($57.2 billion) in the first 11 months",
+      "approved": true,
+      "evidence": "Russia’s budget deficit reached 4.72 trillion rubles ($57.2 billion) in the first 11 months of the year",
+      "reason": "报道俄罗斯预算赤字升至GDP的2%及普京回应，属于宏观经济与财政政策。"
+    },
+    {
+      "id": "finance/wealth-regulation/https://www.investing.com/news/company-news/blackstone-secured-lending-fund-stock-hits-52week-low-at-2181-93CH-5082329",
+      "section": "财经理财",
+      "subsection": "理财与监管",
+      "url": "https://www.investing.com/news/company-news/blackstone-secured-lending-fund-stock-hits-52week-low-at-2181-93CH-5082329",
+      "original_title": "Blackstone Secured Lending Fund stock hits 52-week low at $21.81",
+      "original_summary": "",
+      "topic_evidence": "stock hits 52-week low at $21.81",
+      "approved": false,
+      "evidence": "Blackstone Secured Lending Fund stock hits 52-week low at $21.81",
+      "reason": "主事件是单只基金股价创52周新低，属于市场行情与公司股价动态，不是理财与监管。"
+    },
+    {
+      "id": "finance/wealth-regulation/https://www.bloomberg.com/news/videos/2026-12-11/peru-prepara-una-nueva-revolucion-en-su-sistema-de-pagos",
+      "section": "财经理财",
+      "subsection": "理财与监管",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/peru-prepara-una-nueva-revolucion-en-su-sistema-de-pagos",
+      "original_title": "Perú prepara una nueva revolución en su sistema de pagos",
+      "original_summary": "Yape logró que millones de peruanos dejaran de depender del efectivo. Pero ahora, la billetera digital más popular del país enfrenta un nuevo desafío: la competencia impulsada por el banco central. (Source: Bloomberg)",
+      "topic_evidence": "la competencia impulsada por el banco central",
+      "approved": true,
+      "evidence": "la competencia impulsada por el banco central",
+      "reason": "秘鲁央行推动支付系统竞争，涉及数字钱包与金融监管/支付基础设施。"
+    },
+    {
+      "id": "opinion/business-society/https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again",
+      "section": "观点与社论",
+      "subsection": "商业与社会评论",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again",
+      "original_title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "original_summary": "Article URL: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/ Comments URL: https://news.ycombinator.com/item?id=50851912 Points: 248 # Comments: 93",
+      "topic_evidence": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "approved": true,
+      "evidence": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "reason": "文章围绕对微软依赖的风险展开评论，属于商业与社会评论。"
+    }
+  ],
+  "topic_approvals": [
+    [
+      "ai-tech",
+      "ai-products",
+      "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal"
+    ],
+    [
+      "ai-tech",
+      "ai-research-governance",
+      "https://arxiv.org/abs/2612.15908"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-11/10747167.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-11/10747198.shtml"
+    ],
+    [
+      "china",
+      "china-policy",
+      "https://www.chinanews.com.cn/gn/2026/12-11/10747200.shtml"
+    ],
+    [
+      "china",
+      "china-policy",
+      "https://www.chinanews.com.cn/gn/2026/12-11/10747202.shtml"
+    ],
+    [
+      "china",
+      "china-policy",
+      "https://www.chinanews.com.cn/gn/2026/12-11/10747215.shtml"
+    ],
+    [
+      "china",
+      "china-policy",
+      "https://www.chinanews.com.cn/gn/2026/12-11/10747227.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/12-11/10747181.shtml"
+    ],
+    [
+      "developer",
+      "infra-data",
+      "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta"
+    ],
+    [
+      "finance",
+      "macro-policy",
+      "https://www.bloomberg.com/news/articles/2026-12-11/russia-s-budget-gap-reaches-2-of-gdp-as-putin-plays-down-risks"
+    ],
+    [
+      "finance",
+      "wealth-regulation",
+      "https://www.bloomberg.com/news/videos/2026-12-11/peru-prepara-una-nueva-revolucion-en-su-sistema-de-pagos"
+    ],
+    [
+      "opinion",
+      "business-society",
+      "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/clarify-6"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/claude-cowork-plugins"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/vibe-kids"
+    ],
+    [
+      "world",
+      "geopolitics",
+      "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "government-policy",
+      "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss"
+    ]
+  ]
+}

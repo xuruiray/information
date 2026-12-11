@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 Development &amp; Programming · Information Daily 2026-12-10</title>
+<title>02 Development &amp; Programming · Information Daily 2026-12-11</title>
 <meta name="description" content="A configurable personal daily newspaper for focused reading">
 <link rel="stylesheet" href="../../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>Issue 20261210</span>
+        <span>Issue 20261211</span>
         <span>AI edited · For reading only</span>
       </div>
       <h1 class="title">Information Daily</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>December 10, 2026 · Thursday</span></div>
+      <div class="dateline"><span>December 11, 2026 · Friday</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,37 +40,55 @@
 
     <header class="pagehead category-head">
       <h2>02 Development &amp; Programming</h2>
-      <span class="ed">2 articles / 3 subsections</span>
+      <span class="ed">5 articles / 3 subsections</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="Developer &amp; Programming: Datasette llama-server plugin and GitHub November availability report">
-      <div class="lead-label">Developer &amp; Programming: Datasette llama-server plugin and GitHub November availability report</div>
-      <p>This developer briefing covers two updates: Simon Willison released datasette-llama-server-mac 1.1.1a0, which bundles a macOS llama-server binary so developers can start Datasette, Datasette Agent and llama-server with a single uvx command; GitHub&#39;s November 2026 availability report records five incidents that caused degraded service performance.</p>
+    <section class="briefing-panel category-briefing" aria-label="Developer &amp; Programming: orjson Vulnerabilities, Vercel Passport Python SDK, and Platform Security Updates">
+      <div class="lead-label">Developer &amp; Programming: orjson Vulnerabilities, Vercel Passport Python SDK, and Platform Security Updates</div>
+      <p>This briefing covers unpatched critical vulnerabilities in orjson, the new Vercel Passport Python SDK, sqlite-utils 4.3 support for creating and updating migration files from the CLI, GitHub&#39;s review update on its May 2026 security incident, and Meta&#39;s use of OHTTP in select WhatsApp and Messenger features to strengthen privacy.</p>
     </section>
 
     <div class="subsection-stack">
       <section class="subsection-block" id="languages-frameworks">
         <header class="subsection-head">
           <h3>Languages &amp; Frameworks</h3>
-          <span>0 articles</span>
+          <span>2 articles</span>
         </header>
-        <p class="empty">No articles selected in this subsection today.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Languages &amp; Frameworks: Critical orjson Vulnerabilities and Vercel Passport Python SDK">
+          <div class="lead-label">Languages &amp; Frameworks: Critical orjson Vulnerabilities and Vercel Passport Python SDK</div>
+          <p>Trail of Bits found critical vulnerabilities in the Python/C JSON parsing library orjson, and the maintainer has not released a patched version; developers handling untrusted JSON should remove or replace it. Vercel released a Python SDK for Passport with sync and async helpers, and get_identity() can verify visitor tokens and read identity in routes without manual decoding.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson" target="_blank" rel="noopener">
+            <span class="at">Unpatched critical vulnerabilities in orjson</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library and could not get the maintainer to release a patched version. Developers handling untrusted JSON should remove or replace it now.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-passport-python" target="_blank" rel="noopener">
+            <span class="at">Vercel Passport Python SDK is now available</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel released a Python SDK for Passport with sync and async helpers. The get_identity() function verifies the Passport token on each request, letting developers read visitor identity without manual decoding.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
       </section>
       <section class="subsection-block" id="open-source-tools">
         <header class="subsection-head">
           <h3>Open Source &amp; Tools</h3>
           <span>1 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Open Source &amp; Tools: datasette-llama-server-mac 1.1.1a0 released">
-          <div class="lead-label">Open Source &amp; Tools: datasette-llama-server-mac 1.1.1a0 released</div>
-          <p>Simon Willison released datasette-llama-server-mac 1.1.1a0. The plugin bundles the latest compiled macOS binary of llama-server from llama.cpp, letting developers start a Datasette, Datasette Agent and llama-server combination with a single uvx command.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Open Source &amp; Tools: sqlite-utils 4.3 Adds CLI Migration File Support">
+          <div class="lead-label">Open Source &amp; Tools: sqlite-utils 4.3 Adds CLI Migration File Support</div>
+          <p>sqlite-utils 4.3 lets developers create and update database migration files from the CLI, including create-table and add-column commands, making schema changes repeatable for SQLite databases.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac" target="_blank" rel="noopener">
-            <span class="at">datasette-llama-server-mac 1.1.1a0</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/10/sqlite-utils" target="_blank" rel="noopener">
+            <span class="at">sqlite-utils 4.3</span>
             <span class="by">Simon Willison</span>
-            <p class="as">The plugin bundles the latest compiled macOS binary of llama-server from llama.cpp, letting developers start a Datasette, Datasette Agent and llama-server combination with a single uvx command.</p>
+            <p class="as">sqlite-utils 4.3 lets developers create and update migration files from the CLI, including create-table and add-column commands, making schema changes repeatable for SQLite databases.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -78,18 +96,24 @@
       <section class="subsection-block" id="infra-data">
         <header class="subsection-head">
           <h3>Infrastructure &amp; Data</h3>
-          <span>1 articles</span>
+          <span>2 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Infrastructure &amp; Data: GitHub November availability report records five incidents">
-          <div class="lead-label">Infrastructure &amp; Data: GitHub November availability report records five incidents</div>
-          <p>GitHub published its November 2026 availability report, saying the platform experienced five incidents during the month that resulted in degraded performance across multiple GitHub services.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Infrastructure &amp; Data: GitHub Security Incident Review and Meta&#39;s OHTTP Privacy Work">
+          <div class="lead-label">Infrastructure &amp; Data: GitHub Security Incident Review and Meta&#39;s OHTTP Privacy Work</div>
+          <p>GitHub completed its review of the May 2026 security incident and published the root cause, impact, and changes it is making. Meta says select WhatsApp and Messenger features use OHTTP to separate user identity from requests, so no single party, including Meta, sees both.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://blog.github.com/news-insights/company-news/github-availability-report-november-2026" target="_blank" rel="noopener">
-            <span class="at">GitHub availability report: November 2026</span>
+          <a class="art" href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident" target="_blank" rel="noopener">
+            <span class="at">Update on the May 2026 GitHub security incident</span>
             <span class="by">GitHub 博客</span>
-            <p class="as">GitHub&#39;s November 2026 availability report says the platform experienced five incidents during the month that resulted in degraded performance across GitHub services.</p>
+            <p class="as">GitHub completed its review of the May 2026 security incident and published the root cause, impact, and the changes it is making, giving platform users follow-up information.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta" target="_blank" rel="noopener">
+            <span class="at">Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</span>
+            <span class="by">Meta 工程</span>
+            <p class="as">Meta says select WhatsApp and Messenger features use OHTTP to separate user identity from requests, so no single party, including Meta, sees both.</p>
             <span class="more">Read more →</span>
           </a>
         </div>

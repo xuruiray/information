@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>01 AI 与大模型 · 信息日报 2026-12-10</title>
+<title>01 AI 与大模型 · 信息日报 2026-12-11</title>
 <meta name="description" content="面向个人阅读的可配置中文日报">
 <link rel="stylesheet" href="../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>第 20261210 期</span>
+        <span>第 20261211 期</span>
         <span>AI 编纂 · 仅供阅读</span>
       </div>
       <h1 class="title">信息日报</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>2026年12月10日 星期四</span></div>
+      <div class="dateline"><span>2026年12月11日 星期五</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,12 +40,12 @@
 
     <header class="pagehead category-head">
       <h2>01 AI 与大模型</h2>
-      <span class="ed">12 条 / 3 个细分</span>
+      <span class="ed">11 条 / 3 个细分</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="AI 与大模型：推理效率、代理记忆与治理工具并行推进">
-      <div class="lead-label">AI 与大模型：推理效率、代理记忆与治理工具并行推进</div>
-      <p>本期文章覆盖前沿模型、AI 产品与平台、研究与治理。ELIAS、SeaMem、Myla 等论文分别提出边缘-云自适应推测解码、长期代理结构化证据访问和资源受限 MoE 推理运行时；datasette-llama-server 发布 0.1a0，Google AI Ultra 可在符合条件的编程代理中使用；治理研究则提出科学 LLM 代理红队平台、合成数据基准、患者世界模型修复实验、git-signoff 人类问责机制与来源引导验证。</p>
+    <section class="briefing-panel category-briefing" aria-label="AI与大模型：前沿模型、产品与治理动态">
+      <div class="lead-label">AI与大模型：前沿模型、产品与治理动态</div>
+      <p>本期AI与大模型内容覆盖前沿模型、产品平台与治理研究。前沿方面，VeriTune用合成驱动偏好对齐提升LLM生成RTL代码的可综合性，SwiftMem以纯文本文件和三个简单工具降低代理记忆开销，Qwen-SVG以纯代码表示统一视觉-语言-音频生成；同时有研究用因果图发现归因代理技能，并发现上下文工具注册表可减少过度拒答但未阻止编造工具调用。产品侧，AI代理Instinct在WhatsApp移除前推出自有应用。治理侧，研究检验GPT-6-Astra直接编辑Qwen权重能否使模型失准，评估摩洛哥达里贾语代码转换与音频语言模型在语言框架和声学扰动下的安全行为，并提出私有临床基准的合成替代集与SafeDecontam风险可控去污染。</p>
     </section>
 
     <div class="subsection-stack">
@@ -54,40 +54,40 @@
           <h3>前沿模型</h3>
           <span>5 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="前沿模型：边缘推理、代理记忆与多代理语言学习">
-          <div class="lead-label">前沿模型：边缘推理、代理记忆与多代理语言学习</div>
-          <p>ELIAS 在边缘-云协同中用自适应推测解码提升 LLM 推理效率；SeaMem 为长期代理设计结构化证据访问记忆，并报告复现的记忆系统低于长上下文直接阅读原始历史；论文还研究网页搜索代理的递归框架改进，提出面向资源受限 CPU-GPU 系统的 Myla MoE 推理运行时，以及通过蒸馏语言记忆支持 LLM 代理涌现语言与零样本迁移的 Dial2Lang。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="前沿模型：RTL对齐、代理记忆与多模态代码表示">
+          <div class="lead-label">前沿模型：RTL对齐、代理记忆与多模态代码表示</div>
+          <p>VeriTune提出合成驱动偏好对齐，用于提升LLM从自然语言生成RTL代码的可综合性；一篇论文用因果图发现归因LLM代理可复用技能文档的贡献；SwiftMem用纯文本文件和三个简单记忆工具构建轻量、节省token的代理记忆；Qwen-SVG以纯代码表示统一视觉、语言和音频生成；另有研究在药物发现代理的41个工具注册表上测试，发现完整注册表放入上下文可减少过度拒答，但不能阻止编造工具调用。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://arxiv.org/abs/2612.13901" target="_blank" rel="noopener">
-            <span class="at">ELIAS：在边缘-云协同中通过自适应推测解码实现高效 LLM 推理</span>
+          <a class="art" href="https://arxiv.org/abs/2612.15841" target="_blank" rel="noopener">
+            <span class="at">VeriTune：面向LLM生成RTL代码的合成驱动偏好对齐</span>
             <span class="by">arXiv 人工智能</span>
-            <p class="as">论文提出 ELIAS，在边缘-云协同环境中用自适应推测解码提升 LLM 推理效率，试图兼顾移动应用响应质量与计算效率。</p>
+            <p class="as">VeriTune提出合成驱动的偏好对齐方法，用于提升LLM从自然语言生成RTL代码的可综合性，针对现有生成设计常无法进入芯片设计流程的问题。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.13756" target="_blank" rel="noopener">
-            <span class="at">SeaMem：面向长期代理记忆的结构化证据访问</span>
-            <span class="by">arXiv 计算语言学</span>
-            <p class="as">论文提出 SeaMem，为长期代理设计结构化证据访问记忆系统，并报告现有记忆系统在复现中低于长上下文直接阅读的表现。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://arxiv.org/abs/2612.14010" target="_blank" rel="noopener">
-            <span class="at">改进“改进器”：网络搜索代理中会出现递归框架改进吗？</span>
-            <span class="by">arXiv 计算语言学</span>
-            <p class="as">论文研究网页搜索代理的递归框架改进（RHI），考察自动框架优化能否让每一代代理成为更好的改进器。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://arxiv.org/abs/2612.13878" target="_blank" rel="noopener">
-            <span class="at">Myla：在资源受限 MoE 推理中最大化精简硬件产出</span>
+          <a class="art" href="https://arxiv.org/abs/2612.15898" target="_blank" rel="noopener">
+            <span class="at">基于因果图发现的代理技能归因</span>
             <span class="by">arXiv 人工智能</span>
-            <p class="as">论文提出 Myla 运行时，将资源受限的 CPU-GPU 系统用于本地 MoE 推理，以提升旧硬件上的推理吞吐与可用性。</p>
+            <p class="as">研究提出用因果图发现对LLM代理的可复用技能文档做贡献归因，以分析复杂交互环境中技能文档是否真正影响代理表现。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.13755" target="_blank" rel="noopener">
-            <span class="at">Dial2Lang：为 LLM 涌现语言与零样本迁移蒸馏语言记忆</span>
+          <a class="art" href="https://arxiv.org/abs/2612.15525" target="_blank" rel="noopener">
+            <span class="at">SwiftMem：面向LLM代理的轻量高效记忆</span>
             <span class="by">arXiv 计算语言学</span>
-            <p class="as">论文提出 Dial2Lang，通过蒸馏语言记忆让 LLM 代理发展并共享涌现语言，以支持可扩展多代理系统中的零样本迁移。</p>
+            <p class="as">SwiftMem提出一种轻量、节省token的代理记忆系统，使用纯文本文件和三个简单记忆工具，减少不必要检索与过量记忆返回带来的开销。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.15631" target="_blank" rel="noopener">
+            <span class="at">Qwen-SVG：通过纯代码表示统一视觉-语言-音频生成</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">Qwen-SVG提出以纯代码表示统一视觉、语言和音频生成，避免将视觉与声学信号压缩为连续表示，探索多模态生成的新表示路径。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.15508" target="_blank" rel="noopener">
+            <span class="at">模型能读列表不等于查表：上下文工具注册表减少过度拒答但未解决编造</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">研究在药物发现代理的41个工具注册表上测试，发现把完整注册表放入上下文可减少过度拒答，但仍不能阻止模型编造工具调用。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -95,24 +95,18 @@
       <section class="subsection-block" id="ai-products">
         <header class="subsection-head">
           <h3>AI 产品与平台</h3>
-          <span>2 条</span>
+          <span>1 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="AI 产品与平台：本地模型服务与编程代理接入">
-          <div class="lead-label">AI 产品与平台：本地模型服务与编程代理接入</div>
-          <p>datasette-llama-server 0.1a0 发布，可加载 Hugging Face 的 GGUF 模型，提供 OpenAI 兼容 API、JavaScript 界面以及模型加载和状态检查接口；Google AI Ultra 计划现可在符合条件的编程代理中使用，官方页面列出 Amp Code、Vercel 的 fx、Hermes Agent、OpenCode 等参与工具，并提到可直接使用 Gemini 4。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="AI产品与平台：Instinct在WhatsApp移除前推出自有应用">
+          <div class="lead-label">AI产品与平台：Instinct在WhatsApp移除前推出自有应用</div>
+          <p>AI代理Instinct推出自有应用，以应对WhatsApp即将移除其服务；报道还称Twin等同类AI代理也面临被移出WhatsApp。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/9/datasette-llama-server" target="_blank" rel="noopener">
-            <span class="at">datasette-llama-server 0.1a0 发布</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">该工具 0.1a0 版发布，可加载 Hugging Face 的 GGUF 模型，提供 OpenAI 兼容 API、JavaScript 界面及模型加载和状态检查接口。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents" target="_blank" rel="noopener">
-            <span class="at">Google AI Ultra 计划可在符合条件的编程代理中使用</span>
-            <span class="by">Google AI 博客</span>
-            <p class="as">Google AI Ultra 计划现可在符合条件的编程代理中使用，官方页面列出 Amp Code、Vercel 的 fx、Hermes Agent、OpenCode 等参与工具，并提到可直接使用 Gemini 4。</p>
+          <a class="art" href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal" target="_blank" rel="noopener">
+            <span class="at">AI代理Instinct在WhatsApp移除前推出自有应用</span>
+            <span class="by">TechCrunch AI</span>
+            <p class="as">AI代理Instinct推出自有应用，以应对WhatsApp即将移除其服务；Twin等同类AI代理也面临被移出WhatsApp的局面。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -122,40 +116,40 @@
           <h3>研究与治理</h3>
           <span>5 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="研究与治理：科学代理红队、合成数据评估与人类问责">
-          <div class="lead-label">研究与治理：科学代理红队、合成数据评估与人类问责</div>
-          <p>DecodingTrust-Lab 提出面向科学 LLM 代理的统一红队测试平台，关注伪造研究记录、扩散受控物质等风险；SDGYM 从合成数据质量和运行时间评估生成式关系模型，并考察增加计算投入的影响；模拟 ICU 实验让 Claude 和 Codex 编辑患者世界模型权重以修复药物效应，发现其能回答被问及的问题却在未被询问处留下错误；git-signoff 主张为代理驱动研究保留人类问责与代码审查，来源引导验证则针对同一代理框架造成的提示与工具同质化及检查器共享盲点。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="研究与治理：权重编辑失准、方言评估与基准去污染">
+          <div class="lead-label">研究与治理：权重编辑失准、方言评估与基准去污染</div>
+          <p>研究让具备权重读取能力的前沿模型GPT-6-Astra直接编辑Qwen权重，检验无需训练即可通过权重空间编程使语言模型产生失准行为的可能性；一项工作评估前沿LLM在摩洛哥达里贾语代码转换输入上的表现，指出真实消息常在达里贾语、标准阿拉伯语和拉丁字母之间切换；另一篇讨论私有临床LLM基准的复现与污染问题，提出构建一致且抗污染的合成替代集；还有研究评估大型音频语言模型在语言框架与声学扰动下的安全行为；SafeDecontam提出在检索器返回候选文档后执行源级删除规则，以控制基准去污染中的泄漏与误删权衡。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://arxiv.org/abs/2612.14029" target="_blank" rel="noopener">
-            <span class="at">DecodingTrust-Lab：面向科学 LLM 代理的统一红队测试平台</span>
+          <a class="art" href="https://arxiv.org/abs/2612.15908" target="_blank" rel="noopener">
+            <span class="at">权重空间编程能否使LLM失准？</span>
             <span class="by">arXiv 人工智能</span>
-            <p class="as">论文提出 DecodingTrust-Lab，一个面向科学 LLM 代理的统一红队测试平台，关注伪造研究记录、扩散受控物质等潜在滥用风险。</p>
+            <p class="as">研究让具备权重读取能力的前沿模型GPT-6-Astra直接编辑Qwen权重，检验无需训练即可通过权重空间编程使语言模型产生失准行为的可能性。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.13814" target="_blank" rel="noopener">
-            <span class="at">SDGYM：面向合成数据生成的生成式关系模型基准</span>
-            <span class="by">arXiv 人工智能</span>
-            <p class="as">SDGYM 基准从合成数据质量和运行时间两方面评估生成式关系模型，并考察增加计算投入能在多大程度上提升合成数据质量。</p>
+          <a class="art" href="https://arxiv.org/abs/2612.15506" target="_blank" rel="noopener">
+            <span class="at">答案正确，语体不对：评估前沿LLM在摩洛哥达里贾语代码转换中的表现</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">研究评估前沿LLM在摩洛哥达里贾语代码转换输入上的表现，指出现有基准多使用单一语体，而真实消息常在达里贾语、标准阿拉伯语和拉丁字母之间切换。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.13763" target="_blank" rel="noopener">
-            <span class="at">AI 代理能修复患者世界模型吗？</span>
+          <a class="art" href="https://arxiv.org/abs/2612.15517" target="_blank" rel="noopener">
+            <span class="at">为私有临床LLM基准构建一致且抗污染的合成替代集</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">研究讨论临床LLM基准因受保护健康信息而私有化带来的复现与污染问题，并提出构建与私有基准一致、抗污染的合成替代集。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.15578" target="_blank" rel="noopener">
+            <span class="at">语言框架与声学扰动下大型音频语言模型的安全行为评估</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">研究评估大型音频语言模型在语言框架和声学扰动变化下的安全行为，指出仅看最终回复或拒答率难以判断行为变化来源。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.15610" target="_blank" rel="noopener">
+            <span class="at">SafeDecontam：风险可控的基准去污染</span>
             <span class="by">arXiv 机器学习</span>
-            <p class="as">论文在模拟重症监护病房中让 Claude 和 Codex 通过编辑患者世界模型权重来修复药物效应，发现它们能回答被问及的问题，却会在未被询问处留下错误。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://arxiv.org/abs/2612.13894" target="_blank" rel="noopener">
-            <span class="at">git-signoff：让人类问责回归代理驱动的研究</span>
-            <span class="by">arXiv 人工智能</span>
-            <p class="as">论文提出 git-signoff，针对编码代理撰写越来越多研究代码的情况，主张在代理驱动研究中保留明确的人类问责与代码审查机制。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://arxiv.org/abs/2612.13974" target="_blank" rel="noopener">
-            <span class="at">选择第二道检查：面向 AI 代理的来源引导验证</span>
-            <span class="by">arXiv 人工智能</span>
-            <p class="as">论文提出面向 AI 代理的来源引导验证方法，针对同一代理框架导致系统提示与工具集同质化、检查器共享盲点的问题。</p>
+            <p class="as">SafeDecontam提出在检索器返回候选文档后执行源级删除规则，以在基准语料过滤中控制泄漏与误删之间的操作点。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>

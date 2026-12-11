@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 Development &amp; Programming · Information Daily 2026-12-11</title>
+<meta name="description" content="A configurable personal daily newspaper for focused reading">
+<link rel="stylesheet" href="../../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>Issue 20261211</span>
+        <span>AI edited · For reading only</span>
+      </div>
+      <h1 class="title">Information Daily</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>December 11, 2026 · Friday</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="developer.html" aria-current="page">English</a>
+      <a href="../../../papers/2026-12-11/developer.html">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="Daily Editions">
+      <a href="../../index.html">Overview</a>
+      <a href="ai-tech.html">01 AI &amp; LLMs</a>
+      <a href="developer.html" aria-current="page">02 Development &amp; Programming</a>
+      <a href="science-tech.html">03 Science &amp; Technology</a>
+      <a href="startup-product.html">04 Startups &amp; Products</a>
+      <a href="world.html">05 World Affairs</a>
+      <a href="china.html">06 China Watch</a>
+      <a href="finance.html">07 Finance &amp; Wealth</a>
+      <a href="opinion.html">08 Opinion &amp; Analysis</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 Development &amp; Programming</h2>
+      <span class="ed">5 articles / 3 subsections</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="Developer &amp; Programming: orjson Vulnerabilities, Vercel Passport Python SDK, and Platform Security Updates">
+      <div class="lead-label">Developer &amp; Programming: orjson Vulnerabilities, Vercel Passport Python SDK, and Platform Security Updates</div>
+      <p>This briefing covers unpatched critical vulnerabilities in orjson, the new Vercel Passport Python SDK, sqlite-utils 4.3 support for creating and updating migration files from the CLI, GitHub&#39;s review update on its May 2026 security incident, and Meta&#39;s use of OHTTP in select WhatsApp and Messenger features to strengthen privacy.</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>Languages &amp; Frameworks</h3>
+          <span>2 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Languages &amp; Frameworks: Critical orjson Vulnerabilities and Vercel Passport Python SDK">
+          <div class="lead-label">Languages &amp; Frameworks: Critical orjson Vulnerabilities and Vercel Passport Python SDK</div>
+          <p>Trail of Bits found critical vulnerabilities in the Python/C JSON parsing library orjson, and the maintainer has not released a patched version; developers handling untrusted JSON should remove or replace it. Vercel released a Python SDK for Passport with sync and async helpers, and get_identity() can verify visitor tokens and read identity in routes without manual decoding.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson" target="_blank" rel="noopener">
+            <span class="at">Unpatched critical vulnerabilities in orjson</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library and could not get the maintainer to release a patched version. Developers handling untrusted JSON should remove or replace it now.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-passport-python" target="_blank" rel="noopener">
+            <span class="at">Vercel Passport Python SDK is now available</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel released a Python SDK for Passport with sync and async helpers. The get_identity() function verifies the Passport token on each request, letting developers read visitor identity without manual decoding.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>Open Source &amp; Tools</h3>
+          <span>1 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Open Source &amp; Tools: sqlite-utils 4.3 Adds CLI Migration File Support">
+          <div class="lead-label">Open Source &amp; Tools: sqlite-utils 4.3 Adds CLI Migration File Support</div>
+          <p>sqlite-utils 4.3 lets developers create and update database migration files from the CLI, including create-table and add-column commands, making schema changes repeatable for SQLite databases.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/10/sqlite-utils" target="_blank" rel="noopener">
+            <span class="at">sqlite-utils 4.3</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">sqlite-utils 4.3 lets developers create and update migration files from the CLI, including create-table and add-column commands, making schema changes repeatable for SQLite databases.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>Infrastructure &amp; Data</h3>
+          <span>2 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Infrastructure &amp; Data: GitHub Security Incident Review and Meta&#39;s OHTTP Privacy Work">
+          <div class="lead-label">Infrastructure &amp; Data: GitHub Security Incident Review and Meta&#39;s OHTTP Privacy Work</div>
+          <p>GitHub completed its review of the May 2026 security incident and published the root cause, impact, and changes it is making. Meta says select WhatsApp and Messenger features use OHTTP to separate user identity from requests, so no single party, including Meta, sees both.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident" target="_blank" rel="noopener">
+            <span class="at">Update on the May 2026 GitHub security incident</span>
+            <span class="by">GitHub 博客</span>
+            <p class="as">GitHub completed its review of the May 2026 security incident and published the root cause, impact, and the changes it is making, giving platform users follow-up information.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta" target="_blank" rel="noopener">
+            <span class="at">Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</span>
+            <span class="by">Meta 工程</span>
+            <p class="as">Meta says select WhatsApp and Messenger features use OHTTP to separate user identity from requests, so no single party, including Meta, sees both.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← Back to overview</a>
+      <a href="../../archive.html">Archive →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 开发与编程 · 信息日报 2026-12-11</title>
+<meta name="description" content="面向个人阅读的可配置中文日报">
+<link rel="stylesheet" href="../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>第 20261211 期</span>
+        <span>AI 编纂 · 仅供阅读</span>
+      </div>
+      <h1 class="title">信息日报</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>2026年12月11日 星期五</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="../../en/papers/2026-12-11/developer.html">English</a>
+      <a href="developer.html" aria-current="page">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="本期版面">
+      <a href="../../index.html">总览</a>
+      <a href="ai-tech.html">01 AI 与大模型</a>
+      <a href="developer.html" aria-current="page">02 开发与编程</a>
+      <a href="science-tech.html">03 科技与科学</a>
+      <a href="startup-product.html">04 创业与产品</a>
+      <a href="world.html">05 国际事务</a>
+      <a href="china.html">06 中国观察</a>
+      <a href="finance.html">07 财经理财</a>
+      <a href="opinion.html">08 观点与社论</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 开发与编程</h2>
+      <span class="ed">5 条 / 3 个细分</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="开发与编程：orjson 漏洞、Vercel Passport Python SDK 与平台安全更新">
+      <div class="lead-label">开发与编程：orjson 漏洞、Vercel Passport Python SDK 与平台安全更新</div>
+      <p>本期关注 orjson 未修复的严重漏洞、Vercel Passport 推出 Python SDK、sqlite-utils 4.3 支持通过 CLI 创建和更新迁移文件，以及 GitHub 公布 2026 年 5 月安全事件复查结果和 Meta 在 WhatsApp、Messenger 部分功能中使用 OHTTP 增强隐私。</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>语言与框架</h3>
+          <span>2 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="语言与框架：orjson 严重漏洞与 Vercel Passport Python SDK">
+          <div class="lead-label">语言与框架：orjson 严重漏洞与 Vercel Passport Python SDK</div>
+          <p>Trail of Bits 发现 Python/C JSON 解析库 orjson 存在严重漏洞，维护者尚未发布修复版本；处理不可信 JSON 的开发者应移除或更换该库。Vercel Passport 发布 Python SDK，提供同步和异步函数，路由中可用 get_identity() 验证访客令牌并读取身份，减少自行解码校验。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson" target="_blank" rel="noopener">
+            <span class="at">orjson 曝未修复严重漏洞</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Trail of Bits 发现 orjson 这个 Python/C JSON 解析库存在严重漏洞，维护者未发布修复版本；使用它处理不可信 JSON 的开发者应移除或更换该库。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-passport-python" target="_blank" rel="noopener">
+            <span class="at">Vercel Passport 推出 Python SDK</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Passport 发布 Python SDK，提供同步和异步函数；路由中可用 get_identity() 验证访客令牌并读取身份，减少自行解码校验。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>开源与工具</h3>
+          <span>1 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="开源与工具：sqlite-utils 4.3 支持 CLI 创建和更新迁移文件">
+          <div class="lead-label">开源与工具：sqlite-utils 4.3 支持 CLI 创建和更新迁移文件</div>
+          <p>sqlite-utils 4.3 支持通过 CLI 创建和更新数据库迁移文件，包括 create-table 和 add-column 等命令，使 SQLite 数据库的模式变更可以重复应用。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/10/sqlite-utils" target="_blank" rel="noopener">
+            <span class="at">sqlite-utils 4.3 发布，支持 CLI 创建和更新迁移文件</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">sqlite-utils 4.3 支持用 CLI 创建和更新数据库迁移文件，如 create-table 和 add-column，便于重复应用模式变更。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>基础设施与数据</h3>
+          <span>2 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="基础设施与数据：GitHub 安全事件复查与 Meta OHTTP 隐私实践">
+          <div class="lead-label">基础设施与数据：GitHub 安全事件复查与 Meta OHTTP 隐私实践</div>
+          <p>GitHub 完成 2026 年 5 月安全事件复查，公布根本原因、影响范围及正在做出的改动。Meta 表示 WhatsApp、Messenger 部分功能使用 OHTTP，将用户身份与请求分离，避免包括 Meta 在内的单一方同时获取两者。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident" target="_blank" rel="noopener">
+            <span class="at">GitHub 公布 2026 年 5 月安全事件复查结果</span>
+            <span class="by">GitHub 博客</span>
+            <p class="as">GitHub 完成 2026 年 5 月安全事件复查，公布根本原因、影响范围及正在做出的改动，为平台用户提供后续信息。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta" target="_blank" rel="noopener">
+            <span class="at">Meta 在 WhatsApp 和 Messenger 中使用 OHTTP 增强隐私</span>
+            <span class="by">Meta 工程</span>
+            <p class="as">Meta 称 WhatsApp、Messenger 部分功能使用 OHTTP，将用户身份与请求分离，避免包括 Meta 在内的单一方同时获取两者。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← 返回总览</a>
+      <a href="../../archive.html">往期 →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
