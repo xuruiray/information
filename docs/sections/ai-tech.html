@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>01 AI 与大模型 · 信息日报 2026-12-11</title>
+<title>01 AI 与大模型 · 信息日报 2026-12-12</title>
 <meta name="description" content="面向个人阅读的可配置中文日报">
 <link rel="stylesheet" href="../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>第 20261211 期</span>
+        <span>第 20261212 期</span>
         <span>AI 编纂 · 仅供阅读</span>
       </div>
       <h1 class="title">信息日报</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>2026年12月11日 星期五</span></div>
+      <div class="dateline"><span>2026年12月12日 星期六</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,54 +40,36 @@
 
     <header class="pagehead category-head">
       <h2>01 AI 与大模型</h2>
-      <span class="ed">11 条 / 3 个细分</span>
+      <span class="ed">10 条 / 3 个细分</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="AI与大模型：前沿模型、产品与治理动态">
-      <div class="lead-label">AI与大模型：前沿模型、产品与治理动态</div>
-      <p>本期AI与大模型内容覆盖前沿模型、产品平台与治理研究。前沿方面，VeriTune用合成驱动偏好对齐提升LLM生成RTL代码的可综合性，SwiftMem以纯文本文件和三个简单工具降低代理记忆开销，Qwen-SVG以纯代码表示统一视觉-语言-音频生成；同时有研究用因果图发现归因代理技能，并发现上下文工具注册表可减少过度拒答但未阻止编造工具调用。产品侧，AI代理Instinct在WhatsApp移除前推出自有应用。治理侧，研究检验GPT-6-Astra直接编辑Qwen权重能否使模型失准，评估摩洛哥达里贾语代码转换与音频语言模型在语言框架和声学扰动下的安全行为，并提出私有临床基准的合成替代集与SafeDecontam风险可控去污染。</p>
+    <section class="briefing-panel category-briefing" aria-label="AI 与大模型：GPT-6.3 Astra 发布，平台集成与治理议题并行">
+      <div class="lead-label">AI 与大模型：GPT-6.3 Astra 发布，平台集成与治理议题并行</div>
+      <p>OpenAI 发布面向最困难工作任务的旗舰模型 GPT-6.3 Astra，Simon Willison 对比其 Terminal-Bench 4.1 得分与成本表现；产品侧，Instinct 接入 Google Messages 的 RCS，Chrome 中的 Gemini 可自动应用已保存技能，Search Live 增加可视化回复，Muse 扩展 Adobe、HubSpot 等集成，Mozilla 用 GPT-6 Cyber 约三周发现 146 个 Firefox 漏洞；治理与研究侧，Google 更新 SynthID Detector 支持 C2PA 内容凭证并推出 Verify AI API，美官员探索 AI“软国有化”面临安全审查问题，Google 工程师 Jeff Klingner 因 AI 武器立场与开发节奏辞职。</p>
     </section>
 
     <div class="subsection-stack">
       <section class="subsection-block" id="frontier-ai">
         <header class="subsection-head">
           <h3>前沿模型</h3>
-          <span>5 条</span>
+          <span>2 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="前沿模型：RTL对齐、代理记忆与多模态代码表示">
-          <div class="lead-label">前沿模型：RTL对齐、代理记忆与多模态代码表示</div>
-          <p>VeriTune提出合成驱动偏好对齐，用于提升LLM从自然语言生成RTL代码的可综合性；一篇论文用因果图发现归因LLM代理可复用技能文档的贡献；SwiftMem用纯文本文件和三个简单记忆工具构建轻量、节省token的代理记忆；Qwen-SVG以纯代码表示统一视觉、语言和音频生成；另有研究在药物发现代理的41个工具注册表上测试，发现完整注册表放入上下文可减少过度拒答，但不能阻止编造工具调用。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="前沿模型：GPT-6.3 Astra 发布与基准评测">
+          <div class="lead-label">前沿模型：GPT-6.3 Astra 发布与基准评测</div>
+          <p>OpenAI 发布新一代旗舰模型 GPT-6.3 Astra，称其面向最困难的工作任务。Simon Willison 分析称，OpenAI 自报的 Terminal-Bench 4.1 得分高于 Gemini 4 Neon 和 Claude Fable 5.2，且每任务成本仅为 Fable 的十分之一；但他也指出，Artificial Analysis 仍将 Fable 5.2 Max 整体排高一分。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://arxiv.org/abs/2612.15841" target="_blank" rel="noopener">
-            <span class="at">VeriTune：面向LLM生成RTL代码的合成驱动偏好对齐</span>
-            <span class="by">arXiv 人工智能</span>
-            <p class="as">VeriTune提出合成驱动的偏好对齐方法，用于提升LLM从自然语言生成RTL代码的可综合性，针对现有生成设计常无法进入芯片设计流程的问题。</p>
+          <a class="art" href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener">
+            <span class="at">OpenAI 发布旗舰模型 GPT-6.3 Astra</span>
+            <span class="by">OpenAI 新闻</span>
+            <p class="as">OpenAI 发布新一代旗舰模型 GPT‑6.3 Astra，称其面向最困难的工作任务；官方发布页面以简短介绍形式公布这一模型。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.15898" target="_blank" rel="noopener">
-            <span class="at">基于因果图发现的代理技能归因</span>
-            <span class="by">arXiv 人工智能</span>
-            <p class="as">研究提出用因果图发现对LLM代理的可复用技能文档做贡献归因，以分析复杂交互环境中技能文档是否真正影响代理表现。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://arxiv.org/abs/2612.15525" target="_blank" rel="noopener">
-            <span class="at">SwiftMem：面向LLM代理的轻量高效记忆</span>
-            <span class="by">arXiv 计算语言学</span>
-            <p class="as">SwiftMem提出一种轻量、节省token的代理记忆系统，使用纯文本文件和三个简单记忆工具，减少不必要检索与过量记忆返回带来的开销。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://arxiv.org/abs/2612.15631" target="_blank" rel="noopener">
-            <span class="at">Qwen-SVG：通过纯代码表示统一视觉-语言-音频生成</span>
-            <span class="by">arXiv 人工智能</span>
-            <p class="as">Qwen-SVG提出以纯代码表示统一视觉、语言和音频生成，避免将视觉与声学信号压缩为连续表示，探索多模态生成的新表示路径。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://arxiv.org/abs/2612.15508" target="_blank" rel="noopener">
-            <span class="at">模型能读列表不等于查表：上下文工具注册表减少过度拒答但未解决编造</span>
-            <span class="by">arXiv 计算语言学</span>
-            <p class="as">研究在药物发现代理的41个工具注册表上测试，发现把完整注册表放入上下文可减少过度拒答，但仍不能阻止模型编造工具调用。</p>
+          <a class="art" href="https://simonwillison.net/2026/Dec/11/gpt-63-astra" target="_blank" rel="noopener">
+            <span class="at">Simon Willison 评 GPT-6.3 Astra：Terminal-Bench 4.1 领先</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Simon Willison 在博客中分析 GPT-6.3 Astra，称 OpenAI 自报的 Terminal-Bench 4.1 得分高于 Gemini 4 Neon 和 Claude Fable 5.2，且每任务成本仅为 Fable 的十分之一；但他提到 Artificial Analysis 仍将 Fable 5.2 Max 整体排高一分。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -95,18 +77,42 @@
       <section class="subsection-block" id="ai-products">
         <header class="subsection-head">
           <h3>AI 产品与平台</h3>
-          <span>1 条</span>
+          <span>5 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="AI产品与平台：Instinct在WhatsApp移除前推出自有应用">
-          <div class="lead-label">AI产品与平台：Instinct在WhatsApp移除前推出自有应用</div>
-          <p>AI代理Instinct推出自有应用，以应对WhatsApp即将移除其服务；报道还称Twin等同类AI代理也面临被移出WhatsApp。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="AI 产品与平台：消息、浏览器、搜索与企业集成更新">
+          <div class="lead-label">AI 产品与平台：消息、浏览器、搜索与企业集成更新</div>
+          <p>Instinct 通过与 Google 合作，让用户无需下载新应用，即可在 Google Messages 中通过 RCS 使用其 AI 助手。Chrome 中的 Gemini 现在可自动应用已保存的 AI 技能，用户还能通过对话创建技能并添加参考文件；Search Live 为语音对话新增可视化回复。Muse 新增 Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero 和 Zendesk 集成；Mozilla 使用 GPT-6 Cyber 测试约三周发现 146 个 Firefox 漏洞，并由浏览器工程师评估和审查修复。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal" target="_blank" rel="noopener">
-            <span class="at">AI代理Instinct在WhatsApp移除前推出自有应用</span>
+          <a class="art" href="https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support" target="_blank" rel="noopener">
+            <span class="at">Instinct 将 AI 代理接入 Google Messages，支持 RCS</span>
             <span class="by">TechCrunch AI</span>
-            <p class="as">AI代理Instinct推出自有应用，以应对WhatsApp即将移除其服务；Twin等同类AI代理也面临被移出WhatsApp的局面。</p>
+            <p class="as">Instinct 的 AI 助手通过与 Google 合作扩展覆盖范围，用户无需下载新应用，即可在 Google Messages 中通过 RCS 与其交互；该合作让用户可直接在消息应用中使用助手。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills" target="_blank" rel="noopener">
+            <span class="at">Chrome 中的 Gemini 可自动应用已保存的 AI 技能</span>
+            <span class="by">TechCrunch AI</span>
+            <p class="as">Chrome 中的 Gemini 现在能自动应用已保存的 AI 技能，用户还可通过对话创建技能，并在指令旁添加参考文件；这些更新让操作更灵活。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live" target="_blank" rel="noopener">
+            <span class="at">Search Live 为语音对话新增可视化回复</span>
+            <span class="by">Google AI 博客</span>
+            <p class="as">Google Search Live 现在可为语音对话提供可视化回复，帮助用户以视觉方式获取信息；该功能丰富了语音交互场景。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms" target="_blank" rel="noopener">
+            <span class="at">Muse 新增 Adobe、HubSpot 等商业平台集成</span>
+            <span class="by">TechCrunch AI</span>
+            <p class="as">Muse 原本已与 Shopify、Slack 等数十款商业应用协作，现在进一步连接 Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero 和 Zendesk；此次更新扩展其企业集成范围，覆盖更多业务场景。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://openai.com/business/customer-stories/mozilla-firefox-security" target="_blank" rel="noopener">
+            <span class="at">Mozilla 借助 GPT-6 Cyber 在三周内发现 146 个 Firefox 漏洞</span>
+            <span class="by">OpenAI 新闻</span>
+            <p class="as">Mozilla 表示，使用 GPT-6 Cyber 测试约三周，发现 146 个 Firefox 漏洞；浏览器工程师评估并审查修复后再推向用户，这一流程确保修复经过人工审核。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -114,42 +120,30 @@
       <section class="subsection-block" id="ai-research-governance">
         <header class="subsection-head">
           <h3>研究与治理</h3>
-          <span>5 条</span>
+          <span>3 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="研究与治理：权重编辑失准、方言评估与基准去污染">
-          <div class="lead-label">研究与治理：权重编辑失准、方言评估与基准去污染</div>
-          <p>研究让具备权重读取能力的前沿模型GPT-6-Astra直接编辑Qwen权重，检验无需训练即可通过权重空间编程使语言模型产生失准行为的可能性；一项工作评估前沿LLM在摩洛哥达里贾语代码转换输入上的表现，指出真实消息常在达里贾语、标准阿拉伯语和拉丁字母之间切换；另一篇讨论私有临床LLM基准的复现与污染问题，提出构建一致且抗污染的合成替代集；还有研究评估大型音频语言模型在语言框架与声学扰动下的安全行为；SafeDecontam提出在检索器返回候选文档后执行源级删除规则，以控制基准去污染中的泄漏与误删权衡。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="研究与治理：内容溯源、AI 国有化审查与工程师辞职">
+          <div class="lead-label">研究与治理：内容溯源、AI 国有化审查与工程师辞职</div>
+          <p>Google 更新 SynthID Detector，使其可检查 C2PA 内容凭证，并推出 Verify AI API，用于识别 AI 生成内容并提升来源透明度。美国官员正探索对 AI 的“软国有化”，但外国国籍、药物使用和非传统生活方式可能使部分前沿 AI 研究者的安全审查复杂化。在 Google 工作 14 年的工程师 Jeff Klingner 公开辞职，理由包括公司背离其 AI 武器立场以及“AI 开发的鲁莽节奏”。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://arxiv.org/abs/2612.15908" target="_blank" rel="noopener">
-            <span class="at">权重空间编程能否使LLM失准？</span>
-            <span class="by">arXiv 人工智能</span>
-            <p class="as">研究让具备权重读取能力的前沿模型GPT-6-Astra直接编辑Qwen权重，检验无需训练即可通过权重空间编程使语言模型产生失准行为的可能性。</p>
+          <a class="art" href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector" target="_blank" rel="noopener">
+            <span class="at">Google 更新 SynthID Detector，支持 C2PA 内容凭证并推出 Verify AI API</span>
+            <span class="by">Google AI 博客</span>
+            <p class="as">Google 更新 SynthID Detector，使其可检查 C2PA 内容凭证，并推出 Verify AI API；这些工具用于识别 AI 生成内容并提升内容来源透明度。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.15506" target="_blank" rel="noopener">
-            <span class="at">答案正确，语体不对：评估前沿LLM在摩洛哥达里贾语代码转换中的表现</span>
-            <span class="by">arXiv 计算语言学</span>
-            <p class="as">研究评估前沿LLM在摩洛哥达里贾语代码转换输入上的表现，指出现有基准多使用单一语体，而真实消息常在达里贾语、标准阿拉伯语和拉丁字母之间切换。</p>
+          <a class="art" href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai" target="_blank" rel="noopener">
+            <span class="at">美官员探索 AI“软国有化”，安全审查或成障碍</span>
+            <span class="by">TechCrunch AI</span>
+            <p class="as">美国官员正探索对 AI 的“软国有化”，但外国国籍、药物使用和非传统生活方式可能使部分前沿 AI 研究者的安全审查复杂化。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.15517" target="_blank" rel="noopener">
-            <span class="at">为私有临床LLM基准构建一致且抗污染的合成替代集</span>
-            <span class="by">arXiv 计算语言学</span>
-            <p class="as">研究讨论临床LLM基准因受保护健康信息而私有化带来的复现与污染问题，并提出构建与私有基准一致、抗污染的合成替代集。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://arxiv.org/abs/2612.15578" target="_blank" rel="noopener">
-            <span class="at">语言框架与声学扰动下大型音频语言模型的安全行为评估</span>
-            <span class="by">arXiv 计算语言学</span>
-            <p class="as">研究评估大型音频语言模型在语言框架和声学扰动变化下的安全行为，指出仅看最终回复或拒答率难以判断行为变化来源。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://arxiv.org/abs/2612.15610" target="_blank" rel="noopener">
-            <span class="at">SafeDecontam：风险可控的基准去污染</span>
-            <span class="by">arXiv 机器学习</span>
-            <p class="as">SafeDecontam提出在检索器返回候选文档后执行源级删除规则，以在基准语料过滤中控制泄漏与误删之间的操作点。</p>
+          <a class="art" href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development" target="_blank" rel="noopener">
+            <span class="at">Google 工程师因“AI 开发鲁莽节奏”辞职</span>
+            <span class="by">TechCrunch AI</span>
+            <p class="as">在 Google 工作 14 年的工程师 Jeff Klingner 公开辞职，理由包括公司背离其 AI 武器立场以及“AI 开发的鲁莽节奏”；这一事件引发对 AI 伦理的关注。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>

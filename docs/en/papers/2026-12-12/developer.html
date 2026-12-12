@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 Development &amp; Programming · Information Daily 2026-12-12</title>
+<meta name="description" content="A configurable personal daily newspaper for focused reading">
+<link rel="stylesheet" href="../../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>Issue 20261212</span>
+        <span>AI edited · For reading only</span>
+      </div>
+      <h1 class="title">Information Daily</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>December 12, 2026 · Saturday</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="developer.html" aria-current="page">English</a>
+      <a href="../../../papers/2026-12-12/developer.html">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="Daily Editions">
+      <a href="../../index.html">Overview</a>
+      <a href="ai-tech.html">01 AI &amp; LLMs</a>
+      <a href="developer.html" aria-current="page">02 Development &amp; Programming</a>
+      <a href="science-tech.html">03 Science &amp; Technology</a>
+      <a href="startup-product.html">04 Startups &amp; Products</a>
+      <a href="world.html">05 World Affairs</a>
+      <a href="china.html">06 China Watch</a>
+      <a href="finance.html">07 Finance &amp; Wealth</a>
+      <a href="opinion.html">08 Opinion &amp; Analysis</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 Development &amp; Programming</h2>
+      <span class="ed">9 articles / 3 subsections</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="Developer Briefing: orjson Vulnerabilities, Datasette GraphQL, and Vercel Security Requirements">
+      <div class="lead-label">Developer Briefing: orjson Vulnerabilities, Datasette GraphQL, and Vercel Security Requirements</div>
+      <p>This developer briefing covers library and platform updates plus security items. Trail of Bits disclosed unpatched critical vulnerabilities in orjson; Vercel released a Python SDK for Passport and added connector requests for approval in Vercel Connect. Datasette gained GraphQL querying through a plugin, with Datasette Agent able to help build queries; Cosmopolitan released v5.0; sqlite-utils added repeatable migrations in v4 and v4.3. GitHub reviewed its May 2026 security incident without details in the provided summary; Vercel will require two-factor authentication for all accounts by January 20, 2027; Meta says OHTTP is used in select WhatsApp and Messenger features to separate identity from requests.</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>Languages &amp; Frameworks</h3>
+          <span>2 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Languages and Frameworks: orjson Vulnerabilities and Vercel Passport Python SDK">
+          <div class="lead-label">Languages and Frameworks: orjson Vulnerabilities and Vercel Passport Python SDK</div>
+          <p>Trail of Bits found critical vulnerabilities in orjson and could not get the maintainer to release a patch; because the library is often used for untrusted JSON, developers should remove or replace it. Vercel released a Python SDK for Passport with sync and async helpers to read and verify visitor identities in routes without manually decoding or validating Passport tokens.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson" target="_blank" rel="noopener">
+            <span class="at">Unpatched critical vulnerabilities in orjson</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library and could not get the maintainer to release a patch. Users handling untrusted JSON should remove or replace it.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-passport-python" target="_blank" rel="noopener">
+            <span class="at">Vercel Passport Python SDK is now available</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel has released a Python SDK for Passport, offering sync and async helpers to read and verify visitor identities in routes without manually decoding or validating Passport tokens.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>Open Source &amp; Tools</h3>
+          <span>3 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Open Source and Tools: Vercel Connect Approval, Datasette GraphQL, and Cosmopolitan 5.0">
+          <div class="lead-label">Open Source and Tools: Vercel Connect Approval, Datasette GraphQL, and Cosmopolitan 5.0</div>
+          <p>Vercel Connect now supports connector requests, letting teams specify the needed service, scopes, and triggers for review without changing who can create connectors. The datasette-graphql plugin adds a GraphQL endpoint for querying SQLite data, and its latest release supports Datasette Agent to help construct queries. Cosmopolitan released v5.0; the candidate material only provides Hacker News discussion figures and no further release details.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/request-vercel-connect-connectors-for-approval" target="_blank" rel="noopener">
+            <span class="at">Request Vercel Connect connectors for approval</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Connect now supports connector requests, letting teams specify the needed service, scopes, and triggers for review without changing who can create connectors.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette" target="_blank" rel="noopener">
+            <span class="at">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">The datasette-graphql plugin adds a GraphQL endpoint to Datasette for querying SQLite data. Its latest release supports Datasette Agent, which can help construct GraphQL queries.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://github.com/jart/cosmopolitan/releases/tag/5.0.0" target="_blank" rel="noopener">
+            <span class="at">Cosmopolitan v5.0</span>
+            <span class="by">Hacker News</span>
+            <p class="as">Open-source project Cosmopolitan released version 5.0. The Hacker News submission received 344 points and 83 comments; the candidate material provides no further release details.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>Infrastructure &amp; Data</h3>
+          <span>4 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Infrastructure and Data: sqlite-utils Migrations, GitHub Security Review, Vercel 2FA, and Meta OHTTP">
+          <div class="lead-label">Infrastructure and Data: sqlite-utils Migrations, GitHub Security Review, Vercel 2FA, and Meta OHTTP</div>
+          <p>sqlite-utils added database migrations in v4 and extended them in v4.3 with CLI commands to create migrations, modify tables, and record changes for repeatable SQLite schema updates. GitHub said it completed its review of the May 2026 security incident and is sharing the root cause, impact, and planned changes, though the provided summary does not give details. Vercel will require two-factor authentication for all accounts by January 20, 2027, rolling out in stages starting with Enterprise teams. Meta says OHTTP is used in select WhatsApp and Messenger features to separate user identity from requests so no single party, including Meta, sees both.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations" target="_blank" rel="noopener">
+            <span class="at">sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">sqlite-utils added database migrations in v4 and extended them in v4.3 with CLI commands to create migrations, modify tables, and record changes for repeatable SQLite schema updates.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident" target="_blank" rel="noopener">
+            <span class="at">Update on the May 2026 GitHub security incident</span>
+            <span class="by">GitHub 博客</span>
+            <p class="as">GitHub says it has completed its review of the May 2026 security incident and is sharing the root cause, impact, and planned changes. The candidate summary does not provide those details.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027" target="_blank" rel="noopener">
+            <span class="at">Two-factor authentication required for all Vercel accounts by January 20, 2027</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel will require two-factor authentication for all accounts by January 20, 2027. It will roll out the requirement in stages, starting with Enterprise teams, and notify accounts by email and dashboard.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta" target="_blank" rel="noopener">
+            <span class="at">Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</span>
+            <span class="by">Meta 工程</span>
+            <p class="as">Meta Engineering says OHTTP is used in select WhatsApp and Messenger features to separate user identity from requests, so no single party, including Meta, sees both.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← Back to overview</a>
+      <a href="../../archive.html">Archive →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
