@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 开发与编程 · 信息日报 2026-12-12</title>
+<title>02 开发与编程 · 信息日报 2026-12-13</title>
 <meta name="description" content="面向个人阅读的可配置中文日报">
 <link rel="stylesheet" href="../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>第 20261212 期</span>
+        <span>第 20261213 期</span>
         <span>AI 编纂 · 仅供阅读</span>
       </div>
       <h1 class="title">信息日报</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>2026年12月12日 星期六</span></div>
+      <div class="dateline"><span>2026年12月13日 星期日</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -43,9 +43,9 @@
       <span class="ed">9 条 / 3 个细分</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="开发与编程日报：orjson 漏洞、Datasette GraphQL 与 Vercel 安全要求">
-      <div class="lead-label">开发与编程日报：orjson 漏洞、Datasette GraphQL 与 Vercel 安全要求</div>
-      <p>本期开发与编程涵盖库与平台更新及安全事项。Trail of Bits 披露 orjson 存在未修复严重漏洞；Vercel 为 Passport 发布 Python SDK，并为 Connect 增加连接器申请审批。Datasette 通过插件支持 GraphQL 查询，并可用 Datasette Agent 辅助构建查询；Cosmopolitan 发布 v5.0；sqlite-utils 在 v4 和 v4.3 加入可重复应用的迁移。GitHub 复盘 2026 年 5 月安全事件，但候选摘要未给出具体细节；Vercel 要求所有账户在 2027 年 1 月 20 日前启用双因素认证；Meta 称 OHTTP 用于部分 WhatsApp 和 Messenger 功能，以分离身份与请求。</p>
+    <section class="briefing-panel category-briefing" aria-label="开发与编程：orjson 漏洞与多项工具更新">
+      <div class="lead-label">开发与编程：orjson 漏洞与多项工具更新</div>
+      <p>本期关注 orjson 未修复严重漏洞及 Vercel Passport Python SDK；Datasette 发布 AT Protocol 认证插件和 GraphQL 代理集成，RScode 展示 Rust 版 VSCode 克隆；基础设施方面，sqlite-utils 4.3 支持 CLI 迁移，GitHub 复盘 2026 年 5 月安全事件，Meta 在 WhatsApp 和 Messenger 部分功能采用 OHTTP，另有项目在 2020 款 iPad Pro 上运行 Debian Linux。</p>
     </section>
 
     <div class="subsection-stack">
@@ -56,20 +56,20 @@
         </header>
         <section class="briefing-panel subsection-briefing" aria-label="语言与框架：orjson 漏洞与 Vercel Passport Python SDK">
           <div class="lead-label">语言与框架：orjson 漏洞与 Vercel Passport Python SDK</div>
-          <p>Trail of Bits 在 orjson 中发现严重漏洞，且未能推动维护者发布修复版本；该库常用于处理不可信 JSON，开发者应尽快移除或更换。Vercel 发布 Passport Python SDK，提供同步和异步函数，用于在路由中读取并验证访客身份，无需自行解码和校验 Passport 令牌。</p>
+          <p>Trail of Bits 在 orjson 中发现严重漏洞，维护者尚未发布修复版本，处理不可信 JSON 的开发者应移除或更换该库；Vercel 发布 Passport Python SDK，提供异步和同步函数及 get_identity()，用于在路由中验证访客身份而无需手动解码令牌。</p>
         </section>
 
         <div class="columns subsection-columns">
           <a class="art" href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson" target="_blank" rel="noopener">
-            <span class="at">orjson 被曝未修复严重漏洞，维护者未发布补丁版本</span>
+            <span class="at">orjson 曝未修复严重漏洞</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Trail of Bits 在 Python/C JSON 解析库 orjson 中发现严重漏洞，且未能推动维护者发布修复版本。该库常用于处理不可信 JSON，开发者应尽快移除或更换库。</p>
+            <p class="as">Trail of Bits 在 orjson 这一 Python/C JSON 库中发现严重漏洞，但维护者未发布修复版本；使用不可信 JSON 的开发者应立即移除或更换该库。</p>
             <span class="more">阅读全文 →</span>
           </a>
           <a class="art" href="https://vercel.com/changelog/vercel-passport-python" target="_blank" rel="noopener">
             <span class="at">Vercel Passport 推出 Python SDK</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Passport 新增 Python SDK，提供同步和异步函数，用于在路由中读取并验证访客身份，开发者无需自行解码和校验 Passport 令牌。</p>
+            <p class="as">Vercel 发布 Passport 的 Python SDK，开发者不再需要自行解码并校验访客令牌；SDK 提供异步和同步函数，可在路由中用 get_identity() 验证身份。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -79,28 +79,28 @@
           <h3>开源与工具</h3>
           <span>3 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="开源与工具：Vercel Connect 审批、Datasette GraphQL 与 Cosmopolitan 5.0">
-          <div class="lead-label">开源与工具：Vercel Connect 审批、Datasette GraphQL 与 Cosmopolitan 5.0</div>
-          <p>Vercel Connect 新增连接器请求功能，团队可提交所需服务、权限范围和触发条件供审批，而无需改变连接器创建权限。datasette-graphql 插件为 Datasette 增加 GraphQL 端点，可对 SQLite 数据执行查询，新版本还支持 Datasette Agent 辅助构建查询。Cosmopolitan 发布 v5.0；候选材料仅提供 Hacker News 讨论热度，未给出更多版本细节。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="开源与工具：Datasette 插件更新与 Rust 版 VSCode 克隆">
+          <div class="lead-label">开源与工具：Datasette 插件更新与 Rust 版 VSCode 克隆</div>
+          <p>datasette-auth-atproto 0.1 允许用 Bluesky 或兼容 AT Protocol 标识登录 Datasette 实例；datasette-graphql 3.2a0 增加与 Datasette Agent 的可选集成，使代理获得编写和测试 GraphQL 查询的工具；Hacker News 条目介绍用 Rust 编写的 VSCode 克隆 RScode，获 108 分和 76 条评论。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/changelog/request-vercel-connect-connectors-for-approval" target="_blank" rel="noopener">
-            <span class="at">Vercel Connect 支持连接器申请与审批</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Connect 新增连接器请求功能，团队可提交所需服务、权限范围和触发条件，供审批者审核，而无需改变连接器创建权限。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette" target="_blank" rel="noopener">
-            <span class="at">Datasette 增加 GraphQL 支持，并可用 Datasette Agent 辅助组装查询</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto" target="_blank" rel="noopener">
+            <span class="at">datasette-auth-atproto 0.1 发布</span>
             <span class="by">Simon Willison</span>
-            <p class="as">datasette-graphql 插件为 Datasette 增加 GraphQL 端点，可对 SQLite 数据执行 GraphQL 查询；新版本还支持 Datasette Agent 辅助构建查询。</p>
+            <p class="as">Datasette 新认证插件 datasette-auth-atproto 发布 0.1 版，允许用 Bluesky 账号或其他兼容 AT Protocol 标识登录 Datasette 实例。该插件也是当日 advent 视频主题。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://github.com/jart/cosmopolitan/releases/tag/5.0.0" target="_blank" rel="noopener">
-            <span class="at">Cosmopolitan v5.0 发布</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/11/datasette-graphql" target="_blank" rel="noopener">
+            <span class="at">datasette-graphql 3.2a0 发布</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">datasette-graphql 3.2a0 增加与 Datasette Agent 的可选集成；同时安装后，代理会获得用于编写和测试 GraphQL 查询的工具。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://github.com/rokartur/rscode" target="_blank" rel="noopener">
+            <span class="at">Rust 编写的 VSCode 克隆项目 RScode</span>
             <span class="by">Hacker News</span>
-            <p class="as">开源项目 Cosmopolitan 发布 v5.0。Hacker News 上的讨论帖获得 344 分和 83 条评论；候选材料未提供更多版本细节。</p>
+            <p class="as">Hacker News 上出现一个用 Rust 编写的 VSCode 克隆项目 RScode。该条目获得 108 分和 76 条评论，页面仅提供项目链接与讨论入口。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -110,34 +110,34 @@
           <h3>基础设施与数据</h3>
           <span>4 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="基础设施与数据：sqlite-utils 迁移、GitHub 安全复盘、Vercel 2FA 与 Meta OHTTP">
-          <div class="lead-label">基础设施与数据：sqlite-utils 迁移、GitHub 安全复盘、Vercel 2FA 与 Meta OHTTP</div>
-          <p>sqlite-utils 在 v4 加入数据库迁移，并在 v4.3 扩展 CLI 命令，可创建迁移、修改表结构并记录变更，便于重复应用 SQLite 模式更新。GitHub 称已完成 2026 年 5 月安全事件审查，并说明根本原因、影响及后续变更；候选摘要未给出具体细节。Vercel 要求所有账户在 2027 年 1 月 20 日前启用双因素认证，从企业团队开始分阶段实施。Meta 表示 OHTTP 用于 WhatsApp 和 Messenger 的部分功能，将用户身份与请求分离，使包括 Meta 在内的单一方无法同时掌握两者。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="基础设施与数据：sqlite-utils 迁移、GitHub 安全复盘与 OHTTP">
+          <div class="lead-label">基础设施与数据：sqlite-utils 迁移、GitHub 安全复盘与 OHTTP</div>
+          <p>sqlite-utils 4.3 支持通过 CLI 创建和更新迁移文件，并用 create-table、add-column 等命令记录 SQLite 结构变更；GitHub 完成对 2026 年 5 月安全事件的审查，说明根本原因、影响范围和后续改变；Meta 表示 WhatsApp 和 Messenger 的部分功能使用 OHTTP，将用户身份与请求分离；另有项目展示在 2020 款 iPad Pro（A12Z SoC）上运行 Debian Linux，Hacker News 条目获 129 分和 26 条评论。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations" target="_blank" rel="noopener">
-            <span class="at">sqlite-utils 增加迁移功能，可重复应用 SQLite 模式变更</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/10/sqlite-utils" target="_blank" rel="noopener">
+            <span class="at">sqlite-utils 4.3 发布</span>
             <span class="by">Simon Willison</span>
-            <p class="as">sqlite-utils 在 v4 中加入数据库迁移，并在 v4.3 扩展 CLI 命令，可创建新迁移、修改表结构并记录变更，便于重复应用 SQLite 模式更新。</p>
+            <p class="as">sqlite-utils 4.3 允许通过 CLI 创建和更新迁移文件。示例中可用 create-table 和 add-column 命令修改 SQLite 数据库结构，并将变更记录为迁移。</p>
             <span class="more">阅读全文 →</span>
           </a>
           <a class="art" href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident" target="_blank" rel="noopener">
             <span class="at">GitHub 公布 2026 年 5 月安全事件复盘</span>
             <span class="by">GitHub 博客</span>
-            <p class="as">GitHub 表示已完成对 2026 年 5 月安全事件的审查，并在文章中说明根本原因、影响及后续变更；候选摘要未给出具体细节。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027" target="_blank" rel="noopener">
-            <span class="at">Vercel 要求所有账户在 2027 年 1 月 20 日前启用双因素认证</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel 宣布自 2027 年 1 月 20 日起所有账户必须启用双因素认证，并将从企业团队开始分阶段实施，通过邮件和仪表盘通知账户。</p>
+            <p class="as">GitHub 完成对 2026 年 5 月安全事件的审查，并在文中说明根本原因、影响范围以及后续将做出的改变。</p>
             <span class="more">阅读全文 →</span>
           </a>
           <a class="art" href="https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta" target="_blank" rel="noopener">
-            <span class="at">Meta 在 WhatsApp 和 Messenger 中使用 Oblivious HTTP 提升隐私</span>
+            <span class="at">Meta 在 WhatsApp 和 Messenger 中使用 OHTTP 提升隐私</span>
             <span class="by">Meta 工程</span>
-            <p class="as">Meta 工程博客称，OHTTP 用于 WhatsApp 和 Messenger 的部分功能，将用户身份与其请求分离，避免包括 Meta 在内的单一方同时掌握两者。</p>
+            <p class="as">Meta 工程博客称，为提升隐私，WhatsApp 和 Messenger 的部分功能使用 Oblivious HTTP（OHTTP），将用户身份与其发出的请求分离，避免单一方同时看到两者。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://github.com/Pauli1Go/a12z-linux" target="_blank" rel="noopener">
+            <span class="at">2020 款 iPad Pro 可运行 Debian Linux</span>
+            <span class="by">Hacker News</span>
+            <p class="as">Hacker News 链接到一个在 2020 款 iPad Pro（A12Z SoC）上运行 Debian Linux 的 GitHub 项目。该条目获得 129 分和 26 条评论，页面仅提供项目与讨论链接。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 Development &amp; Programming · Information Daily 2026-12-12</title>
+<title>02 Development &amp; Programming · Information Daily 2026-12-13</title>
 <meta name="description" content="A configurable personal daily newspaper for focused reading">
 <link rel="stylesheet" href="../../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>Issue 20261212</span>
+        <span>Issue 20261213</span>
         <span>AI edited · For reading only</span>
       </div>
       <h1 class="title">Information Daily</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>December 12, 2026 · Saturday</span></div>
+      <div class="dateline"><span>December 13, 2026 · Sunday</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -43,9 +43,9 @@
       <span class="ed">9 articles / 3 subsections</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="Developer Briefing: orjson Vulnerabilities, Datasette GraphQL, and Vercel Security Requirements">
-      <div class="lead-label">Developer Briefing: orjson Vulnerabilities, Datasette GraphQL, and Vercel Security Requirements</div>
-      <p>This developer briefing covers library and platform updates plus security items. Trail of Bits disclosed unpatched critical vulnerabilities in orjson; Vercel released a Python SDK for Passport and added connector requests for approval in Vercel Connect. Datasette gained GraphQL querying through a plugin, with Datasette Agent able to help build queries; Cosmopolitan released v5.0; sqlite-utils added repeatable migrations in v4 and v4.3. GitHub reviewed its May 2026 security incident without details in the provided summary; Vercel will require two-factor authentication for all accounts by January 20, 2027; Meta says OHTTP is used in select WhatsApp and Messenger features to separate identity from requests.</p>
+    <section class="briefing-panel category-briefing" aria-label="Developer &amp; Programming: orjson Vulnerability and Tooling Updates">
+      <div class="lead-label">Developer &amp; Programming: orjson Vulnerability and Tooling Updates</div>
+      <p>This briefing covers unpatched critical orjson vulnerabilities and the Vercel Passport Python SDK; Datasette released an AT Protocol authentication plugin and GraphQL agent integration, while RScode presents a Rust-based VSCode clone. On infrastructure, sqlite-utils 4.3 adds CLI migrations, GitHub reviews its May 2026 security incident, Meta uses OHTTP in select WhatsApp and Messenger features, and a project runs Debian Linux on a 2020 iPad Pro.</p>
     </section>
 
     <div class="subsection-stack">
@@ -54,22 +54,22 @@
           <h3>Languages &amp; Frameworks</h3>
           <span>2 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Languages and Frameworks: orjson Vulnerabilities and Vercel Passport Python SDK">
-          <div class="lead-label">Languages and Frameworks: orjson Vulnerabilities and Vercel Passport Python SDK</div>
-          <p>Trail of Bits found critical vulnerabilities in orjson and could not get the maintainer to release a patch; because the library is often used for untrusted JSON, developers should remove or replace it. Vercel released a Python SDK for Passport with sync and async helpers to read and verify visitor identities in routes without manually decoding or validating Passport tokens.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Languages &amp; Frameworks: orjson Vulnerability and Vercel Passport Python SDK">
+          <div class="lead-label">Languages &amp; Frameworks: orjson Vulnerability and Vercel Passport Python SDK</div>
+          <p>Trail of Bits found critical vulnerabilities in orjson, and the maintainer has not released a patched version; developers handling untrusted JSON should remove or replace the library. Vercel released a Passport Python SDK with async and sync functions and get_identity() for verifying visitor identity in routes without manually decoding tokens.</p>
         </section>
 
         <div class="columns subsection-columns">
           <a class="art" href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson" target="_blank" rel="noopener">
             <span class="at">Unpatched critical vulnerabilities in orjson</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library and could not get the maintainer to release a patch. Users handling untrusted JSON should remove or replace it.</p>
+            <p class="as">Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, but the maintainer has not released a patched version. Users handling untrusted JSON should act now.</p>
             <span class="more">Read more →</span>
           </a>
           <a class="art" href="https://vercel.com/changelog/vercel-passport-python" target="_blank" rel="noopener">
             <span class="at">Vercel Passport Python SDK is now available</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Vercel has released a Python SDK for Passport, offering sync and async helpers to read and verify visitor identities in routes without manually decoding or validating Passport tokens.</p>
+            <p class="as">Vercel released a Python SDK for Passport that verifies visitor identities without manual token decoding. It mirrors the @vercel/passport helpers with async and sync functions, including get_identity() for routes.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -79,28 +79,28 @@
           <h3>Open Source &amp; Tools</h3>
           <span>3 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Open Source and Tools: Vercel Connect Approval, Datasette GraphQL, and Cosmopolitan 5.0">
-          <div class="lead-label">Open Source and Tools: Vercel Connect Approval, Datasette GraphQL, and Cosmopolitan 5.0</div>
-          <p>Vercel Connect now supports connector requests, letting teams specify the needed service, scopes, and triggers for review without changing who can create connectors. The datasette-graphql plugin adds a GraphQL endpoint for querying SQLite data, and its latest release supports Datasette Agent to help construct queries. Cosmopolitan released v5.0; the candidate material only provides Hacker News discussion figures and no further release details.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Open Source &amp; Tools: Datasette Plugin Updates and a Rust VSCode Clone">
+          <div class="lead-label">Open Source &amp; Tools: Datasette Plugin Updates and a Rust VSCode Clone</div>
+          <p>datasette-auth-atproto 0.1 lets users sign in to Datasette instances with Bluesky or compatible AT Protocol identifiers. datasette-graphql 3.2a0 adds optional Datasette Agent integration, giving the agent tools to compose and test GraphQL queries. A Hacker News item presents RScode, a VSCode clone written in Rust, with 108 points and 76 comments.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/changelog/request-vercel-connect-connectors-for-approval" target="_blank" rel="noopener">
-            <span class="at">Request Vercel Connect connectors for approval</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Connect now supports connector requests, letting teams specify the needed service, scopes, and triggers for review without changing who can create connectors.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette" target="_blank" rel="noopener">
-            <span class="at">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto" target="_blank" rel="noopener">
+            <span class="at">datasette-auth-atproto 0.1</span>
             <span class="by">Simon Willison</span>
-            <p class="as">The datasette-graphql plugin adds a GraphQL endpoint to Datasette for querying SQLite data. Its latest release supports Datasette Agent, which can help construct GraphQL queries.</p>
+            <p class="as">Datasette released version 0.1 of datasette-auth-atproto, a plugin that lets users sign in to any Datasette instance with Bluesky or another compatible AT Protocol identifier. It is also the subject of the day&#39;s Advent video.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://github.com/jart/cosmopolitan/releases/tag/5.0.0" target="_blank" rel="noopener">
-            <span class="at">Cosmopolitan v5.0</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/11/datasette-graphql" target="_blank" rel="noopener">
+            <span class="at">datasette-graphql 3.2a0</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">datasette-graphql 3.2a0 adds optional integration with Datasette Agent. When installed alongside it, the agent gains tools for composing and testing GraphQL queries.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://github.com/rokartur/rscode" target="_blank" rel="noopener">
+            <span class="at">RScode: A VSCode Clone in Rust</span>
             <span class="by">Hacker News</span>
-            <p class="as">Open-source project Cosmopolitan released version 5.0. The Hacker News submission received 344 points and 83 comments; the candidate material provides no further release details.</p>
+            <p class="as">A Hacker News post links to RScode, a VSCode clone written in Rust. The submission has 108 points and 76 comments; the provided item only contains the project and discussion links.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -110,34 +110,34 @@
           <h3>Infrastructure &amp; Data</h3>
           <span>4 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Infrastructure and Data: sqlite-utils Migrations, GitHub Security Review, Vercel 2FA, and Meta OHTTP">
-          <div class="lead-label">Infrastructure and Data: sqlite-utils Migrations, GitHub Security Review, Vercel 2FA, and Meta OHTTP</div>
-          <p>sqlite-utils added database migrations in v4 and extended them in v4.3 with CLI commands to create migrations, modify tables, and record changes for repeatable SQLite schema updates. GitHub said it completed its review of the May 2026 security incident and is sharing the root cause, impact, and planned changes, though the provided summary does not give details. Vercel will require two-factor authentication for all accounts by January 20, 2027, rolling out in stages starting with Enterprise teams. Meta says OHTTP is used in select WhatsApp and Messenger features to separate user identity from requests so no single party, including Meta, sees both.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Infrastructure &amp; Data: sqlite-utils Migrations, GitHub Incident Review, and OHTTP">
+          <div class="lead-label">Infrastructure &amp; Data: sqlite-utils Migrations, GitHub Incident Review, and OHTTP</div>
+          <p>sqlite-utils 4.3 supports creating and updating migration files from the CLI, recording SQLite schema changes with commands such as create-table and add-column. GitHub completed its review of the May 2026 security incident, explaining the root cause, impact, and planned changes. Meta says select WhatsApp and Messenger features use OHTTP to separate user identity from requests. A project also demonstrates Debian Linux on a 2020 iPad Pro with the A12Z SoC, with a Hacker News item at 129 points and 26 comments.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations" target="_blank" rel="noopener">
-            <span class="at">sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/10/sqlite-utils" target="_blank" rel="noopener">
+            <span class="at">sqlite-utils 4.3</span>
             <span class="by">Simon Willison</span>
-            <p class="as">sqlite-utils added database migrations in v4 and extended them in v4.3 with CLI commands to create migrations, modify tables, and record changes for repeatable SQLite schema updates.</p>
+            <p class="as">sqlite-utils 4.3 lets users create and update migration files from the CLI. The release shows commands such as create-table and add-column for changing a SQLite database schema and recording those changes as migrations.</p>
             <span class="more">Read more →</span>
           </a>
           <a class="art" href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident" target="_blank" rel="noopener">
             <span class="at">Update on the May 2026 GitHub security incident</span>
             <span class="by">GitHub 博客</span>
-            <p class="as">GitHub says it has completed its review of the May 2026 security incident and is sharing the root cause, impact, and planned changes. The candidate summary does not provide those details.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027" target="_blank" rel="noopener">
-            <span class="at">Two-factor authentication required for all Vercel accounts by January 20, 2027</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel will require two-factor authentication for all accounts by January 20, 2027. It will roll out the requirement in stages, starting with Enterprise teams, and notify accounts by email and dashboard.</p>
+            <p class="as">GitHub completed its review of the May 2026 security incident and shared the root cause, impact, and planned changes in a blog post.</p>
             <span class="more">Read more →</span>
           </a>
           <a class="art" href="https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta" target="_blank" rel="noopener">
             <span class="at">Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</span>
             <span class="by">Meta 工程</span>
-            <p class="as">Meta Engineering says OHTTP is used in select WhatsApp and Messenger features to separate user identity from requests, so no single party, including Meta, sees both.</p>
+            <p class="as">Meta Engineering says WhatsApp and Messenger use Oblivious HTTP (OHTTP) for select features, separating user identity from requests so no single party can see both.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://github.com/Pauli1Go/a12z-linux" target="_blank" rel="noopener">
+            <span class="at">Debian Linux on 2020 iPad Pro with A12Z SoC</span>
+            <span class="by">Hacker News</span>
+            <p class="as">A Hacker News post links to a GitHub project that runs Debian Linux on a 2020 iPad Pro with the A12Z SoC. The submission has 129 points and 26 comments; the provided item only contains project and discussion links.</p>
             <span class="more">Read more →</span>
           </a>
         </div>

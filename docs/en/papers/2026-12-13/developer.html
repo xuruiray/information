@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 Development &amp; Programming · Information Daily 2026-12-13</title>
+<meta name="description" content="A configurable personal daily newspaper for focused reading">
+<link rel="stylesheet" href="../../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>Issue 20261213</span>
+        <span>AI edited · For reading only</span>
+      </div>
+      <h1 class="title">Information Daily</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>December 13, 2026 · Sunday</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="developer.html" aria-current="page">English</a>
+      <a href="../../../papers/2026-12-13/developer.html">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="Daily Editions">
+      <a href="../../index.html">Overview</a>
+      <a href="ai-tech.html">01 AI &amp; LLMs</a>
+      <a href="developer.html" aria-current="page">02 Development &amp; Programming</a>
+      <a href="science-tech.html">03 Science &amp; Technology</a>
+      <a href="startup-product.html">04 Startups &amp; Products</a>
+      <a href="world.html">05 World Affairs</a>
+      <a href="china.html">06 China Watch</a>
+      <a href="finance.html">07 Finance &amp; Wealth</a>
+      <a href="opinion.html">08 Opinion &amp; Analysis</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 Development &amp; Programming</h2>
+      <span class="ed">9 articles / 3 subsections</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="Developer &amp; Programming: orjson Vulnerability and Tooling Updates">
+      <div class="lead-label">Developer &amp; Programming: orjson Vulnerability and Tooling Updates</div>
+      <p>This briefing covers unpatched critical orjson vulnerabilities and the Vercel Passport Python SDK; Datasette released an AT Protocol authentication plugin and GraphQL agent integration, while RScode presents a Rust-based VSCode clone. On infrastructure, sqlite-utils 4.3 adds CLI migrations, GitHub reviews its May 2026 security incident, Meta uses OHTTP in select WhatsApp and Messenger features, and a project runs Debian Linux on a 2020 iPad Pro.</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>Languages &amp; Frameworks</h3>
+          <span>2 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Languages &amp; Frameworks: orjson Vulnerability and Vercel Passport Python SDK">
+          <div class="lead-label">Languages &amp; Frameworks: orjson Vulnerability and Vercel Passport Python SDK</div>
+          <p>Trail of Bits found critical vulnerabilities in orjson, and the maintainer has not released a patched version; developers handling untrusted JSON should remove or replace the library. Vercel released a Passport Python SDK with async and sync functions and get_identity() for verifying visitor identity in routes without manually decoding tokens.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson" target="_blank" rel="noopener">
+            <span class="at">Unpatched critical vulnerabilities in orjson</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, but the maintainer has not released a patched version. Users handling untrusted JSON should act now.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-passport-python" target="_blank" rel="noopener">
+            <span class="at">Vercel Passport Python SDK is now available</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel released a Python SDK for Passport that verifies visitor identities without manual token decoding. It mirrors the @vercel/passport helpers with async and sync functions, including get_identity() for routes.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>Open Source &amp; Tools</h3>
+          <span>3 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Open Source &amp; Tools: Datasette Plugin Updates and a Rust VSCode Clone">
+          <div class="lead-label">Open Source &amp; Tools: Datasette Plugin Updates and a Rust VSCode Clone</div>
+          <p>datasette-auth-atproto 0.1 lets users sign in to Datasette instances with Bluesky or compatible AT Protocol identifiers. datasette-graphql 3.2a0 adds optional Datasette Agent integration, giving the agent tools to compose and test GraphQL queries. A Hacker News item presents RScode, a VSCode clone written in Rust, with 108 points and 76 comments.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto" target="_blank" rel="noopener">
+            <span class="at">datasette-auth-atproto 0.1</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette released version 0.1 of datasette-auth-atproto, a plugin that lets users sign in to any Datasette instance with Bluesky or another compatible AT Protocol identifier. It is also the subject of the day&#39;s Advent video.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/11/datasette-graphql" target="_blank" rel="noopener">
+            <span class="at">datasette-graphql 3.2a0</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">datasette-graphql 3.2a0 adds optional integration with Datasette Agent. When installed alongside it, the agent gains tools for composing and testing GraphQL queries.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://github.com/rokartur/rscode" target="_blank" rel="noopener">
+            <span class="at">RScode: A VSCode Clone in Rust</span>
+            <span class="by">Hacker News</span>
+            <p class="as">A Hacker News post links to RScode, a VSCode clone written in Rust. The submission has 108 points and 76 comments; the provided item only contains the project and discussion links.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>Infrastructure &amp; Data</h3>
+          <span>4 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Infrastructure &amp; Data: sqlite-utils Migrations, GitHub Incident Review, and OHTTP">
+          <div class="lead-label">Infrastructure &amp; Data: sqlite-utils Migrations, GitHub Incident Review, and OHTTP</div>
+          <p>sqlite-utils 4.3 supports creating and updating migration files from the CLI, recording SQLite schema changes with commands such as create-table and add-column. GitHub completed its review of the May 2026 security incident, explaining the root cause, impact, and planned changes. Meta says select WhatsApp and Messenger features use OHTTP to separate user identity from requests. A project also demonstrates Debian Linux on a 2020 iPad Pro with the A12Z SoC, with a Hacker News item at 129 points and 26 comments.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/10/sqlite-utils" target="_blank" rel="noopener">
+            <span class="at">sqlite-utils 4.3</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">sqlite-utils 4.3 lets users create and update migration files from the CLI. The release shows commands such as create-table and add-column for changing a SQLite database schema and recording those changes as migrations.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident" target="_blank" rel="noopener">
+            <span class="at">Update on the May 2026 GitHub security incident</span>
+            <span class="by">GitHub 博客</span>
+            <p class="as">GitHub completed its review of the May 2026 security incident and shared the root cause, impact, and planned changes in a blog post.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta" target="_blank" rel="noopener">
+            <span class="at">Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</span>
+            <span class="by">Meta 工程</span>
+            <p class="as">Meta Engineering says WhatsApp and Messenger use Oblivious HTTP (OHTTP) for select features, separating user identity from requests so no single party can see both.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://github.com/Pauli1Go/a12z-linux" target="_blank" rel="noopener">
+            <span class="at">Debian Linux on 2020 iPad Pro with A12Z SoC</span>
+            <span class="by">Hacker News</span>
+            <p class="as">A Hacker News post links to a GitHub project that runs Debian Linux on a 2020 iPad Pro with the A12Z SoC. The submission has 129 points and 26 comments; the provided item only contains project and discussion links.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← Back to overview</a>
+      <a href="../../archive.html">Archive →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
