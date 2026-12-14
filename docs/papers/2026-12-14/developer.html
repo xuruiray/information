@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 开发与编程 · 信息日报 2026-12-14</title>
+<meta name="description" content="面向个人阅读的可配置中文日报">
+<link rel="stylesheet" href="../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>第 20261214 期</span>
+        <span>AI 编纂 · 仅供阅读</span>
+      </div>
+      <h1 class="title">信息日报</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>2026年12月14日 星期一</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="../../en/papers/2026-12-14/developer.html">English</a>
+      <a href="developer.html" aria-current="page">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="本期版面">
+      <a href="../../index.html">总览</a>
+      <a href="ai-tech.html">01 AI 与大模型</a>
+      <a href="developer.html" aria-current="page">02 开发与编程</a>
+      <a href="science-tech.html">03 科技与科学</a>
+      <a href="startup-product.html">04 创业与产品</a>
+      <a href="world.html">05 国际事务</a>
+      <a href="china.html">06 中国观察</a>
+      <a href="finance.html">07 财经理财</a>
+      <a href="opinion.html">08 观点与社论</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 开发与编程</h2>
+      <span class="ed">6 条 / 3 个细分</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="开源工具更新与基础设施问题讨论">
+      <div class="lead-label">开源工具更新与基础设施问题讨论</div>
+      <p>本期开发与编程栏目涵盖多项开源工具更新：shot-scraper 新增 video 命令，Datasette 发布 AT Protocol 认证插件和 datasette-graphql 3.2a0，同时社区讨论 GitHub Sponsors 仍未向开源开发者支付数千美元。基础设施方面，Google Antigravity CLI 被报约 3.5 小时写入 287GB，而后台任务日志仅 25MB；Gravity Linux 发布支持 M4 Mac 并集成 Vulkan 1.4 的 Linux 版本。</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>语言与框架</h3>
+          <span>0 条</span>
+        </header>
+        <p class="empty">本小版今日暂无入选文章。</p>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>开源与工具</h3>
+          <span>4 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="开源工具与 Datasette 插件更新">
+          <div class="lead-label">开源工具与 Datasette 插件更新</div>
+          <p>shot-scraper 新增 video 命令，可用 YAML 描述网页操作并在终端录制过程，帮助智能体生成工作视频。Datasette 发布 datasette-auth-atproto 0.1，支持使用 Bluesky 账号或兼容 AT Protocol 的标识登录；datasette-graphql 3.2a0 增加与 Datasette Agent 的可选集成，使智能体可组合和测试 GraphQL 查询。另有 Hacker News 讨论一篇称 GitHub Sponsors 仍未向开源开发者支付数千美元的文章。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/13/shot-scraper-video" target="_blank" rel="noopener">
+            <span class="at">shot-scraper 新增 video 命令，帮助智能体录制工作过程</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Simon Willison 介绍 shot-scraper CLI 的 video 命令：用 YAML 描述对网页的一系列操作，并在终端录制过程，方便智能体生成工作视频。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto" target="_blank" rel="noopener">
+            <span class="at">Datasette 认证插件 datasette-auth-atproto 发布 0.1 版</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette 新认证插件 datasette-auth-atproto 0.1 发布，允许用户使用 Bluesky 账号或其他兼容 AT Protocol 的标识登录 Datasette 实例。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/11/datasette-graphql" target="_blank" rel="noopener">
+            <span class="at">datasette-graphql 3.2a0 发布，增加与 Datasette Agent 的可选集成</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">datasette-graphql 3.2a0 发布，新增与 Datasette Agent 的可选集成；同时安装后，智能体可获得组合和测试 GraphQL 查询的工具。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://tadhglewis.dev/github-sponsors-not-paid" target="_blank" rel="noopener">
+            <span class="at">GitHub Sponsors 仍未向开源开发者支付数千美元</span>
+            <span class="by">Hacker News</span>
+            <p class="as">Hacker News 讨论一篇称 GitHub Sponsors 仍未向开源开发者支付数千美元的文章，帖文获 599 分、81 条评论；摘要未提供更多论证。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>基础设施与数据</h3>
+          <span>2 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Antigravity CLI 写入异常与 Gravity Linux 发布">
+          <div class="lead-label">Antigravity CLI 写入异常与 Gravity Linux 发布</div>
+          <p>Hacker News 链接到 Google Antigravity CLI 的 GitHub issue，标题称约 3.5 小时写入 287GB，而后台任务日志仅 25MB。Gravity Linux 发布支持 M4 Mac 的 Linux 版本并集成 Vulkan 1.4，文章标题还提到 M5 发布临近。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://github.com/google-antigravity/antigravity-cli/issues/1641" target="_blank" rel="noopener">
+            <span class="at">Google Antigravity CLI 被报约 3.5 小时写入 287GB，后台任务日志仅 25MB</span>
+            <span class="by">Hacker News</span>
+            <p class="as">Hacker News 链接到 Google Antigravity CLI 的 GitHub issue，标题称约 3.5 小时写入 287GB，而后台任务日志仅 25MB；讨论获 157 分、82 条评论。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://gravitylinux.org/blog/m4-release" target="_blank" rel="noopener">
+            <span class="at">Gravity Linux 发布支持 M4 Mac 并集成 Vulkan 1.4 的 Linux 版本</span>
+            <span class="by">Hacker News</span>
+            <p class="as">Gravity Linux 发布支持 M4 Mac 的 Linux 版本，集成 Vulkan 1.4；文章标题还提到 M5 发布临近。Hacker News 讨论获 622 分、298 条评论。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← 返回总览</a>
+      <a href="../../archive.html">往期 →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>

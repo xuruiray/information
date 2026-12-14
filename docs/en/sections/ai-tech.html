@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>01 AI &amp; LLMs · Information Daily 2026-12-13</title>
+<title>01 AI &amp; LLMs · Information Daily 2026-12-14</title>
 <meta name="description" content="A configurable personal daily newspaper for focused reading">
 <link rel="stylesheet" href="../../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>Issue 20261213</span>
+        <span>Issue 20261214</span>
         <span>AI edited · For reading only</span>
       </div>
       <h1 class="title">Information Daily</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>December 13, 2026 · Sunday</span></div>
+      <div class="dateline"><span>December 14, 2026 · Monday</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,30 +40,54 @@
 
     <header class="pagehead category-head">
       <h2>01 AI &amp; LLMs</h2>
-      <span class="ed">9 articles / 3 subsections</span>
+      <span class="ed">10 articles / 3 subsections</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="AI &amp; LLMs: Model Capability, Product Rollouts, and Governance Disputes Advance Together">
-      <div class="lead-label">AI &amp; LLMs: Model Capability, Product Rollouts, and Governance Disputes Advance Together</div>
-      <p>This AI &amp; LLMs briefing covers model capability, product rollouts, and governance disputes: OpenAI released GPT-6.3 Astra, which leads rivals on Terminal-Bench 4.1 at lower cost per task; Instinct launched its own app and joined Google Messages, Google updated SynthID Detector and added visual responses to Search Live, and Mozilla used GPT-6 Cyber to find 146 Firefox bugs; meanwhile, former OpenAI and Anthropic safety staff pushed for legislation, U.S. officials explored a “soft nationalization” of AI, and a Google engineer resigned over the pace of AI development.</p>
+    <section class="briefing-panel category-briefing" aria-label="AI and LLMs: Frontier Model Competition and Governance Pressure Rise Together">
+      <div class="lead-label">AI and LLMs: Frontier Model Competition and Governance Pressure Rise Together</div>
+      <p>OpenAI’s GPT-6.3 Astra challenges Gemini 4 Neon and Claude Fable 5.2 with self-reported benchmarks and much lower per-task cost, though Artificial Analysis still slightly favors Fable 5.2 Max. Research highlighted when online agents should build reusable tools, world complexity in tool-environment synthesis, “silent expert death” in sparse MoEs, and learning reusable partial-order skills from agent traces. On governance and trust, former OpenAI and Anthropic safety staff are pushing legislation to constrain frontier development, while Anthropic’s survey of nearly 490,000 users says AI safety is their biggest request. Papers also audit semantic fidelity in Anthropic’s Lean formalisation of Fermat’s Last Theorem, propose mechanically certified proof-carrying hypothesis testing, and analyze an “agreement trap” when algorithmic screeners reproduce expert decisions.</p>
     </section>
 
     <div class="subsection-stack">
       <section class="subsection-block" id="frontier-ai">
         <header class="subsection-head">
           <h3>Frontier Models</h3>
-          <span>1 articles</span>
+          <span>5 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="GPT-6.3 Astra Leads Terminal-Bench 4.1 at Lower Cost">
-          <div class="lead-label">GPT-6.3 Astra Leads Terminal-Bench 4.1 at Lower Cost</div>
-          <p>OpenAI released GPT-6.3 Astra, which scores higher than Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth the cost per task.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Frontier Models: Astra’s Cost Edge, Agent Tool Synthesis, and MoE Training Diagnostics">
+          <div class="lead-label">Frontier Models: Astra’s Cost Edge, Agent Tool Synthesis, and MoE Training Diagnostics</div>
+          <p>GPT-6.3 Astra self-reports Terminal-Bench 4.1 scores above Gemini 4 Neon and Claude Fable 5.2 at one-tenth the per-task cost, though Artificial Analysis still slightly ranks Fable 5.2 Max ahead. New research examines whether online agents should turn solved tasks into persistent reusable tools under uncertainty; MetaEnv argues tool-environment synthesis must scale “world complexity,” not just environment and tool counts. Another paper identifies “silent expert death” in sparse MoE pretraining, where lower-layer routed-expert banks can stop being useful while smooth loss curves and balanced routing mask the problem, and proposes a transient language-modeling auxiliary loss. A further paper learns reusable partial-order skills from agent traces, jointly inferring skill boundaries, assignments, and shared precedence constraints.</p>
         </section>
 
         <div class="columns subsection-columns">
           <a class="art" href="https://simonwillison.net/2026/Dec/11/gpt-63-astra" target="_blank" rel="noopener">
-            <span class="at">GPT-6.3 Astra Released, Tops Terminal-Bench 4.1 Among Rivals</span>
+            <span class="at">GPT-6.3 Astra</span>
             <span class="by">Simon Willison</span>
-            <p class="as">OpenAI released GPT-6.3 Astra. It scores higher than Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, at one-tenth the cost per task.</p>
+            <p class="as">Simon Willison reviews OpenAI’s GPT-6.3 Astra, noting self-reported Terminal-Bench 4.1 scores above Gemini 4 Neon and Claude Fable 5.2 at one-tenth the per-task cost, while Artificial Analysis still ranks Fable 5.2 Max slightly ahead.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.17463" target="_blank" rel="noopener">
+            <span class="at">When Should Agents Build Reusable Tools?</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">The paper examines when an online agent should build a persistent reusable tool from a solved task rather than patch the current task or reuse an existing one, given uncertain tasks and upfront investment.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.17495" target="_blank" rel="noopener">
+            <span class="at">MetaEnv: Scaling World Complexity in Tool Environment Synthesis</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">MetaEnv addresses world complexity—state and rules per environment—in synthesizing executable tool-use environments for LLM agents, arguing prior scaling of environment and tool counts still yields settings far simpler than reality.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.17604" target="_blank" rel="noopener">
+            <span class="at">Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss</span>
+            <span class="by">arXiv 机器学习</span>
+            <p class="as">The paper identifies “silent expert death” in sparse mixture-of-experts language models: lower-layer routed-expert banks can stop being useful during pretraining despite smooth loss curves and balanced routing, and proposes a transient language-modeling auxiliary loss.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.17451" target="_blank" rel="noopener">
+            <span class="at">Learning Reusable Partial-Order Skills from Agent Traces</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">The paper introduces Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments and shared precedence constraints from action-labelled agent traces, allowing alternative orders, repetition and repair.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -71,73 +95,49 @@
       <section class="subsection-block" id="ai-products">
         <header class="subsection-head">
           <h3>AI Products &amp; Platforms</h3>
-          <span>5 articles</span>
+          <span>0 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Instinct Expands App Access as Google and Mozilla Roll Out AI Updates">
-          <div class="lead-label">Instinct Expands App Access as Google and Mozilla Roll Out AI Updates</div>
-          <p>AI agent Instinct launched its own app ahead of its removal from WhatsApp and, through a Google partnership, brought its agent to Google Messages via RCS; Google updated SynthID Detector with C2PA Content Credentials checks and launched the Verify AI API; Google Search Live added visual responses for voice conversations; Mozilla said it found 146 Firefox bugs in about three weeks using GPT-6 Cyber, with engineers assessing findings and reviewing fixes.</p>
-        </section>
-
-        <div class="columns subsection-columns">
-          <a class="art" href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal" target="_blank" rel="noopener">
-            <span class="at">AI Agent Instinct Launches Its Own App Ahead of WhatsApp Removal</span>
-            <span class="by">TechCrunch AI</span>
-            <p class="as">AI agent Instinct rolled out its own app ahead of its removal from WhatsApp; other startups such as Twin are also being pushed off the platform, the report says.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector" target="_blank" rel="noopener">
-            <span class="at">Google Updates SynthID Detector with C2PA Credential Checks and Verify AI API</span>
-            <span class="by">Google AI 博客</span>
-            <p class="as">Google updated SynthID Detector to check C2PA Content Credentials and launched the Verify AI API to help identify AI-generated content.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://openai.com/business/customer-stories/mozilla-firefox-security" target="_blank" rel="noopener">
-            <span class="at">Mozilla Used GPT-6 Cyber to Find 146 Firefox Bugs in Three Weeks</span>
-            <span class="by">OpenAI 新闻</span>
-            <p class="as">Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber; its engineers assess the findings and review fixes before release.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live" target="_blank" rel="noopener">
-            <span class="at">Google Search Live Adds Visual Responses for Voice Conversations</span>
-            <span class="by">Google AI 博客</span>
-            <p class="as">Google Search Live now delivers visual responses to support voice conversations, a change that enhances the search interaction experience.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support" target="_blank" rel="noopener">
-            <span class="at">Instinct Brings Its AI Agent to Google Messages via RCS</span>
-            <span class="by">TechCrunch 创业</span>
-            <p class="as">AI assistant Instinct is expanding through a Google partnership that lets users interact with it via RCS in Google Messages without downloading a new app.</p>
-            <span class="more">Read more →</span>
-          </a>
-        </div>
+        <p class="empty">No articles selected in this subsection today.</p>
       </section>
       <section class="subsection-block" id="ai-research-governance">
         <header class="subsection-head">
           <h3>Research &amp; Governance</h3>
-          <span>3 articles</span>
+          <span>5 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Frontier AI Governance Disputes Intensify: Safety Staff Push Legislation, US Weighs &#39;Soft Nationalization,&#39; Google Engineer Resigns">
-          <div class="lead-label">Frontier AI Governance Disputes Intensify: Safety Staff Push Legislation, US Weighs &#39;Soft Nationalization,&#39; Google Engineer Resigns</div>
-          <p>Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing competitive pressures inside labs that they say undermine safety efforts; U.S. officials are exploring a “soft nationalization” of AI, while foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some researchers; Jeff Klingner, a 14-year Google engineer, publicly resigned over the company&#39;s break with its stance on AI weapons and what he called the “reckless pace of AI development.”</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Research and Governance: Safety Legislation, Formalisation Audits, and the Human-AI Agreement Trap">
+          <div class="lead-label">Research and Governance: Safety Legislation, Formalisation Audits, and the Human-AI Agreement Trap</div>
+          <p>Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing competitive pressure inside labs that undermines safety efforts; Anthropic’s survey of 490,074 Claude and Claude Code users found that AI safety is their biggest request. On the research side, one paper audits semantic fidelity in selected declarations from Anthropic’s Lean formalisation of Fermat’s Last Theorem, while another proposes proof-carrying hypothesis testing, using formalisation such as Lean to mechanically certify AI-generated statistical inference and mathematical proofs. A further paper analyzes two-stage firm selection pipelines and argues that training algorithmic screeners to reproduce expert decisions can create an “agreement trap.”</p>
         </section>
 
         <div class="columns subsection-columns">
           <a class="art" href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers" target="_blank" rel="noopener">
-            <span class="at">Ex-OpenAI and Anthropic Safety Staff Push for Legislation to Curb Frontier AI</span>
+            <span class="at">Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</span>
             <span class="by">TechCrunch AI</span>
-            <p class="as">Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing competitive pressures inside labs that they say have undermined safety efforts.</p>
+            <p class="as">Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside labs have undermined AI safety efforts.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai" target="_blank" rel="noopener">
-            <span class="at">US Officials Explore &#39;Soft Nationalization&#39; of AI, Security Clearances May Complicate</span>
+          <a class="art" href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety" target="_blank" rel="noopener">
+            <span class="at">Claude users’ biggest request is AI safety</span>
             <span class="by">TechCrunch AI</span>
-            <p class="as">U.S. officials are exploring a “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some frontier AI researchers.</p>
+            <p class="as">Anthropic surveyed 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company; the report says their biggest request is AI safety.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development" target="_blank" rel="noopener">
-            <span class="at">Google Engineer Resigns Over &#39;Reckless Pace of AI Development&#39;</span>
-            <span class="by">TechCrunch AI</span>
-            <p class="as">After 14 years at Google, engineer Jeff Klingner publicly resigned over the company&#39;s break with its stance on AI weapons and what he called the “reckless pace of AI development.”</p>
+          <a class="art" href="https://arxiv.org/abs/2612.17398" target="_blank" rel="noopener">
+            <span class="at">Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic&#39;s Lean Mechanisation of Fermat&#39;s Last Theorem</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">The paper presents a semantic-fidelity audit of selected declarations from Anthropic’s Lean formalisation of Fermat’s Last Theorem, asking whether intermediate formal objects represent the intended mathematics beyond proof correctness.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.17446" target="_blank" rel="noopener">
+            <span class="at">Proof-carrying hypothesis testing: certified statistical inference by AI</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">The paper proposes proof-carrying hypothesis testing, using formalisation technologies such as Lean to mechanically certify statistical inference and validate mathematical proofs produced by AI.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.17588" target="_blank" rel="noopener">
+            <span class="at">The Agreement Trap in Human-AI Decision-Making</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">The paper examines two-stage firm selection pipelines where an algorithmic screener shortlists candidates for human experts, and argues that training screeners to reproduce expert decisions can create an “agreement trap.”</p>
             <span class="more">Read more →</span>
           </a>
         </div>

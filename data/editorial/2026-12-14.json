@@ -1,0 +1,2403 @@
+{
+  "date": "2026-12-14",
+  "sections": [
+    {
+      "id": "ai-tech",
+      "subsections": [
+        {
+          "id": "frontier-ai",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+              "title": "GPT-6.3 Astra：OpenAI 新旗舰的基准与成本表现",
+              "summary": "GPT-6.3 Astra 自报在 Terminal-Bench 4.1 上高于 Gemini 4 Neon 与 Claude Fable 5.2，单任务成本仅为后者的十分之一；Artificial Analysis 仍略看好 Fable 5.2 Max。",
+              "title_en": "GPT-6.3 Astra",
+              "summary_en": "Simon Willison reviews OpenAI’s GPT-6.3 Astra, noting self-reported Terminal-Bench 4.1 scores above Gemini 4 Neon and Claude Fable 5.2 at one-tenth the per-task cost, while Artificial Analysis still ranks Fable 5.2 Max slightly ahead.",
+              "topic_evidence": "GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2",
+              "reason": "直接报道 OpenAI 新旗舰模型及第三方基准与成本对比，是当天少有的前沿模型进展。",
+              "reason_en": "Directly covers OpenAI’s new flagship model and third-party benchmark and cost comparisons, a rare frontier-model update that day.",
+              "score": 6.1
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.17463",
+              "title": "在线智能体何时应构建可复用工具？",
+              "summary": "论文研究在线智能体在任务不确定时，何时应为已解决任务构建持久、可复用工具，而非修补当前任务或复用现有工具；构建工具需前期投入，未必回本。",
+              "title_en": "When Should Agents Build Reusable Tools?",
+              "summary_en": "The paper examines when an online agent should build a persistent reusable tool from a solved task rather than patch the current task or reuse an existing one, given uncertain tasks and upfront investment.",
+              "topic_evidence": "when an online agent should build a new tool rather than patch the current task or reuse an existing one",
+              "reason": "论文直接研究在线智能体的工具构建决策，属于智能体能力与方法。",
+              "reason_en": "The paper directly studies online agents’ tool-building decisions, a core agent capability and method question.",
+              "score": 6.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.17495",
+              "title": "MetaEnv：扩展工具环境合成中的世界复杂度",
+              "summary": "MetaEnv 关注工具环境合成中的“世界复杂度”，即每个环境的状态与规则量，指出以往扩大环境与工具数量，但合成环境仍远简单于真实场景。",
+              "title_en": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+              "summary_en": "MetaEnv addresses world complexity—state and rules per environment—in synthesizing executable tool-use environments for LLM agents, arguing prior scaling of environment and tool counts still yields settings far simpler than reality.",
+              "topic_evidence": "overlooks world complexity, the amount of state and rules in each environment",
+              "reason": "提出工具使用智能体训练环境的世界复杂度问题，与前沿智能体训练直接相关。",
+              "reason_en": "Raises the world-complexity problem in tool-use agent training environments, directly relevant to frontier agent training.",
+              "score": 6.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.17604",
+              "title": "稀疏 MoE 的“静默专家死亡”与注意力饥饿缓解",
+              "summary": "论文指出稀疏 MoE 语言模型预训练中，低层路由专家库可能失去功能，却因损失曲线平滑、路由均衡而被掩盖，称为“静默专家死亡”，并提出瞬态语言建模辅助损失缓解。",
+              "title_en": "Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss",
+              "summary_en": "The paper identifies “silent expert death” in sparse mixture-of-experts language models: lower-layer routed-expert banks can stop being useful during pretraining despite smooth loss curves and balanced routing, and proposes a transient language-modeling auxiliary loss.",
+              "topic_evidence": "can lose functional use of entire lower-layer routed-expert banks during pretraining",
+              "reason": "揭示稀疏 MoE 训练中的静默专家死亡并给出缓解方法，属于大模型训练前沿。",
+              "reason_en": "Identifies silent expert death in sparse MoE training and proposes a mitigation, a frontier LLM training contribution.",
+              "score": 4.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.17451",
+              "title": "从智能体轨迹中学习可复用偏序技能",
+              "summary": "论文提出可复用偏序技能（RPOS）概率模型，从带动作标签的智能体轨迹中联合推断技能边界、归属和共享先后约束，关注替代顺序、重复与修复。",
+              "title_en": "Learning Reusable Partial-Order Skills from Agent Traces",
+              "summary_en": "The paper introduces Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments and shared precedence constraints from action-labelled agent traces, allowing alternative orders, repetition and repair.",
+              "topic_evidence": "jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces",
+              "reason": "从轨迹学习可复用技能，直接关涉智能体技能抽象与复用。",
+              "reason_en": "Learns reusable skills from traces, directly addressing agent skill abstraction and reuse.",
+              "score": 4.9
+            }
+          ]
+        },
+        {
+          "id": "ai-products",
+          "articles": []
+        },
+        {
+          "id": "ai-research-governance",
+          "articles": [
+            {
+              "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+              "title": "前 OpenAI 与 Anthropic 安全人员推动立法约束前雇主",
+              "summary": "前 OpenAI 与 Anthropic 安全员工正推动立法以放缓前沿 AI 开发，理由是实验室内部竞争压力削弱了确保 AI 安全的努力。",
+              "title_en": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+              "summary_en": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside labs have undermined AI safety efforts.",
+              "topic_evidence": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development",
+              "reason": "直接报道前安全人员推动立法约束前沿 AI 开发，属 AI 治理与政策。",
+              "reason_en": "Directly reports former safety staff seeking legislation to constrain frontier AI development, an AI governance and policy story.",
+              "score": 5.95
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+              "title": "Claude 用户调查：最大诉求是 AI 安全",
+              "summary": "Anthropic 调查 490,074 名 Claude 与 Claude Code 用户，询问 AI 如何影响其生活及对公司的期待；报道称用户最大诉求是 AI 安全。",
+              "title_en": "Claude users’ biggest request is AI safety",
+              "summary_en": "Anthropic surveyed 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company; the report says their biggest request is AI safety.",
+              "topic_evidence": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives",
+              "reason": "提供约 49 万用户关于 AI 安全诉求的调查数据，属 AI 安全与治理。",
+              "reason_en": "Provides survey data from about 490,000 users on AI safety demands, relevant to AI safety and governance.",
+              "score": 4.95
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.17398",
+              "title": "审计 Anthropic 费马大定理 Lean 形式化的语义保真度",
+              "summary": "论文对 Anthropic 用 Lean 形式化费马大定理的部分声明进行语义保真度审计，关注除证明正确性外，中间形式对象是否准确表达原数学内容。",
+              "title_en": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+              "summary_en": "The paper presents a semantic-fidelity audit of selected declarations from Anthropic’s Lean formalisation of Fermat’s Last Theorem, asking whether intermediate formal objects represent the intended mathematics beyond proof correctness.",
+              "topic_evidence": "semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem",
+              "reason": "对 Anthropic 形式化成果做语义保真审计，关涉 AI 数学研究与评估治理。",
+              "reason_en": "Audits semantic fidelity in Anthropic’s formalisation work, relevant to AI mathematics research and evaluation governance.",
+              "score": 3.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.17446",
+              "title": "携带证明的假设检验：由 AI 认证统计推断",
+              "summary": "论文提出“携带证明的假设检验”，借助 Lean 等形式化技术，使 AI 生成的数学证明或统计推断可由计算机机械核验，为 AI 数学推理提供更高保证。",
+              "title_en": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+              "summary_en": "The paper proposes proof-carrying hypothesis testing, using formalisation technologies such as Lean to mechanically certify statistical inference and validate mathematical proofs produced by AI.",
+              "topic_evidence": "certified statistical inference by AI",
+              "reason": "提出 AI 统计推断的机械化认证方法，属可验证 AI 研究。",
+              "reason_en": "Proposes mechanical certification for AI statistical inference, a verifiable-AI research contribution.",
+              "score": 6.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.17588",
+              "title": "人机决策中的“一致陷阱”",
+              "summary": "论文分析企业两阶段筛选流程：算法筛选器先给出短名单，人类专家再评估并最终选择；筛选器常被训练复现专家决策，这种一致可能形成“一致陷阱”。",
+              "title_en": "The Agreement Trap in Human-AI Decision-Making",
+              "summary_en": "The paper examines two-stage firm selection pipelines where an algorithmic screener shortlists candidates for human experts, and argues that training screeners to reproduce expert decisions can create an “agreement trap.”",
+              "topic_evidence": "algorithmic screener shortlists candidates before a human expert evaluates the shortlisted candidates",
+              "reason": "分析算法筛选器与人类专家两阶段决策中的一致性问题，属人机协作治理研究。",
+              "reason_en": "Analyzes agreement problems in two-stage algorithmic-screening and human-expert decision pipelines, relevant to human-AI governance research.",
+              "score": 4.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "developer",
+      "subsections": [
+        {
+          "id": "languages-frameworks",
+          "articles": []
+        },
+        {
+          "id": "open-source-tools",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+              "title": "shot-scraper 新增 video 命令，帮助智能体录制工作过程",
+              "summary": "Simon Willison 介绍 shot-scraper CLI 的 video 命令：用 YAML 描述对网页的一系列操作，并在终端录制过程，方便智能体生成工作视频。",
+              "title_en": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+              "summary_en": "Simon Willison introduces the shot-scraper video command, which uses YAML to script web page actions while recording, helping agents produce videos of their work.",
+              "topic_evidence": "shot-scraper video uses a YAML format to describe a sequence of actions",
+              "reason": "直接介绍 CLI 工具的 video 子命令及 YAML 录制流程，属于开源工具发布与用法说明。",
+              "reason_en": "Directly covers a CLI tool’s video subcommand and YAML-based recording workflow, making it an open-source tool release and usage note.",
+              "score": 6.1
+            },
+            {
+              "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+              "title": "Datasette 认证插件 datasette-auth-atproto 发布 0.1 版",
+              "summary": "Datasette 新认证插件 datasette-auth-atproto 0.1 发布，允许用户使用 Bluesky 账号或其他兼容 AT Protocol 的标识登录 Datasette 实例。",
+              "title_en": "datasette-auth-atproto 0.1",
+              "summary_en": "Datasette releases datasette-auth-atproto 0.1, a new authentication plugin that lets users sign in to any Datasette instance with a Bluesky account or compatible AT Protocol identifier.",
+              "topic_evidence": "It lets you sign in to any Datasette instance using a Bluesky account",
+              "reason": "具体报道 Datasette 新认证插件及 AT Protocol 登录能力，属于开源插件发布。",
+              "reason_en": "Reports a specific Datasette authentication plugin release and its AT Protocol sign-in capability.",
+              "score": 6.1
+            },
+            {
+              "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
+              "title": "datasette-graphql 3.2a0 发布，增加与 Datasette Agent 的可选集成",
+              "summary": "datasette-graphql 3.2a0 发布，新增与 Datasette Agent 的可选集成；同时安装后，智能体可获得组合和测试 GraphQL 查询的工具。",
+              "title_en": "datasette-graphql 3.2a0",
+              "summary_en": "datasette-graphql 3.2a0 adds optional integration with Datasette Agent; when installed together, the agent gains tools to compose and test GraphQL queries.",
+              "topic_evidence": "Optional integration with Datasette Agent",
+              "reason": "报道 datasette-graphql 版本更新及其与 Datasette Agent 的可选集成，属于开源插件工具更新。",
+              "reason_en": "Covers a datasette-graphql release and its optional Datasette Agent integration, fitting open-source tooling updates.",
+              "score": 5.1
+            },
+            {
+              "url": "https://tadhglewis.dev/github-sponsors-not-paid",
+              "title": "GitHub Sponsors 仍未向开源开发者支付数千美元",
+              "summary": "Hacker News 讨论一篇称 GitHub Sponsors 仍未向开源开发者支付数千美元的文章，帖文获 599 分、81 条评论；摘要未提供更多论证。",
+              "title_en": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+              "summary_en": "A Hacker News post discusses an article titled “GitHub Sponsors is still not paying thousands of dollars to open source devs,” with 599 points and 81 comments; the provided summary gives no further argument.",
+              "topic_evidence": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+              "reason": "涉及开源开发者资助机制与平台支付问题，属于开源生态议题；仅报告标题和讨论指标。",
+              "reason_en": "Addresses open-source developer funding and platform payouts; the item only reports the title and discussion metrics.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "infra-data",
+          "articles": [
+            {
+              "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+              "title": "Google Antigravity CLI 被报约 3.5 小时写入 287GB，后台任务日志仅 25MB",
+              "summary": "Hacker News 链接到 Google Antigravity CLI 的 GitHub issue，标题称约 3.5 小时写入 287GB，而后台任务日志仅 25MB；讨论获 157 分、82 条评论。",
+              "title_en": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+              "summary_en": "A Hacker News link points to a Google Antigravity CLI GitHub issue titled “287 GB written in ~3.5h for a 25 MB background task log”; the discussion has 157 points and 82 comments.",
+              "topic_evidence": "287 GB written in ~3.5h for a 25 MB background task log",
+              "reason": "涉及 CLI 后台任务日志的异常写入量与存储/性能问题，属于基础设施与数据表现议题。",
+              "reason_en": "Concerns an abnormal log write volume and storage/performance issue in a CLI background task, fitting infrastructure and data behavior.",
+              "score": 2.9
+            },
+            {
+              "url": "https://gravitylinux.org/blog/m4-release",
+              "title": "Gravity Linux 发布支持 M4 Mac 并集成 Vulkan 1.4 的 Linux 版本",
+              "summary": "Gravity Linux 发布支持 M4 Mac 的 Linux 版本，集成 Vulkan 1.4；文章标题还提到 M5 发布临近。Hacker News 讨论获 622 分、298 条评论。",
+              "title_en": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+              "summary_en": "Gravity Linux releases a Linux build for M4 Macs with Vulkan 1.4 support; the title also says an M5 launch is imminent. The Hacker News discussion has 622 points and 298 comments.",
+              "topic_evidence": "Linux for M4 Macs with Vulkan 1.4",
+              "reason": "涉及 Linux 在 Apple M4 平台上的移植与图形支持，属于 Linux/基础设施议题；仅报告标题和讨论指标。",
+              "reason_en": "Covers Linux support on Apple M4 hardware and Vulkan graphics; the item only reports the title and discussion metrics.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science-tech",
+      "subsections": [
+        {
+          "id": "chips-hardware",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+              "title": "斯坦福发现磷化铌纳米线随尺寸缩小导电性更强，或用于更小芯片互连",
+              "summary": "斯坦福研究人员发现，磷化铌在尺寸缩小时导电性反而提升，不同于铜互连的限制，可能推动更小、更强且更节能的计算机芯片。",
+              "title_en": "Tiny wires that outperform copper could revolutionize computer chips",
+              "summary_en": "Stanford researchers found that niobium phosphide conducts electricity better as it shrinks, defying conventional copper limits and potentially enabling smaller, more powerful, energy-efficient computer chips.",
+              "topic_evidence": "niobium phosphide becomes better at conducting electricity as it shrinks",
+              "reason": "报道新型互连材料的尺寸效应，直接关系芯片性能与能效。",
+              "reason_en": "Reports a size-dependent conductivity effect in a new interconnect material directly relevant to chip performance and energy efficiency.",
+              "score": 4.8
+            }
+          ]
+        },
+        {
+          "id": "space-energy-robotics",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+              "title": "罗曼太空望远镜拍到星系碰撞遗迹，揭示恒星流与活跃黑洞",
+              "summary": "NASA罗曼太空望远镜用九小时拍摄到正在进行的星系并合遗迹，包括被撕裂的矮星系、恒星流和活跃超大质量黑洞，可用于重建数十亿年宇宙历史。",
+              "title_en": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+              "summary_en": "NASA’s Roman Space Telescope captured the wreckage of an ongoing galactic merger in nine hours, showing stellar streams, a torn dwarf galaxy and an active supermassive black hole.",
+              "topic_evidence": "streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole",
+              "reason": "具体呈现罗曼望远镜对星系并合和黑洞活动的观测结果，属航天与天文观测进展。",
+              "reason_en": "Presents concrete Roman telescope observations of a galactic merger and black hole activity, relevant to space astronomy.",
+              "score": 4.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
+              "title": "罗曼太空望远镜在邻近星系拍到逾千万颗恒星",
+              "summary": "NASA罗曼太空望远镜在邻近星系获取超过1000万颗恒星的视图，展示恒星亮度变化等活动；天文学家可借此更精确测量宇宙并研究早期历史。",
+              "title_en": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
+              "summary_en": "NASA’s Roman Space Telescope captured more than 10 million stars in a neighboring galaxy, revealing stellar activity that astronomers could use to measure the universe more precisely.",
+              "topic_evidence": "more than 10 million stars in a neighboring galaxy",
+              "reason": "报道罗曼望远镜的大规模恒星观测及其宇宙学用途，具体且具时效性。",
+              "reason_en": "Reports a large-scale stellar survey by Roman and its cosmological use, with specific and timely observational detail.",
+              "score": 4.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+              "title": "模拟提出海王星外或隐藏一颗质量最高达地球两倍的“X2行星”",
+              "summary": "计算机模拟显示，海王星外遥远区域可能有一颗质量最高为地球两倍的行星“X2”，或可解释冰质天体的异常轨道；它不同于更大的“第九行星”假说。",
+              "title_en": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+              "summary_en": "Computer simulations suggest a hypothetical planet up to twice Earth’s mass, named Planet X2, could explain the unusual orbits of icy objects beyond Neptune, distinct from Planet Nine.",
+              "topic_evidence": "this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune",
+              "reason": "基于模拟提出新的太阳系外围天体假说，属航天与行星科学。",
+              "reason_en": "Reports a new simulation-based hypothesis for a distant Solar System body, relevant to space and planetary science.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+              "title": "罗曼望远镜单次快照记录数十亿年宇宙历史",
+              "summary": "NASA罗曼太空望远镜的一张新图像呈现数千个跨越数十亿光年的星系，包括星系碰撞、古老星系和引力造成的弯曲光斑，展示其发现隐藏宇宙结构的能力。",
+              "title_en": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+              "summary_en": "A new NASA Roman Space Telescope image shows thousands of galaxies across billions of light-years, including cosmic collisions, ancient galaxies and gravitational distortions of light.",
+              "topic_evidence": "thousands of galaxies spanning billions of light-years",
+              "reason": "单次成像覆盖大量星系与引力透镜现象，体现罗曼望远镜的大视场观测能力。",
+              "reason_en": "A single image covers numerous galaxies and gravitational-lensing features, showing Roman’s wide-field observing capability.",
+              "score": 4.85
+            }
+          ]
+        },
+        {
+          "id": "science-research",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+              "title": "超音速撞击实验显示金刚石可在微秒内转化为石墨",
+              "summary": "科学家以约每小时6500英里的铝弹撞击金刚石复合材料，发现其部分在微秒内转为石墨，帮助吸收和耗散冲击能量，或启发新型防护材料。",
+              "title_en": "Diamonds aren’t forever at eight times the speed of sound",
+              "summary_en": "Scientists fired aluminum projectiles at about 6,500 miles per hour at a diamond composite and found portions turned into graphite within microseconds, absorbing impact energy and suggesting new protective materials.",
+              "topic_evidence": "portions of the diamond converted into graphite",
+              "reason": "材料在高速冲击下的相变及能量耗散机制，具有防护材料应用潜力。",
+              "reason_en": "Reports a high-speed impact phase transformation and energy dissipation mechanism with potential protective-material applications.",
+              "score": 4.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+              "title": "科学家发现卵巢中被遗忘结构参与形成保护卵子的细胞",
+              "summary": "研究揭示一个长期被忽视的卵巢结构在形成保护和滋养发育中卵子的细胞方面有意外作用，为女性生殖生物学、不育和癌症研究提供新线索。",
+              "title_en": "A forgotten part of the female body may hold clues to infertility and cancer",
+              "summary_en": "Scientists found that a long-forgotten ovarian structure unexpectedly helps form cells that protect and nurture developing eggs, offering new clues for fertility and cancer research.",
+              "topic_evidence": "unexpected role for a long-forgotten ovarian structure",
+              "reason": "报道女性生殖生物学的新发现，涉及卵子保护细胞形成及不育、癌症研究。",
+              "reason_en": "Reports a new finding in female reproductive biology involving cells that protect eggs and implications for infertility and cancer research.",
+              "score": 4.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+              "title": "物理学家找到罕见希格斯玻色子衰变的最强证据",
+              "summary": "物理学家报告对一种极罕见希格斯玻色子衰变的最强证据，该过程或有助于理解基本粒子如何获得质量，并进一步验证标准模型及其长期预测。",
+              "title_en": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+              "summary_en": "Physicists report their strongest evidence yet for an exceptionally rare Higgs boson decay, which could help explain how fundamental particles acquire mass and test a Standard Model prediction.",
+              "topic_evidence": "strongest evidence yet for an exceptionally rare Higgs boson decay",
+              "reason": "粒子物理实验给出罕见衰变的新证据，关系质量起源与标准模型检验。",
+              "reason_en": "Particle-physics experiments provide new evidence for a rare decay tied to the origin of mass and Standard Model tests.",
+              "score": 3.8
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261212075400.htm",
+              "title": "常用骨关节炎药物未能通过大型临床试验",
+              "summary": "一种广泛处方的骨关节炎药物在大型临床试验中未能改善膝痛、躯体功能或关节炎症，研究结果令研究人员重新寻找更有效疗法。",
+              "title_en": "Widely used osteoarthritis drug just failed its biggest clinical test yet",
+              "summary_en": "A widely prescribed osteoarthritis drug failed a major clinical trial, showing no meaningful improvement in knee pain, physical function or joint inflammation.",
+              "topic_evidence": "failed a major clinical test, providing no meaningful improvement in knee pain",
+              "reason": "大型临床试验的阴性结果，对常见骨关节炎治疗具有直接临床意义。",
+              "reason_en": "A major negative clinical trial result with direct implications for common osteoarthritis treatment.",
+              "score": 2.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "startup-product",
+      "subsections": [
+        {
+          "id": "new-products",
+          "articles": [
+            {
+              "url": "https://www.producthunt.com/products/workout-notes-gym-tracker-log",
+              "title": "Workout Notes：可语音引导训练流程的健身记录工具",
+              "summary": "Product Hunt 上线健身记录应用 Workout Notes，主打便捷记录训练，并可用语音逐步引导用户完成日常训练流程。",
+              "title_en": "Workout Notes: Gym Tracker Log",
+              "summary_en": "Workout Notes launches on Product Hunt as a convenient gym logging app that can talk users through their workout routine.",
+              "topic_evidence": "A convenient workout log. Can talk you through your routine.",
+              "reason": "该文介绍一款新上线的健身记录产品，并明确其语音引导训练的功能，符合新产品与增长板块。",
+              "reason_en": "Introduces a newly launched fitness logging product with a stated voice-guided workout feature, fitting the new products and growth subsection.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/searchlight-3",
+              "title": "Searchlight：统一搜索 Mac 应用、文件及 Codex 与 Claude 对话",
+              "summary": "Searchlight 在 Product Hunt 发布，可同时搜索 Mac 上的应用、文件，以及 Codex 和 Claude 的对话记录，定位跨工具信息。",
+              "title_en": "Searchlight",
+              "summary_en": "Searchlight launches on Product Hunt to search Mac apps, files, and Codex and Claude threads from one interface.",
+              "topic_evidence": "Search Mac apps, files and your Codex and Claude threads",
+              "reason": "该文描述一款新发布搜索工具及其可检索的具体内容类型，属于新产品上线信息。",
+              "reason_en": "Describes a newly launched search tool and the specific content types it can search, making it relevant product launch news.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/doc2doodle",
+              "title": "Doc2Doodle：将任意文档在数分钟内转为 AI 讲解视频",
+              "summary": "Doc2Doodle 在 Product Hunt 上线，宣称可在数分钟内把任意文档转换成 AI 讲解视频，面向文档内容视频化需求。",
+              "title_en": "Doc2Doodle",
+              "summary_en": "Doc2Doodle launches on Product Hunt, claiming it can turn any document into an AI explainer video in minutes.",
+              "topic_evidence": "Turn any document into an AI explainer video in minutes",
+              "reason": "该文介绍一款新上线文档转讲解视频产品，并给出处理速度与输出形式，符合新产品与增长板块。",
+              "reason_en": "Covers a newly launched document-to-explainer-video product with its stated output format and speed, fitting new products and growth.",
+              "score": 2.85
+            }
+          ]
+        },
+        {
+          "id": "funding-ma",
+          "articles": []
+        },
+        {
+          "id": "startup-strategy",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "subsections": [
+        {
+          "id": "geopolitics",
+          "articles": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+              "title": "英国军方高官警告：俄罗斯或将加大对欧洲混合战",
+              "summary": "英国武装部队总司令理查德·奈顿称，情报显示俄罗斯“极有可能”在明年加大对乌克兰施压，并可能升级针对欧洲的混合战。",
+              "title_en": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+              "summary_en": "Britain's armed forces chief Sir Richard Knighton warned that intelligence suggests Russia is highly likely to intensify pressure on Ukraine next year and could escalate hybrid warfare against Europe.",
+              "topic_evidence": "Russia likely to step up hybrid warfare against Europe",
+              "reason": "直接涉及欧洲安全、俄乌战争与混合战威胁，属于地缘与安全。",
+              "reason_en": "Directly concerns European security, the Ukraine war and hybrid warfare threats.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+              "title": "报告：尼日利亚冲突死亡人数居全球第二，仅次于乌克兰",
+              "summary": "一份报告称尼日利亚冲突死亡人数在全球仅次于乌克兰，暴力事件也令外界对2027年1月总统选举前的安全形势感到担忧。",
+              "title_en": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+              "summary_en": "A report says Nigeria is the world's second-deadliest conflict country after Ukraine, with violence raising concerns ahead of the January 2027 presidential election.",
+              "topic_evidence": "world's second-deadliest conflict nation after Ukraine",
+              "reason": "报告给出具体冲突死亡排名，并关联选举前安全担忧。",
+              "reason_en": "Provides a specific conflict-death ranking and links it to pre-election security concerns.",
+              "score": 5.0
+            },
+            {
+              "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+              "title": "以色列新政府启动10月7日袭击独立调查",
+              "summary": "以色列新总理加迪·艾森科特启动拖延已久的独立调查，审查2023年10月7日哈马斯袭击前以色列情报体系的失职。",
+              "title_en": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+              "summary_en": "Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent inquiry into intelligence failures before the October 7, 2023 Hamas-led attack.",
+              "topic_evidence": "Israel's new government launches Oct. 7 inquiry",
+              "reason": "涉及以色列新政府与安全审查，属中东安全与政府交接后的重要动作。",
+              "reason_en": "Concerns Israel's new government and a security review, an important Middle East security development.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+              "title": "哥伦比亚军方称无人机袭击致6名士兵死亡、9人受伤",
+              "summary": "哥伦比亚军方称周日发生无人机袭击，造成6名士兵死亡、9人受伤；数天前该国总统称其直升机上周遭无人机袭击。",
+              "title_en": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+              "summary_en": "Colombia's army said drone attacks on Sunday killed six soldiers and injured nine, days after President Abelardo de la Espriella said his helicopter was targeted in a drone strike.",
+              "topic_evidence": "Six soldiers killed and nine injured in drone attacks in Colombia",
+              "reason": "具体武装袭击与人员伤亡，涉及拉美安全局势。",
+              "reason_en": "A specific armed attack with casualties, relevant to Latin American security.",
+              "score": 3.0
+            }
+          ]
+        },
+        {
+          "id": "government-policy",
+          "articles": [
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
+              "title": "特朗普在迈阿密附近主办G20峰会，迎接多国领导人",
+              "summary": "美国总统特朗普在其佛罗里达高尔夫度假村迎接多国领导人，G20峰会预计讨论人工智能等关键议题。",
+              "title_en": "LIVE: Trump hosts world leaders near Miami for G20 summit",
+              "summary_en": "US President Donald Trump is hosting world leaders at his Florida golf resort near Miami for a G20 summit expected to address key issues including artificial intelligence.",
+              "topic_evidence": "Trump hosts world leaders near Miami for G20 summit",
+              "reason": "G20领导人峰会是重要国际治理与外交事件。",
+              "reason_en": "The G20 leaders' summit is a major international governance and diplomacy event.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+              "title": "特朗普将于下周在佛罗里达接待以色列新总理",
+              "summary": "以色列前军事首脑加迪·艾森科特周四获得足够议员支持组阁后，特朗普将于下周在佛罗里达与其首次会面。",
+              "title_en": "Trump to host new Israeli PM in Florida next week",
+              "summary_en": "Donald Trump will meet Israel's new prime minister in Florida next week, after the former military chief won enough Israeli MPs' support to form a government on Thursday.",
+              "topic_evidence": "Trump to host new Israeli PM in Florida next week",
+              "reason": "涉及美以领导人会晤与以色列新政府，属重要外交与政府事务。",
+              "reason_en": "Concerns a US-Israel leaders' meeting and Israel's new government, important diplomacy and government affairs.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+              "title": "研究：肯尼亚政治帮派利用TikTok招揽业务",
+              "summary": "一项研究称，肯尼亚被政客招募来恐吓对手、扰乱活动的有组织“打手”帮派正转向TikTok宣传其服务。",
+              "title_en": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+              "summary_en": "A study finds that organised gangs in Kenya, recruited by politicians to intimidate rivals and disrupt events, are using TikTok to advertise their services.",
+              "topic_evidence": "gangs using TikTok to advertise services to Kenyan politicians",
+              "reason": "反映选举相关政治暴力与社交平台治理问题。",
+              "reason_en": "Highlights election-related political violence and social-media governance issues.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+              "title": "伯纳姆称若普京视频参加G20将当面要求停火",
+              "summary": "英国首相伯纳姆表示，若俄罗斯总统普京通过视频参加G20，他将在任何会晤中要求立即在乌克兰停火。",
+              "title_en": "Burnham says he will call out Putin if he joins G20 via video",
+              "summary_en": "UK Prime Minister Burnham said he will demand an immediate ceasefire in Ukraine in any meeting with Russian President Vladimir Putin if he joins the G20 via video.",
+              "topic_evidence": "Burnham says he will call out Putin if he joins G20 via video",
+              "reason": "涉及G20场合的俄乌停火外交表态。",
+              "reason_en": "Concerns a diplomatic call for a Ukraine ceasefire at the G20.",
+              "score": 3.0
+            }
+          ]
+        },
+        {
+          "id": "global-society",
+          "articles": [
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+              "title": "索马里国家航空公司停航35年后恢复运营",
+              "summary": "索马里航空公司在摩加迪沙机场举行仪式后恢复运营，首架载有164名乘客的航班飞往内罗毕，标志国家航空停航35年后回归。",
+              "title_en": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+              "summary_en": "Somali Airlines has returned to service after 35 years, with a ceremony at Mogadishu airport and an inaugural passenger flight to Nairobi carrying 164 passengers.",
+              "topic_evidence": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+              "reason": "反映冲突后基础设施重建与对外连接恢复。",
+              "reason_en": "Reflects post-conflict infrastructure rebuilding and restored international connectivity.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza?traffic_source=rss",
+              "title": "加沙工程师艰难修复在以色列战争中被毁的医院",
+              "summary": "加沙希法医院的工程师拆解受损设备以维持关键医疗设备运转，凸显加沙医院在战争破坏后面临的重建困难。",
+              "title_en": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
+              "summary_en": "Engineers at Gaza's al-Shifa Hospital are dismantling damaged machines to keep essential medical equipment running, highlighting the struggle to rebuild hospitals damaged in the war.",
+              "topic_evidence": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
+              "reason": "反映加沙人道与医疗系统重建困境。",
+              "reason_en": "Shows humanitarian and healthcare reconstruction challenges in Gaza.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+              "title": "中国甘肃地震至少62人死亡，救援人员在低温下搜救",
+              "summary": "中国西北部甘肃农村地区发生5.4级地震，房屋倒塌，至少62人死亡，数十人被困废墟，救援人员在严寒中搜救。",
+              "title_en": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+              "summary_en": "A 5.4-magnitude earthquake struck rural Gansu in northwest China, toppling houses and killing at least 62 people, with dozens trapped as rescuers search in sub-zero temperatures.",
+              "topic_evidence": "earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+              "reason": "重大地震灾害与紧急救援，属全球社会突发事件。",
+              "reason_en": "A major earthquake disaster and emergency rescue operation, a global society emergency.",
+              "score": 2.9
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+              "title": "印度西孟加拉邦煤矿爆炸，50多名工人恐被困",
+              "summary": "印度西孟加拉邦一座煤矿发生爆炸，50多名工人恐被困井下，目前救援人员正抓紧寻找幸存者。",
+              "title_en": "Race to find survivors as dozens feared trapped in India coal mine",
+              "summary_en": "More than 50 workers are feared trapped underground after an explosion at a coal mine in India's West Bengal state, prompting a race to find survivors.",
+              "topic_evidence": "dozens feared trapped in India coal mine",
+              "reason": "矿难与紧急救援，涉及重大伤亡风险。",
+              "reason_en": "A mining disaster and emergency rescue with major casualty risk.",
+              "score": 3.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "subsections": [
+        {
+          "id": "china-policy",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748565.shtml",
+              "title": "习近平抵迈阿密出席G20峰会，首日会晤三位欧洲政要",
+              "summary": "当地时间12月13日，习近平抵达美国迈阿密，出席二十国集团领导人第二十一次峰会；报道称其首日会晤三位欧洲政要。",
+              "title_en": "Xi Jinping arrives in Miami for G20 summit, meets three European leaders on first day",
+              "summary_en": "Xi Jinping arrived in Miami on December 13 to attend the 21st G20 leaders' summit, and the report says he met three European leaders on his first day.",
+              "topic_evidence": "习近平首日会晤三位欧洲政要",
+              "reason": "报道中国领导人G20峰会首日外交活动，时效性和时政相关性高。",
+              "reason_en": "Covers the Chinese leader's first-day diplomacy at the G20 summit, with high timeliness and political relevance.",
+              "score": 9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748664.shtml",
+              "title": "于立军任中央统战部副部长、全国工商联党组书记",
+              "summary": "中央统战部官网显示，于立军已任中央统战部副部长、全国工商联党组书记，为正部长级。",
+              "title_en": "Yu Lijun appointed deputy head of United Front Work Department and ACFIC party secretary",
+              "summary_en": "The United Front Work Department website shows Yu Lijun has been appointed deputy head of the department and party secretary of the All-China Federation of Industry and Commerce at ministerial level.",
+              "topic_evidence": "于立军已任中央统战部副部长、全国工商联党组书记(正部长级)",
+              "reason": "人事任命信息来自中央统战部官网，属明确的时政人事消息。",
+              "reason_en": "A clear political personnel appointment reported from the United Front Work Department website.",
+              "score": 8
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748658.shtml",
+              "title": "边疆民族地区铸牢中华民族共同体意识示范区论坛在南宁举办",
+              "summary": "2026年边疆民族地区建设铸牢中华民族共同体意识示范区论坛12月14日在广西南宁举办，各界专家参会，探讨示范区建设新路径。",
+              "title_en": "Forum on building demonstration zones for Chinese national community held in Nanning",
+              "summary_en": "A forum on building demonstration zones for forging a strong sense of community for the Chinese nation in border and ethnic areas was held in Nanning on December 14, with experts discussing new approaches.",
+              "topic_evidence": "2026年边疆民族地区建设铸牢中华民族共同体意识示范区论坛14日在广西南宁举办",
+              "reason": "涉及边疆民族地区政策议题，论坛时间、地点和主题明确。",
+              "reason_en": "Addresses policy issues in border and ethnic areas, with a clear forum date, venue and theme.",
+              "score": 6
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748632.shtml",
+              "title": "外籍人士走进浙江义乌，实地了解基层治理与乡村振兴",
+              "summary": "中国外交部主办的第三期经济、社会及文化权利人才研修班12月14日走进浙江义乌，来自近50个国家的代表及联合国人权高专办官员、专家实地了解基层治理与乡村振兴。",
+              "title_en": "Foreign participants visit Yiwu to observe grassroots governance and rural revitalization",
+              "summary_en": "The third training program on economic, social and cultural rights, hosted by China's Foreign Ministry, visited Yiwu on December 14; representatives from nearly 50 countries and UN human rights officials observed local governance and rural revitalization.",
+              "topic_evidence": "中国外交部主办的第三期经济、社会及文化权利人才研修班走进浙江义乌",
+              "reason": "外交部主办研修班赴地方实地走访，属中国对外交流与地方治理展示。",
+              "reason_en": "A Foreign Ministry training program visited a local city, showing China's external exchange and local governance.",
+              "score": 6
+            }
+          ]
+        },
+        {
+          "id": "china-industry-local",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748642.shtml",
+              "title": "新疆科研团队在重度盐碱地实现生态造林突破",
+              "summary": "中科院新疆生态与地理研究所徐海量团队在土壤含盐量200克/千克、灌溉水矿化度16克/升的双重高盐条件下实现生态造林，突破国内外生态修复土壤含盐阈值极限。",
+              "title_en": "Xinjiang research team achieves ecological afforestation breakthrough on heavily saline-alkali land",
+              "summary_en": "A Chinese Academy of Sciences team in Xinjiang achieved ecological afforestation under soil salinity of 200 g/kg and irrigation-water salinity of 16 g/L, exceeding previous salinity thresholds for ecological restoration.",
+              "topic_evidence": "在土壤含盐量200克/千克、灌溉水矿化度16克/升的双重高盐条件下实现生态造林",
+              "reason": "科研突破具体，涉及盐碱地生态修复和新疆地方实践。",
+              "reason_en": "A concrete research breakthrough involving saline-alkali land restoration and local practice in Xinjiang.",
+              "score": 8
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748590.shtml",
+              "title": "美智库称中国生物技术加速崛起并推动经济转型升级",
+              "summary": "报道以美国智库观点为题，称中国生物技术加速崛起并推动经济转型升级；候选材料未提供报告名称、具体数据或企业案例。",
+              "title_en": "U.S. think tank says China's biotechnology is rising rapidly and driving economic upgrading",
+              "summary_en": "A report cites a U.S. think tank as saying China's biotechnology sector is rising rapidly and helping upgrade the economy; the provided material gives no report title, data or company examples.",
+              "topic_evidence": "美智库：中国生物技术加速崛起 推动经济转型升级",
+              "reason": "涉及生物技术产业趋势，但提供材料较简略，摘要保留信息边界。",
+              "reason_en": "Concerns biotechnology industry trends, but the supplied material is brief, so the summary preserves those limits.",
+              "score": 4
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748633.shtml",
+              "title": "浙江台州高速推动收费站转型为复合服务窗口",
+              "summary": "浙江交通集团高速公路台州管理中心今年以来推动服务转型，收费站从收卡放行岗亭变为集业务处置、便民帮扶、文旅引导于一体的复合窗口。",
+              "title_en": "Taizhou highway operator turns toll stations into multi-service windows",
+              "summary_en": "The Taizhou management center of Zhejiang Communications Group has been transforming highway toll stations into multi-purpose service windows offering business handling, public assistance and tourism guidance.",
+              "topic_evidence": "集业务处置、便民帮扶、文旅引导于一体的复合型服务窗口",
+              "reason": "地方交通服务转型案例，变化和具体服务内容明确。",
+              "reason_en": "A local transport-service transformation case with clear changes and specific services.",
+              "score": 5
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748605.shtml",
+              "title": "浙江沿海80条水上客运航线因大风停航",
+              "summary": "受冷空气影响，浙江沿海14日出现大风天气；截至17时，浙江海事局称水上客运航线停航80条，海岛旅游、岛际通勤和民众水上出行受限。",
+              "title_en": "Zhejiang suspends 80 coastal passenger ferry routes due to strong winds",
+              "summary_en": "Strong winds from a cold air mass led Zhejiang's maritime authority to suspend 80 coastal passenger ferry routes as of 17:00 on December 14, affecting island tourism, commuting and travel.",
+              "topic_evidence": "截至当日17时，浙江水上客运航线停航80条",
+              "reason": "地方水上客运受天气影响停航，涉及交通运行和居民出行。",
+              "reason_en": "Weather-related suspension of local passenger ferry services affects transport operations and residents' travel.",
+              "score": 5
+            }
+          ]
+        },
+        {
+          "id": "china-society-law",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748646.shtml",
+              "title": "甘肃会宁5.8级地震致60人遇难，142名伤员获救治",
+              "summary": "甘肃省政府新闻办12月14日20时许在会宁县老君坡镇召开新闻发布会介绍，截至14日18时，地震造成甘肃60人遇难，共救治伤员142人。",
+              "title_en": "5.8-magnitude earthquake in Huining, Gansu kills 60; 142 injured treated",
+              "summary_en": "At a December 14 briefing in Huining County, Gansu officials said the 5.8-magnitude earthquake had killed 60 people and 142 injured people had been treated as of 18:00.",
+              "topic_evidence": "截至14日18时，地震共造成甘肃60人遇难，共救治伤员142人",
+              "reason": "地震伤亡和救治数据来自官方新闻发布会，属重大社会突发事件。",
+              "reason_en": "Casualty and treatment figures come from an official briefing on a major social emergency.",
+              "score": 10
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748639.shtml",
+              "title": "广西高院院长与检察院检察长同庭履职，审理故意杀人上诉案",
+              "summary": "12月14日，广西高院院长黄海龙担任审判长，在柳州中院开庭审理罗某故意杀人上诉案；广西检察院检察长杨正根出庭履行职务，体现法检两长同庭履职常态化。",
+              "title_en": "Guangxi high court president and procuratorate chief appear in same court for murder appeal",
+              "summary_en": "On December 14, Guangxi High Court President Huang Hailong presided over a murder appeal at Liuzhou Intermediate Court, while Guangxi Procuratorate head Yang Zhenggen appeared in court, continuing a regular practice.",
+              "topic_evidence": "广西壮族自治区高级人民法院院长、二级大法官黄海龙担任审判长",
+              "reason": "法检两长同庭履职，涉及司法公开和具体刑事案件审理。",
+              "reason_en": "The top court and procuratorate officials appeared in the same court, involving judicial openness and a specific criminal appeal.",
+              "score": 7
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748647.shtml",
+              "title": "青海海北州超六成监测点位记录到雪豹活动",
+              "summary": "祁连山国家公园青海省管理局与北京大学联合开展海北州雪豹种群监测和栖息地评估，首轮回收227个有效位点，其中143个记录到雪豹活动，记录率63%。",
+              "title_en": "Snow leopard activity recorded at over 60% of monitoring sites in Haibei, Qinghai",
+              "summary_en": "A joint survey by the Qilian Mountain National Park Qinghai administration and Peking University found snow leopard activity at 143 of 227 valid monitoring sites in Haibei Prefecture, a 63% recording rate.",
+              "topic_evidence": "227个有效位点中有143个记录到雪豹活动画面，位点记录率63%",
+              "reason": "生态保护监测结果具体，涉及雪豹种群和栖息地评估。",
+              "reason_en": "Concrete ecological monitoring results on snow leopard populations and habitat assessment.",
+              "score": 7
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748606.shtml",
+              "title": "宁夏机场启动地震灾害Ⅳ级应急响应，保障抗震救灾空中通道",
+              "summary": "甘肃会宁5.8级地震后，宁夏多地有明显震感并启动地震灾害四级应急响应；宁夏机场公司同步启动Ⅳ级响应，统筹开展隐患排查、道面除冰雪和应急运输保障。",
+              "title_en": "Ningxia airports activate level-IV earthquake response to keep air corridor open for disaster relief",
+              "summary_en": "After the 5.8-magnitude Gansu earthquake was felt in Ningxia, the regional airport company activated a level-IV earthquake response and organized hazard checks, snow removal and emergency transport support.",
+              "topic_evidence": "宁夏机场公司迅速启动地震灾害Ⅳ级应急响应",
+              "reason": "地震应急响应与机场保障，属社会救援和公共安全信息。",
+              "reason_en": "Earthquake response and airport support are relevant to social rescue and public safety.",
+              "score": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "subsections": [
+        {
+          "id": "markets-assets",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
+              "title": "美股期货上涨，脆弱复苏仍在延续：市场综述",
+              "summary": "美股在谨慎交易中维持脆弱复苏，期货走高；新一周将有多项风险资产考验，市场情绪仍偏谨慎。",
+              "title_en": "US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap",
+              "summary_en": "U.S. stock futures climbed as a fragile recovery held in cautious trading, with investors facing a new week packed with tests for riskier assets.",
+              "topic_evidence": "US Stock Futures Rise as Fragile Recovery Holds",
+              "reason": "直接覆盖美股期货和风险资产周初走势，适合作为市场版开篇。",
+              "reason_en": "Directly covers U.S. equity futures and the week’s cautious risk-asset tone, suitable as a market-section lead.",
+              "score": 7.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-14/this-looks-worryingly-like-the-gloomy-end-to-2018-taking-stock",
+              "title": "股市走势令人担忧地类似2018年黯淡收官",
+              "summary": "美联储立场强硬，科技股持续遭抛售，可能抹去剩余涨幅；投资者可选股票减少，市场担忧重演2018年末的疲弱行情。",
+              "title_en": "This Stock Market Looks Worryingly Like the Gloomy End to 2018",
+              "summary_en": "A resolutely hawkish Federal Reserve and a sustained technology selloff threaten to erase the remaining rally, leaving investors with few appealing equity choices and evoking the gloomy end of 2018.",
+              "topic_evidence": "The resolutely hawkish Federal Reserve and a relentless technology selloff",
+              "reason": "具体分析美联储鹰派立场与科技股抛售对年末行情的影响。",
+              "reason_en": "Analyzes how a hawkish Fed and technology selloff are weighing on year-end equity prospects.",
+              "score": 6.0
+            },
+            {
+              "url": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
+              "title": "大型基金在创纪录7.7万亿美元期权事件前撤离美股",
+              "summary": "Citadel Securities关注即将到来的大规模期权事件；策略师Scott Redler指出市场内部结构走弱，且一类买盘正在停滞。",
+              "title_en": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
+              "summary_en": "Citadel Securities is watching a major options event as strategist Scott Redler flags weakening market internals and a group of buyers that is stalling out.",
+              "topic_evidence": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
+              "reason": "提供期权事件临近时的资金动向和市场内部结构信号。",
+              "reason_en": "Offers signals on fund positioning and market internals ahead of a major options event.",
+              "score": 5.9
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-14/japan-sales-tax-cut-plan-approved-by-parliament-aiding-takaichi",
+              "title": "高市早苗承诺确保债市“信任”，销售税下调方案获通过",
+              "summary": "日本首相高市早苗表示，将确保明年债券发行规模不扰乱市场；此前议会批准对食品和饮料实施为期两年的销售税下调。",
+              "title_en": "Takaichi Vows to Ensure Bond Market ‘Trust’ as Sales Tax Passed",
+              "summary_en": "Japanese Prime Minister Sanae Takaichi pledged to keep next year’s bond issuance at a level that will not disturb markets, shortly after parliament approved a two-year sales tax cut on food and beverages.",
+              "topic_evidence": "next year’s bond issuance will be kept at a level that won’t disturb the markets",
+              "reason": "涉及日本债券发行纪律与销售税下调，兼具债市和财政政策信息。",
+              "reason_en": "Covers Japanese bond-issuance discipline and a sales-tax cut, combining bond-market and fiscal-policy news.",
+              "score": 5.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-14/data-center-insurers-weigh-catastrophe-bonds-to-offload-risks",
+              "title": "数据中心保险公司考虑用巨灾债券转移风险",
+              "summary": "保险公司正考虑发行巨灾债券，以转移数据中心相关风险并腾出承保能力；首笔交易最早可能在明年年中完成。",
+              "title_en": "Data Center Insurers Weigh Catastrophe Bonds to Offload Risks",
+              "summary_en": "Insurers are considering catastrophe bonds to offload data center risk and free up capacity for more projects, with a first transaction possible by the middle of next year.",
+              "topic_evidence": "Insurers are weighing up issuing catastrophe bonds to offload data center risk",
+              "reason": "报道保险资金如何通过巨灾债券为数据中心项目转移风险。",
+              "reason_en": "Explains how insurers may use catastrophe bonds to transfer data-center project risk.",
+              "score": 5.0
+            }
+          ]
+        },
+        {
+          "id": "macro-policy",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-14/fed-s-musalem-says-a-few-more-rate-hikes-needed-to-tame-prices",
+              "title": "美联储穆萨勒姆称仍需“几次”加息以压低物价",
+              "summary": "圣路易斯联储主席穆萨勒姆表示，当前利率仍在刺激经济，需要进一步加息，才能及时把通胀拉回美联储2%目标。",
+              "title_en": "Fed’s Musalem Says a ‘Few More’ Rate Hikes Needed to Tame Prices",
+              "summary_en": "St. Louis Fed President Alberto Musalem said interest rates are still stimulating the economy and more increases are needed to bring inflation back to the central bank’s 2% target in a timely manner.",
+              "topic_evidence": "interest rates are still stimulating the economy and more rate increases are necessary",
+              "reason": "直接反映美联储官员对利率路径和通胀目标的表态。",
+              "reason_en": "Directly captures a Federal Reserve official’s view on the rate path and inflation target.",
+              "score": 6.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/videos/2026-12-14/eight-ways-the-global-economy-could-be-upended-in-2027-video",
+              "title": "2027年可能颠覆全球经济的八种方式",
+              "summary": "彭博经济研究预计全球增速将从今年的3.3%降至明年的3.1%，并列出八项可能颠覆展望的风险，包括AI泡沫破裂或令全球经济蒸发1.7万亿美元。",
+              "title_en": "Eight Ways The Global Economy Could Be Upended In 2027",
+              "summary_en": "Bloomberg Economics forecasts global growth slowing to 3.1% next year from 3.3% this year and identifies eight risks, including an AI bubble burst that could wipe $1.7 trillion off the global economy.",
+              "topic_evidence": "forecasting a slowdown in global growth to 3.1% next year, from 3.3% this year",
+              "reason": "给出全球增长预测和可能颠覆市场的风险情景。",
+              "reason_en": "Provides a global growth forecast and scenario risks that could disrupt markets.",
+              "score": 6.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-14/canada-inflation-decelerates-to-2-4-as-gasoline-prices-fall",
+              "title": "加拿大11月通胀放缓至2.4%，汽油价格下跌",
+              "summary": "加拿大11月通胀放缓幅度超过预期，汽油价格环比下跌，年度物价压力回到加拿大央行目标区间。",
+              "title_en": "Canada Inflation Decelerates to 2.4% as Gasoline Prices Fall",
+              "summary_en": "Canadian inflation slowed more than expected in November as gasoline prices fell on the month, bringing annual price pressures back into the Bank of Canada’s target range.",
+              "topic_evidence": "Inflation slowed in Canada by more than expected in November as gasoline prices fell on the month",
+              "reason": "提供加拿大最新通胀数据及其对央行目标区间的影响。",
+              "reason_en": "Provides Canada’s latest inflation data and its implications for the central bank’s target range.",
+              "score": 3.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-14/china-plans-to-ease-foreign-borrowing-rules-to-support-economy",
+              "title": "中国拟放宽境外借款规则以支持经济",
+              "summary": "中国计划放宽跨境融资和投资限制，包括放松境外借款规则，以改善融资渠道并支持经济增长。",
+              "title_en": "China Plans to Ease Foreign Borrowing Rules to Support Economy",
+              "summary_en": "China plans to ease cross-border financing and investment, including relaxing foreign borrowing restrictions, to improve financing access and support the economy.",
+              "topic_evidence": "China plans to ease cross-border financing and investment, including relaxing foreign borrowing restrictions",
+              "reason": "直接报道中国跨境融资规则调整及稳增长意图。",
+              "reason_en": "Reports China’s cross-border financing rule changes and their growth-support aim.",
+              "score": 3.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-inflation-quickens-to-6-17-after-jumbo-rbi-hike",
+              "title": "印度11月CPI走高，进一步加息理由增强",
+              "summary": "印度11月通胀连续第二个月突破印度央行2%-6%容忍区间上限，强化了进一步收紧货币政策的理由。",
+              "title_en": "India’s Higher November CPI Cements Case for Further Hikes",
+              "summary_en": "India’s inflation breached the upper limit of the Reserve Bank of India’s 2%-6% tolerance band for a second consecutive month in November, reinforcing the case for further monetary tightening.",
+              "topic_evidence": "India’s inflation breached the upper limit of the Reserve Bank of India’s 2%-6% tolerance band",
+              "reason": "说明印度通胀超目标区间及货币政策含义。",
+              "reason_en": "Explains India’s above-band inflation and its monetary-policy implications.",
+              "score": 3.95
+            }
+          ]
+        },
+        {
+          "id": "wealth-regulation",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-14/hassett-says-no-criminal-probe-into-fed-s-cook-warren-weighs-in",
+              "title": "哈塞特称未对美联储理事库克展开刑事调查，沃伦发声",
+              "summary": "哈塞特表示未对美联储理事丽莎·库克展开刑事调查；白宫与库克律师就其抵押贷款合同指控交换信件，周一将举行相关程序，一名参议员称之为“作秀审判”。",
+              "title_en": "Hassett Says No Criminal Probe Into Fed’s Cook; Warren Weighs In",
+              "summary_en": "Hassett said there is no criminal probe into Fed Governor Lisa Cook; the White House and Cook’s attorney exchanged letters before a Monday proceeding over mortgage-contract allegations, which a senior Democratic senator called a “show trial.”",
+              "topic_evidence": "The White House and the attorney for Federal Reserve Governor Lisa Cook clashed in an exchange of letters",
+              "reason": "涉及美联储官员抵押贷款指控、白宫法律往来和监管程序，适合理财与监管版。",
+              "reason_en": "Covers mortgage-contract allegations involving a Fed governor, White House legal exchanges and oversight proceedings, fitting the wealth-and-regulation subsection.",
+              "score": 4.95
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "subsections": [
+        {
+          "id": "tech-opinion",
+          "articles": [
+            {
+              "url": "https://colo.to/vtv.html",
+              "title": "1994年，90 MHz奔腾处理器上实现30帧摄影级VR",
+              "summary": "Hacker News 指向一篇技术文章，称在1994年的90 MHz Pentium上以30 FPS实现摄影级VR；该帖获103分、14条评论。",
+              "title_en": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+              "summary_en": "A Hacker News-linked technical article describes achieving photographic VR at 30 FPS on a 90 MHz Pentium in 1994; the thread has 103 points and 14 comments.",
+              "topic_evidence": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+              "reason": "技术史与复古实现类博客，标题给出具体硬件与帧率结果，适合技术观点版。",
+              "reason_en": "A technical-history blog with a specific hardware and frame-rate result, fitting the tech opinion subsection.",
+              "score": 2.9
+            },
+            {
+              "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts",
+              "title": "迁移主机时务必清理旧 SPF 记录",
+              "summary": "一篇技术博客提醒，迁移网站主机后应清理遗留的 SPF 记录；该帖在 Hacker News 获130分、36条评论。",
+              "title_en": "Be sure to clean up your SPF records when moving hosts",
+              "summary_en": "A technical blog post warns that SPF records should be cleaned up when moving hosts; its Hacker News thread has 130 points and 36 comments.",
+              "topic_evidence": "Be sure to clean up your SPF records when moving hosts",
+              "reason": "针对主机迁移的 SPF 记录清理建议，属于开发者技术实践观点，信息具体。",
+              "reason_en": "Practical SPF-record cleanup advice for host migrations, making it a specific developer-oriented technical opinion.",
+              "score": 2.9
+            },
+            {
+              "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server",
+              "title": "新服务器上手的第一步",
+              "summary": "一篇博客文章讨论新服务器初始化时的首批操作；该帖在 Hacker News 获581分、276条评论。",
+              "title_en": "First steps on a new server",
+              "summary_en": "A blog post discusses first steps for setting up a new server; its Hacker News thread has 581 points and 276 comments.",
+              "topic_evidence": "First steps on a new server",
+              "reason": "服务器初始化实践类博客，HN 讨论活跃，属于技术操作观点。",
+              "reason_en": "A practical server-setup blog with an active HN thread, fitting technical opinion.",
+              "score": 2.9
+            },
+            {
+              "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot",
+              "title": "我用旧 Echo Dot 把家乡变成 144 平方公里开放世界",
+              "summary": "一篇项目博客讲述作者借助旧 Echo Dot 对话，将家乡构建为 144 平方公里开放世界；HN 获397分、156条评论。",
+              "title_en": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+              "summary_en": "A project blog describes building the author's hometown into a 144 km² open world through conversations with an old Echo Dot; the HN thread has 397 points and 156 comments.",
+              "topic_evidence": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+              "reason": "展示用旧语音设备与对话方式构建3D开放世界的项目，属于技术创作观点。",
+              "reason_en": "A project essay on using an old voice device and conversation to build a 3D open world, fitting tech opinion.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "business-society",
+          "articles": []
+        },
+        {
+          "id": "community-discussion",
+          "articles": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50880426",
+              "title": "Ask HN：2026年12月你在做什么项目？",
+              "summary": "Hacker News 月度社区讨论帖，邀请用户分享正在做的项目与近期好奇方向；帖文获334分、1091条评论。",
+              "title_en": "Ask HN: What are you working on? (December 2026)",
+              "summary_en": "A monthly Hacker News community thread inviting users to share current projects and recent curiosities; it has 334 points and 1,091 comments.",
+              "topic_evidence": "Ask HN: What are you working on? (December 2026)",
+              "reason": "典型 HN 社区开放讨论帖，评论量大，直接符合社区讨论版。",
+              "reason_en": "A classic open HN community thread with high comment volume, directly fitting community discussion.",
+              "score": 2.9
+            },
+            {
+              "url": "https://api-docs.deepseek.com/zh-cn/updates",
+              "title": "DeepSeek-v4.1-Flash-1214",
+              "summary": "Hacker News 讨论帖指向 DeepSeek 的 API 更新页面 DeepSeek-v4.1-Flash-1214；帖文获429分、199条评论。",
+              "title_en": "DeepSeek-v4.1-Flash-1214",
+              "summary_en": "A Hacker News thread links to DeepSeek's API update page for DeepSeek-v4.1-Flash-1214; the thread has 429 points and 199 comments.",
+              "topic_evidence": "DeepSeek-v4.1-Flash-1214",
+              "reason": "高热度 HN 讨论线程，围绕 DeepSeek 更新页面，作为社区讨论条目收录。",
+              "reason_en": "A high-engagement HN thread around DeepSeek's update page, included as a community-discussion item.",
+              "score": 2.9
+            },
+            {
+              "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network",
+              "title": "Google Fi 将 Verizon 增加为第二个 5G 网络",
+              "summary": "Hacker News 讨论帖指向 Google Fi 新增 Verizon 作为第二个 5G 网络的消息；帖文获259分、182条评论。",
+              "title_en": "Google Fi adds Verizon as a second 5G network",
+              "summary_en": "A Hacker News thread points to news that Google Fi is adding Verizon as a second 5G network; the thread has 259 points and 182 comments.",
+              "topic_evidence": "Google Fi adds Verizon as a second 5G network",
+              "reason": "围绕 Google Fi 新增 Verizon 5G 网络的 HN 讨论帖，评论活跃，归入社区讨论。",
+              "reason_en": "An active HN thread on Google Fi adding Verizon 5G, included under community discussion.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+      "original_title": "GPT-6.3 Astra",
+      "original_summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notably for OpenAI subscribers and API users: We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date. A 3x usage boost is a really big deal. I expect I'll be getting a whole lot done with the new Astra over the next few weeks. The model is also multi-modal beyond just image inputs. From the new model page : In the Responses API, you can send audio directly, use the video understanding tool to inspect a recording, or use persistent reasoning to let Astra work toward a goal across multiple tool calls. Video understanding is tool-based: you either upload the video to OpenAI first, or you implement your own client-side execution of their new video_read_call tool which then requests e.g. 2fps 768x432 frames from 1-3s and expects you to return four base64-encoded frame images plus the encoded audio/wav audio data. That persistent reasoning mode lets you run really long prompts - you can send the following JSON to the Responses API to give the model up to 24 hours to come to a conclusion: reasoning={\"experimental\": {\"persistent\": {\"deadline\": \"24h\"}}} I ran some pelicans at low, medium, high, xhigh, and max. Here's xhigh and max: I really like the illustration style here ( previous OpenAI models for comparison ). The max pelican messed up the layers a tiny bit - the rear leg and pedal appear in front of the back wheel. Still, a really good effort. Meanwhile, Twitter is filling up with all sorts of impressive examples of 3D scenes created using the new Astra. My favorite so far is this recreated video of the Sutro Baths in San Francisco, manifested by Sharif Shameem. Via Hacker News Tags: ai , openai , generative-ai , llms , pelican-riding-a-bicycle , llm-release , gpt",
+      "topic_evidence": "GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "ai",
+        "llm",
+        "model",
+        "openai"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.17463",
+      "original_title": "When Should Agents Build Reusable Tools?",
+      "original_summary": "arXiv:2612.17463v1 Announce Type: new Abstract: Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off. We study when an online agent should build a new tool rather than patch the current task or reuse an existing one, under uncertain task recurrence and stochastic tool quality. We formulate this as cost-sensitive capability acquisition and develop Demand-Sensitive Acquisition (DSA), a controller that combines recurrence estimates with uncertainty in current success, durable admission, and future reuse. In a separable model where each tool serves one recurring task type, we derive the exact finite-horizon optimal policy and decompose the cost gap of building when a task type first appears; on an executable API-migration benchmark with 108 LLM-generated candidates, DSA lowers modeled cost by 6.7% over 200 heavy-tailed task sequences, relative to a pattern-level baseline that builds when each pattern first appears. These results frame agent self-improvement as a sequential investment problem over reusable capabilities.",
+      "topic_evidence": "when an online agent should build a new tool rather than patch the current task or reuse an existing one",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "llm",
+        "model",
+        "agent"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.17495",
+      "original_title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+      "original_summary": "arXiv:2612.17495v1 Announce Type: new Abstract: Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in each environment. As a result, these environments are far simpler than the real services they imitate. To close this gap, we propose scaling world complexity, which raises two challenges. First, source documentation such as API references describes a service's interface rather than its world. Second, complex worlds call for a synthesis pipeline tailored to each service. To address them, we present MetaEnv, in which a meta-agent (1) infers the state and rules the source documentation leaves implicit and (2) designs and orchestrates a pipeline of LLM subagents tailored to each service. With MetaEnv, we build 779 environments that keep as much state as the largest prior environments and enforce 3.6 times more rules and 8.2 times more rules that depend on other types of records than prior work on average. Across three LLM backbones, agents trained with MetaEnv outperform those trained on the strongest prior synthesis method by at least 11.4 points on average across four stateful tool-use benchmarks. Analyses show that both components of MetaEnv raise world complexity and that higher complexity yields stronger agents, identifying it as an overlooked axis for scaling environment synthesis.",
+      "topic_evidence": "overlooks world complexity, the amount of state and rules in each environment",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "llm",
+        "model",
+        "agent"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.17604",
+      "original_title": "Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss",
+      "original_summary": "arXiv:2612.17604v1 Announce Type: new Abstract: Sparse mixture-of-experts (MoE) language models can lose functional use of entire lower-layer routed-expert banks during pretraining behind smooth loss curves and balanced steady-state routing---a failure mode we call silent expert death. Observing that these collapsed early layers receive severely weakened learning signals after a brief initial window, we introduce Language Modeling Loss as an Auxiliary Loss (LLAL), which attaches a temporary next-token prediction loss---reusing the primary output head---to the first MoE layer at the start of training and removes it entirely thereafter. Adding less than 0.4% extra training FLOPs at scale and zero permanent parameters or inference cost, LLAL yields a $1.20\\times$ improvement in computation efficiency according to our fitted scaling law, consistently improves downstream accuracy up to 180B parameters, and also significantly improves router load balance without targeting routing directly. We trace both silent expert death and LLAL's effectiveness to attention starvation coupled with Pre-Norm gradient dilution---a mechanism confirmed by sublayer gradient dissections and temporary narrow sliding-window attention probes.",
+      "topic_evidence": "can lose functional use of entire lower-layer routed-expert banks during pretraining",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "model",
+        "inference"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.17451",
+      "original_title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "original_summary": "arXiv:2612.17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces. The action dictionary, number of skills, are specified in advance; skill decompositions and partial orders are inferred. Each skill instance tracks the validity of action outputs, modelling repetition and repair without adding cycles to its shared graph. Semi-Markov dynamic programming sums exactly over admissible segmentations and skill assignments to evaluate structural proposals. Experiments on synthetic data show improved recovery and prediction in the completed runs. On coverage-controlled TaskBench simulations, RPOS predicts unseen valid action orderings better than the tested total-order and sequence models. On $\\tau$ 3-Retail, RPOS learns an explicit library of partial-order skills and transitions between them, making within-skill precedence relations and between-skill transitions transparent. Finally, on 120 paired synthetic Retail tasks, an executor combining the learned library before evaluation reduces online token use by 86.97% relative to a stepwise agent while meeting a prespecified non-inferiority margin for strict task success.",
+      "topic_evidence": "jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "model",
+        "agent"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "original_title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "original_summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "topic_evidence": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "safety"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "original_title": "Claude users’ biggest request is AI safety",
+      "original_summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "topic_evidence": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "safety"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "original_title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "original_summary": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it prospectively to three further pilots and a fixed-seed, heuristic-stratified extension of 40 anchor declarations. The audit examines statement, assumption, definitional, bridge, and use fidelity. All 45 cases in the frozen primary record were below severity 2. Among the 40 extension cases, 33 were N/0 and seven received historical severity 1, mostly for legibility, provenance, or interface presentation rather than established semantic mismatch. Claude reassessed ten extension cases with primary classifications withheld but semantic contracts shared; Google Gemini then reassessed the same ten with both earlier label sets withheld. At the severity-2 threshold, primary-Claude agreement was 9/10, primary-Gemini 10/10, Claude-Gemini 9/10, and all three agreed in 9/10 cases. Audit 12 was the sole threshold disagreement: the primary audit and Gemini rated an unused absolute-irreducibility premise A/1, whereas Claude rated it A/2. No workflow identified a severity-3-or-4 discrepancy. The cross-provider reassessment reduces one organisational-independence concern but remains contract-shared and author-supervised rather than independent human replication. Gemini's treatment of historical severity-1 representation/provenance cases supports separating auxiliary legibility and provenance observations from semantic severity. This methodological case study has no independently fixed material-positive control, so we report case-level calibration rather than prevalence, sensitivity, or false-negative rates.",
+      "topic_evidence": "semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.17446",
+      "original_title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "original_summary": "arXiv:2612.17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technology is to validate mathematical proofs by AI. In this paper, we consider the corresponding problem of certifying statistical inference by AI. We focus on testing a parameter (or regression contrast) under the linear model. We propose a statistical protocol, proof-carrying hypothesis testing, in which an AI produces a test with a formal proof of validity against the specific null hypothesis, design matrix, and assumption class set by the scientist, who withholds the data. An important aspect of the design of the protocol is to confront major tensions and statistical paradoxes which are pertinent to this hypothesis testing problem, namely the Bahadur-Savage theorem, Lindley's paradox, and the notion that \"all models are wrong\". We demonstrate the protocol on thirteen datasets across science, policy, medicine and AI, with finite-sample p-values and e-values derived and machine-checked by AI, finding strong evidence in several cases under declared variance and error bounds. At those sample sizes, asymptotic p-values based on the CLT cannot be supported without further assumptions.",
+      "topic_evidence": "certified statistical inference by AI",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "paper",
+        "dataset",
+        "policy"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.17588",
+      "original_title": "The Agreement Trap in Human-AI Decision-Making",
+      "original_summary": "arXiv:2612.17588v1 Announce Type: new Abstract: In many high-volume selection settings, firms use a two-stage pipeline where an algorithmic screener shortlists candidates before a human expert evaluates the shortlisted candidates and makes the final selection. In these settings, the screener is often trained to reproduce expert decisions and evaluated based on how closely it agrees with the expert. The logic is that if the expert is known to be a good judge of candidate quality, then higher agreement between the screener and the expert must be helpful, or at least not harmful, to the overall selection quality. We show that when there is excessive agreement between the screener and the expert, the screener can be detrimental to the overall selection quality compared to random shortlisting, even when both the screener and the expert can predict candidate quality well on their own. Using an analytical model of a two-stage pipeline, we characterize the critical agreement threshold above which the screener can lower the expected quality of the selected pool compared to random shortlisting. We illustrate the model using recruiter and hiring manager decisions from approximately 799,000 application records across 3,608 job postings. Under a conservative prior on stage accuracy, the estimated probability that screening lowers the expected quality of selected applicants relative to random shortlisting averages 26% across the 355 held-out postings in our analysis. We discuss how common human-AI design choices such as training on proxy targets, feature overlap, and anchoring can create excess agreement and provide practical guidelines for monitoring and auditing screener performance.",
+      "topic_evidence": "algorithmic screener shortlists candidates before a human expert evaluates the shortlisted candidates",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+      "original_title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "original_summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents",
+      "topic_evidence": "shot-scraper video uses a YAML format to describe a sequence of actions",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "actions",
+        "cli",
+        "tool"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+      "original_title": "datasette-auth-atproto 0.1",
+      "original_summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that there's no setup required . If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done. Tags: bluesky , datasette , openai",
+      "topic_evidence": "It lets you sign in to any Datasette instance using a Bluesky account",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "github",
+        "release"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
+      "original_title": "datasette-graphql 3.2a0",
+      "original_summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+      "topic_evidence": "Optional integration with Datasette Agent",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "tool",
+        "release"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid",
+      "original_title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "original_summary": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/ Comments URL: https://news.ycombinator.com/item?id=50888574 Points: 599 # Comments: 81",
+      "topic_evidence": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "github",
+        "open source"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "original_title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "original_summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641 Comments URL: https://news.ycombinator.com/item?id=50888073 Points: 157 # Comments: 82",
+      "topic_evidence": "287 GB written in ~3.5h for a 25 MB background task log",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://gravitylinux.org/blog/m4-release",
+      "original_title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "original_summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 622 # Comments: 298",
+      "topic_evidence": "Linux for M4 Macs with Vulkan 1.4",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "linux"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "chips-hardware",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+      "original_title": "Tiny wires that outperform copper could revolutionize computer chips",
+      "original_summary": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips.",
+      "topic_evidence": "niobium phosphide becomes better at conducting electricity as it shrinks",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "chip"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+      "original_title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+      "original_summary": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of years of cosmic history.",
+      "topic_evidence": "streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "star",
+        "stars",
+        "astronomers",
+        "space",
+        "nasa"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
+      "original_title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
+      "original_summary": "NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity. By tracking stars that rhythmically brighten and dim, Roman could help astronomers measure the universe with greater precision and unlock secrets of its early history.",
+      "topic_evidence": "more than 10 million stars in a neighboring galaxy",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "star",
+        "stars",
+        "astronomers",
+        "space",
+        "nasa"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+      "original_title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+      "original_summary": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and better-known Planet Nine hypothesis.",
+      "topic_evidence": "this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+      "original_title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+      "original_summary": "A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient galaxies, and remarkable distortions of light caused by gravity. The single snapshot showcases Roman’s extraordinary ability to uncover hidden cosmic structures and investigate some of the universe’s greatest mysteries.",
+      "topic_evidence": "thousands of galaxies spanning billions of light-years",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "space",
+        "nasa"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+      "original_title": "Diamonds aren’t forever at eight times the speed of sound",
+      "original_summary": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected behavior could inspire a new generation of protective materials capable of withstanding extreme conditions.",
+      "topic_evidence": "portions of the diamond converted into graphite",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "scientists",
+        "material"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+      "original_title": "A forgotten part of the female body may hold clues to infertility and cancer",
+      "original_summary": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for fertility and cancer research.",
+      "topic_evidence": "unexpected role for a long-forgotten ovarian structure",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "scientists",
+        "research",
+        "biology"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+      "original_title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+      "original_summary": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists closer to confirming a long-sought prediction.",
+      "topic_evidence": "strongest evidence yet for an exceptionally rare Higgs boson decay",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "scientists",
+        "physics"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075400.htm",
+      "original_title": "Widely used osteoarthritis drug just failed its biggest clinical test yet",
+      "original_summary": "A widely prescribed osteoarthritis drug has failed a major clinical test, providing no meaningful improvement in knee pain, physical function, or joint inflammation. The unexpected findings have sent researchers back to the drawing board in their search for more effective treatments.",
+      "topic_evidence": "failed a major clinical test, providing no meaningful improvement in knee pain",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "researchers"
+      ]
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/workout-notes-gym-tracker-log",
+      "original_title": "Workout Notes: Gym Tracker Log",
+      "original_summary": "A convenient workout log. Can talk you through your routine. Discussion | Link",
+      "topic_evidence": "A convenient workout log. Can talk you through your routine.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/searchlight-3",
+      "original_title": "Searchlight",
+      "original_summary": "Search Mac apps, files and your Codex and Claude threads Discussion | Link",
+      "topic_evidence": "Search Mac apps, files and your Codex and Claude threads",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/doc2doodle",
+      "original_title": "Doc2Doodle",
+      "original_summary": "Turn any document into an AI explainer video in minutes Discussion | Link",
+      "topic_evidence": "Turn any document into an AI explainer video in minutes",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+      "original_summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
+      "topic_evidence": "Russia likely to step up hybrid warfare against Europe",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "europe"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "original_summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "topic_evidence": "world's second-deadliest conflict nation after Ukraine",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+      "original_title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+      "original_summary": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
+      "topic_evidence": "Israel's new government launches Oct. 7 inquiry",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "attack",
+        "attacks"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "original_title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+      "original_summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
+      "topic_evidence": "Six soldiers killed and nine injured in drone attacks in Colombia",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "attack",
+        "attacks"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
+      "original_title": "LIVE: Trump hosts world leaders near Miami for G20 summit",
+      "original_summary": "The US president is preparing to welcome some of the world's most powerful leaders at his Florida golf resort.",
+      "topic_evidence": "Trump hosts world leaders near Miami for G20 summit",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Trump to host new Israeli PM in Florida next week",
+      "original_summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+      "topic_evidence": "Trump to host new Israeli PM in Florida next week",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+      "original_title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+      "original_summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation. Organised groups known locally as “goons” have unleashed chaos at political rallies and anti-government protests across the country in recent years. Disruption is expected to increase in the run-up to elections in August. Continue reading...",
+      "topic_evidence": "gangs using TikTok to advertise services to Kenyan politicians",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "elections",
+        "election",
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Burnham says he will call out Putin if he joins G20 via video",
+      "original_summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "topic_evidence": "Burnham says he will call out Putin if he joins G20 via video",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "prime minister"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+      "original_title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+      "original_summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbouring Kenya. Continue reading...",
+      "topic_evidence": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "international"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza?traffic_source=rss",
+      "original_title": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
+      "original_summary": "Engineers at Gaza's al-Shifa Hospital dismantle damaged machines to keep essential medical equipment running.",
+      "topic_evidence": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+      "original_title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+      "original_summary": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state broadcaster CCTV showed rescue workers searching through collapsed buildings in snowy weather in mountainous rural areas of Gansu province. Continue reading...",
+      "topic_evidence": "earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Race to find survivors as dozens feared trapped in India coal mine",
+      "original_summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "topic_evidence": "dozens feared trapped in India coal mine",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748565.shtml",
+      "original_title": "时政新闻眼丨G20迈阿密峰会外交启幕，习近平首日会晤三位欧洲政要",
+      "original_summary": "时近年终岁尾，大国外交再启新程。当地时间12月13日，国家主席习近平抵达美国迈阿密，出席即将在这里举行的二十国集团领导人第二十一次峰会。",
+      "topic_evidence": "习近平首日会晤三位欧洲政要",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "时政"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748664.shtml",
+      "original_title": "于立军，已任中央统战部副部长，全国工商联党组书记（正部长级）",
+      "original_summary": "据中央统战部官网显示，于立军已任中央统战部副部长、全国工商联党组书记(正部长级)。",
+      "topic_evidence": "于立军已任中央统战部副部长、全国工商联党组书记(正部长级)",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748658.shtml",
+      "original_title": "2026年边疆民族地区建设铸牢中华民族共同体意识示范区论坛在南宁举办",
+      "original_summary": "中新网南宁12月14日电(俞靖 林浩 韦佳秀)2026年边疆民族地区建设铸牢中华民族共同体意识示范区论坛14日在广西南宁举办，各界专家齐聚，共探示范区建设新路径。",
+      "topic_evidence": "2026年边疆民族地区建设铸牢中华民族共同体意识示范区论坛14日在广西南宁举办",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748632.shtml",
+      "original_title": "外籍人士走进义乌感受治理活力",
+      "original_summary": "中新网义乌12月14日电(鲍梦妮)12月14日，中国外交部主办的第三期经济、社会及文化权利人才研修班走进浙江义乌。来自亚洲、非洲、拉丁美洲、大洋洲等近50个国家的代表，以及联合国人权高专办官员、联合国人权机制专家在实地走访中，亲身感受中国基层治理与乡村振兴成效。",
+      "topic_evidence": "中国外交部主办的第三期经济、社会及文化权利人才研修班走进浙江义乌",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "外交部"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748642.shtml",
+      "original_title": "新疆科研团队取得重度盐碱地造林新突破",
+      "original_summary": "中新社乌鲁木齐12月14日电 (胡嘉琛)记者14日从中国科学院新疆生态与地理研究所获悉，该所徐海量研究员团队在土壤含盐量200克/千克、灌溉水矿化度16克/升的双重高盐条件下实现生态造林，打破国内外生态修复土壤含盐阈值极限。",
+      "topic_evidence": "在土壤含盐量200克/千克、灌溉水矿化度16克/升的双重高盐条件下实现生态造林",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748590.shtml",
+      "original_title": "美智库：中国生物技术加速崛起 推动经济转型升级",
+      "original_summary": "全球媒体聚焦｜美智库：中国生物技术加速崛起 推动经济转型升级",
+      "topic_evidence": "美智库：中国生物技术加速崛起 推动经济转型升级",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748633.shtml",
+      "original_title": "从收费岗亭到复合窗口 浙江台州高速服务提质增效",
+      "original_summary": "中新网台州12月14日电(蓝伊旎 朱丹 李琴)今年以来，浙江交通集团高速公路台州管理中心(以下简称“台州管理中心”)逐步推动服务转型，让收费站不再只是收卡放行的岗亭，而是成为集业务处置、便民帮扶、文旅引导于一体的复合型服务窗口。从寒风中递上的一盘热饺子，到景区门口的手绘导览图，从站区里的公益义诊，到标准化处置的每一次应答，服务转型的成效正落在一件件可感可及的小事里。",
+      "topic_evidence": "集业务处置、便民帮扶、文旅引导于一体的复合型服务窗口",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748605.shtml",
+      "original_title": "受冷空气影响 浙江沿海80条水上客运航线停航",
+      "original_summary": "中新网杭州12月14日电(记者 王逸飞)14日，受冷空气影响，浙江沿海出现大风天气，水上客运受到直接影响。记者从浙江海事局获悉，截至当日17时，浙江水上客运航线停航80条，海岛旅游、岛际通勤及民众水上出行受到限制。",
+      "topic_evidence": "截至当日17时，浙江水上客运航线停航80条",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748646.shtml",
+      "original_title": "会宁5.8级地震致甘肃60人遇难 共救治伤员142人",
+      "original_summary": "中新网甘肃会宁12月14日电 (记者 闫姣 高莹)甘肃省政府新闻办12月14日20时许在甘肃白银市会宁县老君坡镇召开会宁5.8级地震新闻发布会介绍，截至14日18时，地震共造成甘肃60人遇难，共救治伤员142人。",
+      "topic_evidence": "截至14日18时，地震共造成甘肃60人遇难，共救治伤员142人",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748639.shtml",
+      "original_title": "广西法检“两长”同庭履职常态化 持续深化司法公开",
+      "original_summary": "中新网柳州12月14日电(魏素娟 林浩)12月14日，广西壮族自治区高级人民法院院长、二级大法官黄海龙担任审判长，在柳州市中级人民法院开庭审理罗某故意杀人上诉案，广西壮族自治区人民检察院检察长、二级大检察官杨正根出庭履行职务。",
+      "topic_evidence": "广西壮族自治区高级人民法院院长、二级大法官黄海龙担任审判长",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748647.shtml",
+      "original_title": "青海省海北州：超六成监测点位记录到雪豹活动",
+      "original_summary": "中新社西宁12月14日电 (记者 潘雨洁)记者14日从祁连山国家公园青海省管理局获悉，该局联合北京大学共同开展的青海省海北藏族自治州雪豹种群监测和栖息地评估工作完成首轮数据回收，227个有效位点中有143个记录到雪豹活动画面，位点记录率63%。",
+      "topic_evidence": "227个有效位点中有143个记录到雪豹活动画面，位点记录率63%",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748606.shtml",
+      "original_title": "闻震而动迎雪作战 宁夏各机场保障抗震救灾空中通道畅通",
+      "original_summary": "中新网银川12月14日电 (记者 李佩珊)12月14日5时13分，甘肃白银市会宁县发生5.8级地震，宁夏多地有明显震感，自治区同步启动地震灾害四级应急响应。面对突发震情叠加持续降雪的双重考验，宁夏机场公司迅速启动地震灾害Ⅳ级应急响应，统筹各地机场力量，扎实开展隐患排查、道面除冰雪、应急运输保障等工作，全力守护空中通道安全畅通。",
+      "topic_evidence": "宁夏机场公司迅速启动地震灾害Ⅳ级应急响应",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
+      "original_title": "US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap",
+      "original_summary": "A recovery in US stocks held up in cautious trading at the start of another week stacked with tests for riskier assets.",
+      "topic_evidence": "US Stock Futures Rise as Fragile Recovery Holds",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "market",
+        "markets",
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/this-looks-worryingly-like-the-gloomy-end-to-2018-taking-stock",
+      "original_title": "This Stock Market Looks Worryingly Like the Gloomy End to 2018",
+      "original_summary": "The resolutely hawkish Federal Reserve and a relentless technology selloff are threatening to undo what’s left of the rally and leave investors with few appealing equity choices.",
+      "topic_evidence": "The resolutely hawkish Federal Reserve and a relentless technology selloff",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "market",
+        "stock"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
+      "original_title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
+      "original_summary": "Citadel Securities is watching out for a major options event as strategist Scott Redler points to weakening market internals and one group of buyers that is stalling out.",
+      "topic_evidence": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "market",
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/japan-sales-tax-cut-plan-approved-by-parliament-aiding-takaichi",
+      "original_title": "Takaichi Vows to Ensure Bond Market ‘Trust’ as Sales Tax Passed",
+      "original_summary": "Japanese Prime Minister Sanae Takaichi said she’ll make sure next year’s bond issuance will be kept at a level that won’t disturb the markets, shortly after parliament approved a two-year sales tax cut on food and beverages.",
+      "topic_evidence": "next year’s bond issuance will be kept at a level that won’t disturb the markets",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "market",
+        "markets",
+        "bond"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/data-center-insurers-weigh-catastrophe-bonds-to-offload-risks",
+      "original_title": "Data Center Insurers Weigh Catastrophe Bonds to Offload Risks",
+      "original_summary": "Insurers are weighing up issuing catastrophe bonds to offload data center risk in a bid to create capacity to cover more projects, with the first transaction possible by the middle of next year.",
+      "topic_evidence": "Insurers are weighing up issuing catastrophe bonds to offload data center risk",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "bond",
+        "bonds"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/fed-s-musalem-says-a-few-more-rate-hikes-needed-to-tame-prices",
+      "original_title": "Fed’s Musalem Says a ‘Few More’ Rate Hikes Needed to Tame Prices",
+      "original_summary": "Federal Reserve Bank of St. Louis President Alberto Musalem said interest rates are still stimulating the economy and more rate increases are necessary to bring inflation back to the central bank’s 2% target in a timely manner.",
+      "topic_evidence": "interest rates are still stimulating the economy and more rate increases are necessary",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "economy",
+        "inflation",
+        "fed",
+        "federal reserve",
+        "rates",
+        "central bank"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/eight-ways-the-global-economy-could-be-upended-in-2027-video",
+      "original_title": "Eight Ways The Global Economy Could Be Upended In 2027",
+      "original_summary": "Bloomberg Economics is forecasting a slowdown in global growth to 3.1% next year, from 3.3% this year. But its economists have identified eight risks that could upend that outlook in 2027. They include the bursting of the AI bubble, which could wipe $1.7 trillion off the global economy. A conflict over Taiwan and a wave of AI-powered cyberattacks could also disrupt the world economy. There are potential upsides though, including a slump in oil prices that could help bring down inflation. Jamie Rush is Director of Global Economics at Bloomberg Economics. He joined Stephen Carroll and Rachel Evens to discuss. (Source: Bloomberg)",
+      "topic_evidence": "forecasting a slowdown in global growth to 3.1% next year, from 3.3% this year",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "economy",
+        "economics",
+        "inflation"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/canada-inflation-decelerates-to-2-4-as-gasoline-prices-fall",
+      "original_title": "Canada Inflation Decelerates to 2.4% as Gasoline Prices Fall",
+      "original_summary": "Inflation slowed in Canada by more than expected in November as gasoline prices fell on the month, bringing yearly price pressures into the Bank of Canada’s target range.",
+      "topic_evidence": "Inflation slowed in Canada by more than expected in November as gasoline prices fell on the month",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "inflation"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/china-plans-to-ease-foreign-borrowing-rules-to-support-economy",
+      "original_title": "China Plans to Ease Foreign Borrowing Rules to Support Economy",
+      "original_summary": "China plans to ease cross-border financing and investment, including relaxing foreign borrowing restrictions, as Beijing seeks to improve financing access and support the economy.",
+      "topic_evidence": "China plans to ease cross-border financing and investment, including relaxing foreign borrowing restrictions",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "economy"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-inflation-quickens-to-6-17-after-jumbo-rbi-hike",
+      "original_title": "India’s Higher November CPI Cements Case for Further Hikes",
+      "original_summary": "India’s inflation breached the upper limit of the Reserve Bank of India’s 2%-6% tolerance band for a second consecutive month in November, reinforcing the case for further monetary tightening.",
+      "topic_evidence": "India’s inflation breached the upper limit of the Reserve Bank of India’s 2%-6% tolerance band",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "inflation"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/hassett-says-no-criminal-probe-into-fed-s-cook-warren-weighs-in",
+      "original_title": "Hassett Says No Criminal Probe Into Fed’s Cook; Warren Weighs In",
+      "original_summary": "The White House and the attorney for Federal Reserve Governor Lisa Cook clashed in an exchange of letters ahead of a Monday proceeding tied to allegations over her mortgage contracts — in what a senior Democratic senator dubbed a “show trial.”",
+      "topic_evidence": "The White House and the attorney for Federal Reserve Governor Lisa Cook clashed in an exchange of letters",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://colo.to/vtv.html",
+      "original_title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "original_summary": "Article URL: https://colo.to/vtv.html Comments URL: https://news.ycombinator.com/item?id=50883499 Points: 103 # Comments: 14",
+      "topic_evidence": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts",
+      "original_title": "Be sure to clean up your SPF records when moving hosts",
+      "original_summary": "Article URL: https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/ Comments URL: https://news.ycombinator.com/item?id=50883376 Points: 130 # Comments: 36",
+      "topic_evidence": "Be sure to clean up your SPF records when moving hosts",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server",
+      "original_title": "First steps on a new server",
+      "original_summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 581 # Comments: 276",
+      "topic_evidence": "First steps on a new server",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot",
+      "original_title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "original_summary": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 397 # Comments: 156",
+      "topic_evidence": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://news.ycombinator.com/item?id=50880426",
+      "original_title": "Ask HN: What are you working on? (December 2026)",
+      "original_summary": "What are you working on? What have you been curious about lately? Comments URL: https://news.ycombinator.com/item?id=50880426 Points: 334 # Comments: 1091",
+      "topic_evidence": "Ask HN: What are you working on? (December 2026)",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates",
+      "original_title": "",
+      "original_summary": "",
+      "topic_evidence": "",
+      "status": "rejected",
+      "reason": "missing concrete Chinese title or summary",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network",
+      "original_title": "Google Fi adds Verizon as a second 5G network",
+      "original_summary": "https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n... https://arstechnica.com/google/2026/11/google-fi-adds-suppor... Comments URL: https://news.ycombinator.com/item?id=50879762 Points: 259 # Comments: 182",
+      "topic_evidence": "Google Fi adds Verizon as a second 5G network",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    }
+  ],
+  "topic_review": [
+    {
+      "id": "ai-tech/ai-research-governance/https://arxiv.org/abs/2612.17398",
+      "section": "AI 与大模型",
+      "subsection": "研究与治理",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "original_title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "original_summary": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it prospectively to three further pilots and a fixed-seed, heuristic-stratified extension of 40 anchor declarations. The audit examines statement, assumption, definitional, bridge, and use fidelity. All 45 cases in the frozen primary record were below severity 2. Among the 40 extension cases, 33 were N/0 and seven received historical severity 1, mostly for legibility, provenance, or interface presentation rather than established semantic mismatch. Claude reassessed ten extension cases with primary classifications withheld but semantic contracts shared; Google Gemini then reassessed the same ten with both earlier label sets withheld. At the severity-2 threshold, primary-Claude agreement was 9/10, primary-Gemini 10/10, Claude-Gemini 9/10, and all three agreed in 9/10 cases. Audit 12 was the sole threshold disagreement: the primary audit and Gemini rated an unused absolute-irreducibility premise A/1, whereas Claude rated it A/2. No workflow identified a severity-3-or-4 discrepancy. The cross-provider reassessment reduces one organisational-independence concern but remains contract-shared and author-supervised rather than independent human replication. Gemini's treatment of historical severity-1 representation/provenance cases supports separating auxiliary legibility and provenance observations from semantic severity. This methodological case study has no independently fixed material-positive control, so we report case-level calibration rather than prevalence, sensitivity, or false-negative rates.",
+      "topic_evidence": "semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem",
+      "approved": true,
+      "evidence": "semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem",
+      "reason": "主事件是对 Anthropic 以 Lean 形式化费马大定理所生成声明的语义保真审计，涉及自主形式化系统的研究评估与治理，直接对应 AI 与大模型/研究与治理。"
+    },
+    {
+      "id": "ai-tech/ai-research-governance/https://arxiv.org/abs/2612.17588",
+      "section": "AI 与大模型",
+      "subsection": "研究与治理",
+      "url": "https://arxiv.org/abs/2612.17588",
+      "original_title": "The Agreement Trap in Human-AI Decision-Making",
+      "original_summary": "arXiv:2612.17588v1 Announce Type: new Abstract: In many high-volume selection settings, firms use a two-stage pipeline where an algorithmic screener shortlists candidates before a human expert evaluates the shortlisted candidates and makes the final selection. In these settings, the screener is often trained to reproduce expert decisions and evaluated based on how closely it agrees with the expert. The logic is that if the expert is known to be a good judge of candidate quality, then higher agreement between the screener and the expert must be helpful, or at least not harmful, to the overall selection quality. We show that when there is excessive agreement between the screener and the expert, the screener can be detrimental to the overall selection quality compared to random shortlisting, even when both the screener and the expert can predict candidate quality well on their own. Using an analytical model of a two-stage pipeline, we characterize the critical agreement threshold above which the screener can lower the expected quality of the selected pool compared to random shortlisting. We illustrate the model using recruiter and hiring manager decisions from approximately 799,000 application records across 3,608 job postings. Under a conservative prior on stage accuracy, the estimated probability that screening lowers the expected quality of selected applicants relative to random shortlisting averages 26% across the 355 held-out postings in our analysis. We discuss how common human-AI design choices such as training on proxy targets, feature overlap, and anchoring can create excess agreement and provide practical guidelines for monitoring and auditing screener performance.",
+      "topic_evidence": "algorithmic screener shortlists candidates before a human expert evaluates the shortlisted candidates",
+      "approved": true,
+      "evidence": "algorithmic screener shortlists candidates before a human expert evaluates the shortlisted candidates",
+      "reason": "论文分析两阶段人机筛选中的过度一致问题及其对筛选质量的影响，并提出监控与审计建议，属于人机决策研究与算法治理。"
+    },
+    {
+      "id": "developer/infra-data/https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "section": "开发与编程",
+      "subsection": "基础设施与数据",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "original_title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "original_summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641 Comments URL: https://news.ycombinator.com/item?id=50888073 Points: 157 # Comments: 82",
+      "topic_evidence": "287 GB written in ~3.5h for a 25 MB background task log",
+      "approved": true,
+      "evidence": "287 GB written in ~3.5h for a 25 MB background task log",
+      "reason": "主事件是 CLI 后台任务日志异常写入造成巨量磁盘 I/O，直接属于开发工具的基础设施与数据问题。"
+    },
+    {
+      "id": "science-tech/space-energy-robotics/https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+      "section": "科技与科学",
+      "subsection": "航天能源与机器人",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+      "original_title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+      "original_summary": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and better-known Planet Nine hypothesis.",
+      "topic_evidence": "this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune",
+      "approved": true,
+      "evidence": "this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune",
+      "reason": "主事件是通过计算机模拟提出太阳系边缘假想行星以解释海王星外天体轨道，属于空间科学/航天领域。"
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/workout-notes-gym-tracker-log",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/workout-notes-gym-tracker-log",
+      "original_title": "Workout Notes: Gym Tracker Log",
+      "original_summary": "A convenient workout log. Can talk you through your routine. Discussion | Link",
+      "topic_evidence": "A convenient workout log. Can talk you through your routine.",
+      "approved": true,
+      "evidence": "A convenient workout log. Can talk you through your routine.",
+      "reason": "原文明确描述一款健身记录产品及其语音引导训练功能，属于具体新产品。"
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/searchlight-3",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/searchlight-3",
+      "original_title": "Searchlight",
+      "original_summary": "Search Mac apps, files and your Codex and Claude threads Discussion | Link",
+      "topic_evidence": "Search Mac apps, files and your Codex and Claude threads",
+      "approved": true,
+      "evidence": "Search Mac apps, files and your Codex and Claude threads",
+      "reason": "原文描述一款可搜索 Mac 应用、文件及 Codex/Claude 线程的具体产品，属于新产品与增长。"
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/doc2doodle",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/doc2doodle",
+      "original_title": "Doc2Doodle",
+      "original_summary": "Turn any document into an AI explainer video in minutes Discussion | Link",
+      "topic_evidence": "Turn any document into an AI explainer video in minutes",
+      "approved": true,
+      "evidence": "Turn any document into an AI explainer video in minutes",
+      "reason": "原文描述一款可将任意文档转成 AI 讲解视频的具体产品，属于新产品。"
+    },
+    {
+      "id": "world/geopolitics/https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "地缘与安全",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "original_summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "topic_evidence": "world's second-deadliest conflict nation after Ukraine",
+      "approved": true,
+      "evidence": "world's second-deadliest conflict nation after Ukraine",
+      "reason": "报道尼日利亚冲突致死规模及选前安全担忧，直接属于地缘与安全。"
+    },
+    {
+      "id": "world/government-policy/https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
+      "section": "国际事务",
+      "subsection": "政府与政策",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
+      "original_title": "LIVE: Trump hosts world leaders near Miami for G20 summit",
+      "original_summary": "The US president is preparing to welcome some of the world's most powerful leaders at his Florida golf resort.",
+      "topic_evidence": "Trump hosts world leaders near Miami for G20 summit",
+      "approved": true,
+      "evidence": "Trump hosts world leaders near Miami for G20 summit",
+      "reason": "主事件是特朗普在迈阿密附近主办 G20 峰会并接待多国领导人，属于国际政府与政策协调。"
+    },
+    {
+      "id": "world/global-society/https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza?traffic_source=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza?traffic_source=rss",
+      "original_title": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
+      "original_summary": "Engineers at Gaza's al-Shifa Hospital dismantle damaged machines to keep essential medical equipment running.",
+      "topic_evidence": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
+      "approved": true,
+      "evidence": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
+      "reason": "报道加沙医院重建和拆解受损设备以维持医疗运行，属于冲突下的全球社会与人道议题。"
+    },
+    {
+      "id": "world/global-society/https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+      "original_title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+      "original_summary": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state broadcaster CCTV showed rescue workers searching through collapsed buildings in snowy weather in mountainous rural areas of Gansu province. Continue reading...",
+      "topic_evidence": "earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+      "approved": false,
+      "evidence": "A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people",
+      "reason": "主事件是中国甘肃地震救援和伤亡，属于中国国内社会灾害，应归中国观察/社会与法治，不是国际事务/全球社会。"
+    },
+    {
+      "id": "world/global-society/https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Race to find survivors as dozens feared trapped in India coal mine",
+      "original_summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "topic_evidence": "dozens feared trapped in India coal mine",
+      "approved": true,
+      "evidence": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "reason": "印度西孟加拉邦煤矿爆炸及被困工人救援属于国际社会灾害与救援事件。"
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/gn/2026/12-14/10748664.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748664.shtml",
+      "original_title": "于立军，已任中央统战部副部长，全国工商联党组书记（正部长级）",
+      "original_summary": "据中央统战部官网显示，于立军已任中央统战部副部长、全国工商联党组书记(正部长级)。",
+      "topic_evidence": "于立军已任中央统战部副部长、全国工商联党组书记(正部长级)",
+      "approved": false,
+      "evidence": "于立军已任中央统战部副部长、全国工商联党组书记(正部长级)",
+      "reason": "主事件仅为高级干部人事任免信息，未涉及具体政策、制度、监管措施或政策讨论，不符合政策与监管。"
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/gn/2026/12-14/10748658.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748658.shtml",
+      "original_title": "2026年边疆民族地区建设铸牢中华民族共同体意识示范区论坛在南宁举办",
+      "original_summary": "中新网南宁12月14日电(俞靖 林浩 韦佳秀)2026年边疆民族地区建设铸牢中华民族共同体意识示范区论坛14日在广西南宁举办，各界专家齐聚，共探示范区建设新路径。",
+      "topic_evidence": "2026年边疆民族地区建设铸牢中华民族共同体意识示范区论坛14日在广西南宁举办",
+      "approved": true,
+      "evidence": "各界专家齐聚，共探示范区建设新路径",
+      "reason": "论坛聚焦边疆民族地区铸牢中华民族共同体意识示范区建设路径，属于民族政策讨论，符合政策与监管。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-14/10748642.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748642.shtml",
+      "original_title": "新疆科研团队取得重度盐碱地造林新突破",
+      "original_summary": "中新社乌鲁木齐12月14日电 (胡嘉琛)记者14日从中国科学院新疆生态与地理研究所获悉，该所徐海量研究员团队在土壤含盐量200克/千克、灌溉水矿化度16克/升的双重高盐条件下实现生态造林，打破国内外生态修复土壤含盐阈值极限。",
+      "topic_evidence": "在土壤含盐量200克/千克、灌溉水矿化度16克/升的双重高盐条件下实现生态造林",
+      "approved": true,
+      "evidence": "在土壤含盐量200克/千克、灌溉水矿化度16克/升的双重高盐条件下实现生态造林",
+      "reason": "新疆科研团队在重度盐碱地实现生态造林，是地方生态科技与产业应用进展，属于产业与地方。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/gn/2026/12-14/10748590.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748590.shtml",
+      "original_title": "美智库：中国生物技术加速崛起 推动经济转型升级",
+      "original_summary": "全球媒体聚焦｜美智库：中国生物技术加速崛起 推动经济转型升级",
+      "topic_evidence": "美智库：中国生物技术加速崛起 推动经济转型升级",
+      "approved": true,
+      "evidence": "中国生物技术加速崛起 推动经济转型升级",
+      "reason": "主事件是中国生物技术产业发展及其对经济转型的推动，直接属于产业与地方。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-14/10748633.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748633.shtml",
+      "original_title": "从收费岗亭到复合窗口 浙江台州高速服务提质增效",
+      "original_summary": "中新网台州12月14日电(蓝伊旎 朱丹 李琴)今年以来，浙江交通集团高速公路台州管理中心(以下简称“台州管理中心”)逐步推动服务转型，让收费站不再只是收卡放行的岗亭，而是成为集业务处置、便民帮扶、文旅引导于一体的复合型服务窗口。从寒风中递上的一盘热饺子，到景区门口的手绘导览图，从站区里的公益义诊，到标准化处置的每一次应答，服务转型的成效正落在一件件可感可及的小事里。",
+      "topic_evidence": "集业务处置、便民帮扶、文旅引导于一体的复合型服务窗口",
+      "approved": true,
+      "evidence": "集业务处置、便民帮扶、文旅引导于一体的复合型服务窗口",
+      "reason": "浙江台州高速收费站向复合服务窗口转型，是地方交通服务提质增效，属于产业与地方。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-14/10748605.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748605.shtml",
+      "original_title": "受冷空气影响 浙江沿海80条水上客运航线停航",
+      "original_summary": "中新网杭州12月14日电(记者 王逸飞)14日，受冷空气影响，浙江沿海出现大风天气，水上客运受到直接影响。记者从浙江海事局获悉，截至当日17时，浙江水上客运航线停航80条，海岛旅游、岛际通勤及民众水上出行受到限制。",
+      "topic_evidence": "截至当日17时，浙江水上客运航线停航80条",
+      "approved": true,
+      "evidence": "截至当日17时，浙江水上客运航线停航80条",
+      "reason": "冷空气导致浙江沿海客运航线停航，是地方交通运输运营动态，属于产业与地方。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/12-14/10748646.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748646.shtml",
+      "original_title": "会宁5.8级地震致甘肃60人遇难 共救治伤员142人",
+      "original_summary": "中新网甘肃会宁12月14日电 (记者 闫姣 高莹)甘肃省政府新闻办12月14日20时许在甘肃白银市会宁县老君坡镇召开会宁5.8级地震新闻发布会介绍，截至14日18时，地震共造成甘肃60人遇难，共救治伤员142人。",
+      "topic_evidence": "截至14日18时，地震共造成甘肃60人遇难，共救治伤员142人",
+      "approved": true,
+      "evidence": "截至14日18时，地震共造成甘肃60人遇难，共救治伤员142人",
+      "reason": "甘肃会宁地震伤亡及伤员救治属于社会灾害与应急救援，直接对应社会与法治。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/gn/2026/12-14/10748639.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748639.shtml",
+      "original_title": "广西法检“两长”同庭履职常态化 持续深化司法公开",
+      "original_summary": "中新网柳州12月14日电(魏素娟 林浩)12月14日，广西壮族自治区高级人民法院院长、二级大法官黄海龙担任审判长，在柳州市中级人民法院开庭审理罗某故意杀人上诉案，广西壮族自治区人民检察院检察长、二级大检察官杨正根出庭履行职务。",
+      "topic_evidence": "广西壮族自治区高级人民法院院长、二级大法官黄海龙担任审判长",
+      "approved": true,
+      "evidence": "广西壮族自治区高级人民法院院长、二级大法官黄海龙担任审判长",
+      "reason": "广西法检两长同庭履职、推进司法公开，属于司法与法治事务，符合社会与法治。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/12-14/10748647.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748647.shtml",
+      "original_title": "青海省海北州：超六成监测点位记录到雪豹活动",
+      "original_summary": "中新社西宁12月14日电 (记者 潘雨洁)记者14日从祁连山国家公园青海省管理局获悉，该局联合北京大学共同开展的青海省海北藏族自治州雪豹种群监测和栖息地评估工作完成首轮数据回收，227个有效位点中有143个记录到雪豹活动画面，位点记录率63%。",
+      "topic_evidence": "227个有效位点中有143个记录到雪豹活动画面，位点记录率63%",
+      "approved": false,
+      "evidence": "227个有效位点中有143个记录到雪豹活动画面，位点记录率63%",
+      "reason": "主事件是雪豹种群监测和栖息地评估，属于野生动物与生态保护，不是社会与法治，应归生态/科技或地方产业内容。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/12-14/10748606.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748606.shtml",
+      "original_title": "闻震而动迎雪作战 宁夏各机场保障抗震救灾空中通道畅通",
+      "original_summary": "中新网银川12月14日电 (记者 李佩珊)12月14日5时13分，甘肃白银市会宁县发生5.8级地震，宁夏多地有明显震感，自治区同步启动地震灾害四级应急响应。面对突发震情叠加持续降雪的双重考验，宁夏机场公司迅速启动地震灾害Ⅳ级应急响应，统筹各地机场力量，扎实开展隐患排查、道面除冰雪、应急运输保障等工作，全力守护空中通道安全畅通。",
+      "topic_evidence": "宁夏机场公司迅速启动地震灾害Ⅳ级应急响应",
+      "approved": true,
+      "evidence": "宁夏机场公司迅速启动地震灾害Ⅳ级应急响应",
+      "reason": "宁夏机场启动地震应急响应并保障抗震救灾空中通道，属于灾害应急与社会保障事务，符合社会与法治。"
+    },
+    {
+      "id": "finance/wealth-regulation/https://www.bloomberg.com/news/articles/2026-12-14/hassett-says-no-criminal-probe-into-fed-s-cook-warren-weighs-in",
+      "section": "财经理财",
+      "subsection": "理财与监管",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/hassett-says-no-criminal-probe-into-fed-s-cook-warren-weighs-in",
+      "original_title": "Hassett Says No Criminal Probe Into Fed’s Cook; Warren Weighs In",
+      "original_summary": "The White House and the attorney for Federal Reserve Governor Lisa Cook clashed in an exchange of letters ahead of a Monday proceeding tied to allegations over her mortgage contracts — in what a senior Democratic senator dubbed a “show trial.”",
+      "topic_evidence": "The White House and the attorney for Federal Reserve Governor Lisa Cook clashed in an exchange of letters",
+      "approved": true,
+      "evidence": "The White House and the attorney for Federal Reserve Governor Lisa Cook clashed in an exchange of letters",
+      "reason": "围绕美联储理事 Cook 抵押贷款指控、是否刑事调查及白宫与律师交锋，属于金融机构治理与监管争议，符合理财与监管。"
+    },
+    {
+      "id": "opinion/tech-opinion/https://colo.to/vtv.html",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://colo.to/vtv.html",
+      "original_title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "original_summary": "Article URL: https://colo.to/vtv.html Comments URL: https://news.ycombinator.com/item?id=50883499 Points: 103 # Comments: 14",
+      "topic_evidence": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "approved": false,
+      "evidence": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "reason": "主事件是 1994 年低配置硬件上实现 VR 的技术展示/项目记录，不是观点评论或社论，应归技术或开发内容而非观点与社论/技术观点。"
+    },
+    {
+      "id": "opinion/tech-opinion/https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts",
+      "original_title": "Be sure to clean up your SPF records when moving hosts",
+      "original_summary": "Article URL: https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/ Comments URL: https://news.ycombinator.com/item?id=50883376 Points: 130 # Comments: 36",
+      "topic_evidence": "Be sure to clean up your SPF records when moving hosts",
+      "approved": false,
+      "evidence": "Be sure to clean up your SPF records when moving hosts",
+      "reason": "主事件是迁移主机时清理 SPF 记录的操作建议/教程，不是观点评论或社论。"
+    },
+    {
+      "id": "opinion/tech-opinion/https://david.alvarezrosa.com/posts/first-steps-on-a-new-server",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server",
+      "original_title": "First steps on a new server",
+      "original_summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 581 # Comments: 276",
+      "topic_evidence": "First steps on a new server",
+      "approved": false,
+      "evidence": "First steps on a new server",
+      "reason": "主事件是新服务器初始配置的操作指南，不是观点文章或社论。"
+    },
+    {
+      "id": "opinion/tech-opinion/https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot",
+      "original_title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "original_summary": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 397 # Comments: 156",
+      "topic_evidence": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "approved": false,
+      "evidence": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "reason": "主事件是借助旧 Echo Dot 制作家乡开放世界游戏的项目实践记录，不是观点评论或社论，应归技术项目/开发而非技术观点。"
+    }
+  ],
+  "topic_approvals": [
+    [
+      "ai-tech",
+      "ai-research-governance",
+      "https://arxiv.org/abs/2612.17398"
+    ],
+    [
+      "ai-tech",
+      "ai-research-governance",
+      "https://arxiv.org/abs/2612.17588"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/gn/2026/12-14/10748590.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-14/10748605.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-14/10748633.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-14/10748642.shtml"
+    ],
+    [
+      "china",
+      "china-policy",
+      "https://www.chinanews.com.cn/gn/2026/12-14/10748658.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/gn/2026/12-14/10748639.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/12-14/10748606.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/12-14/10748646.shtml"
+    ],
+    [
+      "developer",
+      "infra-data",
+      "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+    ],
+    [
+      "finance",
+      "wealth-regulation",
+      "https://www.bloomberg.com/news/articles/2026-12-14/hassett-says-no-criminal-probe-into-fed-s-cook-warren-weighs-in"
+    ],
+    [
+      "science-tech",
+      "space-energy-robotics",
+      "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/doc2doodle"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/searchlight-3"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/workout-notes-gym-tracker-log"
+    ],
+    [
+      "world",
+      "geopolitics",
+      "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.aljazeera.com/features/2026/12/14/engineers-struggle-to-rebuild-hospitals-damaged-in-israels-war-on-gaza?traffic_source=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "government-policy",
+      "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss"
+    ]
+  ]
+}

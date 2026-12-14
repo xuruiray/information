@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 开发与编程 · 信息日报 2026-12-13</title>
+<title>02 开发与编程 · 信息日报 2026-12-14</title>
 <meta name="description" content="面向个人阅读的可配置中文日报">
 <link rel="stylesheet" href="../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>第 20261213 期</span>
+        <span>第 20261214 期</span>
         <span>AI 编纂 · 仅供阅读</span>
       </div>
       <h1 class="title">信息日报</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>2026年12月13日 星期日</span></div>
+      <div class="dateline"><span>2026年12月14日 星期一</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,67 +40,55 @@
 
     <header class="pagehead category-head">
       <h2>02 开发与编程</h2>
-      <span class="ed">9 条 / 3 个细分</span>
+      <span class="ed">6 条 / 3 个细分</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="开发与编程：orjson 漏洞与多项工具更新">
-      <div class="lead-label">开发与编程：orjson 漏洞与多项工具更新</div>
-      <p>本期关注 orjson 未修复严重漏洞及 Vercel Passport Python SDK；Datasette 发布 AT Protocol 认证插件和 GraphQL 代理集成，RScode 展示 Rust 版 VSCode 克隆；基础设施方面，sqlite-utils 4.3 支持 CLI 迁移，GitHub 复盘 2026 年 5 月安全事件，Meta 在 WhatsApp 和 Messenger 部分功能采用 OHTTP，另有项目在 2020 款 iPad Pro 上运行 Debian Linux。</p>
+    <section class="briefing-panel category-briefing" aria-label="开源工具更新与基础设施问题讨论">
+      <div class="lead-label">开源工具更新与基础设施问题讨论</div>
+      <p>本期开发与编程栏目涵盖多项开源工具更新：shot-scraper 新增 video 命令，Datasette 发布 AT Protocol 认证插件和 datasette-graphql 3.2a0，同时社区讨论 GitHub Sponsors 仍未向开源开发者支付数千美元。基础设施方面，Google Antigravity CLI 被报约 3.5 小时写入 287GB，而后台任务日志仅 25MB；Gravity Linux 发布支持 M4 Mac 并集成 Vulkan 1.4 的 Linux 版本。</p>
     </section>
 
     <div class="subsection-stack">
       <section class="subsection-block" id="languages-frameworks">
         <header class="subsection-head">
           <h3>语言与框架</h3>
-          <span>2 条</span>
+          <span>0 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="语言与框架：orjson 漏洞与 Vercel Passport Python SDK">
-          <div class="lead-label">语言与框架：orjson 漏洞与 Vercel Passport Python SDK</div>
-          <p>Trail of Bits 在 orjson 中发现严重漏洞，维护者尚未发布修复版本，处理不可信 JSON 的开发者应移除或更换该库；Vercel 发布 Passport Python SDK，提供异步和同步函数及 get_identity()，用于在路由中验证访客身份而无需手动解码令牌。</p>
-        </section>
-
-        <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson" target="_blank" rel="noopener">
-            <span class="at">orjson 曝未修复严重漏洞</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">Trail of Bits 在 orjson 这一 Python/C JSON 库中发现严重漏洞，但维护者未发布修复版本；使用不可信 JSON 的开发者应立即移除或更换该库。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/vercel-passport-python" target="_blank" rel="noopener">
-            <span class="at">Vercel Passport 推出 Python SDK</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel 发布 Passport 的 Python SDK，开发者不再需要自行解码并校验访客令牌；SDK 提供异步和同步函数，可在路由中用 get_identity() 验证身份。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-        </div>
+        <p class="empty">本小版今日暂无入选文章。</p>
       </section>
       <section class="subsection-block" id="open-source-tools">
         <header class="subsection-head">
           <h3>开源与工具</h3>
-          <span>3 条</span>
+          <span>4 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="开源与工具：Datasette 插件更新与 Rust 版 VSCode 克隆">
-          <div class="lead-label">开源与工具：Datasette 插件更新与 Rust 版 VSCode 克隆</div>
-          <p>datasette-auth-atproto 0.1 允许用 Bluesky 或兼容 AT Protocol 标识登录 Datasette 实例；datasette-graphql 3.2a0 增加与 Datasette Agent 的可选集成，使代理获得编写和测试 GraphQL 查询的工具；Hacker News 条目介绍用 Rust 编写的 VSCode 克隆 RScode，获 108 分和 76 条评论。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="开源工具与 Datasette 插件更新">
+          <div class="lead-label">开源工具与 Datasette 插件更新</div>
+          <p>shot-scraper 新增 video 命令，可用 YAML 描述网页操作并在终端录制过程，帮助智能体生成工作视频。Datasette 发布 datasette-auth-atproto 0.1，支持使用 Bluesky 账号或兼容 AT Protocol 的标识登录；datasette-graphql 3.2a0 增加与 Datasette Agent 的可选集成，使智能体可组合和测试 GraphQL 查询。另有 Hacker News 讨论一篇称 GitHub Sponsors 仍未向开源开发者支付数千美元的文章。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto" target="_blank" rel="noopener">
-            <span class="at">datasette-auth-atproto 0.1 发布</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/13/shot-scraper-video" target="_blank" rel="noopener">
+            <span class="at">shot-scraper 新增 video 命令，帮助智能体录制工作过程</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Datasette 新认证插件 datasette-auth-atproto 发布 0.1 版，允许用 Bluesky 账号或其他兼容 AT Protocol 标识登录 Datasette 实例。该插件也是当日 advent 视频主题。</p>
+            <p class="as">Simon Willison 介绍 shot-scraper CLI 的 video 命令：用 YAML 描述对网页的一系列操作，并在终端录制过程，方便智能体生成工作视频。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto" target="_blank" rel="noopener">
+            <span class="at">Datasette 认证插件 datasette-auth-atproto 发布 0.1 版</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette 新认证插件 datasette-auth-atproto 0.1 发布，允许用户使用 Bluesky 账号或其他兼容 AT Protocol 的标识登录 Datasette 实例。</p>
             <span class="more">阅读全文 →</span>
           </a>
           <a class="art" href="https://simonwillison.net/2026/Dec/11/datasette-graphql" target="_blank" rel="noopener">
-            <span class="at">datasette-graphql 3.2a0 发布</span>
+            <span class="at">datasette-graphql 3.2a0 发布，增加与 Datasette Agent 的可选集成</span>
             <span class="by">Simon Willison</span>
-            <p class="as">datasette-graphql 3.2a0 增加与 Datasette Agent 的可选集成；同时安装后，代理会获得用于编写和测试 GraphQL 查询的工具。</p>
+            <p class="as">datasette-graphql 3.2a0 发布，新增与 Datasette Agent 的可选集成；同时安装后，智能体可获得组合和测试 GraphQL 查询的工具。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://github.com/rokartur/rscode" target="_blank" rel="noopener">
-            <span class="at">Rust 编写的 VSCode 克隆项目 RScode</span>
+          <a class="art" href="https://tadhglewis.dev/github-sponsors-not-paid" target="_blank" rel="noopener">
+            <span class="at">GitHub Sponsors 仍未向开源开发者支付数千美元</span>
             <span class="by">Hacker News</span>
-            <p class="as">Hacker News 上出现一个用 Rust 编写的 VSCode 克隆项目 RScode。该条目获得 108 分和 76 条评论，页面仅提供项目链接与讨论入口。</p>
+            <p class="as">Hacker News 讨论一篇称 GitHub Sponsors 仍未向开源开发者支付数千美元的文章，帖文获 599 分、81 条评论；摘要未提供更多论证。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -108,36 +96,24 @@
       <section class="subsection-block" id="infra-data">
         <header class="subsection-head">
           <h3>基础设施与数据</h3>
-          <span>4 条</span>
+          <span>2 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="基础设施与数据：sqlite-utils 迁移、GitHub 安全复盘与 OHTTP">
-          <div class="lead-label">基础设施与数据：sqlite-utils 迁移、GitHub 安全复盘与 OHTTP</div>
-          <p>sqlite-utils 4.3 支持通过 CLI 创建和更新迁移文件，并用 create-table、add-column 等命令记录 SQLite 结构变更；GitHub 完成对 2026 年 5 月安全事件的审查，说明根本原因、影响范围和后续改变；Meta 表示 WhatsApp 和 Messenger 的部分功能使用 OHTTP，将用户身份与请求分离；另有项目展示在 2020 款 iPad Pro（A12Z SoC）上运行 Debian Linux，Hacker News 条目获 129 分和 26 条评论。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Antigravity CLI 写入异常与 Gravity Linux 发布">
+          <div class="lead-label">Antigravity CLI 写入异常与 Gravity Linux 发布</div>
+          <p>Hacker News 链接到 Google Antigravity CLI 的 GitHub issue，标题称约 3.5 小时写入 287GB，而后台任务日志仅 25MB。Gravity Linux 发布支持 M4 Mac 的 Linux 版本并集成 Vulkan 1.4，文章标题还提到 M5 发布临近。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/10/sqlite-utils" target="_blank" rel="noopener">
-            <span class="at">sqlite-utils 4.3 发布</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">sqlite-utils 4.3 允许通过 CLI 创建和更新迁移文件。示例中可用 create-table 和 add-column 命令修改 SQLite 数据库结构，并将变更记录为迁移。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident" target="_blank" rel="noopener">
-            <span class="at">GitHub 公布 2026 年 5 月安全事件复盘</span>
-            <span class="by">GitHub 博客</span>
-            <p class="as">GitHub 完成对 2026 年 5 月安全事件的审查，并在文中说明根本原因、影响范围以及后续将做出的改变。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta" target="_blank" rel="noopener">
-            <span class="at">Meta 在 WhatsApp 和 Messenger 中使用 OHTTP 提升隐私</span>
-            <span class="by">Meta 工程</span>
-            <p class="as">Meta 工程博客称，为提升隐私，WhatsApp 和 Messenger 的部分功能使用 Oblivious HTTP（OHTTP），将用户身份与其发出的请求分离，避免单一方同时看到两者。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://github.com/Pauli1Go/a12z-linux" target="_blank" rel="noopener">
-            <span class="at">2020 款 iPad Pro 可运行 Debian Linux</span>
+          <a class="art" href="https://github.com/google-antigravity/antigravity-cli/issues/1641" target="_blank" rel="noopener">
+            <span class="at">Google Antigravity CLI 被报约 3.5 小时写入 287GB，后台任务日志仅 25MB</span>
             <span class="by">Hacker News</span>
-            <p class="as">Hacker News 链接到一个在 2020 款 iPad Pro（A12Z SoC）上运行 Debian Linux 的 GitHub 项目。该条目获得 129 分和 26 条评论，页面仅提供项目与讨论链接。</p>
+            <p class="as">Hacker News 链接到 Google Antigravity CLI 的 GitHub issue，标题称约 3.5 小时写入 287GB，而后台任务日志仅 25MB；讨论获 157 分、82 条评论。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://gravitylinux.org/blog/m4-release" target="_blank" rel="noopener">
+            <span class="at">Gravity Linux 发布支持 M4 Mac 并集成 Vulkan 1.4 的 Linux 版本</span>
+            <span class="by">Hacker News</span>
+            <p class="as">Gravity Linux 发布支持 M4 Mac 的 Linux 版本，集成 Vulkan 1.4；文章标题还提到 M5 发布临近。Hacker News 讨论获 622 分、298 条评论。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 Development &amp; Programming · Information Daily 2026-12-13</title>
+<title>02 Development &amp; Programming · Information Daily 2026-12-14</title>
 <meta name="description" content="A configurable personal daily newspaper for focused reading">
 <link rel="stylesheet" href="../../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>Issue 20261213</span>
+        <span>Issue 20261214</span>
         <span>AI edited · For reading only</span>
       </div>
       <h1 class="title">Information Daily</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>December 13, 2026 · Sunday</span></div>
+      <div class="dateline"><span>December 14, 2026 · Monday</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,67 +40,55 @@
 
     <header class="pagehead category-head">
       <h2>02 Development &amp; Programming</h2>
-      <span class="ed">9 articles / 3 subsections</span>
+      <span class="ed">6 articles / 3 subsections</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="Developer &amp; Programming: orjson Vulnerability and Tooling Updates">
-      <div class="lead-label">Developer &amp; Programming: orjson Vulnerability and Tooling Updates</div>
-      <p>This briefing covers unpatched critical orjson vulnerabilities and the Vercel Passport Python SDK; Datasette released an AT Protocol authentication plugin and GraphQL agent integration, while RScode presents a Rust-based VSCode clone. On infrastructure, sqlite-utils 4.3 adds CLI migrations, GitHub reviews its May 2026 security incident, Meta uses OHTTP in select WhatsApp and Messenger features, and a project runs Debian Linux on a 2020 iPad Pro.</p>
+    <section class="briefing-panel category-briefing" aria-label="Open-source tool updates and infrastructure discussions">
+      <div class="lead-label">Open-source tool updates and infrastructure discussions</div>
+      <p>This developer section covers several open-source tool updates: shot-scraper adds a video command, Datasette releases an AT Protocol authentication plugin and datasette-graphql 3.2a0, while the community discusses GitHub Sponsors still not paying thousands of dollars to open-source developers. On infrastructure, Google Antigravity CLI is reported to have written 287 GB in about 3.5 hours for a 25 MB background task log, and Gravity Linux releases a Linux build for M4 Macs with Vulkan 1.4 support.</p>
     </section>
 
     <div class="subsection-stack">
       <section class="subsection-block" id="languages-frameworks">
         <header class="subsection-head">
           <h3>Languages &amp; Frameworks</h3>
-          <span>2 articles</span>
+          <span>0 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Languages &amp; Frameworks: orjson Vulnerability and Vercel Passport Python SDK">
-          <div class="lead-label">Languages &amp; Frameworks: orjson Vulnerability and Vercel Passport Python SDK</div>
-          <p>Trail of Bits found critical vulnerabilities in orjson, and the maintainer has not released a patched version; developers handling untrusted JSON should remove or replace the library. Vercel released a Passport Python SDK with async and sync functions and get_identity() for verifying visitor identity in routes without manually decoding tokens.</p>
-        </section>
-
-        <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson" target="_blank" rel="noopener">
-            <span class="at">Unpatched critical vulnerabilities in orjson</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, but the maintainer has not released a patched version. Users handling untrusted JSON should act now.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/vercel-passport-python" target="_blank" rel="noopener">
-            <span class="at">Vercel Passport Python SDK is now available</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel released a Python SDK for Passport that verifies visitor identities without manual token decoding. It mirrors the @vercel/passport helpers with async and sync functions, including get_identity() for routes.</p>
-            <span class="more">Read more →</span>
-          </a>
-        </div>
+        <p class="empty">No articles selected in this subsection today.</p>
       </section>
       <section class="subsection-block" id="open-source-tools">
         <header class="subsection-head">
           <h3>Open Source &amp; Tools</h3>
-          <span>3 articles</span>
+          <span>4 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Open Source &amp; Tools: Datasette Plugin Updates and a Rust VSCode Clone">
-          <div class="lead-label">Open Source &amp; Tools: Datasette Plugin Updates and a Rust VSCode Clone</div>
-          <p>datasette-auth-atproto 0.1 lets users sign in to Datasette instances with Bluesky or compatible AT Protocol identifiers. datasette-graphql 3.2a0 adds optional Datasette Agent integration, giving the agent tools to compose and test GraphQL queries. A Hacker News item presents RScode, a VSCode clone written in Rust, with 108 points and 76 comments.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Open-source tools and Datasette plugin updates">
+          <div class="lead-label">Open-source tools and Datasette plugin updates</div>
+          <p>shot-scraper adds a video command that scripts web page actions with YAML and records the process in the terminal, helping agents make videos of their work. Datasette releases datasette-auth-atproto 0.1 for signing in with a Bluesky account or compatible AT Protocol identifier, and datasette-graphql 3.2a0 adds optional integration with Datasette Agent so the agent can compose and test GraphQL queries. A Hacker News discussion also covers an article saying GitHub Sponsors is still not paying thousands of dollars to open-source developers.</p>
         </section>
 
         <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/13/shot-scraper-video" target="_blank" rel="noopener">
+            <span class="at">shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Simon Willison introduces the shot-scraper video command, which uses YAML to script web page actions while recording, helping agents produce videos of their work.</p>
+            <span class="more">Read more →</span>
+          </a>
           <a class="art" href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto" target="_blank" rel="noopener">
             <span class="at">datasette-auth-atproto 0.1</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Datasette released version 0.1 of datasette-auth-atproto, a plugin that lets users sign in to any Datasette instance with Bluesky or another compatible AT Protocol identifier. It is also the subject of the day&#39;s Advent video.</p>
+            <p class="as">Datasette releases datasette-auth-atproto 0.1, a new authentication plugin that lets users sign in to any Datasette instance with a Bluesky account or compatible AT Protocol identifier.</p>
             <span class="more">Read more →</span>
           </a>
           <a class="art" href="https://simonwillison.net/2026/Dec/11/datasette-graphql" target="_blank" rel="noopener">
             <span class="at">datasette-graphql 3.2a0</span>
             <span class="by">Simon Willison</span>
-            <p class="as">datasette-graphql 3.2a0 adds optional integration with Datasette Agent. When installed alongside it, the agent gains tools for composing and testing GraphQL queries.</p>
+            <p class="as">datasette-graphql 3.2a0 adds optional integration with Datasette Agent; when installed together, the agent gains tools to compose and test GraphQL queries.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://github.com/rokartur/rscode" target="_blank" rel="noopener">
-            <span class="at">RScode: A VSCode Clone in Rust</span>
+          <a class="art" href="https://tadhglewis.dev/github-sponsors-not-paid" target="_blank" rel="noopener">
+            <span class="at">GitHub Sponsors is still not paying thousands of dollars to open source devs</span>
             <span class="by">Hacker News</span>
-            <p class="as">A Hacker News post links to RScode, a VSCode clone written in Rust. The submission has 108 points and 76 comments; the provided item only contains the project and discussion links.</p>
+            <p class="as">A Hacker News post discusses an article titled “GitHub Sponsors is still not paying thousands of dollars to open source devs,” with 599 points and 81 comments; the provided summary gives no further argument.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -108,36 +96,24 @@
       <section class="subsection-block" id="infra-data">
         <header class="subsection-head">
           <h3>Infrastructure &amp; Data</h3>
-          <span>4 articles</span>
+          <span>2 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Infrastructure &amp; Data: sqlite-utils Migrations, GitHub Incident Review, and OHTTP">
-          <div class="lead-label">Infrastructure &amp; Data: sqlite-utils Migrations, GitHub Incident Review, and OHTTP</div>
-          <p>sqlite-utils 4.3 supports creating and updating migration files from the CLI, recording SQLite schema changes with commands such as create-table and add-column. GitHub completed its review of the May 2026 security incident, explaining the root cause, impact, and planned changes. Meta says select WhatsApp and Messenger features use OHTTP to separate user identity from requests. A project also demonstrates Debian Linux on a 2020 iPad Pro with the A12Z SoC, with a Hacker News item at 129 points and 26 comments.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Antigravity CLI write anomaly and Gravity Linux release">
+          <div class="lead-label">Antigravity CLI write anomaly and Gravity Linux release</div>
+          <p>A Hacker News link points to a Google Antigravity CLI GitHub issue titled “287 GB written in ~3.5h for a 25 MB background task log.” Gravity Linux releases a Linux build for M4 Macs with Vulkan 1.4 support, and the title also says an M5 launch is imminent.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/10/sqlite-utils" target="_blank" rel="noopener">
-            <span class="at">sqlite-utils 4.3</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">sqlite-utils 4.3 lets users create and update migration files from the CLI. The release shows commands such as create-table and add-column for changing a SQLite database schema and recording those changes as migrations.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident" target="_blank" rel="noopener">
-            <span class="at">Update on the May 2026 GitHub security incident</span>
-            <span class="by">GitHub 博客</span>
-            <p class="as">GitHub completed its review of the May 2026 security incident and shared the root cause, impact, and planned changes in a blog post.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta" target="_blank" rel="noopener">
-            <span class="at">Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta</span>
-            <span class="by">Meta 工程</span>
-            <p class="as">Meta Engineering says WhatsApp and Messenger use Oblivious HTTP (OHTTP) for select features, separating user identity from requests so no single party can see both.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://github.com/Pauli1Go/a12z-linux" target="_blank" rel="noopener">
-            <span class="at">Debian Linux on 2020 iPad Pro with A12Z SoC</span>
+          <a class="art" href="https://github.com/google-antigravity/antigravity-cli/issues/1641" target="_blank" rel="noopener">
+            <span class="at">Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log</span>
             <span class="by">Hacker News</span>
-            <p class="as">A Hacker News post links to a GitHub project that runs Debian Linux on a 2020 iPad Pro with the A12Z SoC. The submission has 129 points and 26 comments; the provided item only contains project and discussion links.</p>
+            <p class="as">A Hacker News link points to a Google Antigravity CLI GitHub issue titled “287 GB written in ~3.5h for a 25 MB background task log”; the discussion has 157 points and 82 comments.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://gravitylinux.org/blog/m4-release" target="_blank" rel="noopener">
+            <span class="at">Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</span>
+            <span class="by">Hacker News</span>
+            <p class="as">Gravity Linux releases a Linux build for M4 Macs with Vulkan 1.4 support; the title also says an M5 launch is imminent. The Hacker News discussion has 622 points and 298 comments.</p>
             <span class="more">Read more →</span>
           </a>
         </div>

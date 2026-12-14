@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>01 AI 与大模型 · 信息日报 2026-12-14</title>
+<meta name="description" content="面向个人阅读的可配置中文日报">
+<link rel="stylesheet" href="../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="ai-tech">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>第 20261214 期</span>
+        <span>AI 编纂 · 仅供阅读</span>
+      </div>
+      <h1 class="title">信息日报</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>2026年12月14日 星期一</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="../../en/papers/2026-12-14/ai-tech.html">English</a>
+      <a href="ai-tech.html" aria-current="page">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="本期版面">
+      <a href="../../index.html">总览</a>
+      <a href="ai-tech.html" aria-current="page">01 AI 与大模型</a>
+      <a href="developer.html">02 开发与编程</a>
+      <a href="science-tech.html">03 科技与科学</a>
+      <a href="startup-product.html">04 创业与产品</a>
+      <a href="world.html">05 国际事务</a>
+      <a href="china.html">06 中国观察</a>
+      <a href="finance.html">07 财经理财</a>
+      <a href="opinion.html">08 观点与社论</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>01 AI 与大模型</h2>
+      <span class="ed">10 条 / 3 个细分</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="AI 与大模型：前沿模型竞争与治理约束同步升温">
+      <div class="lead-label">AI 与大模型：前沿模型竞争与治理约束同步升温</div>
+      <p>OpenAI 的 GPT-6.3 Astra 以自报基准和更低单任务成本挑战 Gemini 4 Neon 与 Claude Fable 5.2，但 Artificial Analysis 仍略看好 Fable 5.2 Max。研究侧关注在线智能体何时构建可复用工具、工具环境合成中的世界复杂度、稀疏 MoE 的“静默专家死亡”，以及从智能体轨迹学习可复用偏序技能。治理与可信度方面，前 OpenAI 与 Anthropic 安全人员推动立法约束前沿开发，Anthropic 对近 49 万用户的调查称 AI 安全是最大诉求；同时有论文审计 Anthropic 费马大定理 Lean 形式化的语义保真度，提出可机械核验的“携带证明的假设检验”，并分析算法筛选器复现专家决策可能造成的“一致陷阱”。</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="frontier-ai">
+        <header class="subsection-head">
+          <h3>前沿模型</h3>
+          <span>5 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="前沿模型：Astra 成本优势、智能体工具合成与 MoE 训练诊断">
+          <div class="lead-label">前沿模型：Astra 成本优势、智能体工具合成与 MoE 训练诊断</div>
+          <p>GPT-6.3 Astra 自报在 Terminal-Bench 4.1 上高于 Gemini 4 Neon 与 Claude Fable 5.2，且单任务成本仅为后者十分之一，但 Artificial Analysis 仍略看好 Fable 5.2 Max。新研究讨论在线智能体在任务不确定时是否应把已解决任务转化为持久可复用工具；MetaEnv 指出工具环境合成需要提升“世界复杂度”，而非只增加环境与工具数量。另有论文揭示稀疏 MoE 预训练中的“静默专家死亡”，即低层路由专家库可能失效却被平滑损失与均衡路由掩盖，并提出瞬态语言建模辅助损失；还有工作从智能体轨迹中学习可复用偏序技能，联合推断技能边界、归属和共享先后约束。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/11/gpt-63-astra" target="_blank" rel="noopener">
+            <span class="at">GPT-6.3 Astra：OpenAI 新旗舰的基准与成本表现</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">GPT-6.3 Astra 自报在 Terminal-Bench 4.1 上高于 Gemini 4 Neon 与 Claude Fable 5.2，单任务成本仅为后者的十分之一；Artificial Analysis 仍略看好 Fable 5.2 Max。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.17463" target="_blank" rel="noopener">
+            <span class="at">在线智能体何时应构建可复用工具？</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">论文研究在线智能体在任务不确定时，何时应为已解决任务构建持久、可复用工具，而非修补当前任务或复用现有工具；构建工具需前期投入，未必回本。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.17495" target="_blank" rel="noopener">
+            <span class="at">MetaEnv：扩展工具环境合成中的世界复杂度</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">MetaEnv 关注工具环境合成中的“世界复杂度”，即每个环境的状态与规则量，指出以往扩大环境与工具数量，但合成环境仍远简单于真实场景。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.17604" target="_blank" rel="noopener">
+            <span class="at">稀疏 MoE 的“静默专家死亡”与注意力饥饿缓解</span>
+            <span class="by">arXiv 机器学习</span>
+            <p class="as">论文指出稀疏 MoE 语言模型预训练中，低层路由专家库可能失去功能，却因损失曲线平滑、路由均衡而被掩盖，称为“静默专家死亡”，并提出瞬态语言建模辅助损失缓解。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.17451" target="_blank" rel="noopener">
+            <span class="at">从智能体轨迹中学习可复用偏序技能</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">论文提出可复用偏序技能（RPOS）概率模型，从带动作标签的智能体轨迹中联合推断技能边界、归属和共享先后约束，关注替代顺序、重复与修复。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="ai-products">
+        <header class="subsection-head">
+          <h3>AI 产品与平台</h3>
+          <span>0 条</span>
+        </header>
+        <p class="empty">本小版今日暂无入选文章。</p>
+      </section>
+      <section class="subsection-block" id="ai-research-governance">
+        <header class="subsection-head">
+          <h3>研究与治理</h3>
+          <span>5 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="研究与治理：安全立法、形式化审计与人机决策陷阱">
+          <div class="lead-label">研究与治理：安全立法、形式化审计与人机决策陷阱</div>
+          <p>前 OpenAI 与 Anthropic 安全员工正推动立法以放缓前沿 AI 开发，称实验室内部竞争压力削弱了安全努力；Anthropic 对 490,074 名 Claude 与 Claude Code 用户的调查显示，AI 安全是用户最大诉求。研究侧，一篇论文审计 Anthropic 费马大定理 Lean 形式化部分声明中的语义保真度，另一篇提出“携带证明的假设检验”，借助 Lean 等形式化技术使 AI 生成的统计推断与数学证明可被机械核验。还有论文分析企业两阶段筛选流程：算法筛选器被训练复现专家决策，可能形成“一致陷阱”。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers" target="_blank" rel="noopener">
+            <span class="at">前 OpenAI 与 Anthropic 安全人员推动立法约束前雇主</span>
+            <span class="by">TechCrunch AI</span>
+            <p class="as">前 OpenAI 与 Anthropic 安全员工正推动立法以放缓前沿 AI 开发，理由是实验室内部竞争压力削弱了确保 AI 安全的努力。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety" target="_blank" rel="noopener">
+            <span class="at">Claude 用户调查：最大诉求是 AI 安全</span>
+            <span class="by">TechCrunch AI</span>
+            <p class="as">Anthropic 调查 490,074 名 Claude 与 Claude Code 用户，询问 AI 如何影响其生活及对公司的期待；报道称用户最大诉求是 AI 安全。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.17398" target="_blank" rel="noopener">
+            <span class="at">审计 Anthropic 费马大定理 Lean 形式化的语义保真度</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">论文对 Anthropic 用 Lean 形式化费马大定理的部分声明进行语义保真度审计，关注除证明正确性外，中间形式对象是否准确表达原数学内容。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.17446" target="_blank" rel="noopener">
+            <span class="at">携带证明的假设检验：由 AI 认证统计推断</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">论文提出“携带证明的假设检验”，借助 Lean 等形式化技术，使 AI 生成的数学证明或统计推断可由计算机机械核验，为 AI 数学推理提供更高保证。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.17588" target="_blank" rel="noopener">
+            <span class="at">人机决策中的“一致陷阱”</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">论文分析企业两阶段筛选流程：算法筛选器先给出短名单，人类专家再评估并最终选择；筛选器常被训练复现专家决策，这种一致可能形成“一致陷阱”。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← 返回总览</a>
+      <a href="../../archive.html">往期 →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
