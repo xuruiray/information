@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 Development &amp; Programming · Information Daily 2026-12-14</title>
+<title>02 Development &amp; Programming · Information Daily 2026-12-16</title>
 <meta name="description" content="A configurable personal daily newspaper for focused reading">
 <link rel="stylesheet" href="../../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>Issue 20261214</span>
+        <span>Issue 20261216</span>
         <span>AI edited · For reading only</span>
       </div>
       <h1 class="title">Information Daily</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>December 14, 2026 · Monday</span></div>
+      <div class="dateline"><span>December 16, 2026 · Wednesday</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,55 +40,67 @@
 
     <header class="pagehead category-head">
       <h2>02 Development &amp; Programming</h2>
-      <span class="ed">6 articles / 3 subsections</span>
+      <span class="ed">8 articles / 3 subsections</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="Open-source tool updates and infrastructure discussions">
-      <div class="lead-label">Open-source tool updates and infrastructure discussions</div>
-      <p>This developer section covers several open-source tool updates: shot-scraper adds a video command, Datasette releases an AT Protocol authentication plugin and datasette-graphql 3.2a0, while the community discusses GitHub Sponsors still not paying thousands of dollars to open-source developers. On infrastructure, Google Antigravity CLI is reported to have written 287 GB in about 3.5 hours for a 25 MB background task log, and Gravity Linux releases a Linux build for M4 Macs with Vulkan 1.4 support.</p>
+    <section class="briefing-panel category-briefing" aria-label="Developer &amp; Programming: Python 3.15 on Vercel, Copilot Fusion Energy Savings, and Tooling Updates">
+      <div class="lead-label">Developer &amp; Programming: Python 3.15 on Vercel, Copilot Fusion Energy Savings, and Tooling Updates</div>
+      <p>Vercel now supports Python 3.15 for builds and Functions. An analysis by GitHub and Microsoft&#39;s AI for Good Lab found GitHub Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. sqlite-utils 4.4 adds a before_swap callback, Vercel Agent can clean up fully rolled-out feature flags, and Vercel is using OpenSSF reports to block malicious npm packages. On infrastructure, the Vercel Terraform provider supports OIDC token exchange, Meta reused its batch migration methodology for streaming data pipelines, and Datasette previewed an extract-columns table refactoring feature.</p>
     </section>
 
     <div class="subsection-stack">
       <section class="subsection-block" id="languages-frameworks">
         <header class="subsection-head">
           <h3>Languages &amp; Frameworks</h3>
-          <span>0 articles</span>
+          <span>1 articles</span>
         </header>
-        <p class="empty">No articles selected in this subsection today.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Python 3.15 Now Available on Vercel Builds and Functions">
+          <div class="lead-label">Python 3.15 Now Available on Vercel Builds and Functions</div>
+          <p>Vercel announced that Python 3.15 is now available for builds and Vercel Functions, bringing lazy imports, asyncio TaskGroup cancellation, and faster Base64 encoding and decoding.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/python-3-15-is-now-available-on-vercel" target="_blank" rel="noopener">
+            <span class="at">Python 3.15 is now available on Vercel</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel now supports Python 3.15 for builds and Functions, adding lazy imports, asyncio TaskGroup cancellation, and faster Base64 encoding and decoding.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
       </section>
       <section class="subsection-block" id="open-source-tools">
         <header class="subsection-head">
           <h3>Open Source &amp; Tools</h3>
           <span>4 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Open-source tools and Datasette plugin updates">
-          <div class="lead-label">Open-source tools and Datasette plugin updates</div>
-          <p>shot-scraper adds a video command that scripts web page actions with YAML and records the process in the terminal, helping agents make videos of their work. Datasette releases datasette-auth-atproto 0.1 for signing in with a Bluesky account or compatible AT Protocol identifier, and datasette-graphql 3.2a0 adds optional integration with Datasette Agent so the agent can compose and test GraphQL queries. A Hacker News discussion also covers an article saying GitHub Sponsors is still not paying thousands of dollars to open-source developers.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Copilot Fusion Energy Savings, sqlite-utils 4.4, and Vercel Tooling Updates">
+          <div class="lead-label">Copilot Fusion Energy Savings, sqlite-utils 4.4, and Vercel Tooling Updates</div>
+          <p>An analysis by GitHub and Microsoft&#39;s AI for Good Lab found Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. sqlite-utils 4.4 adds a before_swap callback to table.transform() and table.extract(); Vercel Agent can open a pull request to remove fully rolled-out feature flags; and Vercel is using the OpenSSF Malicious Packages dataset to add blocking checks before and during install and before deployment.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/13/shot-scraper-video" target="_blank" rel="noopener">
-            <span class="at">shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">Simon Willison introduces the shot-scraper video command, which uses YAML to script web page actions while recording, helping agents produce videos of their work.</p>
+          <a class="art" href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks" target="_blank" rel="noopener">
+            <span class="at">How GitHub Copilot Fusion can save energy on coding agent tasks</span>
+            <span class="by">GitHub 博客</span>
+            <p class="as">An analysis with Microsoft&#39;s AI for Good Lab found Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto" target="_blank" rel="noopener">
-            <span class="at">datasette-auth-atproto 0.1</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/14/sqlite-utils" target="_blank" rel="noopener">
+            <span class="at">sqlite-utils 4.4</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Datasette releases datasette-auth-atproto 0.1, a new authentication plugin that lets users sign in to any Datasette instance with a Bluesky account or compatible AT Protocol identifier.</p>
+            <p class="as">sqlite-utils 4.4 adds a before_swap callback to table.transform() and table.extract(), allowing inspection or modification of the replacement table before it swaps in.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/11/datasette-graphql" target="_blank" rel="noopener">
-            <span class="at">datasette-graphql 3.2a0</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">datasette-graphql 3.2a0 adds optional integration with Datasette Agent; when installed together, the agent gains tools to compose and test GraphQL queries.</p>
+          <a class="art" href="https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags" target="_blank" rel="noopener">
+            <span class="at">Vercel Agent can now clean up Vercel Flags</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Agent can now open a pull request that removes rolled-out feature flags from code; developers can first list stale flags with vercel flags stale.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://tadhglewis.dev/github-sponsors-not-paid" target="_blank" rel="noopener">
-            <span class="at">GitHub Sponsors is still not paying thousands of dollars to open source devs</span>
-            <span class="by">Hacker News</span>
-            <p class="as">A Hacker News post discusses an article titled “GitHub Sponsors is still not paying thousands of dollars to open source devs,” with 599 points and 81 comments; the provided summary gives no further argument.</p>
+          <a class="art" href="https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports" target="_blank" rel="noopener">
+            <span class="at">Vercel blocks more malicious npm packages with OpenSSF reports</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel is using the OpenSSF Malicious Packages dataset to block more malicious npm versions during install and before deployment, typically within minutes of reports appearing.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -96,24 +108,30 @@
       <section class="subsection-block" id="infra-data">
         <header class="subsection-head">
           <h3>Infrastructure &amp; Data</h3>
-          <span>2 articles</span>
+          <span>3 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Antigravity CLI write anomaly and Gravity Linux release">
-          <div class="lead-label">Antigravity CLI write anomaly and Gravity Linux release</div>
-          <p>A Hacker News link points to a Google Antigravity CLI GitHub issue titled “287 GB written in ~3.5h for a 25 MB background task log.” Gravity Linux releases a Linux build for M4 Macs with Vulkan 1.4 support, and the title also says an M5 launch is imminent.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Vercel Terraform OIDC, Meta Streaming Migration, and Datasette Table Refactoring">
+          <div class="lead-label">Vercel Terraform OIDC, Meta Streaming Migration, and Datasette Table Refactoring</div>
+          <p>Vercel Terraform provider 5.32.1 and later can exchange a workload&#39;s OIDC token for a short-lived Vercel access token, avoiding long-lived API tokens. Meta Engineering described reusing its data-ingestion migration methodology for ads ranking data pipelines. Datasette previewed an unreleased extract-columns feature that adds a UI for moving columns into a separate foreign-key table.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://github.com/google-antigravity/antigravity-cli/issues/1641" target="_blank" rel="noopener">
-            <span class="at">Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log</span>
-            <span class="by">Hacker News</span>
-            <p class="as">A Hacker News link points to a Google Antigravity CLI GitHub issue titled “287 GB written in ~3.5h for a 25 MB background task log”; the discussion has 157 points and 82 comments.</p>
+          <a class="art" href="https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange" target="_blank" rel="noopener">
+            <span class="at">Vercel Terraform provider supports OIDC token exchange</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Terraform provider 5.32.1 and later can exchange a workload&#39;s OIDC token for a short-lived Vercel access token, avoiding long-lived API tokens.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://gravitylinux.org/blog/m4-release" target="_blank" rel="noopener">
-            <span class="at">Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</span>
-            <span class="by">Hacker News</span>
-            <p class="as">Gravity Linux releases a Linux build for M4 Macs with Vulkan 1.4 support; the title also says an M5 launch is imminent. The Hacker News discussion has 622 points and 298 comments.</p>
+          <a class="art" href="https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale" target="_blank" rel="noopener">
+            <span class="at">From Batch to Streaming: Reusing a Migration Methodology at Meta Scale</span>
+            <span class="by">Meta 工程</span>
+            <p class="as">Meta Engineering describes reusing its data-ingestion migration methodology for ads ranking data pipelines, covering what was reused and what had to be built anew.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/14/refactoring-tables" target="_blank" rel="noopener">
+            <span class="at">Refactoring tables in Datasette with &#34;extract columns&#34; (Datasette Advent Day 14)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette previews an unreleased &#34;extract columns&#34; feature that adds a UI for refactoring a denormalized table by moving columns into a separate foreign-key table.</p>
             <span class="more">Read more →</span>
           </a>
         </div>

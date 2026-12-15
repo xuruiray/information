@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>01 AI &amp; LLMs · Information Daily 2026-12-14</title>
+<title>01 AI &amp; LLMs · Information Daily 2026-12-16</title>
 <meta name="description" content="A configurable personal daily newspaper for focused reading">
 <link rel="stylesheet" href="../../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>Issue 20261214</span>
+        <span>Issue 20261216</span>
         <span>AI edited · For reading only</span>
       </div>
       <h1 class="title">Information Daily</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>December 14, 2026 · Monday</span></div>
+      <div class="dateline"><span>December 16, 2026 · Wednesday</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,54 +40,48 @@
 
     <header class="pagehead category-head">
       <h2>01 AI &amp; LLMs</h2>
-      <span class="ed">10 articles / 3 subsections</span>
+      <span class="ed">12 articles / 3 subsections</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="AI and LLMs: Frontier Model Competition and Governance Pressure Rise Together">
-      <div class="lead-label">AI and LLMs: Frontier Model Competition and Governance Pressure Rise Together</div>
-      <p>OpenAI’s GPT-6.3 Astra challenges Gemini 4 Neon and Claude Fable 5.2 with self-reported benchmarks and much lower per-task cost, though Artificial Analysis still slightly favors Fable 5.2 Max. Research highlighted when online agents should build reusable tools, world complexity in tool-environment synthesis, “silent expert death” in sparse MoEs, and learning reusable partial-order skills from agent traces. On governance and trust, former OpenAI and Anthropic safety staff are pushing legislation to constrain frontier development, while Anthropic’s survey of nearly 490,000 users says AI safety is their biggest request. Papers also audit semantic fidelity in Anthropic’s Lean formalisation of Fermat’s Last Theorem, propose mechanically certified proof-carrying hypothesis testing, and analyze an “agreement trap” when algorithmic screeners reproduce expert decisions.</p>
+    <section class="briefing-panel category-briefing" aria-label="AI &amp; LLMs: Meaning-first models, voice-controlled computer use and agent governance advance">
+      <div class="lead-label">AI &amp; LLMs: Meaning-first models, voice-controlled computer use and agent governance advance</div>
+      <p>Frontier models this issue cover Sphota-240M’s meaning-first language modelling, NVIDIA Kumo-Labs’ tabular in-context learning, Phonon’s 12 MB to 22 MB lightweight text-to-speech models, and IBM Research’s robust and domain-adapted tabular foundation models. On products, OpenAI launched Skydive for voice-controlled computer use and said enterprise AI use more than doubled in 2026; Meesho uses GPT-6.1 Sol and the Codex SDK to review low-risk pull requests, while Google Flow introduced a creative agent without further feature details in the provided material. On research and governance, CloudGym evaluates AI agents managing shared cloud infrastructure, a new benchmark tests multimodal LLM empathy accuracy using physiological signals, a case study warns of silent miscompilation and prompt injection in LLM-based compiler optimization, and the UK CMA ordered WhatsApp to allow rival AI agents during its investigation.</p>
     </section>
 
     <div class="subsection-stack">
       <section class="subsection-block" id="frontier-ai">
         <header class="subsection-head">
           <h3>Frontier Models</h3>
-          <span>5 articles</span>
+          <span>4 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Frontier Models: Astra’s Cost Edge, Agent Tool Synthesis, and MoE Training Diagnostics">
-          <div class="lead-label">Frontier Models: Astra’s Cost Edge, Agent Tool Synthesis, and MoE Training Diagnostics</div>
-          <p>GPT-6.3 Astra self-reports Terminal-Bench 4.1 scores above Gemini 4 Neon and Claude Fable 5.2 at one-tenth the per-task cost, though Artificial Analysis still slightly ranks Fable 5.2 Max ahead. New research examines whether online agents should turn solved tasks into persistent reusable tools under uncertainty; MetaEnv argues tool-environment synthesis must scale “world complexity,” not just environment and tool counts. Another paper identifies “silent expert death” in sparse MoE pretraining, where lower-layer routed-expert banks can stop being useful while smooth loss curves and balanced routing mask the problem, and proposes a transient language-modeling auxiliary loss. A further paper learns reusable partial-order skills from agent traces, jointly inferring skill boundaries, assignments, and shared precedence constraints.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Frontier Models: Meaning-first LLM alongside lightweight TTS and tabular foundation models">
+          <div class="lead-label">Frontier Models: Meaning-first LLM alongside lightweight TTS and tabular foundation models</div>
+          <p>The Sphota-240M technical report presents a 240-million-parameter language model pretrained and mid-trained on roughly 2 trillion tokens, treating meaning as an explicit evolving computational state rather than a token-sequence byproduct. NVIDIA Kumo-Labs introduced a tabular language prediction model that brings tabular in-context learning to large language models. Phonon open-sourced three text-to-speech models ranging from 12 MB to 22 MB, emphasizing smaller sizes. An IBM Research blog post describes building robust and domain-adapted tabular foundation models.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/11/gpt-63-astra" target="_blank" rel="noopener">
-            <span class="at">GPT-6.3 Astra</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">Simon Willison reviews OpenAI’s GPT-6.3 Astra, noting self-reported Terminal-Bench 4.1 scores above Gemini 4 Neon and Claude Fable 5.2 at one-tenth the per-task cost, while Artificial Analysis still ranks Fable 5.2 Max slightly ahead.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://arxiv.org/abs/2612.17463" target="_blank" rel="noopener">
-            <span class="at">When Should Agents Build Reusable Tools?</span>
+          <a class="art" href="https://arxiv.org/abs/2612.19228" target="_blank" rel="noopener">
+            <span class="at">Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale</span>
             <span class="by">arXiv 人工智能</span>
-            <p class="as">The paper examines when an online agent should build a persistent reusable tool from a solved task rather than patch the current task or reuse an existing one, given uncertain tasks and upfront investment.</p>
+            <p class="as">The Sphota-240M technical report presents a 240-million-parameter language model pretrained and mid-trained on roughly 2 trillion tokens, treating meaning as an explicit evolving computational state rather than a token-sequence byproduct.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.17495" target="_blank" rel="noopener">
-            <span class="at">MetaEnv: Scaling World Complexity in Tool Environment Synthesis</span>
-            <span class="by">arXiv 人工智能</span>
-            <p class="as">MetaEnv addresses world complexity—state and rules per environment—in synthesizing executable tool-use environments for LLM agents, arguing prior scaling of environment and tool counts still yields settings far simpler than reality.</p>
+          <a class="art" href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model" target="_blank" rel="noopener">
+            <span class="at">NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</span>
+            <span class="by">Hugging Face 博客</span>
+            <p class="as">NVIDIA Kumo-Labs introduced a tabular language prediction model that brings tabular in-context learning to large language models.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.17604" target="_blank" rel="noopener">
-            <span class="at">Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss</span>
-            <span class="by">arXiv 机器学习</span>
-            <p class="as">The paper identifies “silent expert death” in sparse mixture-of-experts language models: lower-layer routed-expert banks can stop being useful during pretraining despite smooth loss curves and balanced routing, and proposes a transient language-modeling auxiliary loss.</p>
+          <a class="art" href="https://huggingface.co/blog/phonon-small" target="_blank" rel="noopener">
+            <span class="at">Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</span>
+            <span class="by">Hugging Face 博客</span>
+            <p class="as">Phonon open-sourced three text-to-speech models ranging from 12 MB to 22 MB, emphasizing smaller model sizes.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.17451" target="_blank" rel="noopener">
-            <span class="at">Learning Reusable Partial-Order Skills from Agent Traces</span>
-            <span class="by">arXiv 人工智能</span>
-            <p class="as">The paper introduces Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments and shared precedence constraints from action-labelled agent traces, allowing alternative orders, repetition and repair.</p>
+          <a class="art" href="https://huggingface.co/blog/ibm-research/rad-tfm" target="_blank" rel="noopener">
+            <span class="at">Building Robust and Domain-Adapted Tabular Foundation Models</span>
+            <span class="by">Hugging Face 博客</span>
+            <p class="as">A Hugging Face blog post from IBM Research describes building robust and domain-adapted tabular foundation models.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -95,49 +89,73 @@
       <section class="subsection-block" id="ai-products">
         <header class="subsection-head">
           <h3>AI Products &amp; Platforms</h3>
-          <span>0 articles</span>
+          <span>4 articles</span>
         </header>
-        <p class="empty">No articles selected in this subsection today.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="AI Products and Platforms: Voice-controlled computer use and enterprise agent applications">
+          <div class="lead-label">AI Products and Platforms: Voice-controlled computer use and enterprise agent applications</div>
+          <p>OpenAI launched Skydive, letting users control their computer by speaking directly to OpenAI models for high-speed operations. OpenAI said enterprise AI use more than doubled in 2026 and agents are spreading across industries, while discussing how frontier firms prepare for agentic enterprises in 2027. Meesho built a code review system with GPT-6.1 Sol and the Codex SDK that checks for proven bugs and flags higher-risk changes for human review. Google Flow introduced a more helpful creative agent, though the provided summary includes only a video and no further feature details.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use" target="_blank" rel="noopener">
+            <span class="at">OpenAI’s Skydive offers high-speed voice-controlled computer use</span>
+            <span class="by">TechCrunch AI</span>
+            <p class="as">OpenAI’s Skydive lets users control their computer by speaking directly to OpenAI models, offering high-speed voice-controlled computer use.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://openai.com/index/enterprise-ai-in-2027" target="_blank" rel="noopener">
+            <span class="at">AI use is accelerating. So is the gap between companies.</span>
+            <span class="by">OpenAI 新闻</span>
+            <p class="as">OpenAI says enterprise AI use more than doubled in 2026 and agents spread across industries, while discussing how frontier firms prepare for agentic enterprises in 2027.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://openai.com/business/customer-stories/meesho-code-review-codex" target="_blank" rel="noopener">
+            <span class="at">How Meesho lets AI clear low-risk pull requests</span>
+            <span class="by">OpenAI 新闻</span>
+            <p class="as">Meesho built a code review system with GPT-6.1 Sol and the Codex SDK that checks for proven bugs and flags higher-risk changes for human review.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview" target="_blank" rel="noopener">
+            <span class="at">A more helpful creative agent in Google Flow</span>
+            <span class="by">Google AI 博客</span>
+            <p class="as">Google Flow introduced a more helpful creative agent; the provided summary only includes a video and no further feature details.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
       </section>
       <section class="subsection-block" id="ai-research-governance">
         <header class="subsection-head">
           <h3>Research &amp; Governance</h3>
-          <span>5 articles</span>
+          <span>4 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Research and Governance: Safety Legislation, Formalisation Audits, and the Human-AI Agreement Trap">
-          <div class="lead-label">Research and Governance: Safety Legislation, Formalisation Audits, and the Human-AI Agreement Trap</div>
-          <p>Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing competitive pressure inside labs that undermines safety efforts; Anthropic’s survey of 490,074 Claude and Claude Code users found that AI safety is their biggest request. On the research side, one paper audits semantic fidelity in selected declarations from Anthropic’s Lean formalisation of Fermat’s Last Theorem, while another proposes proof-carrying hypothesis testing, using formalisation such as Lean to mechanically certify AI-generated statistical inference and mathematical proofs. A further paper analyzes two-stage firm selection pipelines and argues that training algorithmic screeners to reproduce expert decisions can create an “agreement trap.”</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Research and Governance: Shared-cloud agents, empathy benchmark, compiler risks and platform-access regulation">
+          <div class="lead-label">Research and Governance: Shared-cloud agents, empathy benchmark, compiler risks and platform-access regulation</div>
+          <p>CloudGym evaluates whether AI agents can manage shared cloud infrastructure, where agents must coordinate with other participants to avoid invalidated plans or blocked operations. A new paper proposes a physiology-oriented, privacy-preserving benchmark for empathy accuracy, testing whether multimodal LLMs truly understand feelings. A case study finds that LLM-based compiler optimization can produce silent miscompilation and prompt injection, and formal checker approval does not guarantee correct rewrites. The UK CMA ordered Meta to allow rival AI agents on WhatsApp while its investigation continues, after WhatsApp blocked Instinct.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers" target="_blank" rel="noopener">
-            <span class="at">Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</span>
+          <a class="art" href="https://arxiv.org/abs/2612.19067" target="_blank" rel="noopener">
+            <span class="at">CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">CloudGym examines whether AI agents can manage shared cloud infrastructure, where agents must coordinate with other participants whose actions can invalidate plans or block operations.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.19234" target="_blank" rel="noopener">
+            <span class="at">Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">The paper proposes a physiology-oriented, privacy-preserving benchmark for empathy accuracy, testing whether multimodal LLMs accurately understand feelings rather than merely produce warm responses.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.19294" target="_blank" rel="noopener">
+            <span class="at">Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">A case study finds that LLM-based compiler optimization can produce silent miscompilation and prompt injection; formal checker approval does not guarantee correctness of code rewrites.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct" target="_blank" rel="noopener">
+            <span class="at">UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct</span>
             <span class="by">TechCrunch AI</span>
-            <p class="as">Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside labs have undermined AI safety efforts.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety" target="_blank" rel="noopener">
-            <span class="at">Claude users’ biggest request is AI safety</span>
-            <span class="by">TechCrunch AI</span>
-            <p class="as">Anthropic surveyed 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company; the report says their biggest request is AI safety.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://arxiv.org/abs/2612.17398" target="_blank" rel="noopener">
-            <span class="at">Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic&#39;s Lean Mechanisation of Fermat&#39;s Last Theorem</span>
-            <span class="by">arXiv 人工智能</span>
-            <p class="as">The paper presents a semantic-fidelity audit of selected declarations from Anthropic’s Lean formalisation of Fermat’s Last Theorem, asking whether intermediate formal objects represent the intended mathematics beyond proof correctness.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://arxiv.org/abs/2612.17446" target="_blank" rel="noopener">
-            <span class="at">Proof-carrying hypothesis testing: certified statistical inference by AI</span>
-            <span class="by">arXiv 人工智能</span>
-            <p class="as">The paper proposes proof-carrying hypothesis testing, using formalisation technologies such as Lean to mechanically certify statistical inference and validate mathematical proofs produced by AI.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://arxiv.org/abs/2612.17588" target="_blank" rel="noopener">
-            <span class="at">The Agreement Trap in Human-AI Decision-Making</span>
-            <span class="by">arXiv 人工智能</span>
-            <p class="as">The paper examines two-stage firm selection pipelines where an algorithmic screener shortlists candidates for human experts, and argues that training screeners to reproduce expert decisions can create an “agreement trap.”</p>
+            <p class="as">The UK CMA ordered Meta to allow rival AI agents on WhatsApp while its investigation continues, after WhatsApp blocked Instinct.</p>
             <span class="more">Read more →</span>
           </a>
         </div>

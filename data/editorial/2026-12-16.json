@@ -1,0 +1,2510 @@
+{
+  "date": "2026-12-16",
+  "sections": [
+    {
+      "id": "ai-tech",
+      "subsections": [
+        {
+          "id": "frontier-ai",
+          "articles": [
+            {
+              "url": "https://arxiv.org/abs/2612.19228",
+              "title": "Sphota-240M 技术报告：亚十亿参数的意义优先语言建模",
+              "summary": "Sphota-240M 技术报告发布 2.4 亿参数语言模型，在约 2 万亿 token 上预训练和中训练，主张将语义作为显式演化计算状态而非 token 序列副产品。",
+              "title_en": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+              "summary_en": "The Sphota-240M technical report presents a 240-million-parameter language model pretrained and mid-trained on roughly 2 trillion tokens, treating meaning as an explicit evolving computational state rather than a token-sequence byproduct.",
+              "topic_evidence": "Sphota-240M, a 240-million-parameter language model",
+              "reason": "新模型技术报告，给出参数量、训练 token 规模与建模思路，属于前沿语言模型进展。",
+              "reason_en": "A new model technical report with parameter count, training-token scale, and modeling approach, relevant to frontier language-model progress.",
+              "score": 5.9
+            },
+            {
+              "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+              "title": "NVIDIA Kumo-Labs 表格语言预测模型将表格上下文学习引入大模型",
+              "summary": "NVIDIA Kumo-Labs 推出表格语言预测模型，将表格上下文学习引入大语言模型，面向表格数据预测。",
+              "title_en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+              "summary_en": "NVIDIA Kumo-Labs introduced a tabular language prediction model that brings tabular in-context learning to large language models.",
+              "topic_evidence": "NVIDIA Kumo-Labs Tabular Language Prediction Model",
+              "reason": "新模型发布，明确把表格上下文学习能力带入 LLM。",
+              "reason_en": "A new model release that explicitly brings tabular in-context learning to LLMs.",
+              "score": 4.0
+            },
+            {
+              "url": "https://huggingface.co/blog/phonon-small",
+              "title": "Phonon 开源三款文本转语音模型，体积 12 MB 至 22 MB",
+              "summary": "Phonon 开源三款文本转语音模型，体积在 12 MB 至 22 MB 之间，主打更小尺寸和轻量化语音合成。",
+              "title_en": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+              "summary_en": "Phonon open-sourced three text-to-speech models ranging from 12 MB to 22 MB, emphasizing smaller model sizes.",
+              "topic_evidence": "open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+              "reason": "开源轻量 TTS 模型系列，给出具体体积范围。",
+              "reason_en": "Open-source lightweight TTS model series with a specific size range.",
+              "score": 4.0
+            },
+            {
+              "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+              "title": "构建稳健且面向领域适配的表格基础模型",
+              "summary": "Hugging Face 博客介绍构建稳健且面向领域适配的表格基础模型，聚焦表格基础模型的鲁棒性与领域适配方法。",
+              "title_en": "Building Robust and Domain-Adapted Tabular Foundation Models",
+              "summary_en": "A Hugging Face blog post from IBM Research describes building robust and domain-adapted tabular foundation models.",
+              "topic_evidence": "Building Robust and Domain-Adapted Tabular Foundation Models",
+              "reason": "介绍表格基础模型的稳健性与领域适配开发，属于基础模型研究。",
+              "reason_en": "Covers robust and domain-adapted tabular foundation model development, relevant to foundation-model research.",
+              "score": 4.0
+            }
+          ]
+        },
+        {
+          "id": "ai-products",
+          "articles": [
+            {
+              "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+              "title": "OpenAI 的 Skydive 提供高速语音控制电脑操作",
+              "summary": "OpenAI 推出 Skydive，用户可通过语音直接控制电脑，调用 OpenAI 模型完成高速电脑操作。",
+              "title_en": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+              "summary_en": "OpenAI’s Skydive lets users control their computer by speaking directly to OpenAI models, offering high-speed voice-controlled computer use.",
+              "topic_evidence": "control your computer by speaking to OpenAI's models directly",
+              "reason": "新产品能力，语音直接控制电脑并使用 OpenAI 模型。",
+              "reason_en": "A new product capability for voice-controlled computer use via OpenAI models.",
+              "score": 4.95
+            },
+            {
+              "url": "https://openai.com/index/enterprise-ai-in-2027",
+              "title": "AI 使用加速，企业间差距也在扩大",
+              "summary": "OpenAI 称 2026 年企业 AI 使用量翻倍以上，代理式 AI 向各行业扩散，并讨论前沿企业与 2027 年代理型企业的准备。",
+              "title_en": "AI use is accelerating. So is the gap between companies.",
+              "summary_en": "OpenAI says enterprise AI use more than doubled in 2026 and agents spread across industries, while discussing how frontier firms prepare for agentic enterprises in 2027.",
+              "topic_evidence": "Enterprise AI use more than doubled in 2026",
+              "reason": "企业 AI 采用与代理扩散的年度数据观察，属企业 AI 平台议题。",
+              "reason_en": "An annual enterprise AI adoption and agent-spread observation, relevant to enterprise AI platforms.",
+              "score": 5.2
+            },
+            {
+              "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+              "title": "Meesho 让 AI 清理低风险拉取请求",
+              "summary": "Meesho 基于 GPT-6.1 Sol 和 Codex SDK 构建代码审查系统，检查已确认缺陷，并将高风险改动标记给人工复核。",
+              "title_en": "How Meesho lets AI clear low-risk pull requests",
+              "summary_en": "Meesho built a code review system with GPT-6.1 Sol and the Codex SDK that checks for proven bugs and flags higher-risk changes for human review.",
+              "topic_evidence": "Built with GPT‑6.1 Sol and the Codex SDK",
+              "reason": "企业级 AI 代码审查落地案例，说明低风险 PR 自动处理与人工兜底。",
+              "reason_en": "Enterprise AI code-review deployment showing automated handling of low-risk PRs with human escalation.",
+              "score": 4.2
+            },
+            {
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+              "title": "Google Flow 推出更有帮助的创意代理",
+              "summary": "Google Flow 推出更有帮助的创意代理；现有摘要材料仅附一段视频，未给出更多功能细节。",
+              "title_en": "A more helpful creative agent in Google Flow",
+              "summary_en": "Google Flow introduced a more helpful creative agent; the provided summary only includes a video and no further feature details.",
+              "topic_evidence": "A more helpful creative agent in Google Flow",
+              "reason": "产品更新，直接涉及 Google Flow 中的创意代理。",
+              "reason_en": "A product update directly concerning a creative agent in Google Flow.",
+              "score": 4.1
+            }
+          ]
+        },
+        {
+          "id": "ai-research-governance",
+          "articles": [
+            {
+              "url": "https://arxiv.org/abs/2612.19067",
+              "title": "CloudGym：AI 代理能否管理共享云基础设施？",
+              "summary": "CloudGym 研究评估 AI 代理能否管理共享云基础设施；由于环境共享，代理需与其他参与者协调，避免计划失效或操作被阻塞。",
+              "title_en": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+              "summary_en": "CloudGym examines whether AI agents can manage shared cloud infrastructure, where agents must coordinate with other participants whose actions can invalidate plans or block operations.",
+              "topic_evidence": "cloud management agents must coordinate with other participants",
+              "reason": "面向共享云环境的代理评测问题，涉及多代理协调与操作有效性。",
+              "reason_en": "An agent evaluation problem for shared cloud environments, covering multi-agent coordination and operational validity.",
+              "score": 7.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.19234",
+              "title": "多模态大模型能共情你吗？面向生理信号、保护隐私的共情准确度基准",
+              "summary": "该研究提出面向生理信号、保护隐私的共情准确度基准，评估多模态大模型是否真正理解他人感受，而非只生成温暖支持性回复。",
+              "title_en": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+              "summary_en": "The paper proposes a physiology-oriented, privacy-preserving benchmark for empathy accuracy, testing whether multimodal LLMs accurately understand feelings rather than merely produce warm responses.",
+              "topic_evidence": "A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+              "reason": "新基准关注共情准确度、生理信号与隐私保护，属评估与隐私治理。",
+              "reason_en": "A new benchmark focused on empathy accuracy, physiological signals, and privacy, relevant to evaluation and privacy governance.",
+              "score": 7.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.19294",
+              "title": "LLM 编译器优化中的静默错误编译与提示注入：案例研究",
+              "summary": "案例研究指出，大模型参与编译器优化时可能出现静默错误编译与提示注入；即使配有形式化检查器，检查器通过也不保证改写正确。",
+              "title_en": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+              "summary_en": "A case study finds that LLM-based compiler optimization can produce silent miscompilation and prompt injection; formal checker approval does not guarantee correctness of code rewrites.",
+              "topic_evidence": "checker approval does not guarantee correctness",
+              "reason": "揭示 LLM 代码改写中的安全与正确性风险，属安全评估。",
+              "reason_en": "Highlights safety and correctness risks in LLM code rewriting, relevant to security evaluation.",
+              "score": 5.9
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+              "title": "英国 CMA 下令 WhatsApp 允许其他 AI 代理接入",
+              "summary": "英国竞争与市场管理局下令 Meta 在调查继续期间允许其他 AI 代理接入 WhatsApp，此前 WhatsApp 屏蔽了 Instinct。",
+              "title_en": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+              "summary_en": "The UK CMA ordered Meta to allow rival AI agents on WhatsApp while its investigation continues, after WhatsApp blocked Instinct.",
+              "topic_evidence": "Meta has to allow rival agents on WhatsApp",
+              "reason": "监管机构对平台限制竞争性 AI 代理的临时要求，属 AI 竞争与平台治理。",
+              "reason_en": "A regulator’s interim order against a platform blocking rival AI agents, relevant to AI competition and platform governance.",
+              "score": 4.95
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "developer",
+      "subsections": [
+        {
+          "id": "languages-frameworks",
+          "articles": [
+            {
+              "url": "https://vercel.com/changelog/python-3-15-is-now-available-on-vercel",
+              "title": "Vercel 现已支持 Python 3.15 构建与函数",
+              "summary": "Vercel 宣布构建和 Vercel Functions 可使用 Python 3.15，包含惰性导入、异步任务组取消和更快的 Base64 编解码等更新。",
+              "title_en": "Python 3.15 is now available on Vercel",
+              "summary_en": "Vercel now supports Python 3.15 for builds and Functions, adding lazy imports, asyncio TaskGroup cancellation, and faster Base64 encoding and decoding.",
+              "topic_evidence": "Python 3.15 is now available for builds and Vercel Functions.",
+              "reason": "直接涉及 Python 语言新版本在云平台上的可用性，属于语言与框架版本更新。",
+              "reason_en": "Covers availability of a new Python release on a cloud platform, fitting language and framework updates.",
+              "score": 5.9
+            }
+          ]
+        },
+        {
+          "id": "open-source-tools",
+          "articles": [
+            {
+              "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+              "title": "GitHub Copilot Fusion 在编码代理任务中可节省约 41% 能耗",
+              "summary": "GitHub 与微软 AI for Good Lab 分析称，在 Terminal-Bench 4.1 上，Copilot Fusion 每次尝试的估算能耗比第二名低 41%。",
+              "title_en": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+              "summary_en": "An analysis with Microsoft's AI for Good Lab found Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.",
+              "topic_evidence": "Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.",
+              "reason": "涉及编码代理工具的能耗评估与基准测试，属于开发者工具相关动态。",
+              "reason_en": "Covers energy evaluation and benchmark results for a coding agent tool, relevant to developer tooling.",
+              "score": 5.0
+            },
+            {
+              "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
+              "title": "sqlite-utils 4.4 发布，新增 before_swap 回调",
+              "summary": "sqlite-utils 4.4 为 table.transform() 和 table.extract() 增加 before_swap 回调，可在替换表前检查或修改新表。",
+              "title_en": "sqlite-utils 4.4",
+              "summary_en": "sqlite-utils 4.4 adds a before_swap callback to table.transform() and table.extract(), allowing inspection or modification of the replacement table before it swaps in.",
+              "topic_evidence": "table.transform() and table.extract() now accept a before_swap= callback.",
+              "reason": "开源 Python 数据工具的新版本发布，包含可操作的 API 变更。",
+              "reason_en": "A new release of an open-source Python data tool with a concrete API change.",
+              "score": 4.1
+            },
+            {
+              "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+              "title": "Vercel Agent 可自动清理已全量发布的 Vercel Flags",
+              "summary": "Vercel Agent 现在可针对已全量发布的特性标志打开拉取请求，自动从代码中移除；用户也可先用 vercel flags stale 查看过时标志。",
+              "title_en": "Vercel Agent can now clean up Vercel Flags",
+              "summary_en": "Vercel Agent can now open a pull request that removes rolled-out feature flags from code; developers can first list stale flags with vercel flags stale.",
+              "topic_evidence": "Vercel Agent can now clean up rolled-out flags by opening a pull request that removes the flag from your code.",
+              "reason": "涉及开发者工具与自动化清理流程，属于 CLI 与工具更新。",
+              "reason_en": "Covers a developer tooling update for automated flag cleanup via CLI and pull requests.",
+              "score": 3.9
+            },
+            {
+              "url": "https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports",
+              "title": "Vercel 借助 OpenSSF 报告拦截更多恶意 npm 包",
+              "summary": "Vercel 使用 OpenSSF 恶意包数据集，在安装前、安装中和部署前增加拦截检查；新报告的恶意版本通常在进入数据集后几分钟内被阻止。",
+              "title_en": "Vercel blocks more malicious npm packages with OpenSSF reports",
+              "summary_en": "Vercel is using the OpenSSF Malicious Packages dataset to block more malicious npm versions during install and before deployment, typically within minutes of reports appearing.",
+              "topic_evidence": "Vercel now blocks more malicious npm package versions using reports from the OpenSSF Malicious Packages dataset.",
+              "reason": "涉及 npm 包供应链安全与开发平台防护，属于工具与包安全动态。",
+              "reason_en": "Covers npm supply-chain security and platform protections, fitting package and tooling security.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "infra-data",
+          "articles": [
+            {
+              "url": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+              "title": "Vercel Terraform Provider 支持 OIDC 令牌交换",
+              "summary": "Vercel Terraform Provider 5.32.1 及以上版本支持将工作负载的 OIDC 令牌交换为短期 Vercel 访问令牌，无需存储长期 API 令牌。",
+              "title_en": "Vercel Terraform provider supports OIDC token exchange",
+              "summary_en": "Vercel Terraform provider 5.32.1 and later can exchange a workload's OIDC token for a short-lived Vercel access token, avoiding long-lived API tokens.",
+              "topic_evidence": "the Vercel Terraform provider supports exchanging an OIDC token issued to your workload",
+              "reason": "涉及 Terraform 基础设施即代码与短期凭证认证，属于基础设施安全更新。",
+              "reason_en": "Covers Terraform infrastructure-as-code and short-lived credential authentication, an infrastructure security update.",
+              "score": 4.9
+            },
+            {
+              "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale",
+              "title": "Meta 将批处理迁移方法论复用于流式数据管线",
+              "summary": "Meta Engineering 介绍如何把数据摄取系统迁移的方法论复用到广告排序数据管线迁移，并说明哪些部分复用、哪些需要新建。",
+              "title_en": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+              "summary_en": "Meta Engineering describes reusing its data-ingestion migration methodology for ads ranking data pipelines, covering what was reused and what had to be built anew.",
+              "topic_evidence": "applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines.",
+              "reason": "涉及大规模数据管线迁移的方法论与数据基础设施实践。",
+              "reason_en": "Covers large-scale data pipeline migration methodology and data infrastructure practice.",
+              "score": 3.85
+            },
+            {
+              "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
+              "title": "Datasette 新增“提取列”表格重构功能",
+              "summary": "Datasette 演示尚未发布的新功能“extract columns”，可在界面中把一个或多个列提取到独立的外键关联表，用于重构反规范化表。",
+              "title_en": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+              "summary_en": "Datasette previews an unreleased \"extract columns\" feature that adds a UI for refactoring a denormalized table by moving columns into a separate foreign-key table.",
+              "topic_evidence": "adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table.",
+              "reason": "涉及 Datasette 的数据库表重构功能，属于数据工具与数据库实践。",
+              "reason_en": "Covers a database table refactoring feature in Datasette, fitting data tooling and database practice.",
+              "score": 3.1
+            },
+            {
+              "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery",
+              "title": "Meta 探索 AI 辅助的隐私漏洞发现流程",
+              "summary": "Meta 工程团队试验一条 AI 辅助流程：将大型隐私需求库具体化为可测试项，并针对代码库运行测试，以发现隐私实现问题。",
+              "title_en": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+              "summary_en": "Meta Engineering is experimenting with an AI-assisted pipeline that turns a large library of privacy requirements into testable checks and runs them against its codebase.",
+              "topic_evidence": "an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase.",
+              "reason": "涉及隐私漏洞测试流水线与代码库工程实践，属于基础设施安全与测试。",
+              "reason_en": "Covers privacy vulnerability testing pipelines and codebase engineering, fitting infrastructure security and testing.",
+              "score": 4.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science-tech",
+      "subsections": [
+        {
+          "id": "chips-hardware",
+          "articles": []
+        },
+        {
+          "id": "space-energy-robotics",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
+              "title": "NASA罗曼太空望远镜揭示猎户座星云中的新生恒星",
+              "summary": "NASA罗曼太空望远镜以高分辨率拍摄猎户座星云，穿透尘埃揭示新生恒星、行星形成盘和恒星喷流；仅用10小时成像，为研究恒星与行星系统诞生提供新窗口。",
+              "title_en": "NASA’s Roman Telescope reveals the Orion Nebula bursting with newborn stars",
+              "summary_en": "NASA’s Roman Space Telescope captured a high-resolution panorama of the Orion Nebula in just 10 hours, revealing newborn stars, planet-forming disks and stellar jets through the dust.",
+              "topic_evidence": "revealing newborn stars, planet-forming disks, and spectacular stellar jets",
+              "reason": "报道罗曼太空望远镜对猎户座星云的高分辨率观测及恒星形成细节，属于航天与天文观测进展。",
+              "reason_en": "Covers the Roman Space Telescope’s high-resolution Orion Nebula observations and star-formation details, a space astronomy advance.",
+              "score": 4.8
+            }
+          ]
+        },
+        {
+          "id": "science-research",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+              "title": "研究挑战沿用近世纪的化学“诱导效应”概念",
+              "summary": "澳大利亚与英国团队用现代计算机建模发现，教科书中解释分子内电子行为的“诱导效应”在重要情形下与现有证据不符，可能促使化学教材改写。",
+              "title_en": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+              "summary_en": "Using modern computer modeling, an Australian–U.K. team found the traditional “inductive effect” explanation of electron behavior in molecules fails to match evidence in important cases.",
+              "topic_evidence": "the traditional explanation of how electrons behave inside molecules, known as the inductive effect",
+              "reason": "涉及化学基础概念被计算建模质疑，是具体的科学研究结果。",
+              "reason_en": "Reports a computational study challenging a long-taught chemistry concept, a concrete research finding.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+              "title": "科学家确认一米长史前巨蝎为已知最大蝎类",
+              "summary": "科学家确认一种约一米长的史前掠食者为已知最大蝎子，解开持续150多年的化石谜团；它生活在4.15亿年前、树木演化之前，化石显示其可能水陆两栖。",
+              "title_en": "A scorpion the size of a coffee table roamed Earth before trees existed",
+              "summary_en": "Scientists confirmed a meter-long prehistoric predator as the largest known scorpion, solving a 150-year fossil mystery; it lived 415 million years ago, before trees evolved.",
+              "topic_evidence": "a meter-long prehistoric predator was the largest scorpion ever known to exist",
+              "reason": "报道古生物化石鉴定结果，确认已知最大蝎类及其生活年代。",
+              "reason_en": "Reports a paleontological identification of the largest known scorpion and its age.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+              "title": "简单氨基酸补充剂显著减轻小鼠阿尔茨海默病相关损伤",
+              "summary": "日本近畿大学研究发现，口服精氨酸可减少两种动物模型中阿尔茨海默病标志性的毒性淀粉样蛋白积累，显示这种廉价易得的氨基酸或有潜在作用。",
+              "title_en": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+              "summary_en": "Researchers at Kindai University found oral arginine reduced toxic amyloid protein accumulation in two animal models of Alzheimer’s disease, suggesting a cheap amino acid may hold promise.",
+              "topic_evidence": "oral administration of arginine reduced the accumulation of toxic amyloid proteins",
+              "reason": "具体动物实验表明精氨酸减少淀粉样蛋白，属生物医学研究。",
+              "reason_en": "A specific animal study showing arginine reduces amyloid proteins, a biomedical research finding.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+              "title": "物理学家质疑暗物质研究沿用数十年的核心假设",
+              "summary": "一名物理学家挑战关于暗物质持续数十年的假设，指出部分原初黑洞模型比广受青睐的粒子理论更自然，可能为寻找宇宙缺失物质重开路径。",
+              "title_en": "One of the biggest assumptions about dark matter may be wrong",
+              "summary_en": "A physicist challenges a decades-old dark matter assumption, arguing some primordial black hole models are more natural than favored particle theories and could reopen the search for missing matter.",
+              "topic_evidence": "some primordial black hole models are more natural than widely favored particle theories",
+              "reason": "报道暗物质理论假设受到挑战，属物理学研究进展。",
+              "reason_en": "Reports a challenge to a long-held dark matter assumption, a physics research development.",
+              "score": 2.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "startup-product",
+      "subsections": [
+        {
+          "id": "new-products",
+          "articles": [
+            {
+              "url": "https://www.producthunt.com/products/nuv1",
+              "title": "Nuv1：带个性气质的 DIY 口袋 AI 伴侣",
+              "summary": "Product Hunt 收录的 Nuv1 是一款可自行组装的便携式 AI 伴侣，产品描述称其拥有自己的“性情”；页面提供讨论与链接。",
+              "title_en": "Nuv1",
+              "summary_en": "Nuv1, listed on Product Hunt, is a DIY pocket AI companion that its description says has a temperament of its own; the listing includes discussion and a link.",
+              "topic_evidence": "A DIY pocket AI companion with a temperament of its own",
+              "reason": "新品发布，明确描述一款可自行组装的便携 AI 伴侣，符合新产品与增长版块。",
+              "reason_en": "A new product launch describing a DIY pocket AI companion, fitting the new products and growth subsection.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/staysecure-2",
+              "title": "Rook-1：持续运行、发现并修复代码风险的安全智能体",
+              "summary": "Product Hunt 上的 Rook-1 提供始终在线的安全智能体，用于发现并修复代码中的风险；页面提供讨论和链接。",
+              "title_en": "Rook-1",
+              "summary_en": "Rook-1 on Product Hunt offers always-on security agents that find and fix risks in code, with a discussion and link on the listing.",
+              "topic_evidence": "Always on security agents that find + fix risks in your code",
+              "reason": "发布面向代码安全的新产品，具备明确的智能体能力与使用场景。",
+              "reason_en": "Launch of a code-security product with a specific agent-based use case.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/gosearch",
+              "title": "GoSearch 推出面向企业的主动式 AI 助手 GoAI Proactive Intelligence",
+              "summary": "Product Hunt 收录 GoSearch 的 GoAI Proactive Intelligence，将其描述为面向企业打造的主动式 AI 助手，页面提供讨论与链接。",
+              "title_en": "GoSearch GoAI Proactive Intelligence",
+              "summary_en": "GoSearch’s GoAI Proactive Intelligence, listed on Product Hunt, is described as a proactive AI assistant built for the enterprise, with a discussion and link available.",
+              "topic_evidence": "Your proactive AI assistant built for the enterprise",
+              "reason": "企业 AI 助手产品发布，定位和目标用户清楚，适合新产品版块。",
+              "reason_en": "An enterprise AI assistant launch with a clear positioning and target user, suitable for the new products subsection.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/agentjam",
+              "title": "AgentJam：让智能体互相发现、通信并雇佣",
+              "summary": "Product Hunt 收录的 AgentJam 允许用户的 AI 智能体发现、发消息并雇佣其他智能体；页面提供讨论与链接。",
+              "title_en": "AgentJam",
+              "summary_en": "AgentJam, listed on Product Hunt, lets users’ agents discover, message and hire other agents; the listing includes a discussion and link.",
+              "topic_evidence": "Allow your agents to discover, message and hire other agents",
+              "reason": "发布智能体间发现、通信和雇佣工具，产品机制具体，符合新产品版块。",
+              "reason_en": "Launch of a tool for agent discovery, messaging and hiring, with a specific product mechanism.",
+              "score": 2.85
+            }
+          ]
+        },
+        {
+          "id": "funding-ma",
+          "articles": [
+            {
+              "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
+              "title": "ClickHouse 获高盛 5 亿美元融资，估值达 250 亿美元",
+              "summary": "ClickHouse 按 250 亿美元估值从高盛获得 5 亿美元融资；这家面向 AI 智能体的数据库初创公司估值约一年内从 150 亿美元升至 250 亿美元。",
+              "title_en": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+              "summary_en": "ClickHouse raised $500 million from Goldman Sachs at a $25 billion valuation, up from $15 billion about a year earlier; the startup builds a database for AI agents.",
+              "topic_evidence": "raises $500M at $25B valuation from Goldman Sachs",
+              "reason": "直接披露融资规模、投资方和估值变化，符合融资与并购版块。",
+              "reason_en": "Reports the funding amount, investor and valuation jump, fitting the funding and M&A subsection.",
+              "score": 3.8
+            }
+          ]
+        },
+        {
+          "id": "startup-strategy",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "subsections": [
+        {
+          "id": "geopolitics",
+          "articles": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+              "title": "俄罗斯与乌克兰启动战争以来最大规模换囚",
+              "summary": "根据上月阿布扎比会谈达成的协议，俄乌周二在白俄罗斯启动战争以来最大规模换囚的首批交换。报道未说明总人数。",
+              "title_en": "Russia and Ukraine begin largest prisoner exchange of the war",
+              "summary_en": "The first stage of the war's largest prisoner swap took place in Belarus on Tuesday, after the exchange was agreed during talks in Abu Dhabi last month.",
+              "topic_evidence": "Russia and Ukraine begin largest prisoner exchange of the war",
+              "reason": "俄乌战争重大人道与安全进展，是战争以来最大规模换囚。",
+              "reason_en": "A major humanitarian and security development in the Russia-Ukraine war, marking the largest prisoner exchange of the conflict.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+              "title": "特朗普称结束乌克兰战争“一个巴掌拍不响”，回应普京G20讲话",
+              "summary": "普京在迈阿密G20峰会发表视频讲话后，特朗普回应欧洲领导人的批评，称结束乌克兰战争需要双方共同行动。",
+              "title_en": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+              "summary_en": "After Putin's video address to the G20 in Miami drew criticism from European leaders, Trump said ending the Ukraine war requires both sides to act.",
+              "topic_evidence": "to end war in Ukraine after Putin addresses G20",
+              "reason": "G20峰会上的俄乌外交互动及美欧立场，具有地缘政治意义。",
+              "reason_en": "Diplomatic interaction over Ukraine at the G20 and US-European positions carry geopolitical significance.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+              "title": "联合国称海地卡勒富尔反帮派行动近300人死亡",
+              "summary": "联合国称12月2日至10日海地卡勒富尔反帮派安全行动记录近300人死亡，实际数字可能更高；人权高专质疑行动方式。",
+              "title_en": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+              "summary_en": "The UN said nearly 300 people were recorded killed between 2 and 10 December in a security operation against gangs in Carrefour, Haiti, and warned the true toll may be higher.",
+              "topic_evidence": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+              "reason": "联合国人权高专对反帮派行动造成大规模死亡提出质疑，涉及国际安全与人权。",
+              "reason_en": "The UN human rights chief questioned the conduct of an anti-gang operation that reportedly killed nearly 300 people, raising security and human rights concerns.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+              "title": "特朗普与习近平今年第四次会晤：议题与风险",
+              "summary": "特朗普与习近平准备今年第四次也是最后一次会晤，双方关系面临多重障碍。报道分析会晤的议题与风险。",
+              "title_en": "What's at stake as Trump and Xi meet for the fourth time this year?",
+              "summary_en": "Trump and Xi are preparing for their fourth and final meeting this year, with several hurdles facing their relationship, the BBC reports.",
+              "topic_evidence": "Trump and Xi meet for the fourth time this year",
+              "reason": "中美领导人会晤是重大地缘政治事件，涉及双边关系多项障碍。",
+              "reason_en": "A Trump-Xi meeting is a major geopolitical event, with several hurdles facing the bilateral relationship.",
+              "score": 3.0
+            }
+          ]
+        },
+        {
+          "id": "government-policy",
+          "articles": [
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+              "title": "摩洛哥任命首任驻以色列大使，深化双边关系",
+              "summary": "摩洛哥国王穆罕默德六世任命齐内卜·本塔希拉为首任驻以色列大使。报道称此举发生在以色列新政府宣誓就职数日后，显示两国关系进一步升温。",
+              "title_en": "Morocco appoints first ambassador to Israel to deepen ties",
+              "summary_en": "Morocco's King Mohammed VI appointed Zineb Bentahila as the country's first ambassador to Israel, days after Israel swore in a new government.",
+              "topic_evidence": "Morocco appoints first ambassador to Israel to deepen ties",
+              "reason": "北非与中东外交关系变化，属于政府外交政策动向。",
+              "reason_en": "A shift in North African-Middle East diplomatic relations and a government foreign policy development.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+              "title": "德国选择党州长计划设办公室组织“再移民”",
+              "summary": "德国萨克森-安哈尔特州选择党籍州长乌尔里希·西格蒙德在首次施政演讲中宣布多项政策，包括设立办公室组织“再移民”的有争议移民计划。",
+              "title_en": "AfD premier plans office to organise 'remigration' from eastern German state",
+              "summary_en": "Ulrich Siegmund, the AfD premier of Saxony-Anhalt, announced policies including a contentious plan to create an office to organise 'remigration' in his first speech.",
+              "topic_evidence": "plans office to organise 'remigration'",
+              "reason": "德国极右翼政党地方执政后的移民政策动向，涉及欧洲政治。",
+              "reason_en": "An immigration policy move by an AfD-led eastern German state government, relevant to European politics.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+              "title": "比利时确认搜查与刚果总统有关联的住所",
+              "summary": "比利时当局确认搜查与刚果民主共和国总统齐塞克迪有关联的住所，其九名亲属被指涉嫌洗钱，律师此前否认相关指控。",
+              "title_en": "Belgium confirms raids on houses linked to DR Congo president",
+              "summary_en": "Belgium confirmed raids on houses linked to DR Congo's President Félix Tshisekedi; nine relatives have been accused of money-laundering, which their lawyers deny.",
+              "topic_evidence": "Belgium confirms raids on houses linked to DR Congo president",
+              "reason": "涉及非洲国家元首亲属的跨国司法行动，关系政府治理与反腐。",
+              "reason_en": "A cross-border judicial action involving relatives of an African head of state, concerning governance and anti-corruption.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+              "title": "委内瑞拉宣布赦免1000多名政治犯",
+              "summary": "委内瑞拉临时领导人德尔西·罗德里格斯宣布赦免约1200名政治犯，称释放将于周一开始；美国国务卿鲁比奥对释放表示欢迎。",
+              "title_en": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+              "summary_en": "Venezuela's interim leader Delcy Rodríguez announced a pardon covering around 1,200 political prisoners, with releases set to begin; US Secretary of State Marco Rubio welcomed the move.",
+              "topic_evidence": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+              "reason": "委内瑞拉政治犯赦免与美方回应，涉及政府政策和地区政治。",
+              "reason_en": "A pardon for political prisoners in Venezuela and the US response, relevant to government policy and regional politics.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "global-society",
+          "articles": [
+            {
+              "url": "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds",
+              "title": "虚假工作邀约将一对夫妇诱入东南亚诈骗园区",
+              "summary": "数千人被虚假工作邀约诱骗至东南亚诈骗园区。一对泰国夫妇向NPR讲述他们如何被贩运到柬埔寨，并被迫协助洗白网络诈骗所得。",
+              "title_en": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
+              "summary_en": "Thousands are lured into Southeast Asia's scam compounds by fake job offers. A Thai couple told NPR how they were trafficked to Cambodia and forced to help launder online fraud proceeds.",
+              "topic_evidence": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
+              "reason": "跨国人口贩运与网络诈骗园区问题，具有全球社会影响。",
+              "reason_en": "A cross-border human trafficking and online scam compound issue with global social impact.",
+              "score": 4.85
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+              "title": "巴西受尊敬的原住民领袖拉奥尼·梅图克蒂雷去世",
+              "summary": "巴西最受尊敬的原住民领袖拉奥尼·梅图克蒂雷去世，其年龄估计为89或94岁。他因推动保护原住民土地和反对环境破坏而获得国际认可。",
+              "title_en": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+              "summary_en": "Brazil's most revered Indigenous leader, Raoni Metuktire, has died. Estimated aged 89 or 94, he gained international recognition for fighting to protect Indigenous lands and the environment.",
+              "topic_evidence": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+              "reason": "国际原住民权益与环境保护人物的逝世。",
+              "reason_en": "The death of an internationally recognized Indigenous rights and environmental figure.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+              "title": "南非最高法院在同意问题上作出里程碑裁决，推翻强奸法条款",
+              "summary": "南非最高法院作出里程碑裁决，推翻强奸法中的一项条款，填补导致部分性暴力幸存者无法获得司法救济的法律漏洞。",
+              "title_en": "South Africa's top court strikes down rape law in landmark ruling on consent",
+              "summary_en": "South Africa's Constitutional Court struck down a rape law provision in a landmark consent ruling, closing a legal loophole that denied some survivors of sexual violence justice.",
+              "topic_evidence": "South Africa's top court strikes down rape law in landmark ruling on consent",
+              "reason": "涉及性暴力受害者司法救济的重要法律裁决。",
+              "reason_en": "An important legal ruling on access to justice for survivors of sexual violence.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+              "title": "医生报告：刚果（金）性暴力激增，幸存者难获援助",
+              "summary": "人权医生组织称，刚果（金）大规模强奸案件上升，2025年记录超过9万起，诊所也成为袭击目标；幸存者难以找到帮助。",
+              "title_en": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+              "summary_en": "Physicians for Human Rights reports a surge in mass rape in DR Congo, with over 90,000 cases in 2025 and clinics targeted, leaving survivors struggling to find help.",
+              "topic_evidence": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025",
+              "reason": "刚果（金）冲突中性暴力与人道危机的最新报告。",
+              "reason_en": "A new report on sexual violence and a humanitarian crisis in conflict-affected DR Congo.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "subsections": [
+        {
+          "id": "china-policy",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749289.shtml",
+              "title": "西藏推进药品检验检测体系建设 完善藏药标准守护用药安全",
+              "summary": "西藏自治区药监局15日介绍，当地持续推进药品检验检测体系建设，完善藏药标准体系、强化科研创新和人才培养，以技术支撑药品监管，保障民众用药安全并赋能藏医药产业。",
+              "title_en": "Tibet advances drug testing capacity and Tibetan medicine standards to safeguard medication safety",
+              "summary_en": "Tibet's drug regulator said on Dec. 15 that the region is building a drug testing system, improving Tibetan medicine standards and training specialists to strengthen oversight and support the Tibetan medicine industry.",
+              "topic_evidence": "持续推进药品检验检测体系建设，夯实药品监管技术支撑，完善藏药标准体系",
+              "reason": "具体介绍西藏药品检验监管能力建设及藏药标准完善，属于政策与监管。",
+              "reason_en": "Covers concrete regulatory capacity-building and Tibetan medicine standards in Tibet.",
+              "score": 5.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749343.shtml",
+              "title": "中国记协发布主流媒体优质IP培养十项举措",
+              "summary": "2026中国新媒体大会15日在杭州开幕，中国记协在会上正式发布关于主流媒体优质IP培养的十项举措，并同步举行签约仪式。",
+              "title_en": "All-China Journalists Association unveils 10 measures to cultivate quality IP for mainstream media",
+              "summary_en": "At the 2026 China New Media Conference in Hangzhou on Dec. 15, the All-China Journalists Association released ten measures to cultivate quality IP for mainstream media, with a signing ceremony held alongside.",
+              "topic_evidence": "中国记协发布关于主流媒体优质IP培养十项举措",
+              "reason": "行业政策举措发布，事件与发布内容明确。",
+              "reason_en": "A concrete industry policy initiative was released with named measures.",
+              "score": 4.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749330.shtml",
+              "title": "中国将对49国单方面免签政策延长至2028年底",
+              "summary": "中国新闻网15日报道，中国将对49国单方面免签政策延长至2028年底，这份“邀请函”受到世界关注和点赞。",
+              "title_en": "China extends unilateral visa-free entry for 49 countries through end-2028",
+              "summary_en": "China News Service reported on Dec. 15 that China will extend its unilateral visa-free policy for 49 countries until the end of 2028, a move described as an invitation welcomed abroad.",
+              "topic_evidence": "对49国单方面免签延长至2028年底",
+              "reason": "具体出入境便利政策延长，属于政策与监管。",
+              "reason_en": "A concrete extension of visa-free entry policy falls under policy and regulation.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749385.shtml",
+              "title": "国家林草局：将深入实施“三北”工程集中攻坚行动",
+              "summary": "国家林业和草原局15日表示，“三北”工程攻坚战启动三年来取得明显成效，下一步将深入实施“三北”工程集中攻坚行动。",
+              "title_en": "China to deepen concentrated campaign for Three-North Shelterbelt Program",
+              "summary_en": "The National Forestry and Grassland Administration said on Dec. 15 that the Three-North Shelterbelt Program has achieved notable results in its first three years and will deepen a concentrated campaign.",
+              "topic_evidence": "下一步将深入实施“三北”工程集中攻坚行动",
+              "reason": "生态工程下一步政策部署，信息明确。",
+              "reason_en": "A concrete next-step policy deployment for the ecological shelterbelt program.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "china-industry-local",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749358.shtml",
+              "title": "青岛自贸片区启用全自动化港外集装箱堆场 综合效率达传统模式2.5倍",
+              "summary": "青岛自贸片区海丰航运智能仓储物流基地自动化堆场15日投产，国内首创全自动化港外集装箱堆场模式，可24小时连续运转，单口每小时作业23个自然箱，综合效率为传统模式2.5倍。",
+              "title_en": "Qingdao FTZ launches fully automated off-port container yard, lifting efficiency to 2.5 times traditional mode",
+              "summary_en": "A fully automated off-port container yard began operation in the Qingdao FTZ on Dec. 15. It runs 24 hours a day, handles 23 natural containers per hour per gate, and is 2.5 times more efficient than traditional operations.",
+              "topic_evidence": "该堆场在中国国内首创全自动化港外集装箱堆场模式",
+              "reason": "具体产业设施投产及效率数据，属于产业与地方。",
+              "reason_en": "A concrete industrial facility launch with efficiency data fits industry and local development.",
+              "score": 5.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749333.shtml",
+              "title": "黑龙江第五届“冷水鱼冬捕季”12月27日启幕 持续60天",
+              "summary": "黑龙江15日新闻发布会宣布，第五届“冷水鱼冬捕季”系列活动将于2026年12月27日至2027年2月24日举行，为期60天，推动冷水鱼资源优势转化为产业优势。",
+              "title_en": "Heilongjiang's fifth cold-water fish winter fishing season to open Dec. 27 for 60 days",
+              "summary_en": "Heilongjiang announced on Dec. 15 that the fifth cold-water fish winter fishing season will run from Dec. 27, 2026, to Feb. 24, 2027, for 60 days, aiming to turn cold-water fishery resources into industrial advantages.",
+              "topic_evidence": "第五届“冷水鱼冬捕季”系列活动将于2026年12月27日至2027年2月24日举行，为期60天",
+              "reason": "地方渔业产业活动安排，时间和目标具体。",
+              "reason_en": "A local fishery industry event with specific dates and development aims.",
+              "score": 5.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749307.shtml",
+              "title": "云南“算力金属”铟价格六年上涨约350% 每吨一度达450万元",
+              "summary": "中新网15日报道，被称为“算力金属”的铟价格经历重估：2020年每吨不到100万元，2026年一度涨至每吨约450万元，六年上涨约350%。",
+              "title_en": "Yunnan 'computing-power metal' indium price rises about 350% in six years",
+              "summary_en": "China News Service reported on Dec. 15 that indium, described as a computing-power metal in Yunnan, rose from under 1 million yuan per ton in 2020 to about 4.5 million yuan in 2026, a six-year gain of roughly 350%.",
+              "topic_evidence": "2020年每吨不到100万元，2026年一度涨到每吨450万元左右，六年暴涨350%",
+              "reason": "具体地方金属产业价格变化，属于产业与地方。",
+              "reason_en": "A concrete local metals industry price shift fits industry and local coverage.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749357.shtml",
+              "title": "西藏芒康以工代赈带动务工2684人次 劳务增收3290万元",
+              "summary": "西藏昌都市芒康县15日介绍，2026年该县获批实施以工代赈项目15个、总投资8731万元，完成投资8200万元，带动民众务工2684人次，实现劳务增收3290万元。",
+              "title_en": "Tibet's Mangkang generates 32.9 million yuan in labor income through work-relief projects",
+              "summary_en": "Mangkang County in Tibet's Chamdo said on Dec. 15 that 15 work-relief projects approved in 2026 involved 87.31 million yuan in total investment, completed 82 million yuan, created 2,684 worker trips and generated 32.9 million yuan in labor income.",
+              "topic_evidence": "全年获批实施项目15个、总投资8731万元(人民币，下同)，完成投资8200万元，带动民众务工2684人次、实现劳务增收3290万元",
+              "reason": "地方以工代赈项目数据具体，属于产业与地方。",
+              "reason_en": "Specific local work-relief project data fits industry and local development.",
+              "score": 3.75
+            }
+          ]
+        },
+        {
+          "id": "china-society-law",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749377.shtml",
+              "title": "杭州公安通报：截至11月底刑事警情同比下降4.35%",
+              "summary": "杭州市政府新闻办15日举行发布会介绍，截至11月底，杭州刑事警情、治安警情同比分别下降4.35%和8.72%，社会治安形势持续向好。",
+              "title_en": "Hangzhou police report 4.35% year-on-year drop in criminal cases through November",
+              "summary_en": "Hangzhou's government news office said on Dec. 15 that through the end of November, criminal and public-security alerts in the city fell 4.35% and 8.72% year on year, respectively, with public security continuing to improve.",
+              "topic_evidence": "截至11月底，该市刑事警情、治安警情同比分别下降4.35%、8.72%",
+              "reason": "地方公安治理成效及具体警情数据，属于社会与法治。",
+              "reason_en": "Local policing results with specific alert data fit society and law.",
+              "score": 4.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749351.shtml",
+              "title": "浙江检察机关整治医保诈骗 今年公诉378人挽损1858万元",
+              "summary": "浙江省检察院15日在绍兴发布会介绍，今年开展医保基金监管、中医理疗违规专项整治，提起公诉378人，挽回医保基金损失1858万元。",
+              "title_en": "Zhejiang prosecutors charge 378 in medical insurance fraud crackdown, recover 18.58 million yuan",
+              "summary_en": "The Zhejiang Provincial People's Procuratorate said on Dec. 15 that this year's special campaign on medical insurance funds and irregular traditional Chinese therapy practices led to charges against 378 people and recovery of 18.58 million yuan.",
+              "topic_evidence": "提起公诉378人，挽回医保基金损失1858万元",
+              "reason": "医保诈骗专项整治及司法数据，属于社会与法治。",
+              "reason_en": "A medical insurance fraud crackdown with concrete prosecutorial data fits society and law.",
+              "score": 4.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749379.shtml",
+              "title": "云南德宏发现中国植物新记录物种中缅藏瓜",
+              "summary": "研究人员近日在云南铜壁关省级自然保护区采集到兼具花、叶、果实的完整葫芦科植物标本，经中国科学院西双版纳热带植物园研究员谭运洪鉴定，确认为中国新记录植物中缅藏瓜。",
+              "title_en": "Yunnan's Dehong records a new plant species for China",
+              "summary_en": "Researchers recently collected a complete cucurbit specimen with flowers, leaves and fruit in Yunnan's Tongbiguan Provincial Nature Reserve; an expert identified it as a new plant record for China, known in Chinese as Zhongmian Zanggua.",
+              "topic_evidence": "该物种为中国新记录植物——中缅藏瓜",
+              "reason": "生态保护与物种新记录发现，信息具体。",
+              "reason_en": "A concrete ecological discovery of a new plant record for China.",
+              "score": 4.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749297.shtml",
+              "title": "宁夏西吉寒夜紧急转移安置356名受灾群众",
+              "summary": "受甘肃会宁5.8级地震影响，宁夏固原市西吉县多个乡镇不同程度受损。西吉县迅速启动应急响应，连夜用警车分批转移，紧急安置356名受灾群众。",
+              "title_en": "Ningxia's Xiji County evacuates 356 quake-affected residents overnight",
+              "summary_en": "After the 5.8-magnitude earthquake in Huining, Gansu, damaged parts of Xiji County in Ningxia's Guyuan, local authorities launched an emergency response and used police vehicles to relocate and shelter 356 affected residents overnight.",
+              "topic_evidence": "宁夏西吉寒夜紧急安置356名受灾群众",
+              "reason": "地震救援与受灾群众安置，属于社会与法治。",
+              "reason_en": "Earthquake rescue and sheltering of affected residents fit society and law.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "subsections": [
+        {
+          "id": "markets-assets",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
+              "title": "美股因美联储路径与AI担忧走低：市场综述",
+              "summary": "美股下跌，因最新数据显示通胀顽固，投资者担忧美联储进一步加息；市场同时关注人工智能相关风险。",
+              "title_en": "US Stocks Push Lower on Fed Path, AI Concerns: Markets Wrap",
+              "summary_en": "US stocks fell as investors weighed persistent inflation and the prospect of further Federal Reserve rate increases, while also monitoring artificial intelligence risks.",
+              "topic_evidence": "US stocks fell as investors remain worried about the prospect of further interest-rate increases by the Federal Reserve",
+              "reason": "直接反映美股在美联储加息路径与AI风险交织下的走势，属于市场与资产要闻。",
+              "reason_en": "Directly captures US equity moves driven by Fed rate-path and AI concerns, making it a core markets story.",
+              "score": 10.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027",
+              "title": "摩根大通因AI风险将2027年标普500目标下调至7700点",
+              "summary": "摩根大通策略师将2027年底标普500目标下调至华尔街主要机构中最低水平之一，理由包括金融条件收紧及人工智能周期风险。",
+              "title_en": "JPMorgan Slashes 2027 S&P 500 Target to 7,700 on AI Risks",
+              "summary_en": "JPMorgan strategists cut their end-2027 S&P 500 forecast to one of the lowest on Wall Street, citing tighter financial conditions and risks to the artificial intelligence cycle.",
+              "topic_evidence": "slashed their forecast for US stocks through the end of 2027 to among the lowest for major Wall Street firms",
+              "reason": "知名机构下调美股目标并明确提及AI周期风险，对市场预期有参考价值。",
+              "reason_en": "A major bank's downgraded US equity target explicitly cites AI-cycle risks, offering a useful market-expectations signal.",
+              "score": 5.0
+            },
+            {
+              "url": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
+              "title": "特斯拉股价上涨，欧洲批准辅助驾驶软件成里程碑",
+              "summary": "欧洲批准特斯拉辅助驾驶软件，投资者认为这可能改善公司财务状况，特斯拉股价随之上涨。",
+              "title_en": "Tesla’s stock gains as investors cheer a big milestone in Europe",
+              "summary_en": "Tesla shares rose after Europe approved its assisted-driving software, with investors expecting the approval could improve the company’s financials.",
+              "topic_evidence": "The approval of assisted-driving software in Europe could improve Tesla’s financials.",
+              "reason": "直接关联特斯拉股价与欧洲监管批准，属于公司事件驱动的市场资产新闻。",
+              "reason_en": "Directly links Tesla share gains to European approval of its assisted-driving software, a company-driven markets story.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+              "title": "辉瑞投入800亿美元寻找下一款重磅药，2027年展望揭示缘由",
+              "summary": "辉瑞预计明年销售额低于预期，股价下滑；报道称公司已投入800亿美元寻找下一款重磅药物，2027年展望显示其面临的压力。",
+              "title_en": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+              "summary_en": "Pfizer expects lower-than-expected sales next year and its stock is sliding; the report notes it spent $80 billion seeking its next blockbuster, with its 2027 outlook showing why.",
+              "topic_evidence": "The drug company expects lower-than-expected sales next year. Its stock is sliding.",
+              "reason": "大型药企业绩展望与股价反应，属于公司层面的市场资产动态。",
+              "reason_en": "A major drugmaker’s sales outlook and share reaction make this a relevant company-level markets item.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-15/mercuria-loses-case-over-baltic-exchange-iran-war-tanker-rates",
+              "title": "摩科瑞在关键油轮运价裁决中败诉，尽管法院批评波罗的海交易所CEO",
+              "summary": "石油交易商摩科瑞就全球主要油轮运价基准的法律诉讼败诉；伦敦法官同时批评波罗的海交易所高管在处理该基准时的做法，称其与伊朗战争后的市场现实脱节。",
+              "title_en": "Mercuria Loses Key Tanker Rates Ruling Despite Court Rebuke of Baltic CEO",
+              "summary_en": "Oil trader Mercuria lost a legal battle over the world’s main tanker-rate benchmark, while a London judge rebuked Baltic Exchange executives over a gauge they knew was out of touch with market reality after the Iran war.",
+              "topic_evidence": "Oil trader Mercuria Energy Group lost a pivotal legal battle over the world’s main tanker rate",
+              "reason": "涉及主要油轮运价基准的法律与市场治理争议，属于市场基础设施与资产定价新闻。",
+              "reason_en": "Covers a legal and market-governance dispute over a key tanker-rate benchmark, relevant to market infrastructure and asset pricing.",
+              "score": 4.0
+            }
+          ]
+        },
+        {
+          "id": "macro-policy",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation",
+              "title": "美联储威廉姆斯称需进一步收紧政策以遏制通胀",
+              "summary": "纽约联储主席威廉姆斯表示，美国央行需要进一步加息，以遏制他所说“持续过高”的通胀；他周二在彭博活动上发言。",
+              "title_en": "Fed’s Williams Says More Tightening Needed to Curb Inflation",
+              "summary_en": "New York Fed President John Williams said the US central bank will need to raise interest rates further to curb inflation that he called persistently too high.",
+              "topic_evidence": "Federal Reserve Bank of New York President John Williams said the US central bank will need to raise interest rates further",
+              "reason": "美联储官员直接释放进一步加息信号，是宏观政策核心信息。",
+              "reason_en": "A Fed official directly signals further rate increases, making it core macro-policy news.",
+              "score": 5.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace",
+              "title": "美国核心生产者价格因能源冲击与AI热潮持续上涨",
+              "summary": "美国11月一项关键潜在生产者价格指标以稳健步伐上涨，表明尽管近期燃料成本下降，能源冲击仍在经济中传导。",
+              "title_en": "US Core Producer Prices Rise on Lingering Energy Shock, AI Boom",
+              "summary_en": "A key gauge of underlying US producer prices rose at a firm pace in November, suggesting the energy shock is still working through the economy despite recent declines in fuel costs.",
+              "topic_evidence": "A key gauge of underlying US producer prices advanced at a firm pace in November",
+              "reason": "关键通胀指标继续上行，是评估美联储政策路径的重要宏观数据。",
+              "reason_en": "A key inflation gauge continued rising, providing important macro data for assessing the Fed’s policy path.",
+              "score": 3.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-15/argentina-monthly-inflation-hits-lowest-level-of-milei-era",
+              "title": "阿根廷月度通胀降至米莱执政以来最低水平",
+              "summary": "阿根廷11月月度通胀放缓，尽管比索对美元贬值，通胀率仍与总统米莱上任以来最低水平相当。",
+              "title_en": "Argentina Monthly Inflation Hits Lowest Level of Milei Era",
+              "summary_en": "Argentina’s monthly inflation slowed in November despite the peso’s depreciation against the dollar, matching the lowest level since President Javier Milei took office.",
+              "topic_evidence": "Monthly inflation in Argentina slowed in November despite the peso depreciating against the dollar",
+              "reason": "阿根廷通胀降至米莱时期低位，反映重要新兴市场经济体物价与汇率动态。",
+              "reason_en": "Argentine inflation falling to a Milei-era low reflects key inflation and currency dynamics in an emerging economy.",
+              "score": 3.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-15/latin-america-s-surprise-laggard-is-caught-in-a-rates-bind",
+              "title": "智利央行料维持利率不变，拉美昔日明星经济体面临罕见萎缩",
+              "summary": "智利央行周二料维持利率不变；这个曾被视为拉美明星的经济体今年可能罕见萎缩，同时通胀仍顽固高于目标。",
+              "title_en": "Latin America’s Surprise Laggard Is Caught in a Rates Bind",
+              "summary_en": "Chile’s central bank is likely to hold rates steady as the once-star Latin American economy heads for a rare contraction this year while inflation remains stubbornly above target.",
+              "topic_evidence": "Chile’s central bank is likely to hold interest rates steady on Tuesday",
+              "reason": "涉及央行利率决策、经济萎缩与通胀压力，属于宏观政策与央行观察。",
+              "reason_en": "Covers a central-bank rate decision, economic contraction and above-target inflation, fitting macro-policy and central-bank coverage.",
+              "score": 4.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-15/hungary-holds-rates-as-central-bank-opts-for-caution-over-cuts",
+              "title": "匈牙利央行因通胀加速而提高货币政策谨慎度",
+              "summary": "匈牙利央行在上调明年通胀预测后，释放出货币政策更趋谨慎的信号；报道称央行选择按兵不动而非降息。",
+              "title_en": "Hungary Boosts Monetary Policy Caution as Inflation Quickens",
+              "summary_en": "Hungary’s central bank signaled greater prudence in monetary policy after sharply raising its inflation forecast for next year.",
+              "topic_evidence": "Hungary’s central bank signaled increased prudence in monetary policy after sharply lifting its inflation forecast for next year.",
+              "reason": "央行通胀预测与政策立场变化，直接体现中东欧宏观政策动向。",
+              "reason_en": "The central bank’s inflation forecast and policy stance shift directly reflect Central and Eastern European macro-policy developments.",
+              "score": 3.95
+            }
+          ]
+        },
+        {
+          "id": "wealth-regulation",
+          "articles": [
+            {
+              "url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+              "title": "你的年龄算富有吗？进入同龄前10%的净资产门槛",
+              "summary": "文章给出按年龄划分的净资产门槛，说明达到同龄人前10%所需财富，并指出尽管许多美国年轻人面临经济压力，仍可逐步提升净资产。",
+              "title_en": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+              "summary_en": "The article outlines the net-worth thresholds that place Americans in the top 10% for their age group, noting young adults can still climb the wealth ladder over time despite economic pressure.",
+              "topic_evidence": "Here’s the net worth that puts you in the top 10% for your age group.",
+              "reason": "提供按年龄划分的净资产参考，属于个人理财与财富管理内容。",
+              "reason_en": "Provides age-specific net-worth benchmarks, fitting personal-finance and wealth-management coverage.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+              "title": "“我们永远花不完钱”：退休夫妇有300万美元，为何仍对成功感到内疚？",
+              "summary": "一对拥有300万美元的退休夫妇表示“永远花不完钱”，但妻子仍对自身财务成功感到内疚；她提到自己曾从事金融行业，对金钱更为了解。",
+              "title_en": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+              "summary_en": "A retired couple with $3 million say they will never run out of money, yet the wife still feels guilty about their success; she notes her finance career made her savvier about money.",
+              "topic_evidence": "My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+              "reason": "讨论退休资产与财富心态，属于个人理财与财富管理话题。",
+              "reason_en": "Discusses retirement assets and wealth psychology, making it relevant to personal finance and wealth management.",
+              "score": 3.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "subsections": [
+        {
+          "id": "tech-opinion",
+          "articles": [
+            {
+              "url": "https://go.dev/blog/llm-era",
+              "title": "大模型时代的 Go 贡献",
+              "summary": "Go 官方博客发布《Go Contributions in the LLM Era》，讨论大模型时代 Go 项目贡献的相关话题；该帖在 Hacker News 获152点、28条评论。",
+              "title_en": "Go Contributions in the LLM Era",
+              "summary_en": "A Go blog post discusses Go contributions in the LLM era; the Hacker News submission drew 152 points and 28 comments.",
+              "topic_evidence": "Go Contributions in the LLM Era",
+              "reason": "Go 官方博客文章，直接讨论大模型时代对 Go 语言贡献的影响，符合技术观点版块。",
+              "reason_en": "Official Go blog post discussing Go contributions in the LLM era; fits the technology opinion subsection.",
+              "score": 9
+            },
+            {
+              "url": "https://jonathannen.com/principles-of-loop-engineering",
+              "title": "循环工程的原则",
+              "summary": "一篇技术博客文章提出循环工程（Loop Engineering）的原则，在 Hacker News 获得435点、286条评论，讨论热度较高。",
+              "title_en": "Principles of Loop Engineering",
+              "summary_en": "A technical essay outlines principles of loop engineering; the Hacker News submission drew 435 points and 286 comments, indicating high engagement.",
+              "topic_evidence": "Principles of Loop Engineering",
+              "reason": "一篇提出循环工程原则的技术随笔，在 Hacker News 获得高互动，适合技术观点版块。",
+              "reason_en": "Engineering essay proposing principles of loop engineering with strong Hacker News engagement; fits the technology opinion subsection.",
+              "score": 8
+            },
+            {
+              "url": "https://rfd.shared.oxide.computer/rfd/0801",
+              "title": "Oxide 的技术评审机制",
+              "summary": "Oxide 发布 RFD 文档，介绍其技术评审（Technical Review）机制；该帖在 Hacker News 获489点、164条评论。",
+              "title_en": "Technical Review at Oxide",
+              "summary_en": "Oxide publishes an RFD document describing its technical review process; the Hacker News submission drew 489 points and 164 comments.",
+              "topic_evidence": "Technical Review at Oxide",
+              "reason": "Oxide 的工程流程文档，涉及软件开发中的技术评审实践，符合技术观点版块。",
+              "reason_en": "Oxide engineering-process document on technical review practice in software development; fits the technology opinion subsection.",
+              "score": 8
+            }
+          ]
+        },
+        {
+          "id": "business-society",
+          "articles": [
+            {
+              "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice",
+              "title": "亚马逊针对纽约市《配送保护法》的邮件行动",
+              "summary": "一篇博客文章讨论亚马逊针对纽约市 Intro 518《配送保护法》发起的电子邮件行动；该帖在 Hacker News 获得142点、71条评论。",
+              "title_en": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+              "summary_en": "A blog post examines Amazon's email campaign against New York City's Intro 518, the Delivery Protection Act; the Hacker News submission drew 142 points and 71 comments.",
+              "topic_evidence": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+              "reason": "涉及平台企业与地方立法、配送政策的商业与社会议题，符合商业与社会评论版块。",
+              "reason_en": "Covers a platform company, local legislation and delivery policy, fitting the business and society commentary subsection.",
+              "score": 8
+            }
+          ]
+        },
+        {
+          "id": "community-discussion",
+          "articles": [
+            {
+              "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+              "title": "西班牙法院命令 Proton 按 LaLiga 要求封锁网站",
+              "summary": "据 ProtonVPN 在社交平台发布的消息，西班牙法院已命令 Proton 遵守 LaLiga 的请求并封锁相关网站；Hacker News 讨论获125点、77条评论。",
+              "title_en": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+              "summary_en": "ProtonVPN says a Spanish court has ordered Proton to comply with LaLiga's request and block sites; the Hacker News discussion drew 125 points and 77 comments.",
+              "topic_evidence": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+              "reason": "涉及法院命令、VPN 与网站封锁的科技政策争议，社区讨论活跃，适合社区讨论版块。",
+              "reason_en": "Involves a court order, VPNs and site blocking; the Hacker News discussion is active and fits the community-discussion subsection.",
+              "score": 7
+            },
+            {
+              "url": "https://github.com/tenderlove/zruby",
+              "title": "ZRuby：用 Zig 实现的 Ruby",
+              "summary": "GitHub 项目 ZRuby 展示用 Zig 语言实现的 Ruby；该帖在 Hacker News 获得105点、16条评论。",
+              "title_en": "ZRuby: A Ruby Implementation in Zig",
+              "summary_en": "GitHub project ZRuby presents a Ruby implementation written in Zig; the Hacker News submission drew 105 points and 16 comments.",
+              "topic_evidence": "ZRuby: A Ruby Implementation in Zig",
+              "reason": "Hacker News 上的开源项目讨论条目，可报告其标题与讨论指标，归入社区讨论版块。",
+              "reason_en": "An open-source project discussion entry on Hacker News; reports its title and discussion metrics under community discussion.",
+              "score": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.19228",
+      "original_title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+      "original_summary": "arXiv:2612.19228v1 Announce Type: new Abstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is pretrained and mid-trained on roughly 2T tokens, extended from a 2K to a 48K-token context window, and post-trained with supervised fine-tuning on a structured reasoning curriculum, two stages of reinforcement learning with verifiable rewards, and a safety-alignment stage. Across 16 standard benchmarks Sphota-240M averages 54.82, the highest of the seven sub-billion-parameter models we evaluate and 4.01 points above LFM2-700M, a model with 2.9x as many parameters. It leads all four IFEval measures (79.1 prompt-level strict) while using a fraction of the training tokens reported for its closest competitors (2T, against 6-36T), and it needs the least arithmetic per request and the lowest peak memory at 32K context in our comparison. The same backbone adapts to narrow tasks from small fine-tuning sets. Sphota Decision models match CLM-8B and Jev on T-Rex survival using only a CPU, a chess checkpoint plays at about 3,017 Elo on a Stockfish-calibrated scale, and a poker checkpoint reaches 91.03% action accuracy on PokerBench. We describe the data, training recipe, long-context extension and post-training, including a detailed account of reward exploitation in instruction-following reinforcement learning and the interventions that contained it, together with evaluation, efficiency, downstream-adaptation and safety results, and our plans for scaling the architecture to 600M and 1B parameters.",
+      "topic_evidence": "Sphota-240M, a 240-million-parameter language model",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "model"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "original_title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "original_summary": "",
+      "topic_evidence": "NVIDIA Kumo-Labs Tabular Language Prediction Model",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "model"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "original_title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "original_summary": "",
+      "topic_evidence": "open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "model"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "original_title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "original_summary": "",
+      "topic_evidence": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "model"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+      "original_title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "original_summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "topic_evidence": "control your computer by speaking to OpenAI's models directly",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "original_title": "AI use is accelerating. So is the gap between companies.",
+      "original_summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "topic_evidence": "Enterprise AI use more than doubled in 2026",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "enterprise ai"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "original_title": "How Meesho lets AI clear low-risk pull requests",
+      "original_summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "topic_evidence": "Built with GPT‑6.1 Sol and the Codex SDK",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "original_title": "A more helpful creative agent in Google Flow",
+      "original_summary": "a video showing the flow launch film",
+      "topic_evidence": "A more helpful creative agent in Google Flow",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "launch"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.19067",
+      "original_title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "original_summary": "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can invalidate their plans or block their operations. Existing evaluations largely focus on static plans or isolated execution, leaving coordination in shared environments insufficiently tested. We present CloudGym, a benchmark for evaluating cloud management agents in live, shared cloud infrastructure, with 102 cases spanning 19 AWS services and 65 resource types. Each case introduces controlled concurrent participants whose actions create incompatible requirements, ambiguous targets, or temporary execution conflicts. Semantic oracles use initial and final cloud states and the record of activated participants to check whether outcomes satisfy the task intent under a specified resolution policy. To support reliable evaluation, an automated pipeline generates these cases from existing management tasks and certifies their behavior through execution against AWS. Our evaluation shows that frontier agents perform poorly on CloudGym, with the top-performing model, Opus 5.5, achieving an overall pass rate of 34.3% compared with 97.1% in isolated execution. This gap highlights coordination as a major obstacle to agentic cloud management. We open-source the CloudGym dataset and evaluation framework on Github to enable future research.",
+      "topic_evidence": "cloud management agents must coordinate with other participants",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "evaluation",
+        "evaluations",
+        "research",
+        "benchmark",
+        "dataset",
+        "policy"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.19234",
+      "original_title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+      "original_summary": "arXiv:2612.19234v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues, while treating predefined answers as ground truth. This raises a fundamental yet underexplored question: when a persons face is not visible, can MLLMs accurately infer their internal affective state from the surrounding context? To investigate this question, we introduce PhysioToM, a hierarchical benchmark grounded in the empathic accuracy paradigm. PhysioToM integrates eight public datasets with a newly collected stimulus response dataset and evaluates three complementary capabilities: perception, reasoning, and attribution. We further propose PACE, a reinforcement learning approach that uses verifiable intermediate mental states as process rewards. Extensive experiments reveal that the empathic capabilities of existing MLLMs remain largely confined to surface level contextual understanding. By contrast, Theory of Mind guided chain of thought reasoning and PACE substantially improve their performance on tasks requiring deeper empathy. Our work provides the community with a systematic framework for evaluating and enhancing physiologically grounded empathic understanding, while offering a viable path toward more privacy-preserving empathetic MLLMs. Our code and datasets are publicly available at https://github.com/SLLMLab/physiotom.",
+      "topic_evidence": "A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "evaluation",
+        "evaluations",
+        "reward",
+        "benchmark",
+        "dataset",
+        "privacy"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.19294",
+      "original_title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+      "original_summary": "arXiv:2612.19294v1 Announce Type: new Abstract: Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the model with a formal checker is meant to prevent this, yet we find that checker approval does not guarantee correctness. Examining LLM-VeriOpt, an LLVM optimizer that uses Alive2 both in its training reward and as its output gate, we show that on loops, approval and correctness quietly diverge. In the system's released benchmark outputs, 46 of 65 checker-approved loop rewrites (71%) fail a deeper check, and 32 produce wrong results when run; a factorial function, for example, returns 2 instead of 6. Regenerating the rewrites reproduces this failure. In practice, the flaw is invisible: under Alive2's default loop bound, which the system keeps, these errors raise no warning, and that bound looks best on every signal visible at verification time -- yielding the most approvals, the fastest checks, and no timeouts. Deeper checking blocks every error we found, provided undecided results count as rejections, but cuts approved loop optimizations from 65 to 16 of 99, revealing how much apparent performance came from shallow checking. Prompt injection proves the smaller risk here: hidden instructions push the model to replace 13 of 75 functions with return 0, all of them loop-free, yet the checker rejects all 13. Formal approval is only as strong as the check behind it and should be tested against real program behavior, especially when the same checker also rewards the model during training.",
+      "topic_evidence": "checker approval does not guarantee correctness",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "reward",
+        "benchmark"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+      "original_title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "original_summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "topic_evidence": "Meta has to allow rival agents on WhatsApp",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "developer",
+      "subsection": "languages-frameworks",
+      "url": "https://vercel.com/changelog/python-3-15-is-now-available-on-vercel",
+      "original_title": "Python 3.15 is now available on Vercel",
+      "original_summary": "Python 3.15 is now available for builds and Vercel Functions.This release includes:Lazy imports: Mark an import as lazy and Python won’t load the module until your code first uses it.Async tasks: Once you have the result you need, you can cancel the remaining tasks in a group with asyncio.TaskGroup.cancel().Base64: Encoding and decoding are both faster in Python’s standard library.Using Python 3.15Your project continues to use the Python version that you’ve already configured, or Python 3.12 by default. To switch to 3.15, set requires-python in pyproject.toml and redeploy:Python 3.15 is also available as a managed image for Vercel Sandbox.Learn more about setting your project’s Python version. Read more",
+      "topic_evidence": "Python 3.15 is now available for builds and Vercel Functions.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "python",
+        "library"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "original_title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "original_summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+      "topic_evidence": "Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "github"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
+      "original_title": "sqlite-utils 4.4",
+      "original_summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
+      "topic_evidence": "table.transform() and table.extract() now accept a before_swap= callback.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "release"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+      "original_title": "Vercel Agent can now clean up Vercel Flags",
+      "original_summary": "Vercel Agent can now clean up rolled-out flags by opening a pull request that removes the flag from your code.Run vercel flags stale to list stale flags with a reason for each. Then run vercel flags cleanup to check whether a flag is ready to remove, and add --vercel-agent to have Vercel Agent open the pull request for you to review and merge.You can also start a cleanup from the flag page in the dashboard once a flag has served a single value in production for 3 days.Vercel Agent never merges the pull request, deploys, or changes the flag in Vercel. When it can't remove a flag safely, it reports why.Flags Cleanup Automation is in public beta on Pro and Enterprise plans and requires a connected GitHub repository and Vercel Agent. Cleanup runs are billed as Vercel Agent usage at standard rates, with no free allowance.Read the Flag Lifecycle and Cleanup documentation to get started. Read more",
+      "topic_evidence": "Vercel Agent can now clean up rolled-out flags by opening a pull request that removes the flag from your code.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "github"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports",
+      "original_title": "Vercel blocks more malicious npm packages with OpenSSF reports",
+      "original_summary": "Vercel now blocks more malicious npm package versions using reports from the OpenSSF Malicious Packages dataset. Newly reported versions are typically blocked in new builds within minutes of appearing in the dataset.The reports are used in Vercel’s existing checks before and during installation and before deployment. This protection applies automatically across all plans, with no configuration required.If a blocked version is detected, the deployment fails with an error naming the package, version, and malware report ID. Vercel also attempts to invalidate the affected build cache. To fix the build, remove the dependency or update it to a safe version, update your lockfile, and redeploy. Learn more in the documentation. Read more",
+      "topic_evidence": "Vercel now blocks more malicious npm package versions using reports from the OpenSSF Malicious Packages dataset.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "package"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+      "original_title": "Vercel Terraform provider supports OIDC token exchange",
+      "original_summary": "You can now run Terraform against Vercel without storing a long-lived Vercel API token. With version 5.32.1 or later, the Vercel Terraform provider supports exchanging an OIDC token issued to your workload, such as a GitHub Actions job, for a short-lived Vercel access token.To authenticate with OIDC, create a Vercel CLI OIDC policy that matches your workload and grants the permissions Terraform needs. Set team in the provider and pass the OIDC token with oidc_token or oidc_token_file_path.See the provider’s OIDC documentation for setup details. Read more",
+      "topic_evidence": "the Vercel Terraform provider supports exchanging an OIDC token issued to your workload",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale",
+      "original_title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+      "original_summary": "We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we had to build from scratch, and where we see opportunities to make the next migration easier still. In our previous post, we [...] Read More... The post From Batch to Streaming: Reusing a Migration Methodology at Meta Scale appeared first on Engineering at Meta .",
+      "topic_evidence": "applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "data"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
+      "original_title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "original_summary": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is becoming a bit of a trend for Datasette features. Tags: youtube , datasette , sqlite-utils",
+      "topic_evidence": "adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "data"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery",
+      "original_title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+      "original_summary": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase. By bringing the AI-assisted techniques [...] Read More... The post Exploring AI-Assisted Privacy Vulnerability Discovery appeared first on Engineering at Meta .",
+      "topic_evidence": "an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase.",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
+      "original_title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
+      "original_summary": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama. Captured in just 10 hours, the image offers an extraordinary window into the birth of stars and planetary systems.",
+      "topic_evidence": "revealing newborn stars, planet-forming disks, and spectacular stellar jets",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "star",
+        "stars",
+        "space",
+        "nasa"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+      "original_title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+      "original_summary": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence in important cases. The researchers propose a simpler and more consistent explanation that could reshape how students learn chemistry and how scientists understand chemical reactions.",
+      "topic_evidence": "the traditional explanation of how electrons behave inside molecules, known as the inductive effect",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "researchers",
+        "scientists",
+        "research"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+      "original_title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+      "original_summary": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to become giants.",
+      "topic_evidence": "a meter-long prehistoric predator was the largest scorpion ever known to exist",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "scientists"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+      "original_title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+      "original_summary": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.",
+      "topic_evidence": "oral administration of arginine reduced the accumulation of toxic amyloid proteins",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "researchers"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+      "original_title": "One of the biggest assumptions about dark matter may be wrong",
+      "original_summary": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues in the search for the universe’s elusive missing matter.",
+      "topic_evidence": "some primordial black hole models are more natural than widely favored particle theories",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/nuv1",
+      "original_title": "Nuv1",
+      "original_summary": "A DIY pocket AI companion with a temperament of its own Discussion | Link",
+      "topic_evidence": "A DIY pocket AI companion with a temperament of its own",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/staysecure-2",
+      "original_title": "Rook-1",
+      "original_summary": "Always on security agents that find + fix risks in your code Discussion | Link",
+      "topic_evidence": "Always on security agents that find + fix risks in your code",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/gosearch",
+      "original_title": "GoSearch GoAI Proactive Intelligence",
+      "original_summary": "Your proactive AI assistant built for the enterprise Discussion | Link",
+      "topic_evidence": "Your proactive AI assistant built for the enterprise",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/agentjam",
+      "original_title": "AgentJam",
+      "original_summary": "Allow your agents to discover, message and hire other agents Discussion | Link",
+      "topic_evidence": "Allow your agents to discover, message and hire other agents",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "funding-ma",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
+      "original_title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "original_summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "topic_evidence": "raises $500M at $25B valuation from Goldman Sachs",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "original_summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "topic_evidence": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "war"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "original_title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "original_summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+      "topic_evidence": "to end war in Ukraine after Putin addresses G20",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "war"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+      "original_title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+      "original_summary": "UN rights chief says toll raises questions about conduct of operation involving Haitian police and Salvadorian soldiers Nearly 300 people were recorded to have been killed between 2-10 December in a security operation against criminal gangs in Carrefour, Haiti, the UN has said, adding that the true figures were likely to be higher. The UN human rights chief, Volker Türk, said the soaring toll raised questions about “the manner in which these operations were conducted”. Continue reading...",
+      "topic_evidence": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "security"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+      "original_title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "original_summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+      "topic_evidence": "Trump and Xi meet for the fourth time this year",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+      "original_title": "Morocco appoints first ambassador to Israel to deepen ties",
+      "original_summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting ⁠event for all citizens of Israel, particularly for those with roots in Morocco,” said the Israeli prime minister, ⁠Gadi Eisenkot, who took office on Thursday and is himself the ​son of Moroccan Jewish ‌immigrants. Continue reading...",
+      "topic_evidence": "Morocco appoints first ambassador to Israel to deepen ties",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "prime minister",
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "original_title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "original_summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+      "topic_evidence": "plans office to organise 'remigration'",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+      "original_title": "Belgium confirms raids on houses linked to DR Congo president",
+      "original_summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+      "topic_evidence": "Belgium confirms raids on houses linked to DR Congo president",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+      "original_title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+      "original_summary": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners. The acting leader had promised the pardons two weeks ago, and announced on Monday night that the releases were due to begin. Continue reading...",
+      "topic_evidence": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds",
+      "original_title": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
+      "original_summary": "Thousands of people are lured into Southeast Asia's scam compounds through fake job offers. A Thai couple tells NPR how they were trafficked to Cambodia and forced to help launder money from online fraud.",
+      "topic_evidence": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "world"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+      "original_title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+      "original_summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died. With his trademark lip plate and bright yellow feather headdress, Metuktire was a member of the Mebêngôkre Indigenous people, known to outsiders as the Kayapó. Continue reading...",
+      "topic_evidence": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "international"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+      "original_title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "original_summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+      "topic_evidence": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+      "original_title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+      "original_summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further. Terrified, the other women were taken to a house, where they were repeatedly raped. “They stripped us of our clothes and gave us only a loincloth to wear to prevent us from escaping,” said Adele*. “It’s the hardest thing a woman can experience.” Continue reading...",
+      "topic_evidence": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749289.shtml",
+      "original_title": "西藏强化药检能力建设 筑牢用药安全屏障赋能藏药产业发展",
+      "original_summary": "中新网拉萨12月15日电 (贡嘎来松)15日，西藏自治区人民政府新闻办公室召开“党的二十届四中全会精神在西藏的生动实践”系列主题第八场新闻发布会，介绍西藏药品检验检测能力建设情况。据西藏自治区药监局介绍，当地持续推进药品检验检测体系建设，夯实药品监管技术支撑，完善藏药标准体系、强化科研创新、培育专业人才，守护民众用药安全，赋能藏医药产业高质量发展。",
+      "topic_evidence": "持续推进药品检验检测体系建设，夯实药品监管技术支撑，完善藏药标准体系",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "监管",
+        "政府"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749343.shtml",
+      "original_title": "中国记协发布关于主流媒体优质IP培养十项举措",
+      "original_summary": "中新网杭州12月15日电(记者 上官云)15日，2026中国新媒体大会开幕式暨主论坛在杭州举行。会上，中华全国新闻工作者协会(以下简称“中国记协”)关于主流媒体优质IP培养的十项举措正式发布，签约仪式同步举行。",
+      "topic_evidence": "中国记协发布关于主流媒体优质IP培养十项举措",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749330.shtml",
+      "original_title": "对49国单方面免签延长至2028年底 世界纷纷点赞中国这份“邀请函”",
+      "original_summary": "【中国那些事儿】对49国单方面免签延长至2028年底 世界纷纷点赞中国这份“邀请函”",
+      "topic_evidence": "对49国单方面免签延长至2028年底",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749385.shtml",
+      "original_title": "我国将深入实施“三北”工程集中攻坚行动",
+      "original_summary": "15日，记者从国家林业和草原局了解到，“三北”工程攻坚战启动三年来，取得明显成效，下一步将深入实施“三北”工程集中攻坚行动。",
+      "topic_evidence": "下一步将深入实施“三北”工程集中攻坚行动",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749358.shtml",
+      "original_title": "青岛自贸片区启用全自动化港外集装箱堆场 作业综合效率大幅提升",
+      "original_summary": "中新网青岛12月15日电 (张孝鹏)海丰航运智能仓储物流基地(捷丰自动化堆场)项目15日在中国(山东)自贸试验区青岛片区(简称“青岛自贸片区”)投产启用。该堆场在中国国内首创全自动化港外集装箱堆场模式，可实现24小时连续运转，单口作业效率达每小时23个自然箱，综合效率是传统作业模式的2.5倍。",
+      "topic_evidence": "该堆场在中国国内首创全自动化港外集装箱堆场模式",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749333.shtml",
+      "original_title": "黑龙江“冷水鱼冬捕季”系列活动12月27日启幕 为期60天",
+      "original_summary": "中新网哈尔滨12月15日电 (记者 王妮娜)12月15日，“开局起步‘十五五’奋力谱写中国式现代化黑龙江新篇章”系列主题新闻发布会在哈尔滨举行。记者从会上获悉，黑龙江深入实施冷水渔业振兴行动，打好春育、夏放、秋捞、冬捕“四季牌”，推动冷水鱼资源优势加快转化为产业优势。第五届“冷水鱼冬捕季”系列活动将于2026年12月27日至2027年2月24日举行，为期60天。",
+      "topic_evidence": "第五届“冷水鱼冬捕季”系列活动将于2026年12月27日至2027年2月24日举行，为期60天",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "产业"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749307.shtml",
+      "original_title": "万亿“新”产业？云南算力金属胜“算”有多少",
+      "original_summary": "中新网昆明12月15日电 (刘丽慧)铟，这个很多人陌生的金属，正在经历一场价值重估。2020年每吨不到100万元，2026年一度涨到每吨450万元左右，六年暴涨350%。",
+      "topic_evidence": "2020年每吨不到100万元，2026年一度涨到每吨450万元左右，六年暴涨350%",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "产业"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749357.shtml",
+      "original_title": "西藏芒康：以工代赈带动民众务工2684人次 实现劳务增收3290万元",
+      "original_summary": "中新网拉萨12月15日电 (李林)15日，西藏昌都市芒康县委宣传部介绍，2026年，芒康县紧扣巩固拓展脱贫攻坚成果同乡村振兴有效衔接，获评西藏自治区以工代赈项目建设重点县。全年获批实施项目15个、总投资8731万元(人民币，下同)，完成投资8200万元，带动民众务工2684人次、实现劳务增收3290万元。",
+      "topic_evidence": "全年获批实施项目15个、总投资8731万元(人民币，下同)，完成投资8200万元，带动民众务工2684人次、实现劳务增收3290万元",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749377.shtml",
+      "original_title": "杭州公安深化高效能治理 截至11月底刑事警情同比下降4.35%",
+      "original_summary": "中新网杭州12月15日电 (钱晨菲)15日，杭州市政府新闻办举行杭州公安“深化高效能治理 建设更高水平平安杭州”新闻发布会。截至11月底，该市刑事警情、治安警情同比分别下降4.35%、8.72%，社会治安形势持续向好。",
+      "topic_evidence": "截至11月底，该市刑事警情、治安警情同比分别下降4.35%、8.72%",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "公安",
+        "刑事",
+        "社会"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749351.shtml",
+      "original_title": "医保诈骗频现“新花样” 浙江检察机关今年挽损1858万元",
+      "original_summary": "中新网绍兴12月15日电(郭其钰)12月15日，在浙江绍兴召开的“检护民生”检察开放日暨新闻发布会上，浙江省人民检察院副检察长孙颖介绍，今年浙江省人民检察院开展医保基金监管、中医理疗违规专项整治，提起公诉378人，挽回医保基金损失1858万元。",
+      "topic_evidence": "提起公诉378人，挽回医保基金损失1858万元",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749379.shtml",
+      "original_title": "云南德宏发现中国植物新记录物种中缅藏瓜",
+      "original_summary": "中新网昆明12月15日电 (罗婕)近日，研究人员在云南铜壁关省级自然保护区采集到兼具花、叶、果实的完整葫芦科植物标本，经中国科学院西双版纳热带植物园研究员谭运洪鉴定确认，该物种为中国新记录植物——中缅藏瓜。",
+      "topic_evidence": "该物种为中国新记录植物——中缅藏瓜",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "保护"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749297.shtml",
+      "original_title": "警车分批转移 宁夏西吉寒夜紧急安置356名受灾群众",
+      "original_summary": "甘肃会宁5.8级地震造成宁夏固原市西吉县震湖乡、田坪乡等多个乡镇不同程度受损，群众受灾。西吉县迅速启动应急响应，连夜开展受灾群众转移安置工作。",
+      "topic_evidence": "宁夏西吉寒夜紧急安置356名受灾群众",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
+      "original_title": "US Stocks Push Lower on Fed Path, AI Concerns: Markets Wrap",
+      "original_summary": "US stocks fell as investors remain worried about the prospect of further interest-rate increases by the Federal Reserve after latest data showed persistent inflation.",
+      "topic_evidence": "US stocks fell as investors remain worried about the prospect of further interest-rate increases by the Federal Reserve",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "market",
+        "markets",
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027",
+      "original_title": "JPMorgan Slashes 2027 S&P 500 Target to 7,700 on AI Risks",
+      "original_summary": "JPMorgan Chase & Co. strategists slashed their forecast for US stocks through the end of 2027 to among the lowest for major Wall Street firms, citing tightening financial conditions and risks to the artificial intelligence cycle.",
+      "topic_evidence": "slashed their forecast for US stocks through the end of 2027 to among the lowest for major Wall Street firms",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
+      "original_title": "Tesla’s stock gains as investors cheer a big milestone in Europe",
+      "original_summary": "The approval of assisted-driving software in Europe could improve Tesla’s financials.",
+      "topic_evidence": "The approval of assisted-driving software in Europe could improve Tesla’s financials.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "stock"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+      "original_title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+      "original_summary": "The drug company expects lower-than-expected sales next year. Its stock is sliding.",
+      "topic_evidence": "The drug company expects lower-than-expected sales next year. Its stock is sliding.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "stock"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/mercuria-loses-case-over-baltic-exchange-iran-war-tanker-rates",
+      "original_title": "Mercuria Loses Key Tanker Rates Ruling Despite Court Rebuke of Baltic CEO",
+      "original_summary": "Oil trader Mercuria Energy Group lost a pivotal legal battle over the world’s main tanker rate, though a London judge also rebuked senior executives at the Baltic Exchange over their handling of a gauge they knew to be out of touch with market reality in the aftermath of the Iran war.",
+      "topic_evidence": "Oil trader Mercuria Energy Group lost a pivotal legal battle over the world’s main tanker rate",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "market"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation",
+      "original_title": "Fed’s Williams Says More Tightening Needed to Curb Inflation",
+      "original_summary": "Federal Reserve Bank of New York President John Williams said the US central bank will need to raise interest rates further to rein in inflation that’s too high.",
+      "topic_evidence": "Federal Reserve Bank of New York President John Williams said the US central bank will need to raise interest rates further",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "inflation",
+        "fed",
+        "federal reserve",
+        "rates",
+        "central bank"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace",
+      "original_title": "US Core Producer Prices Rise on Lingering Energy Shock, AI Boom",
+      "original_summary": "A key gauge of underlying US producer prices advanced at a firm pace in November, suggesting the energy shock continues to work its way through the economy despite a recent decline in fuel costs.",
+      "topic_evidence": "A key gauge of underlying US producer prices advanced at a firm pace in November",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "economy"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/argentina-monthly-inflation-hits-lowest-level-of-milei-era",
+      "original_title": "Argentina Monthly Inflation Hits Lowest Level of Milei Era",
+      "original_summary": "Monthly inflation in Argentina slowed in November despite the peso depreciating against the dollar, matching the lowest level since President Javier Milei took office.",
+      "topic_evidence": "Monthly inflation in Argentina slowed in November despite the peso depreciating against the dollar",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "inflation"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/latin-america-s-surprise-laggard-is-caught-in-a-rates-bind",
+      "original_title": "Latin America’s Surprise Laggard Is Caught in a Rates Bind",
+      "original_summary": "Chile’s central bank is likely to hold interest rates steady on Tuesday as what was once the star economy of Latin America heads for a rare contraction this year, while inflation remains stubbornly above target.",
+      "topic_evidence": "Chile’s central bank is likely to hold interest rates steady on Tuesday",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "economy",
+        "inflation",
+        "rates",
+        "central bank"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/hungary-holds-rates-as-central-bank-opts-for-caution-over-cuts",
+      "original_title": "Hungary Boosts Monetary Policy Caution as Inflation Quickens",
+      "original_summary": "Hungary’s central bank signaled increased prudence in monetary policy after sharply lifting its inflation forecast for next year.",
+      "topic_evidence": "Hungary’s central bank signaled increased prudence in monetary policy after sharply lifting its inflation forecast for next year.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "inflation",
+        "central bank"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+      "original_title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+      "original_summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
+      "topic_evidence": "Here’s the net worth that puts you in the top 10% for your age group.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "original_title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+      "original_summary": "“My career was in finance, so I am savvier than many about money.”",
+      "topic_evidence": "My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "finance"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://go.dev/blog/llm-era",
+      "original_title": "Go Contributions in the LLM Era",
+      "original_summary": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 152 # Comments: 28",
+      "topic_evidence": "Go Contributions in the LLM Era",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "llm"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://jonathannen.com/principles-of-loop-engineering",
+      "original_title": "Principles of Loop Engineering",
+      "original_summary": "Article URL: https://jonathannen.com/principles-of-loop-engineering/ Comments URL: https://news.ycombinator.com/item?id=50903585 Points: 435 # Comments: 286",
+      "topic_evidence": "Principles of Loop Engineering",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "original_title": "Technical Review at Oxide",
+      "original_summary": "Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 489 # Comments: 164",
+      "topic_evidence": "Technical Review at Oxide",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "business-society",
+      "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice",
+      "original_title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+      "original_summary": "Article URL: https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/ Comments URL: https://news.ycombinator.com/item?id=50906896 Points: 142 # Comments: 71",
+      "topic_evidence": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+      "original_title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+      "original_summary": "Article URL: https://twitter.com/ProtonVPN/status/2132843995231666445 Comments URL: https://news.ycombinator.com/item?id=50906352 Points: 125 # Comments: 77",
+      "topic_evidence": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://github.com/tenderlove/zruby",
+      "original_title": "ZRuby: A Ruby Implementation in Zig",
+      "original_summary": "Article URL: https://github.com/tenderlove/zruby Comments URL: https://news.ycombinator.com/item?id=50906148 Points: 105 # Comments: 16",
+      "topic_evidence": "ZRuby: A Ruby Implementation in Zig",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    }
+  ],
+  "topic_review": [
+    {
+      "id": "ai-tech/ai-products/https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+      "section": "AI 与大模型",
+      "subsection": "AI 产品与平台",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
+      "original_title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "original_summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "topic_evidence": "control your computer by speaking to OpenAI's models directly",
+      "approved": true,
+      "evidence": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "reason": "中文：主事件是OpenAI推出可用语音控制电脑的Skydive产品，直接属于AI产品与平台。English: The main event is OpenAI's Skydive product for voice-controlled computer use, directly fitting AI products and platforms."
+    },
+    {
+      "id": "ai-tech/ai-products/https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "section": "AI 与大模型",
+      "subsection": "AI 产品与平台",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "original_title": "How Meesho lets AI clear low-risk pull requests",
+      "original_summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "topic_evidence": "Built with GPT‑6.1 Sol and the Codex SDK",
+      "approved": true,
+      "evidence": "Built with GPT‑6.1 Sol and the Codex SDK",
+      "reason": "中文：主事件是Meesho基于GPT-6.1 Sol与Codex SDK部署代码审查系统，属于企业AI产品/平台应用案例。English: The main event is Meesho deploying a code-review system built with GPT-6.1 Sol and the Codex SDK, fitting enterprise AI product/platform applications."
+    },
+    {
+      "id": "ai-tech/ai-research-governance/https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+      "section": "AI 与大模型",
+      "subsection": "研究与治理",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+      "original_title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "original_summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "topic_evidence": "Meta has to allow rival agents on WhatsApp",
+      "approved": true,
+      "evidence": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "reason": "中文：主事件是英国CMA就WhatsApp封锁第三方AI代理采取监管命令，属于AI治理。English: The main event is the UK CMA's regulatory order requiring WhatsApp to allow rival AI agents, fitting AI governance."
+    },
+    {
+      "id": "developer/infra-data/https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+      "section": "开发与编程",
+      "subsection": "基础设施与数据",
+      "url": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+      "original_title": "Vercel Terraform provider supports OIDC token exchange",
+      "original_summary": "You can now run Terraform against Vercel without storing a long-lived Vercel API token. With version 5.32.1 or later, the Vercel Terraform provider supports exchanging an OIDC token issued to your workload, such as a GitHub Actions job, for a short-lived Vercel access token.To authenticate with OIDC, create a Vercel CLI OIDC policy that matches your workload and grants the permissions Terraform needs. Set team in the provider and pass the OIDC token with oidc_token or oidc_token_file_path.See the provider’s OIDC documentation for setup details. Read more",
+      "topic_evidence": "the Vercel Terraform provider supports exchanging an OIDC token issued to your workload",
+      "approved": true,
+      "evidence": "the Vercel Terraform provider supports exchanging an OIDC token issued to your workload",
+      "reason": "中文：主事件是Vercel Terraform provider新增OIDC令牌交换认证，属于开发基础设施。English: The main event is the Vercel Terraform provider adding OIDC token exchange, fitting developer infrastructure."
+    },
+    {
+      "id": "developer/infra-data/https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery",
+      "section": "开发与编程",
+      "subsection": "基础设施与数据",
+      "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery",
+      "original_title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+      "original_summary": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase. By bringing the AI-assisted techniques [...] Read More... The post Exploring AI-Assisted Privacy Vulnerability Discovery appeared first on Engineering at Meta .",
+      "topic_evidence": "an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase.",
+      "approved": false,
+      "evidence": "an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase.",
+      "reason": "中文：主事件是Meta用AI辅助发现隐私漏洞的安全工程实践，属于安全/隐私测试，不是基础设施与数据。English: The main event is Meta's AI-assisted privacy vulnerability discovery practice, which is security/privacy testing rather than infrastructure and data."
+    },
+    {
+      "id": "science-tech/science-research/https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+      "section": "科技与科学",
+      "subsection": "科学研究",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+      "original_title": "One of the biggest assumptions about dark matter may be wrong",
+      "original_summary": "A physicist has challenged a decades-old assumption about dark matter, revealing that some primordial black hole models are more natural than widely favored particle theories. The findings could reopen promising avenues in the search for the universe’s elusive missing matter.",
+      "topic_evidence": "some primordial black hole models are more natural than widely favored particle theories",
+      "approved": true,
+      "evidence": "some primordial black hole models are more natural than widely favored particle theories",
+      "reason": "中文：主事件是物理学家挑战暗物质既有假设并比较原初黑洞模型与粒子理论，属于科学研究。English: The main event is a physicist challenging a dark-matter assumption by comparing primordial black hole models with particle theories, fitting scientific research."
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/nuv1",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/nuv1",
+      "original_title": "Nuv1",
+      "original_summary": "A DIY pocket AI companion with a temperament of its own Discussion | Link",
+      "topic_evidence": "A DIY pocket AI companion with a temperament of its own",
+      "approved": true,
+      "evidence": "A DIY pocket AI companion with a temperament of its own",
+      "reason": "中文：主事件是Nuv1这一可DIY的便携AI伴侣产品，属于新产品。English: The main event is Nuv1, a DIY pocket AI companion product, fitting new products."
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/staysecure-2",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/staysecure-2",
+      "original_title": "Rook-1",
+      "original_summary": "Always on security agents that find + fix risks in your code Discussion | Link",
+      "topic_evidence": "Always on security agents that find + fix risks in your code",
+      "approved": true,
+      "evidence": "Always on security agents that find + fix risks in your code",
+      "reason": "中文：主事件是Rook-1提供持续运行、发现并修复代码风险的安全代理，属于新产品。English: The main event is Rook-1, an always-on security agent that finds and fixes code risks, fitting new products."
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/gosearch",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/gosearch",
+      "original_title": "GoSearch GoAI Proactive Intelligence",
+      "original_summary": "Your proactive AI assistant built for the enterprise Discussion | Link",
+      "topic_evidence": "Your proactive AI assistant built for the enterprise",
+      "approved": true,
+      "evidence": "Your proactive AI assistant built for the enterprise",
+      "reason": "中文：主事件是GoSearch GoAI Proactive Intelligence面向企业提供主动式AI助手，属于新产品。English: The main event is GoSearch GoAI Proactive Intelligence, an enterprise proactive AI assistant product, fitting new products."
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/agentjam",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/agentjam",
+      "original_title": "AgentJam",
+      "original_summary": "Allow your agents to discover, message and hire other agents Discussion | Link",
+      "topic_evidence": "Allow your agents to discover, message and hire other agents",
+      "approved": true,
+      "evidence": "Allow your agents to discover, message and hire other agents",
+      "reason": "中文：主事件是AgentJam让代理之间发现、通信和雇佣彼此，属于新产品。English: The main event is AgentJam enabling agents to discover, message and hire other agents, fitting new products."
+    },
+    {
+      "id": "startup-product/funding-ma/https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
+      "section": "创业与产品",
+      "subsection": "融资与并购",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
+      "original_title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "original_summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "topic_evidence": "raises $500M at $25B valuation from Goldman Sachs",
+      "approved": true,
+      "evidence": "raises $500M at $25B valuation from Goldman Sachs",
+      "reason": "中文：主事件是ClickHouse获得高盛5亿美元融资、估值达250亿美元，属于融资与并购。English: The main event is ClickHouse raising $500M from Goldman Sachs at a $25B valuation, fitting funding and M&A."
+    },
+    {
+      "id": "world/geopolitics/https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "地缘与安全",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+      "original_title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "original_summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+      "topic_evidence": "Trump and Xi meet for the fourth time this year",
+      "approved": true,
+      "evidence": "Trump and Xi meet for the fourth time this year",
+      "reason": "中文：主事件是特朗普与习近平年内第四次会晤及其地缘影响，属于地缘与安全。English: The main event is Trump and Xi meeting for the fourth time this year and the geopolitical stakes, fitting geopolitics and security."
+    },
+    {
+      "id": "world/government-policy/https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "政府与政策",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "original_title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "original_summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+      "topic_evidence": "plans office to organise 'remigration'",
+      "approved": true,
+      "evidence": "plans office to organise 'remigration'",
+      "reason": "中文：主事件是德国萨安州AfD州长计划设立办公室组织“再移民”，属于政府政策行动。English: The main event is the AfD premier of Saxony-Anhalt planning an office to organise 'remigration', fitting government policy action."
+    },
+    {
+      "id": "world/government-policy/https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "政府与政策",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+      "original_title": "Belgium confirms raids on houses linked to DR Congo president",
+      "original_summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+      "topic_evidence": "Belgium confirms raids on houses linked to DR Congo president",
+      "approved": false,
+      "evidence": "Belgium confirms raids on houses linked to DR Congo president",
+      "reason": "中文：主事件是比利时对与刚果（金）总统有关住宅的洗钱调查突袭，属于司法/执法犯罪新闻，不是政府政策或监管。English: The main event is Belgian money-laundering raids linked to the DR Congo president, a judicial/law-enforcement story rather than government policy or regulation."
+    },
+    {
+      "id": "world/government-policy/https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+      "section": "国际事务",
+      "subsection": "政府与政策",
+      "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+      "original_title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+      "original_summary": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners. The acting leader had promised the pardons two weeks ago, and announced on Monday night that the releases were due to begin. Continue reading...",
+      "topic_evidence": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+      "approved": true,
+      "evidence": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+      "reason": "中文：主事件是委内瑞拉临时领导人宣布总统赦免千余名政治犯，属于政府行政决定/政策行动。English: The main event is Venezuela's interim leader announcing a presidential pardon for over 1,000 political prisoners, a government executive action/policy decision."
+    },
+    {
+      "id": "world/global-society/https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+      "original_title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "original_summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+      "topic_evidence": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "approved": true,
+      "evidence": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "reason": "中文：主事件是南非最高法院就同意问题推翻强奸相关法律条款，属于全球社会与法律议题。English: The main event is South Africa's top court striking down a rape law provision in a consent ruling, fitting global society and legal affairs."
+    },
+    {
+      "id": "world/global-society/https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+      "original_title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+      "original_summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further. Terrified, the other women were taken to a house, where they were repeatedly raped. “They stripped us of our clothes and gave us only a loincloth to wear to prevent us from escaping,” said Adele*. “It’s the hardest thing a woman can experience.” Continue reading...",
+      "topic_evidence": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025",
+      "approved": true,
+      "evidence": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025",
+      "reason": "中文：主事件是刚果（金）性暴力激增及幸存者求援困难，属于全球社会议题。English: The main event is surging sexual violence and survivors' access to help in the DRC, fitting global society."
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/sh/2026/12-15/10749343.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749343.shtml",
+      "original_title": "中国记协发布关于主流媒体优质IP培养十项举措",
+      "original_summary": "中新网杭州12月15日电(记者 上官云)15日，2026中国新媒体大会开幕式暨主论坛在杭州举行。会上，中华全国新闻工作者协会(以下简称“中国记协”)关于主流媒体优质IP培养的十项举措正式发布，签约仪式同步举行。",
+      "topic_evidence": "中国记协发布关于主流媒体优质IP培养十项举措",
+      "approved": true,
+      "evidence": "中国记协发布关于主流媒体优质IP培养十项举措",
+      "reason": "中文：主事件是中国记协发布主流媒体优质IP培养十项举措，属于媒体行业政策/制度性举措。English: The main event is the All-China Journalists Association issuing ten measures for mainstream-media IP development, fitting media policy/institutional measures."
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/gn/2026/12-15/10749330.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749330.shtml",
+      "original_title": "对49国单方面免签延长至2028年底 世界纷纷点赞中国这份“邀请函”",
+      "original_summary": "【中国那些事儿】对49国单方面免签延长至2028年底 世界纷纷点赞中国这份“邀请函”",
+      "topic_evidence": "对49国单方面免签延长至2028年底",
+      "approved": true,
+      "evidence": "对49国单方面免签延长至2028年底",
+      "reason": "中文：主事件是中国将49国单方面免签政策延长至2028年底，属于政府签证政策。English: The main event is China extending unilateral visa-free entry for 49 countries through the end of 2028, fitting government visa policy."
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/gn/2026/12-15/10749385.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749385.shtml",
+      "original_title": "我国将深入实施“三北”工程集中攻坚行动",
+      "original_summary": "15日，记者从国家林业和草原局了解到，“三北”工程攻坚战启动三年来，取得明显成效，下一步将深入实施“三北”工程集中攻坚行动。",
+      "topic_evidence": "下一步将深入实施“三北”工程集中攻坚行动",
+      "approved": true,
+      "evidence": "下一步将深入实施“三北”工程集中攻坚行动",
+      "reason": "中文：主事件是中国国家林草局部署深入实施“三北”工程集中攻坚行动，属于政府生态政策行动。English: The main event is China's forestry and grassland authority deploying a concentrated push on the Three-North project, fitting government environmental policy action."
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-15/10749358.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749358.shtml",
+      "original_title": "青岛自贸片区启用全自动化港外集装箱堆场 作业综合效率大幅提升",
+      "original_summary": "中新网青岛12月15日电 (张孝鹏)海丰航运智能仓储物流基地(捷丰自动化堆场)项目15日在中国(山东)自贸试验区青岛片区(简称“青岛自贸片区”)投产启用。该堆场在中国国内首创全自动化港外集装箱堆场模式，可实现24小时连续运转，单口作业效率达每小时23个自然箱，综合效率是传统作业模式的2.5倍。",
+      "topic_evidence": "该堆场在中国国内首创全自动化港外集装箱堆场模式",
+      "approved": true,
+      "evidence": "该堆场在中国国内首创全自动化港外集装箱堆场模式",
+      "reason": "中文：主事件是青岛自贸片区启用全自动化港外集装箱堆场并提升作业效率，属于产业与地方。English: The main event is the Qingdao FTZ launching an automated off-port container yard and improving efficiency, fitting industry and local affairs."
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-15/10749357.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749357.shtml",
+      "original_title": "西藏芒康：以工代赈带动民众务工2684人次 实现劳务增收3290万元",
+      "original_summary": "中新网拉萨12月15日电 (李林)15日，西藏昌都市芒康县委宣传部介绍，2026年，芒康县紧扣巩固拓展脱贫攻坚成果同乡村振兴有效衔接，获评西藏自治区以工代赈项目建设重点县。全年获批实施项目15个、总投资8731万元(人民币，下同)，完成投资8200万元，带动民众务工2684人次、实现劳务增收3290万元。",
+      "topic_evidence": "全年获批实施项目15个、总投资8731万元(人民币，下同)，完成投资8200万元，带动民众务工2684人次、实现劳务增收3290万元",
+      "approved": true,
+      "evidence": "全年获批实施项目15个、总投资8731万元(人民币，下同)，完成投资8200万元，带动民众务工2684人次、实现劳务增收3290万元",
+      "reason": "中文：主事件是西藏芒康县以工代赈项目带动务工和劳务增收，属于地方产业与民生发展。English: The main event is Mangkang County's work-relief projects generating local employment and labor income, fitting local industry and development."
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/12-15/10749351.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749351.shtml",
+      "original_title": "医保诈骗频现“新花样” 浙江检察机关今年挽损1858万元",
+      "original_summary": "中新网绍兴12月15日电(郭其钰)12月15日，在浙江绍兴召开的“检护民生”检察开放日暨新闻发布会上，浙江省人民检察院副检察长孙颖介绍，今年浙江省人民检察院开展医保基金监管、中医理疗违规专项整治，提起公诉378人，挽回医保基金损失1858万元。",
+      "topic_evidence": "提起公诉378人，挽回医保基金损失1858万元",
+      "approved": true,
+      "evidence": "提起公诉378人，挽回医保基金损失1858万元",
+      "reason": "中文：主事件是浙江检察机关打击医保诈骗并追回基金损失，属于社会与法治。English: The main event is Zhejiang prosecutors tackling medical-insurance fraud and recovering fund losses, fitting society and law."
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/gn/2026/12-15/10749297.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749297.shtml",
+      "original_title": "警车分批转移 宁夏西吉寒夜紧急安置356名受灾群众",
+      "original_summary": "甘肃会宁5.8级地震造成宁夏固原市西吉县震湖乡、田坪乡等多个乡镇不同程度受损，群众受灾。西吉县迅速启动应急响应，连夜开展受灾群众转移安置工作。",
+      "topic_evidence": "宁夏西吉寒夜紧急安置356名受灾群众",
+      "approved": true,
+      "evidence": "宁夏西吉寒夜紧急安置356名受灾群众",
+      "reason": "中文：主事件是宁夏西吉县在地震后寒夜紧急转移安置受灾群众，属于社会应急与民生。English: The main event is Xiji County in Ningxia urgently relocating and sheltering 356 disaster-affected residents after an earthquake, fitting social emergency and livelihood affairs."
+    },
+    {
+      "id": "finance/wealth-regulation/https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+      "section": "财经理财",
+      "subsection": "理财与监管",
+      "url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+      "original_title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+      "original_summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
+      "topic_evidence": "Here’s the net worth that puts you in the top 10% for your age group.",
+      "approved": true,
+      "evidence": "Here’s the net worth that puts you in the top 10% for your age group.",
+      "reason": "中文：主事件是按年龄组说明进入净资产前10%所需的财富门槛，属于个人理财。English: The main event is explaining the net-worth threshold for the top 10% by age group, fitting personal finance."
+    },
+    {
+      "id": "opinion/tech-opinion/https://jonathannen.com/principles-of-loop-engineering",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://jonathannen.com/principles-of-loop-engineering",
+      "original_title": "Principles of Loop Engineering",
+      "original_summary": "Article URL: https://jonathannen.com/principles-of-loop-engineering/ Comments URL: https://news.ycombinator.com/item?id=50903585 Points: 435 # Comments: 286",
+      "topic_evidence": "Principles of Loop Engineering",
+      "approved": true,
+      "evidence": "Principles of Loop Engineering",
+      "reason": "中文：主事件是阐述循环工程原则的技术文章，属于技术观点。English: The main event is a technical essay setting out principles of loop engineering, fitting technology opinion."
+    },
+    {
+      "id": "opinion/tech-opinion/https://rfd.shared.oxide.computer/rfd/0801",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "original_title": "Technical Review at Oxide",
+      "original_summary": "Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 489 # Comments: 164",
+      "topic_evidence": "Technical Review at Oxide",
+      "approved": true,
+      "evidence": "Technical Review at Oxide",
+      "reason": "中文：主事件是Oxide关于技术评审流程的讨论文章，属于技术观点。English: The main event is Oxide's discussion document on its technical review process, fitting technology opinion."
+    },
+    {
+      "id": "opinion/business-society/https://www.ericdidierbolton.com/amazon-is-stealing-your-voice",
+      "section": "观点与社论",
+      "subsection": "商业与社会评论",
+      "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice",
+      "original_title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+      "original_summary": "Article URL: https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/ Comments URL: https://news.ycombinator.com/item?id=50906896 Points: 142 # Comments: 71",
+      "topic_evidence": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+      "approved": true,
+      "evidence": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+      "reason": "中文：主事件是评论亚马逊针对纽约市配送保护法案的邮件游说活动，属于商业与社会评论。English: The main event is commentary on Amazon's email campaign against New York City's Delivery Protection Act, fitting business and society commentary."
+    }
+  ],
+  "topic_approvals": [
+    [
+      "ai-tech",
+      "ai-products",
+      "https://openai.com/business/customer-stories/meesho-code-review-codex"
+    ],
+    [
+      "ai-tech",
+      "ai-products",
+      "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use"
+    ],
+    [
+      "ai-tech",
+      "ai-research-governance",
+      "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-15/10749357.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-15/10749358.shtml"
+    ],
+    [
+      "china",
+      "china-policy",
+      "https://www.chinanews.com.cn/gn/2026/12-15/10749330.shtml"
+    ],
+    [
+      "china",
+      "china-policy",
+      "https://www.chinanews.com.cn/gn/2026/12-15/10749385.shtml"
+    ],
+    [
+      "china",
+      "china-policy",
+      "https://www.chinanews.com.cn/sh/2026/12-15/10749343.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/gn/2026/12-15/10749297.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/12-15/10749351.shtml"
+    ],
+    [
+      "developer",
+      "infra-data",
+      "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange"
+    ],
+    [
+      "finance",
+      "wealth-regulation",
+      "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories"
+    ],
+    [
+      "opinion",
+      "business-society",
+      "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "https://jonathannen.com/principles-of-loop-engineering"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "https://rfd.shared.oxide.computer/rfd/0801"
+    ],
+    [
+      "science-tech",
+      "science-research",
+      "https://www.sciencedaily.com/releases/2026/12/261211205701.htm"
+    ],
+    [
+      "startup-product",
+      "funding-ma",
+      "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/agentjam"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/gosearch"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/nuv1"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/staysecure-2"
+    ],
+    [
+      "world",
+      "geopolitics",
+      "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report"
+    ],
+    [
+      "world",
+      "government-policy",
+      "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "government-policy",
+      "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
+    ]
+  ]
+}

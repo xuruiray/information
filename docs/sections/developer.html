@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 开发与编程 · 信息日报 2026-12-14</title>
+<title>02 开发与编程 · 信息日报 2026-12-16</title>
 <meta name="description" content="面向个人阅读的可配置中文日报">
 <link rel="stylesheet" href="../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>第 20261214 期</span>
+        <span>第 20261216 期</span>
         <span>AI 编纂 · 仅供阅读</span>
       </div>
       <h1 class="title">信息日报</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>2026年12月14日 星期一</span></div>
+      <div class="dateline"><span>2026年12月16日 星期三</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,55 +40,67 @@
 
     <header class="pagehead category-head">
       <h2>02 开发与编程</h2>
-      <span class="ed">6 条 / 3 个细分</span>
+      <span class="ed">8 条 / 3 个细分</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="开源工具更新与基础设施问题讨论">
-      <div class="lead-label">开源工具更新与基础设施问题讨论</div>
-      <p>本期开发与编程栏目涵盖多项开源工具更新：shot-scraper 新增 video 命令，Datasette 发布 AT Protocol 认证插件和 datasette-graphql 3.2a0，同时社区讨论 GitHub Sponsors 仍未向开源开发者支付数千美元。基础设施方面，Google Antigravity CLI 被报约 3.5 小时写入 287GB，而后台任务日志仅 25MB；Gravity Linux 发布支持 M4 Mac 并集成 Vulkan 1.4 的 Linux 版本。</p>
+    <section class="briefing-panel category-briefing" aria-label="开发与编程：Vercel 支持 Python 3.15，Copilot Fusion 节能与多项工具更新">
+      <div class="lead-label">开发与编程：Vercel 支持 Python 3.15，Copilot Fusion 节能与多项工具更新</div>
+      <p>Vercel 宣布构建与 Functions 支持 Python 3.15；GitHub 与微软 AI for Good Lab 的分析称，Copilot Fusion 在 Terminal-Bench 4.1 上每次尝试的估算能耗比第二名低 41%。sqlite-utils 4.4 新增 before_swap 回调，Vercel Agent 可清理已全量发布的特性标志，Vercel 还借助 OpenSSF 报告拦截恶意 npm 包。基础设施方面，Vercel Terraform Provider 支持 OIDC 令牌交换，Meta 将批处理迁移方法论复用于流式数据管线，Datasette 预览“提取列”表格重构功能。</p>
     </section>
 
     <div class="subsection-stack">
       <section class="subsection-block" id="languages-frameworks">
         <header class="subsection-head">
           <h3>语言与框架</h3>
-          <span>0 条</span>
+          <span>1 条</span>
         </header>
-        <p class="empty">本小版今日暂无入选文章。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Vercel 构建与 Functions 支持 Python 3.15">
+          <div class="lead-label">Vercel 构建与 Functions 支持 Python 3.15</div>
+          <p>Vercel 宣布构建和 Vercel Functions 现已可使用 Python 3.15，带来惰性导入、异步任务组取消以及更快的 Base64 编解码等更新。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/python-3-15-is-now-available-on-vercel" target="_blank" rel="noopener">
+            <span class="at">Vercel 现已支持 Python 3.15 构建与函数</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel 宣布构建和 Vercel Functions 可使用 Python 3.15，包含惰性导入、异步任务组取消和更快的 Base64 编解码等更新。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
       </section>
       <section class="subsection-block" id="open-source-tools">
         <header class="subsection-head">
           <h3>开源与工具</h3>
           <span>4 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="开源工具与 Datasette 插件更新">
-          <div class="lead-label">开源工具与 Datasette 插件更新</div>
-          <p>shot-scraper 新增 video 命令，可用 YAML 描述网页操作并在终端录制过程，帮助智能体生成工作视频。Datasette 发布 datasette-auth-atproto 0.1，支持使用 Bluesky 账号或兼容 AT Protocol 的标识登录；datasette-graphql 3.2a0 增加与 Datasette Agent 的可选集成，使智能体可组合和测试 GraphQL 查询。另有 Hacker News 讨论一篇称 GitHub Sponsors 仍未向开源开发者支付数千美元的文章。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Copilot Fusion 节能、sqlite-utils 4.4 与 Vercel 工具更新">
+          <div class="lead-label">Copilot Fusion 节能、sqlite-utils 4.4 与 Vercel 工具更新</div>
+          <p>GitHub 与微软 AI for Good Lab 的分析称，在 Terminal-Bench 4.1 上，Copilot Fusion 每次尝试的估算能耗比第二名低 41%。sqlite-utils 4.4 为 table.transform() 和 table.extract() 增加 before_swap 回调；Vercel Agent 可针对已全量发布的特性标志打开拉取请求并自动移除；Vercel 还使用 OpenSSF 恶意包数据集，在安装前、安装中和部署前增加拦截检查。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/13/shot-scraper-video" target="_blank" rel="noopener">
-            <span class="at">shot-scraper 新增 video 命令，帮助智能体录制工作过程</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">Simon Willison 介绍 shot-scraper CLI 的 video 命令：用 YAML 描述对网页的一系列操作，并在终端录制过程，方便智能体生成工作视频。</p>
+          <a class="art" href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks" target="_blank" rel="noopener">
+            <span class="at">GitHub Copilot Fusion 在编码代理任务中可节省约 41% 能耗</span>
+            <span class="by">GitHub 博客</span>
+            <p class="as">GitHub 与微软 AI for Good Lab 分析称，在 Terminal-Bench 4.1 上，Copilot Fusion 每次尝试的估算能耗比第二名低 41%。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto" target="_blank" rel="noopener">
-            <span class="at">Datasette 认证插件 datasette-auth-atproto 发布 0.1 版</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/14/sqlite-utils" target="_blank" rel="noopener">
+            <span class="at">sqlite-utils 4.4 发布，新增 before_swap 回调</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Datasette 新认证插件 datasette-auth-atproto 0.1 发布，允许用户使用 Bluesky 账号或其他兼容 AT Protocol 的标识登录 Datasette 实例。</p>
+            <p class="as">sqlite-utils 4.4 为 table.transform() 和 table.extract() 增加 before_swap 回调，可在替换表前检查或修改新表。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/11/datasette-graphql" target="_blank" rel="noopener">
-            <span class="at">datasette-graphql 3.2a0 发布，增加与 Datasette Agent 的可选集成</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">datasette-graphql 3.2a0 发布，新增与 Datasette Agent 的可选集成；同时安装后，智能体可获得组合和测试 GraphQL 查询的工具。</p>
+          <a class="art" href="https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags" target="_blank" rel="noopener">
+            <span class="at">Vercel Agent 可自动清理已全量发布的 Vercel Flags</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Agent 现在可针对已全量发布的特性标志打开拉取请求，自动从代码中移除；用户也可先用 vercel flags stale 查看过时标志。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://tadhglewis.dev/github-sponsors-not-paid" target="_blank" rel="noopener">
-            <span class="at">GitHub Sponsors 仍未向开源开发者支付数千美元</span>
-            <span class="by">Hacker News</span>
-            <p class="as">Hacker News 讨论一篇称 GitHub Sponsors 仍未向开源开发者支付数千美元的文章，帖文获 599 分、81 条评论；摘要未提供更多论证。</p>
+          <a class="art" href="https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports" target="_blank" rel="noopener">
+            <span class="at">Vercel 借助 OpenSSF 报告拦截更多恶意 npm 包</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel 使用 OpenSSF 恶意包数据集，在安装前、安装中和部署前增加拦截检查；新报告的恶意版本通常在进入数据集后几分钟内被阻止。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -96,24 +108,30 @@
       <section class="subsection-block" id="infra-data">
         <header class="subsection-head">
           <h3>基础设施与数据</h3>
-          <span>2 条</span>
+          <span>3 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Antigravity CLI 写入异常与 Gravity Linux 发布">
-          <div class="lead-label">Antigravity CLI 写入异常与 Gravity Linux 发布</div>
-          <p>Hacker News 链接到 Google Antigravity CLI 的 GitHub issue，标题称约 3.5 小时写入 287GB，而后台任务日志仅 25MB。Gravity Linux 发布支持 M4 Mac 的 Linux 版本并集成 Vulkan 1.4，文章标题还提到 M5 发布临近。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Vercel Terraform OIDC、Meta 流式迁移与 Datasette 表格重构">
+          <div class="lead-label">Vercel Terraform OIDC、Meta 流式迁移与 Datasette 表格重构</div>
+          <p>Vercel Terraform Provider 5.32.1 及以上版本支持将工作负载的 OIDC 令牌交换为短期 Vercel 访问令牌，无需存储长期 API 令牌。Meta Engineering 介绍如何把数据摄取系统迁移的方法论复用于广告排序数据管线迁移。Datasette 演示尚未发布的新功能“extract columns”，可在界面中把列提取到独立的外键关联表。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://github.com/google-antigravity/antigravity-cli/issues/1641" target="_blank" rel="noopener">
-            <span class="at">Google Antigravity CLI 被报约 3.5 小时写入 287GB，后台任务日志仅 25MB</span>
-            <span class="by">Hacker News</span>
-            <p class="as">Hacker News 链接到 Google Antigravity CLI 的 GitHub issue，标题称约 3.5 小时写入 287GB，而后台任务日志仅 25MB；讨论获 157 分、82 条评论。</p>
+          <a class="art" href="https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange" target="_blank" rel="noopener">
+            <span class="at">Vercel Terraform Provider 支持 OIDC 令牌交换</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Terraform Provider 5.32.1 及以上版本支持将工作负载的 OIDC 令牌交换为短期 Vercel 访问令牌，无需存储长期 API 令牌。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://gravitylinux.org/blog/m4-release" target="_blank" rel="noopener">
-            <span class="at">Gravity Linux 发布支持 M4 Mac 并集成 Vulkan 1.4 的 Linux 版本</span>
-            <span class="by">Hacker News</span>
-            <p class="as">Gravity Linux 发布支持 M4 Mac 的 Linux 版本，集成 Vulkan 1.4；文章标题还提到 M5 发布临近。Hacker News 讨论获 622 分、298 条评论。</p>
+          <a class="art" href="https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale" target="_blank" rel="noopener">
+            <span class="at">Meta 将批处理迁移方法论复用于流式数据管线</span>
+            <span class="by">Meta 工程</span>
+            <p class="as">Meta Engineering 介绍如何把数据摄取系统迁移的方法论复用到广告排序数据管线迁移，并说明哪些部分复用、哪些需要新建。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/14/refactoring-tables" target="_blank" rel="noopener">
+            <span class="at">Datasette 新增“提取列”表格重构功能</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette 演示尚未发布的新功能“extract columns”，可在界面中把一个或多个列提取到独立的外键关联表，用于重构反规范化表。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
