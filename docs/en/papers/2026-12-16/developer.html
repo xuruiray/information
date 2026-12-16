@@ -40,12 +40,12 @@
 
     <header class="pagehead category-head">
       <h2>02 Development &amp; Programming</h2>
-      <span class="ed">8 articles / 3 subsections</span>
+      <span class="ed">7 articles / 3 subsections</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="Developer &amp; Programming: Python 3.15 on Vercel, Copilot Fusion Energy Savings, and Tooling Updates">
-      <div class="lead-label">Developer &amp; Programming: Python 3.15 on Vercel, Copilot Fusion Energy Savings, and Tooling Updates</div>
-      <p>Vercel now supports Python 3.15 for builds and Functions. An analysis by GitHub and Microsoft&#39;s AI for Good Lab found GitHub Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. sqlite-utils 4.4 adds a before_swap callback, Vercel Agent can clean up fully rolled-out feature flags, and Vercel is using OpenSSF reports to block malicious npm packages. On infrastructure, the Vercel Terraform provider supports OIDC token exchange, Meta reused its batch migration methodology for streaming data pipelines, and Datasette previewed an extract-columns table refactoring feature.</p>
+    <section class="briefing-panel category-briefing" aria-label="Datasette ecosystem releases multiple updates as Vercel expands Git and feature flag capabilities">
+      <div class="lead-label">Datasette ecosystem releases multiple updates as Vercel expands Git and feature flag capabilities</div>
+      <p>The Datasette ecosystem released datasette-agent-sandbox, datasette-secrets, Datasette 1.0a49, and a sandbox execution plugin; Vercel added support for Git repositories hosted on Entire and explained how Vercel Flags remains fast; Fly Sprites 2.0 is used to provide a sandboxed code execution environment for Datasette Agent.</p>
     </section>
 
     <div class="subsection-stack">
@@ -54,16 +54,16 @@
           <h3>Languages &amp; Frameworks</h3>
           <span>1 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Python 3.15 Now Available on Vercel Builds and Functions">
-          <div class="lead-label">Python 3.15 Now Available on Vercel Builds and Functions</div>
-          <p>Vercel announced that Python 3.15 is now available for builds and Vercel Functions, bringing lazy imports, asyncio TaskGroup cancellation, and faster Base64 encoding and decoding.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="datasette-agent-sandbox 0.1a0 released">
+          <div class="lead-label">datasette-agent-sandbox 0.1a0 released</div>
+          <p>The Datasette Agent ecosystem released datasette-agent-sandbox 0.1a0, an underlying sandbox abstraction currently used only by datasette-agent-sandbox-sprites.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/changelog/python-3-15-is-now-available-on-vercel" target="_blank" rel="noopener">
-            <span class="at">Python 3.15 is now available on Vercel</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel now supports Python 3.15 for builds and Functions, adding lazy imports, asyncio TaskGroup cancellation, and faster Base64 encoding and decoding.</p>
+          <a class="art" href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox" target="_blank" rel="noopener">
+            <span class="at">datasette-agent-sandbox 0.1a0 released as underlying sandbox abstraction</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">datasette-agent-sandbox 0.1a0 is released as an underlying abstraction that currently powers only datasette-agent-sandbox-sprites in the Datasette Agent ecosystem.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -73,34 +73,34 @@
           <h3>Open Source &amp; Tools</h3>
           <span>4 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Copilot Fusion Energy Savings, sqlite-utils 4.4, and Vercel Tooling Updates">
-          <div class="lead-label">Copilot Fusion Energy Savings, sqlite-utils 4.4, and Vercel Tooling Updates</div>
-          <p>An analysis by GitHub and Microsoft&#39;s AI for Good Lab found Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. sqlite-utils 4.4 adds a before_swap callback to table.transform() and table.extract(); Vercel Agent can open a pull request to remove fully rolled-out feature flags; and Vercel is using the OpenSSF Malicious Packages dataset to add blocking checks before and during install and before deployment.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Datasette plugin and Vercel Git integration updates">
+          <div class="lead-label">Datasette plugin and Vercel Git integration updates</div>
+          <p>datasette-secrets 0.3a1 enables managing and encrypting secrets inside an instance; Datasette 1.0a49 adds column extraction and an API explorer; datasette-agent-sandbox-sprites lets agent sessions execute code in Fly Sprites 2.0 sandboxes; Vercel now supports Git repositories hosted on Entire.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks" target="_blank" rel="noopener">
-            <span class="at">How GitHub Copilot Fusion can save energy on coding agent tasks</span>
-            <span class="by">GitHub 博客</span>
-            <p class="as">An analysis with Microsoft&#39;s AI for Good Lab found Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/14/sqlite-utils" target="_blank" rel="noopener">
-            <span class="at">sqlite-utils 4.4</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/15/datasette-secrets" target="_blank" rel="noopener">
+            <span class="at">datasette-secrets 0.3a1 released</span>
             <span class="by">Simon Willison</span>
-            <p class="as">sqlite-utils 4.4 adds a before_swap callback to table.transform() and table.extract(), allowing inspection or modification of the replacement table before it swaps in.</p>
+            <p class="as">Datasette plugin datasette-secrets 0.3a1 lets users manage secrets such as API keys inside a Datasette instance, storing them encrypted in internal.db; it fixes a minor bug and upgrades the UI.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags" target="_blank" rel="noopener">
-            <span class="at">Vercel Agent can now clean up Vercel Flags</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Agent can now open a pull request that removes rolled-out feature flags from code; developers can first list stale flags with vercel flags stale.</p>
+          <a class="art" href="https://simonwillison.net/2026/Dec/16/datasette" target="_blank" rel="noopener">
+            <span class="at">Datasette 1.0a49 adds column extraction and API explorer</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette 1.0a49 introduces column extraction, letting users move one or more columns into another table linked by a foreign key, plus a new API explorer and an improved system.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports" target="_blank" rel="noopener">
-            <span class="at">Vercel blocks more malicious npm packages with OpenSSF reports</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites" target="_blank" rel="noopener">
+            <span class="at">datasette-agent-sandbox-sprites 0.1a0 released</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">A new Datasette Agent plugin lets agent sessions execute code in a sandbox powered by Fly&#39;s Sprites 2.0; a video demo accompanies the release.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire" target="_blank" rel="noopener">
+            <span class="at">Vercel now supports Git repositories hosted on Entire</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Vercel is using the OpenSSF Malicious Packages dataset to block more malicious npm versions during install and before deployment, typically within minutes of reports appearing.</p>
+            <p class="as">Vercel can now connect repositories hosted on Entire, enabling automatic deployment on every push and Vercel CI checks reported on commits; Entire can be selected as the Git provider.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -108,30 +108,24 @@
       <section class="subsection-block" id="infra-data">
         <header class="subsection-head">
           <h3>Infrastructure &amp; Data</h3>
-          <span>3 articles</span>
+          <span>2 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Vercel Terraform OIDC, Meta Streaming Migration, and Datasette Table Refactoring">
-          <div class="lead-label">Vercel Terraform OIDC, Meta Streaming Migration, and Datasette Table Refactoring</div>
-          <p>Vercel Terraform provider 5.32.1 and later can exchange a workload&#39;s OIDC token for a short-lived Vercel access token, avoiding long-lived API tokens. Meta Engineering described reusing its data-ingestion migration methodology for ads ranking data pipelines. Datasette previewed an unreleased extract-columns feature that adds a UI for moving columns into a separate foreign-key table.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Vercel Flags performance and Fly Sprites sandbox use">
+          <div class="lead-label">Vercel Flags performance and Fly Sprites sandbox use</div>
+          <p>Vercel Flags handles over 25 billion evaluations daily in application memory with resolution under a millisecond, and updates reach all regions globally in about a second; Fly.io released Sprites 2.0 and demonstrated its use as a sandboxed code execution environment for Datasette Agent.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange" target="_blank" rel="noopener">
-            <span class="at">Vercel Terraform provider supports OIDC token exchange</span>
+          <a class="art" href="https://vercel.com/blog/how-we-make-vercel-flags-fast" target="_blank" rel="noopener">
+            <span class="at">How Vercel makes Vercel Flags fast</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Terraform provider 5.32.1 and later can exchange a workload&#39;s OIDC token for a short-lived Vercel access token, avoiding long-lived API tokens.</p>
+            <p class="as">Vercel Flags handles over 25 billion evaluations daily in application memory, resolving in under a millisecond, with updates reaching all regions globally in about a second.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale" target="_blank" rel="noopener">
-            <span class="at">From Batch to Streaming: Reusing a Migration Methodology at Meta Scale</span>
-            <span class="by">Meta 工程</span>
-            <p class="as">Meta Engineering describes reusing its data-ingestion migration methodology for ads ranking data pipelines, covering what was reused and what had to be built anew.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/14/refactoring-tables" target="_blank" rel="noopener">
-            <span class="at">Refactoring tables in Datasette with &#34;extract columns&#34; (Datasette Advent Day 14)</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent" target="_blank" rel="noopener">
+            <span class="at">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Datasette previews an unreleased &#34;extract columns&#34; feature that adds a UI for refactoring a denormalized table by moving columns into a separate foreign-key table.</p>
+            <p class="as">Fly.io released Sprites 2.0, and the author shows how to use it as a sandboxed code execution environment for Datasette Agent, supporting tasks such as importing arbitrary data.</p>
             <span class="more">Read more →</span>
           </a>
         </div>

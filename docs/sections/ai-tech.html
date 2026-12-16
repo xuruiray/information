@@ -40,48 +40,54 @@
 
     <header class="pagehead category-head">
       <h2>01 AI 与大模型</h2>
-      <span class="ed">12 条 / 3 个细分</span>
+      <span class="ed">11 条 / 3 个细分</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="AI 与大模型：语义优先模型、语音电脑操作与代理治理并进">
-      <div class="lead-label">AI 与大模型：语义优先模型、语音电脑操作与代理治理并进</div>
-      <p>本期前沿模型涵盖 Sphota-240M 的语义优先语言建模、NVIDIA Kumo-Labs 的表格上下文学习、Phonon 的 12 MB 至 22 MB 轻量文本转语音模型，以及 IBM Research 的稳健领域适配表格基础模型。产品方面，OpenAI 推出语音控制电脑操作的 Skydive，并称 2026 年企业 AI 使用量翻倍以上；Meesho 用 GPT-6.1 Sol 和 Codex SDK 审查低风险拉取请求，Google Flow 推出创意代理但所给材料未披露更多功能细节。研究与治理方面，CloudGym 评估 AI 代理管理共享云基础设施，新基准检验多模态大模型的生理信号共情准确度，案例研究警示 LLM 编译器优化的静默错误编译与提示注入，英国 CMA 则要求 WhatsApp 在调查期间允许其他 AI 代理接入。</p>
+    <section class="briefing-panel category-briefing" aria-label="AI 与大模型：前沿模型方法、产品应用与治理监管">
+      <div class="lead-label">AI 与大模型：前沿模型方法、产品应用与治理监管</div>
+      <p>本期总结了 11 项进展：前沿模型方面包括多模态医疗推理的系统一建模、自回归 Transformer 的深度潜在状态传播、低算力 LLM 权重压缩、拓扑感知残差注意力图计算，以及 NVIDIA 表格上下文学习模型；产品方面涵盖德国电信基于 OpenAI 模型与 Codex 的实时通话翻译、Google Flow 创作代理；研究与治理方面涉及计算机使用智能体评测基准 ScreenPlay、英国 CMA 要求 WhatsApp 允许竞争性 AI 智能体接入、OpenAI 对 NGINX HTTP/2 漏洞的动态怪异机器编程评估，以及数学规划模型挖掘排行榜 MPMMine。</p>
     </section>
 
     <div class="subsection-stack">
       <section class="subsection-block" id="frontier-ai">
         <header class="subsection-head">
           <h3>前沿模型</h3>
-          <span>4 条</span>
+          <span>5 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="前沿模型：语义优先语言模型与轻量语音、表格基础模型并进">
-          <div class="lead-label">前沿模型：语义优先语言模型与轻量语音、表格基础模型并进</div>
-          <p>Sphota-240M 技术报告发布 2.4 亿参数语言模型，在约 2 万亿 token 上预训练和中训练，主张将语义作为显式演化计算状态，而非 token 序列副产品。NVIDIA Kumo-Labs 推出表格语言预测模型，将表格上下文学习引入大语言模型。Phonon 开源三款文本转语音模型，体积为 12 MB 至 22 MB，主打更小尺寸。IBM Research 的博客介绍构建稳健且面向领域适配的表格基础模型。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="前沿模型：医疗推理、潜在状态传播、权重压缩与图计算">
+          <div class="lead-label">前沿模型：医疗推理、潜在状态传播、权重压缩与图计算</div>
+          <p>前沿模型小版总结了 5 项进展：论文分析面向多模态医疗推理的系统一建模，提出在 token 之间传递连续潜在状态的 DLSP 自回归 Transformer，以及用于低算力 LLM 权重压缩的非对称二维变换编码自编码器；TRACER 通过拓扑感知残差注意力把 LLM 后训练为原生图计算求解器；NVIDIA 介绍将表格上下文学习引入 LLM 的 Kumo-Labs 表格语言预测模型，候选材料未提供更多技术细节或评测结果。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://arxiv.org/abs/2612.19228" target="_blank" rel="noopener">
-            <span class="at">Sphota-240M 技术报告：亚十亿参数的意义优先语言建模</span>
+          <a class="art" href="https://arxiv.org/abs/2612.23041" target="_blank" rel="noopener">
+            <span class="at">Fast Decisions Like Jev：多模态医疗推理中的系统一建模解析</span>
             <span class="by">arXiv 人工智能</span>
-            <p class="as">Sphota-240M 技术报告发布 2.4 亿参数语言模型，在约 2 万亿 token 上预训练和中训练，主张将语义作为显式演化计算状态而非 token 序列副产品。</p>
+            <p class="as">论文指出许多医疗决策是有限选项判断，而现代视觉语言模型多采用自回归生成；研究据此分析面向多模态医疗推理的系统一建模方式。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.23076" target="_blank" rel="noopener">
+            <span class="at">面向自回归 Transformer 的深度潜在状态传播</span>
+            <span class="by">arXiv 机器学习</span>
+            <p class="as">论文提出 DLSP：一种双倍宽度 Prelude-Core-Coda 自回归 Transformer，在因果自注意力之外，将连续潜在状态从一个 token 传到下一个 token。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.23087" target="_blank" rel="noopener">
+            <span class="at">用于低算力 LLM 权重压缩的非对称二维变换编码自编码器</span>
+            <span class="by">arXiv 机器学习</span>
+            <p class="as">论文研究用学习型自编码器压缩大语言模型权重，指出朴素权重自编码器受连续降维瓶颈等限制，并提出非对称二维变换编码自编码器方案。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.23088" target="_blank" rel="noopener">
+            <span class="at">通过拓扑感知残差注意力让大语言模型成为图计算求解器</span>
+            <span class="by">arXiv 机器学习</span>
+            <p class="as">论文指出大语言模型在图计算任务上仍不可靠，并提出 TRACER 后训练框架，利用拓扑感知残差注意力把 LLM 转为原生图计算求解器。</p>
             <span class="more">阅读全文 →</span>
           </a>
           <a class="art" href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model" target="_blank" rel="noopener">
-            <span class="at">NVIDIA Kumo-Labs 表格语言预测模型将表格上下文学习引入大模型</span>
+            <span class="at">NVIDIA Kumo-Labs 表格语言预测模型将表格上下文学习引入 LLM</span>
             <span class="by">Hugging Face 博客</span>
-            <p class="as">NVIDIA Kumo-Labs 推出表格语言预测模型，将表格上下文学习引入大语言模型，面向表格数据预测。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://huggingface.co/blog/phonon-small" target="_blank" rel="noopener">
-            <span class="at">Phonon 开源三款文本转语音模型，体积 12 MB 至 22 MB</span>
-            <span class="by">Hugging Face 博客</span>
-            <p class="as">Phonon 开源三款文本转语音模型，体积在 12 MB 至 22 MB 之间，主打更小尺寸和轻量化语音合成。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://huggingface.co/blog/ibm-research/rad-tfm" target="_blank" rel="noopener">
-            <span class="at">构建稳健且面向领域适配的表格基础模型</span>
-            <span class="by">Hugging Face 博客</span>
-            <p class="as">Hugging Face 博客介绍构建稳健且面向领域适配的表格基础模型，聚焦表格基础模型的鲁棒性与领域适配方法。</p>
+            <p class="as">NVIDIA 介绍 Kumo-Labs 表格语言预测模型，将表格上下文学习引入大语言模型；候选材料未提供更多技术细节或评测结果。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -89,36 +95,24 @@
       <section class="subsection-block" id="ai-products">
         <header class="subsection-head">
           <h3>AI 产品与平台</h3>
-          <span>4 条</span>
+          <span>2 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="AI 产品与平台：语音电脑操作与企业代理应用落地">
-          <div class="lead-label">AI 产品与平台：语音电脑操作与企业代理应用落地</div>
-          <p>OpenAI 推出 Skydive，用户可通过语音直接控制电脑并调用 OpenAI 模型完成高速操作。OpenAI 称 2026 年企业 AI 使用量翻倍以上，代理式 AI 正向各行业扩散，并讨论前沿企业与 2027 年代理型企业的准备。Meesho 基于 GPT-6.1 Sol 和 Codex SDK 构建代码审查系统，检查已确认缺陷，并将高风险改动标记给人工复核。Google Flow 推出更有帮助的创意代理，但所给摘要材料仅附一段视频，未披露更多功能细节。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="AI 产品与平台：通话翻译与创作代理">
+          <div class="lead-label">AI 产品与平台：通话翻译与创作代理</div>
+          <p>产品小版收录两项更新：OpenAI 客户案例显示，德国电信使用 OpenAI 模型和 Codex 将实时 AI 翻译接入电话通话，以打破语言障碍；Google Flow 发布更有帮助的创作代理并配有发布影片，但候选材料未披露其具体功能或上线范围。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use" target="_blank" rel="noopener">
-            <span class="at">OpenAI 的 Skydive 提供高速语音控制电脑操作</span>
-            <span class="by">TechCrunch AI</span>
-            <p class="as">OpenAI 推出 Skydive，用户可通过语音直接控制电脑，调用 OpenAI 模型完成高速电脑操作。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://openai.com/index/enterprise-ai-in-2027" target="_blank" rel="noopener">
-            <span class="at">AI 使用加速，企业间差距也在扩大</span>
+          <a class="art" href="https://openai.com/business/customer-stories/deutsche-telekom-iaw" target="_blank" rel="noopener">
+            <span class="at">德国电信如何把对话变成连接</span>
             <span class="by">OpenAI 新闻</span>
-            <p class="as">OpenAI 称 2026 年企业 AI 使用量翻倍以上，代理式 AI 向各行业扩散，并讨论前沿企业与 2027 年代理型企业的准备。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://openai.com/business/customer-stories/meesho-code-review-codex" target="_blank" rel="noopener">
-            <span class="at">Meesho 让 AI 清理低风险拉取请求</span>
-            <span class="by">OpenAI 新闻</span>
-            <p class="as">Meesho 基于 GPT-6.1 Sol 和 Codex SDK 构建代码审查系统，检查已确认缺陷，并将高风险改动标记给人工复核。</p>
+            <p class="as">OpenAI 客户案例显示，德国电信使用 OpenAI 模型和 Codex，将实时 AI 翻译接入电话通话，以打破语言障碍并加速创新。</p>
             <span class="more">阅读全文 →</span>
           </a>
           <a class="art" href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview" target="_blank" rel="noopener">
-            <span class="at">Google Flow 推出更有帮助的创意代理</span>
+            <span class="at">Google Flow 推出更有帮助的创作代理</span>
             <span class="by">Google AI 博客</span>
-            <p class="as">Google Flow 推出更有帮助的创意代理；现有摘要材料仅附一段视频，未给出更多功能细节。</p>
+            <p class="as">Google Flow 发布更有帮助的创作代理，相关页面配有 Flow 发布影片；候选材料未披露该代理的具体功能或上线范围。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -128,34 +122,34 @@
           <h3>研究与治理</h3>
           <span>4 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="研究与治理：共享云代理、共情基准、编译器风险与平台接入监管">
-          <div class="lead-label">研究与治理：共享云代理、共情基准、编译器风险与平台接入监管</div>
-          <p>CloudGym 研究评估 AI 代理能否管理共享云基础设施，代理需与其他参与者协调，避免计划失效或操作被阻塞。新论文提出面向生理信号、保护隐私的共情准确度基准，检验多模态大模型是否真正理解他人感受。案例研究指出，LLM 参与编译器优化可能出现静默错误编译与提示注入，即使形式化检查器通过也不保证改写正确。英国 CMA 下令 Meta 在调查继续期间允许其他 AI 代理接入 WhatsApp，此前 WhatsApp 屏蔽了 Instinct。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="研究与治理：智能体评测、平台接入监管与漏洞评估">
+          <div class="lead-label">研究与治理：智能体评测、平台接入监管与漏洞评估</div>
+          <p>研究与治理小版包含 4 项内容：ScreenPlay 基准用于区分计算机使用智能体在解题与界面操作上的失败来源；英国 CMA 表示调查期间 Meta 必须允许竞争性 AI 智能体接入 WhatsApp，此前 WhatsApp 阻止了 Instinct；OpenAI 使用 GPT-6 Cyber 和动态怪异机器编程评估 NGINX HTTP/2 漏洞，并称部分缺陷可能比此前认为的更易被可靠利用；MPMMine 排行榜平台用于系统评估数学规划模型挖掘算法。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://arxiv.org/abs/2612.19067" target="_blank" rel="noopener">
-            <span class="at">CloudGym：AI 代理能否管理共享云基础设施？</span>
+          <a class="art" href="https://arxiv.org/abs/2612.22981" target="_blank" rel="noopener">
+            <span class="at">不止完成任务：区分智能体达成目标与其感知和行动方式</span>
             <span class="by">arXiv 人工智能</span>
-            <p class="as">CloudGym 研究评估 AI 代理能否管理共享云基础设施；由于环境共享，代理需与其他参与者协调，避免计划失效或操作被阻塞。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://arxiv.org/abs/2612.19234" target="_blank" rel="noopener">
-            <span class="at">多模态大模型能共情你吗？面向生理信号、保护隐私的共情准确度基准</span>
-            <span class="by">arXiv 人工智能</span>
-            <p class="as">该研究提出面向生理信号、保护隐私的共情准确度基准，评估多模态大模型是否真正理解他人感受，而非只生成温暖支持性回复。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://arxiv.org/abs/2612.19294" target="_blank" rel="noopener">
-            <span class="at">LLM 编译器优化中的静默错误编译与提示注入：案例研究</span>
-            <span class="by">arXiv 人工智能</span>
-            <p class="as">案例研究指出，大模型参与编译器优化时可能出现静默错误编译与提示注入；即使配有形式化检查器，检查器通过也不保证改写正确。</p>
+            <p class="as">论文指出任务完成与界面控制是相关但不同的目标，并推出 ScreenPlay 基准，用于区分计算机使用智能体在解题和操作界面上的失败来源。</p>
             <span class="more">阅读全文 →</span>
           </a>
           <a class="art" href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct" target="_blank" rel="noopener">
-            <span class="at">英国 CMA 下令 WhatsApp 允许其他 AI 代理接入</span>
+            <span class="at">英国 CMA 要求 WhatsApp 允许其他 AI 智能体接入</span>
             <span class="by">TechCrunch AI</span>
-            <p class="as">英国竞争与市场管理局下令 Meta 在调查继续期间允许其他 AI 代理接入 WhatsApp，此前 WhatsApp 屏蔽了 Instinct。</p>
+            <p class="as">英国竞争与市场管理局（CMA）表示，在调查进行期间，Meta 必须允许竞争性 AI 智能体接入 WhatsApp；此前 WhatsApp 阻止了 Instinct。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://openai.com/index/dynamic-weird-machine-programming" target="_blank" rel="noopener">
+            <span class="at">动态怪异机器编程</span>
+            <span class="by">OpenAI 新闻</span>
+            <p class="as">OpenAI 使用 GPT-6 Cyber 和动态怪异机器编程评估 NGINX HTTP/2 漏洞，并称部分缺陷可能比此前认为的更易被可靠利用。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.23039" target="_blank" rel="noopener">
+            <span class="at">MPMMine 排行榜：系统评估数学规划模型挖掘算法的平台</span>
+            <span class="by">arXiv 机器学习</span>
+            <p class="as">论文推出 MPMMine 排行榜平台，用于系统评估数学规划模型挖掘算法；研究称该领域因缺少通用实验协议、基准和兼容数据而难以比较与复现。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
