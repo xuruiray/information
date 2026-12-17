@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 开发与编程 · 信息日报 2026-12-16</title>
+<title>02 开发与编程 · 信息日报 2026-12-17</title>
 <meta name="description" content="面向个人阅读的可配置中文日报">
 <link rel="stylesheet" href="../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>第 20261216 期</span>
+        <span>第 20261217 期</span>
         <span>AI 编纂 · 仅供阅读</span>
       </div>
       <h1 class="title">信息日报</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>2026年12月16日 星期三</span></div>
+      <div class="dateline"><span>2026年12月17日 星期四</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,12 +40,12 @@
 
     <header class="pagehead category-head">
       <h2>02 开发与编程</h2>
-      <span class="ed">7 条 / 3 个细分</span>
+      <span class="ed">9 条 / 3 个细分</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="Datasette 生态多项发布，Vercel 扩展 Git 与功能开关能力">
-      <div class="lead-label">Datasette 生态多项发布，Vercel 扩展 Git 与功能开关能力</div>
-      <p>Datasette 生态发布 datasette-agent-sandbox、datasette-secrets、Datasette 1.0a49 及沙箱执行插件；Vercel 新增对 Entire 托管 Git 仓库的支持，并说明 Vercel Flags 的高速评估机制；Fly Sprites 2.0 被用于为 Datasette Agent 提供沙箱代码执行环境。</p>
+    <section class="briefing-panel category-briefing" aria-label="开发与编程：持久化智能体、Datasette 更新与构建缓存提速">
+      <div class="lead-label">开发与编程：持久化智能体、Datasette 更新与构建缓存提速</div>
+      <p>本期涵盖多项开发工具与基础设施更新：Vercel AI SDK 的 HarnessAgent v2 原生支持持久化执行；Agent Plugins 1.1 增加可移植 hooks；Datasette 1.0a49 新增列提取与 API 浏览器，Datasette Enrichments 支持 Datasette Agent；Vercel Flags 可查看 SDK 密钥使用情况并实现毫秒级评估；Vercel 通过 Linux 内核补丁将构建缓存初始化提速 99%，将 TLS 证书默认签名密钥改为 ECDSA P-384；Meta 则提出非结构化数据匿名化框架。</p>
     </section>
 
     <div class="subsection-stack">
@@ -54,16 +54,16 @@
           <h3>语言与框架</h3>
           <span>1 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="datasette-agent-sandbox 0.1a0 发布">
-          <div class="lead-label">datasette-agent-sandbox 0.1a0 发布</div>
-          <p>Datasette Agent 生态发布 datasette-agent-sandbox 0.1a0，提供底层沙箱抽象，目前仅由 datasette-agent-sandbox-sprites 使用。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="HarnessAgent v2 原生支持持久化执行">
+          <div class="lead-label">HarnessAgent v2 原生支持持久化执行</div>
+          <p>Vercel AI SDK 发布 HarnessAgent v2，原生支持持久化执行，运行可从崩溃和瞬态错误中恢复，会话可跨进程继续，并新增 Claude Code、Codex、OpenCode 等适配器。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox" target="_blank" rel="noopener">
-            <span class="at">datasette-agent-sandbox 0.1a0 发布，提供底层沙箱抽象</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">Datasette Agent 生态发布 datasette-agent-sandbox 0.1a0，该包提供底层抽象，目前仅由 datasette-agent-sandbox-sprites 使用。</p>
+          <a class="art" href="https://vercel.com/changelog/harnessagent-v2-durable-execution" target="_blank" rel="noopener">
+            <span class="at">AI SDK 的 HarnessAgent v2 支持持久化执行</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel AI SDK 发布 HarnessAgent v2，原生支持持久化执行，运行可从崩溃和瞬态错误恢复，会话可跨进程继续，并新增 Claude Code、Codex、OpenCode 等适配器。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -73,34 +73,34 @@
           <h3>开源与工具</h3>
           <span>4 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Datasette 插件与 Vercel Git 集成更新">
-          <div class="lead-label">Datasette 插件与 Vercel Git 集成更新</div>
-          <p>datasette-secrets 0.3a1 支持在实例内管理并加密存储机密；Datasette 1.0a49 新增列提取和 API 浏览器；datasette-agent-sandbox-sprites 让代理会话在 Fly Sprites 2.0 沙箱中执行代码；Vercel 支持连接 Entire 托管的 Git 仓库。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Agent Plugins 1.1、Datasette 更新与 Vercel Flags 密钥使用">
+          <div class="lead-label">Agent Plugins 1.1、Datasette 更新与 Vercel Flags 密钥使用</div>
+          <p>Agent Plugins 1.1 将可移植 hooks 与技能、MCP 服务器配置一起打包，可在 ChatGPT、Codex、GitHub Copilot 等兼容客户端中运行检查、提供上下文并自动化步骤。Datasette 1.0a49 新增列提取功能、API 浏览器和改进的追踪系统；Datasette Enrichments 最新版本支持 Datasette Agent，使智能体可建议并配置 enrichment。Vercel Flags 则可在仪表盘和 CLI 中查看每个 SDK 密钥最近的 flag 评估，需 CLI 69.2.0 或更高版本。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/15/datasette-secrets" target="_blank" rel="noopener">
-            <span class="at">Datasette 插件 datasette-secrets 0.3a1 发布</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">Datasette 插件 datasette-secrets 发布 0.3a1，可在实例内管理 API 密钥等机密，并以加密值存入 internal.db。该版本修复一个小错误并升级界面。</p>
+          <a class="art" href="https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents" target="_blank" rel="noopener">
+            <span class="at">Agent Plugins 1.1 为智能体带来可移植 hooks</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Agent Plugins 1.1 发布，插件作者可将 hooks 与技能、MCP 服务器配置一起打包，在 ChatGPT、Codex、GitHub Copilot 等兼容客户端中运行检查、提供上下文并自动化步骤。</p>
             <span class="more">阅读全文 →</span>
           </a>
           <a class="art" href="https://simonwillison.net/2026/Dec/16/datasette" target="_blank" rel="noopener">
             <span class="at">Datasette 1.0a49 发布，新增列提取与 API 浏览器</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Datasette 1.0a49 加入列提取功能，可将表中一列或多列提取到另一张表并用外键关联；同时新增 API 浏览器并改进系统。</p>
+            <p class="as">Datasette 1.0a49 发布，主要新增列提取功能，可将表中一列或多列提取到另一张表并用外键关联；同时加入新的 API 浏览器和改进的追踪系统。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites" target="_blank" rel="noopener">
-            <span class="at">datasette-agent-sandbox-sprites 0.1a0 发布</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/16/datasette-enrichments" target="_blank" rel="noopener">
+            <span class="at">Datasette Enrichments 新增 Datasette Agent 支持</span>
             <span class="by">Simon Willison</span>
-            <p class="as">该插件为 Datasette Agent 新增沙箱代码执行能力，会话可在 Fly 的 Sprites 2.0 沙箱中运行代码；开发者同时发布了视频演示。</p>
+            <p class="as">Datasette Enrichments 提供逐行数据转换，可用于地理编码或用正则表达式提取数据；最新版本支持 Datasette Agent，使智能体能够建议并配置要运行的 enrichment。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire" target="_blank" rel="noopener">
-            <span class="at">Vercel 现支持连接 Entire 托管的 Git 仓库</span>
+          <a class="art" href="https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage" target="_blank" rel="noopener">
+            <span class="at">Vercel Flags 仪表盘和 CLI 可查看 SDK 密钥使用情况</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Vercel 现可连接 Entire 上的 Git 仓库，连接后每次推送自动部署，并支持 Vercel CI 在提交上报告检查结果；新项目可选择 Entire 作为 Git 提供商。</p>
+            <p class="as">Vercel Flags 现在在仪表盘和 CLI 中显示每个 SDK 密钥最近的 flag 评估，便于在吊销密钥前检查使用情况，避免影响仍依赖它的应用；需 CLI 69.2.0 或更高版本。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -108,24 +108,36 @@
       <section class="subsection-block" id="infra-data">
         <header class="subsection-head">
           <h3>基础设施与数据</h3>
-          <span>2 条</span>
+          <span>4 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Vercel Flags 性能与 Fly Sprites 沙箱应用">
-          <div class="lead-label">Vercel Flags 性能与 Fly Sprites 沙箱应用</div>
-          <p>Vercel Flags 每天执行超过 250 亿次评估，均在应用内存中完成，解析耗时低于 1 毫秒，规则更新约 1 秒内到达全球各区域；Fly.io 发布 Sprites 2.0，并演示其作为 Datasette Agent 沙箱代码执行环境的用法。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Linux 内核补丁、数据匿名化与 TLS 证书升级">
+          <div class="lead-label">Linux 内核补丁、数据匿名化与 TLS 证书升级</div>
+          <p>Vercel 介绍为 Linux 内核打补丁，将构建缓存初始化速度提升 99%，并称 Vercel CLI 的产物部署以毫秒计。Meta 工程团队提出非结构化数据匿名化框架，通过数据转换降低文本可识别率。Vercel 将自定义域名 TLS 证书的默认签名密钥改为 ECDSA P-384，取代 RSA-2048；同时介绍 Vercel Flags 每天处理超过 250 亿次评估，每次在应用内存中完成并在一毫秒内返回，更新约一秒内到达全球各区域。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/blog/how-we-make-vercel-flags-fast" target="_blank" rel="noopener">
-            <span class="at">Vercel 详解如何让 Vercel Flags 保持高速</span>
+          <a class="art" href="https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization" target="_blank" rel="noopener">
+            <span class="at">为 Linux 内核打补丁，使构建缓存初始化提速 99%</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Flags 每天执行超过 250 亿次评估，均在应用内存中完成，解析耗时低于 1 毫秒；规则更新约 1 秒内到达全球各区域，应用首次评估前仍需获取当前规则。</p>
+            <p class="as">Vercel 介绍为 Linux 内核打补丁，将构建缓存初始化速度提升 99%，以缩短从代码到生产部署的时间；文章称 Vercel CLI 的产物部署以毫秒计。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent" target="_blank" rel="noopener">
-            <span class="at">用 Fly Sprites 为 Datasette Agent 提供沙箱代码执行环境</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">Fly.io 发布 Sprites 2.0，作者演示如何将其用作 Datasette Agent 的沙箱代码执行环境，以支持导入任意数据等操作。此前作者曾于 1 月介绍过 Sprites 初版。</p>
+          <a class="art" href="https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data" target="_blank" rel="noopener">
+            <span class="at">Meta 提出非结构化数据匿名化框架</span>
+            <span class="by">Meta 工程</span>
+            <p class="as">Meta 工程团队介绍一套数据转换技术，用于降低非结构化文本的可识别率，使外部入侵者或内部逆推重新识别身份的可能性很低。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/ecdsa-p-384-is-now-the-default-for-tls-certificates-on-vercel" target="_blank" rel="noopener">
+            <span class="at">Vercel 将 TLS 证书默认签名密钥改为 ECDSA P-384</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel 为自定义域名签发和续期 TLS 证书时，默认改用 ECDSA P-384 签名密钥，取代 RSA-2048，以响应 NSA 的后量子密码建议；浏览器在 TLS 握手时用该证书验证站点身份。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/blog/how-we-make-vercel-flags-fast" target="_blank" rel="noopener">
+            <span class="at">Vercel 如何让 Vercel Flags 实现毫秒级评估</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel 称 Vercel Flags 每天处理超过 250 亿次 flag 评估，每次在应用内存中完成并在一毫秒内返回，flag 更新约一秒内到达全球各区域；评估不访问网络，但首次评估前仍需获取当前规则。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>

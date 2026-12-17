@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 Development &amp; Programming · Information Daily 2026-12-17</title>
+<meta name="description" content="A configurable personal daily newspaper for focused reading">
+<link rel="stylesheet" href="../../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>Issue 20261217</span>
+        <span>AI edited · For reading only</span>
+      </div>
+      <h1 class="title">Information Daily</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>December 17, 2026 · Thursday</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="developer.html" aria-current="page">English</a>
+      <a href="../../../papers/2026-12-17/developer.html">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="Daily Editions">
+      <a href="../../index.html">Overview</a>
+      <a href="ai-tech.html">01 AI &amp; LLMs</a>
+      <a href="developer.html" aria-current="page">02 Development &amp; Programming</a>
+      <a href="science-tech.html">03 Science &amp; Technology</a>
+      <a href="startup-product.html">04 Startups &amp; Products</a>
+      <a href="world.html">05 World Affairs</a>
+      <a href="china.html">06 China Watch</a>
+      <a href="finance.html">07 Finance &amp; Wealth</a>
+      <a href="opinion.html">08 Opinion &amp; Analysis</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 Development &amp; Programming</h2>
+      <span class="ed">9 articles / 3 subsections</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="Developer and Programming: Durable Agents, Datasette Updates, and Faster Build Cache Initialization">
+      <div class="lead-label">Developer and Programming: Durable Agents, Datasette Updates, and Faster Build Cache Initialization</div>
+      <p>This briefing covers developer tooling and infrastructure updates: Vercel AI SDK&#39;s HarnessAgent v2 adds native durable execution; Agent Plugins 1.1 introduces portable hooks; Datasette 1.0a49 adds column extraction and an API explorer, while Datasette Enrichments adds Datasette Agent support; Vercel Flags now shows SDK key usage and delivers millisecond evaluations; Vercel details a Linux kernel patch for 99% faster build cache initialization and switches default TLS certificate signing keys to ECDSA P-384; Meta presents a framework for anonymizing unstructured data.</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>Languages &amp; Frameworks</h3>
+          <span>1 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="HarnessAgent v2 Adds Native Durable Execution">
+          <div class="lead-label">HarnessAgent v2 Adds Native Durable Execution</div>
+          <p>Vercel&#39;s AI SDK releases HarnessAgent v2 with native durable execution, allowing runs to recover from crashes and transient errors and sessions to continue across processes, with new adapters for Claude Code, Codex, OpenCode, and others.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/harnessagent-v2-durable-execution" target="_blank" rel="noopener">
+            <span class="at">HarnessAgent v2 adds durable execution</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel&#39;s AI SDK releases HarnessAgent v2 with native durable execution, letting runs recover from crashes and transient errors and sessions continue across processes; new adapters cover Claude Code, Codex, fx, OpenCode, and Pi.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>Open Source &amp; Tools</h3>
+          <span>4 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Agent Plugins 1.1, Datasette Updates, and Vercel Flags SDK Key Usage">
+          <div class="lead-label">Agent Plugins 1.1, Datasette Updates, and Vercel Flags SDK Key Usage</div>
+          <p>Agent Plugins 1.1 packages portable hooks with skills and MCP server configurations, enabling checks, context, and automated steps in compatible clients such as ChatGPT, Codex, and GitHub Copilot. Datasette 1.0a49 adds column extraction, an API explorer, and an improved tracing system; the latest Datasette Enrichments release supports Datasette Agent so the agent can suggest and configure enrichments. Vercel Flags now shows recent flag evaluations for each SDK key in the dashboard and CLI, requiring Vercel CLI 69.2.0 or later.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents" target="_blank" rel="noopener">
+            <span class="at">Agent Plugins 1.1 brings portable hooks to agents</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Agent Plugins 1.1 adds portable hooks that authors can package with skills and MCP configurations to run checks, supply context, and automate steps in compatible clients such as ChatGPT, Codex, and GitHub Copilot.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/16/datasette" target="_blank" rel="noopener">
+            <span class="at">datasette 1.0a49</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette 1.0a49 adds column extraction, allowing one or more table columns to be extracted into another table referenced by a foreign key, plus a new API explorer and an improved tracing system.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/16/datasette-enrichments" target="_blank" rel="noopener">
+            <span class="at">Datasette Enrichments (Datasette Advent Day 16)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette Enrichments applies row-by-row transformations such as geocoding or regex extraction; the latest release adds Datasette Agent support so the agent can suggest and configure enrichments to run against data.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage" target="_blank" rel="noopener">
+            <span class="at">Vercel Flags now shows SDK key usage</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Flags now shows recent flag evaluations for each SDK key in the dashboard and CLI, so teams can check usage before revoking a key; the feature requires Vercel CLI 69.2.0 or later.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>Infrastructure &amp; Data</h3>
+          <span>4 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Linux Kernel Patch, Data Anonymization, and TLS Certificate Upgrade">
+          <div class="lead-label">Linux Kernel Patch, Data Anonymization, and TLS Certificate Upgrade</div>
+          <p>Vercel details a Linux kernel patch that speeds build cache initialization by 99% and says Vercel CLI artifact deployments are measured in milliseconds. Meta Engineering presents a framework for anonymizing unstructured data through transformations that reduce text identifiability. Vercel switches default TLS certificate signing keys for custom domains to ECDSA P-384, replacing RSA-2048, and explains that Vercel Flags handles over 25 billion evaluations daily, each in application memory and under a millisecond, with updates reaching regions globally in about a second.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization" target="_blank" rel="noopener">
+            <span class="at">Patching the Linux kernel for 99% faster build cache initialization</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel details a Linux kernel patch that speeds build cache initialization by 99%, part of its effort to shorten code-to-production deployment time; Vercel CLI artifact deployments are measured in milliseconds.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data" target="_blank" rel="noopener">
+            <span class="at">A Framework for Anonymizing Unstructured Data</span>
+            <span class="by">Meta 工程</span>
+            <p class="as">Meta Engineering describes data transformation techniques that reduce identifiability rates of unstructured text, aiming to make re-identification very unlikely for both external intruders and internal reverse attempts.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/ecdsa-p-384-is-now-the-default-for-tls-certificates-on-vercel" target="_blank" rel="noopener">
+            <span class="at">ECDSA P-384 is now the default for TLS certificates on Vercel</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel now defaults to ECDSA P-384 signing keys when issuing and renewing TLS certificates for custom domains, replacing RSA-2048 in response to NSA post-quantum guidance; browsers use these certificates during TLS handshakes.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/blog/how-we-make-vercel-flags-fast" target="_blank" rel="noopener">
+            <span class="at">How we make Vercel Flags fast</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel says Vercel Flags handles over 25 billion evaluations daily, each in application memory and under a millisecond, with updates reaching regions globally in about a second; evaluations avoid the network but still need current rules.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← Back to overview</a>
+      <a href="../../archive.html">Archive →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>

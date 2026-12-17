@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 Development &amp; Programming · Information Daily 2026-12-16</title>
+<title>02 Development &amp; Programming · Information Daily 2026-12-17</title>
 <meta name="description" content="A configurable personal daily newspaper for focused reading">
 <link rel="stylesheet" href="../../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>Issue 20261216</span>
+        <span>Issue 20261217</span>
         <span>AI edited · For reading only</span>
       </div>
       <h1 class="title">Information Daily</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>December 16, 2026 · Wednesday</span></div>
+      <div class="dateline"><span>December 17, 2026 · Thursday</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,12 +40,12 @@
 
     <header class="pagehead category-head">
       <h2>02 Development &amp; Programming</h2>
-      <span class="ed">7 articles / 3 subsections</span>
+      <span class="ed">9 articles / 3 subsections</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="Datasette ecosystem releases multiple updates as Vercel expands Git and feature flag capabilities">
-      <div class="lead-label">Datasette ecosystem releases multiple updates as Vercel expands Git and feature flag capabilities</div>
-      <p>The Datasette ecosystem released datasette-agent-sandbox, datasette-secrets, Datasette 1.0a49, and a sandbox execution plugin; Vercel added support for Git repositories hosted on Entire and explained how Vercel Flags remains fast; Fly Sprites 2.0 is used to provide a sandboxed code execution environment for Datasette Agent.</p>
+    <section class="briefing-panel category-briefing" aria-label="Developer and Programming: Durable Agents, Datasette Updates, and Faster Build Cache Initialization">
+      <div class="lead-label">Developer and Programming: Durable Agents, Datasette Updates, and Faster Build Cache Initialization</div>
+      <p>This briefing covers developer tooling and infrastructure updates: Vercel AI SDK&#39;s HarnessAgent v2 adds native durable execution; Agent Plugins 1.1 introduces portable hooks; Datasette 1.0a49 adds column extraction and an API explorer, while Datasette Enrichments adds Datasette Agent support; Vercel Flags now shows SDK key usage and delivers millisecond evaluations; Vercel details a Linux kernel patch for 99% faster build cache initialization and switches default TLS certificate signing keys to ECDSA P-384; Meta presents a framework for anonymizing unstructured data.</p>
     </section>
 
     <div class="subsection-stack">
@@ -54,16 +54,16 @@
           <h3>Languages &amp; Frameworks</h3>
           <span>1 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="datasette-agent-sandbox 0.1a0 released">
-          <div class="lead-label">datasette-agent-sandbox 0.1a0 released</div>
-          <p>The Datasette Agent ecosystem released datasette-agent-sandbox 0.1a0, an underlying sandbox abstraction currently used only by datasette-agent-sandbox-sprites.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="HarnessAgent v2 Adds Native Durable Execution">
+          <div class="lead-label">HarnessAgent v2 Adds Native Durable Execution</div>
+          <p>Vercel&#39;s AI SDK releases HarnessAgent v2 with native durable execution, allowing runs to recover from crashes and transient errors and sessions to continue across processes, with new adapters for Claude Code, Codex, OpenCode, and others.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox" target="_blank" rel="noopener">
-            <span class="at">datasette-agent-sandbox 0.1a0 released as underlying sandbox abstraction</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">datasette-agent-sandbox 0.1a0 is released as an underlying abstraction that currently powers only datasette-agent-sandbox-sprites in the Datasette Agent ecosystem.</p>
+          <a class="art" href="https://vercel.com/changelog/harnessagent-v2-durable-execution" target="_blank" rel="noopener">
+            <span class="at">HarnessAgent v2 adds durable execution</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel&#39;s AI SDK releases HarnessAgent v2 with native durable execution, letting runs recover from crashes and transient errors and sessions continue across processes; new adapters cover Claude Code, Codex, fx, OpenCode, and Pi.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -73,34 +73,34 @@
           <h3>Open Source &amp; Tools</h3>
           <span>4 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Datasette plugin and Vercel Git integration updates">
-          <div class="lead-label">Datasette plugin and Vercel Git integration updates</div>
-          <p>datasette-secrets 0.3a1 enables managing and encrypting secrets inside an instance; Datasette 1.0a49 adds column extraction and an API explorer; datasette-agent-sandbox-sprites lets agent sessions execute code in Fly Sprites 2.0 sandboxes; Vercel now supports Git repositories hosted on Entire.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Agent Plugins 1.1, Datasette Updates, and Vercel Flags SDK Key Usage">
+          <div class="lead-label">Agent Plugins 1.1, Datasette Updates, and Vercel Flags SDK Key Usage</div>
+          <p>Agent Plugins 1.1 packages portable hooks with skills and MCP server configurations, enabling checks, context, and automated steps in compatible clients such as ChatGPT, Codex, and GitHub Copilot. Datasette 1.0a49 adds column extraction, an API explorer, and an improved tracing system; the latest Datasette Enrichments release supports Datasette Agent so the agent can suggest and configure enrichments. Vercel Flags now shows recent flag evaluations for each SDK key in the dashboard and CLI, requiring Vercel CLI 69.2.0 or later.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/15/datasette-secrets" target="_blank" rel="noopener">
-            <span class="at">datasette-secrets 0.3a1 released</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">Datasette plugin datasette-secrets 0.3a1 lets users manage secrets such as API keys inside a Datasette instance, storing them encrypted in internal.db; it fixes a minor bug and upgrades the UI.</p>
+          <a class="art" href="https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents" target="_blank" rel="noopener">
+            <span class="at">Agent Plugins 1.1 brings portable hooks to agents</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Agent Plugins 1.1 adds portable hooks that authors can package with skills and MCP configurations to run checks, supply context, and automate steps in compatible clients such as ChatGPT, Codex, and GitHub Copilot.</p>
             <span class="more">Read more →</span>
           </a>
           <a class="art" href="https://simonwillison.net/2026/Dec/16/datasette" target="_blank" rel="noopener">
-            <span class="at">Datasette 1.0a49 adds column extraction and API explorer</span>
+            <span class="at">datasette 1.0a49</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Datasette 1.0a49 introduces column extraction, letting users move one or more columns into another table linked by a foreign key, plus a new API explorer and an improved system.</p>
+            <p class="as">Datasette 1.0a49 adds column extraction, allowing one or more table columns to be extracted into another table referenced by a foreign key, plus a new API explorer and an improved tracing system.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites" target="_blank" rel="noopener">
-            <span class="at">datasette-agent-sandbox-sprites 0.1a0 released</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/16/datasette-enrichments" target="_blank" rel="noopener">
+            <span class="at">Datasette Enrichments (Datasette Advent Day 16)</span>
             <span class="by">Simon Willison</span>
-            <p class="as">A new Datasette Agent plugin lets agent sessions execute code in a sandbox powered by Fly&#39;s Sprites 2.0; a video demo accompanies the release.</p>
+            <p class="as">Datasette Enrichments applies row-by-row transformations such as geocoding or regex extraction; the latest release adds Datasette Agent support so the agent can suggest and configure enrichments to run against data.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire" target="_blank" rel="noopener">
-            <span class="at">Vercel now supports Git repositories hosted on Entire</span>
+          <a class="art" href="https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage" target="_blank" rel="noopener">
+            <span class="at">Vercel Flags now shows SDK key usage</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Vercel can now connect repositories hosted on Entire, enabling automatic deployment on every push and Vercel CI checks reported on commits; Entire can be selected as the Git provider.</p>
+            <p class="as">Vercel Flags now shows recent flag evaluations for each SDK key in the dashboard and CLI, so teams can check usage before revoking a key; the feature requires Vercel CLI 69.2.0 or later.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -108,24 +108,36 @@
       <section class="subsection-block" id="infra-data">
         <header class="subsection-head">
           <h3>Infrastructure &amp; Data</h3>
-          <span>2 articles</span>
+          <span>4 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Vercel Flags performance and Fly Sprites sandbox use">
-          <div class="lead-label">Vercel Flags performance and Fly Sprites sandbox use</div>
-          <p>Vercel Flags handles over 25 billion evaluations daily in application memory with resolution under a millisecond, and updates reach all regions globally in about a second; Fly.io released Sprites 2.0 and demonstrated its use as a sandboxed code execution environment for Datasette Agent.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Linux Kernel Patch, Data Anonymization, and TLS Certificate Upgrade">
+          <div class="lead-label">Linux Kernel Patch, Data Anonymization, and TLS Certificate Upgrade</div>
+          <p>Vercel details a Linux kernel patch that speeds build cache initialization by 99% and says Vercel CLI artifact deployments are measured in milliseconds. Meta Engineering presents a framework for anonymizing unstructured data through transformations that reduce text identifiability. Vercel switches default TLS certificate signing keys for custom domains to ECDSA P-384, replacing RSA-2048, and explains that Vercel Flags handles over 25 billion evaluations daily, each in application memory and under a millisecond, with updates reaching regions globally in about a second.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/blog/how-we-make-vercel-flags-fast" target="_blank" rel="noopener">
-            <span class="at">How Vercel makes Vercel Flags fast</span>
+          <a class="art" href="https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization" target="_blank" rel="noopener">
+            <span class="at">Patching the Linux kernel for 99% faster build cache initialization</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Flags handles over 25 billion evaluations daily in application memory, resolving in under a millisecond, with updates reaching all regions globally in about a second.</p>
+            <p class="as">Vercel details a Linux kernel patch that speeds build cache initialization by 99%, part of its effort to shorten code-to-production deployment time; Vercel CLI artifact deployments are measured in milliseconds.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent" target="_blank" rel="noopener">
-            <span class="at">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">Fly.io released Sprites 2.0, and the author shows how to use it as a sandboxed code execution environment for Datasette Agent, supporting tasks such as importing arbitrary data.</p>
+          <a class="art" href="https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data" target="_blank" rel="noopener">
+            <span class="at">A Framework for Anonymizing Unstructured Data</span>
+            <span class="by">Meta 工程</span>
+            <p class="as">Meta Engineering describes data transformation techniques that reduce identifiability rates of unstructured text, aiming to make re-identification very unlikely for both external intruders and internal reverse attempts.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/ecdsa-p-384-is-now-the-default-for-tls-certificates-on-vercel" target="_blank" rel="noopener">
+            <span class="at">ECDSA P-384 is now the default for TLS certificates on Vercel</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel now defaults to ECDSA P-384 signing keys when issuing and renewing TLS certificates for custom domains, replacing RSA-2048 in response to NSA post-quantum guidance; browsers use these certificates during TLS handshakes.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/blog/how-we-make-vercel-flags-fast" target="_blank" rel="noopener">
+            <span class="at">How we make Vercel Flags fast</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel says Vercel Flags handles over 25 billion evaluations daily, each in application memory and under a millisecond, with updates reaching regions globally in about a second; evaluations avoid the network but still need current rules.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
