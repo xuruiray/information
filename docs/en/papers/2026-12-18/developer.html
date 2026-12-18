@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 Development &amp; Programming · Information Daily 2026-12-18</title>
+<meta name="description" content="A configurable personal daily newspaper for focused reading">
+<link rel="stylesheet" href="../../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>Issue 20261218</span>
+        <span>AI edited · For reading only</span>
+      </div>
+      <h1 class="title">Information Daily</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>December 18, 2026 · Friday</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="developer.html" aria-current="page">English</a>
+      <a href="../../../papers/2026-12-18/developer.html">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="Daily Editions">
+      <a href="../../index.html">Overview</a>
+      <a href="ai-tech.html">01 AI &amp; LLMs</a>
+      <a href="developer.html" aria-current="page">02 Development &amp; Programming</a>
+      <a href="science-tech.html">03 Science &amp; Technology</a>
+      <a href="startup-product.html">04 Startups &amp; Products</a>
+      <a href="world.html">05 World Affairs</a>
+      <a href="china.html">06 China Watch</a>
+      <a href="finance.html">07 Finance &amp; Wealth</a>
+      <a href="opinion.html">08 Opinion &amp; Analysis</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 Development &amp; Programming</h2>
+      <span class="ed">9 articles / 3 subsections</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="Developer and Programming: Language Frameworks, Open-Source Tools, and Infrastructure Updates">
+      <div class="lead-label">Developer and Programming: Language Frameworks, Open-Source Tools, and Infrastructure Updates</div>
+      <p>This edition covers developer tooling and platform updates: re2-pyodide adds Emscripten wheels, Go 1.28 reaches release candidate, and Workflow SDK supports unlimited events per run; Agent Plugins 1.1 brings portable hooks, Datasette plugins are updated, and Vercel Flags shows SDK key usage; Meta presents a framework for anonymizing unstructured data, and AI Gateway launches an audited zero data retention tier.</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>Languages &amp; Frameworks</h3>
+          <span>3 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Languages and Frameworks: re2-pyodide, Go 1.28 RC, and Workflow SDK Updates">
+          <div class="lead-label">Languages and Frameworks: re2-pyodide, Go 1.28 RC, and Workflow SDK Updates</div>
+          <p>re2-pyodide v1.1.20261208 adds an Emscripten wheel for Google&#39;s re2 regex library; Go 1.28 is available as a release candidate; Workflow SDK can opt into the QuickJS runtime with state snapshots and restores, removing the default 25,000-event limit.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/17/re2-pyodide" target="_blank" rel="noopener">
+            <span class="at">re2-pyodide v1.1.20261208 released with Emscripten wheel support</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">re2-pyodide v1.1.20261208 is released, packaging Google&#39;s re2 fast, safe regex library as PyPI wheels for nearly every platform; the release fills the previously missing Emscripten build.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://go.dev/doc/go1.28" target="_blank" rel="noopener">
+            <span class="at">Go 1.28 Release Candidate released</span>
+            <span class="by">Hacker News</span>
+            <p class="as">The Go 1.28 release candidate is available, according to the go.dev release page; the Hacker News submission has 186 points and 72 comments.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run" target="_blank" rel="noopener">
+            <span class="at">Workflow SDK now supports unlimited events per run</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Workflow SDK runs can now opt into the QuickJS runtime, snapshotting and restoring state instead of replaying the full event log, removing Vercel&#39;s default 25,000-event limit and keeping resumes fast.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>Open Source &amp; Tools</h3>
+          <span>4 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Open Source and Tools: Agent Plugins, Datasette Plugins, and Vercel Flags Updates">
+          <div class="lead-label">Open Source and Tools: Agent Plugins, Datasette Plugins, and Vercel Flags Updates</div>
+          <p>Agent Plugins 1.1 lets authors package hooks with skills and MCP server configurations to run checks, supply context, and automate steps across compatible clients; datasette-enrichments-re2 0.2a0 adds Datasette Agent hints, an expected-edit preview, and Pyodide/WebAssembly support; Datasette Paper enables collaborative markdown editing inside Datasette; Vercel Flags shows recent flag evaluations for each SDK key.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents" target="_blank" rel="noopener">
+            <span class="at">Agent Plugins 1.1 brings portable hooks to agents</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Agent Plugins 1.1 lets plugin authors package hooks with skills and MCP server configurations to run checks, supply context, and automate steps across compatible clients including ChatGPT, Codex, GitHub Copilot, Google Antigravity, Grok Build, and Kiro.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2" target="_blank" rel="noopener">
+            <span class="at">datasette-enrichments-re2 0.2a0 released</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">The datasette-enrichments-re2 0.2a0 plugin runs re2 regular-expression transformations on SQLite data; it adds Datasette Agent hints, an expected-edit preview, and uses the new re2-pyodide library under Pyodide/WebAssembly.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/17/datasette-paper" target="_blank" rel="noopener">
+            <span class="at">Datasette Paper: collaborative markdown documents inside Datasette</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">On Datasette Advent Day 17, guest presenter Alex Garcia demonstrates Datasette Paper, a plugin for editing markdown documents inside Datasette with collaborative document editing.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage" target="_blank" rel="noopener">
+            <span class="at">Vercel Flags now shows SDK key usage</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Flags now displays recent flag evaluations for each SDK key in the dashboard and Vercel CLI, letting teams check usage before revoking a key; Vercel CLI 69.2.0 or later is required.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>Infrastructure &amp; Data</h3>
+          <span>2 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Infrastructure and Data: Meta Anonymization Framework and Audited ZDR on AI Gateway">
+          <div class="lead-label">Infrastructure and Data: Meta Anonymization Framework and Audited ZDR on AI Gateway</div>
+          <p>Meta Engineering presents a framework for anonymizing unstructured data through transformations that reduce identifiability; AI Gateway launches an Audited ZDR tier that routes and fails over requests only to providers with published independent zero data retention audits.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data" target="_blank" rel="noopener">
+            <span class="at">A Framework for Anonymizing Unstructured Data</span>
+            <span class="by">Meta 工程</span>
+            <p class="as">Meta Engineering describes data transformation techniques that reduce the identifiability of unstructured text, aiming to make re-identification by external intruders or internal reverse attempts very unlikely.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway" target="_blank" rel="noopener">
+            <span class="at">Audited ZDR is now live on AI Gateway</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">AI Gateway adds an Audited ZDR tier that routes and fails over requests only to providers with published independent zero data retention audits; teams can enable it in settings under Restrictions.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← Back to overview</a>
+      <a href="../../archive.html">Archive →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>

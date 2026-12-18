@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 开发与编程 · 信息日报 2026-12-18</title>
+<meta name="description" content="面向个人阅读的可配置中文日报">
+<link rel="stylesheet" href="../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>第 20261218 期</span>
+        <span>AI 编纂 · 仅供阅读</span>
+      </div>
+      <h1 class="title">信息日报</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>2026年12月18日 星期五</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="../../en/papers/2026-12-18/developer.html">English</a>
+      <a href="developer.html" aria-current="page">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="本期版面">
+      <a href="../../index.html">总览</a>
+      <a href="ai-tech.html">01 AI 与大模型</a>
+      <a href="developer.html" aria-current="page">02 开发与编程</a>
+      <a href="science-tech.html">03 科技与科学</a>
+      <a href="startup-product.html">04 创业与产品</a>
+      <a href="world.html">05 国际事务</a>
+      <a href="china.html">06 中国观察</a>
+      <a href="finance.html">07 财经理财</a>
+      <a href="opinion.html">08 观点与社论</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 开发与编程</h2>
+      <span class="ed">9 条 / 3 个细分</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="开发与编程：语言框架、开源工具与基础设施更新">
+      <div class="lead-label">开发与编程：语言框架、开源工具与基础设施更新</div>
+      <p>本期聚焦开发工具链与平台更新：re2-pyodide 补齐 Emscripten wheel，Go 1.28 发布候选版，Workflow SDK 支持单次运行无限事件；Agent Plugins 1.1 带来可移植钩子，Datasette 相关插件更新，Vercel Flags 可查看 SDK 密钥使用情况；Meta 提出非结构化数据匿名化框架，AI Gateway 上线经审计的零数据保留选项。</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>语言与框架</h3>
+          <span>3 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="语言与框架：re2-pyodide、Go 1.28 RC 与 Workflow SDK 更新">
+          <div class="lead-label">语言与框架：re2-pyodide、Go 1.28 RC 与 Workflow SDK 更新</div>
+          <p>re2-pyodide v1.1.20261208 为 Google re2 正则库补齐 Emscripten 平台 wheel；Go 1.28 发布候选版；Workflow SDK 可通过 QuickJS 运行时快照与恢复状态，启用后不再适用默认的 25,000 事件上限。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/17/re2-pyodide" target="_blank" rel="noopener">
+            <span class="at">re2-pyodide v1.1.20261208 发布，补齐 Emscripten 平台 wheel</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">re2-pyodide 发布 v1.1.20261208，为 Google re2 正则库提供 PyPI wheels；此前几乎覆盖所有平台，但缺少 Emscripten 构建，此次补齐。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://go.dev/doc/go1.28" target="_blank" rel="noopener">
+            <span class="at">Go 1.28 发布候选版</span>
+            <span class="by">Hacker News</span>
+            <p class="as">Go 1.28 Release Candidate 已发布；Hacker News 条目显示 186 分、72 条评论，原文指向 go.dev 的 Go 1.28 文档。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run" target="_blank" rel="noopener">
+            <span class="at">Workflow SDK 支持单次运行无限事件</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Workflow SDK 现可启用 QuickJS 运行时，通过快照与恢复运行状态替代重放完整事件日志；启用后恢复保持快速，Vercel 默认的 25,000 事件上限不再适用。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>开源与工具</h3>
+          <span>4 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="开源与工具：Agent Plugins、Datasette 插件与 Vercel Flags 更新">
+          <div class="lead-label">开源与工具：Agent Plugins、Datasette 插件与 Vercel Flags 更新</div>
+          <p>Agent Plugins 1.1 支持将钩子与技能、MCP 服务器配置打包，在多个兼容客户端中执行检查、提供上下文并自动化步骤；datasette-enrichments-re2 0.2a0 新增 Datasette Agent 提示、预期编辑预览及 Pyodide/WebAssembly 支持；Datasette Paper 支持在 Datasette 内协作编辑 Markdown；Vercel Flags 可查看每个 SDK 密钥最近的 flag 评估。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents" target="_blank" rel="noopener">
+            <span class="at">Agent Plugins 1.1 为代理带来可移植钩子</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Agent Plugins 1.1 发布，插件作者可将钩子与技能、MCP 服务器配置一起打包，在兼容客户端中执行检查、提供上下文并自动化步骤；已支持 ChatGPT、Codex、GitHub Copilot 等客户端。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2" target="_blank" rel="noopener">
+            <span class="at">datasette-enrichments-re2 0.2a0 发布</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette 插件 datasette-enrichments-re2 发布 0.2a0，用于对 SQLite 数据执行 re2 正则转换；新增 Datasette Agent 提示、预期编辑预览，并在 Pyodide/WebAssembly 下使用新的 re2-pyodide 库。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/17/datasette-paper" target="_blank" rel="noopener">
+            <span class="at">Datasette Paper：Datasette 内的协作文档插件</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette Advent 第 17 天由客座演示者 Alex Garcia 展示 Datasette Paper 插件，可在 Datasette 内编辑 Markdown 文档并支持多人协作。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage" target="_blank" rel="noopener">
+            <span class="at">Vercel Flags 现可查看 SDK 密钥使用情况</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Flags 在仪表盘和 Vercel CLI 中显示每个 SDK 密钥最近的 flag 评估；撤销密钥前可检查其使用情况，避免影响仍依赖它的应用；需 Vercel CLI 69.2.0 或更高版本。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>基础设施与数据</h3>
+          <span>2 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="基础设施与数据：Meta 匿名化框架与 AI Gateway 审计型 ZDR">
+          <div class="lead-label">基础设施与数据：Meta 匿名化框架与 AI Gateway 审计型 ZDR</div>
+          <p>Meta 工程团队提出非结构化数据匿名化框架，通过数据转换降低文本可识别率；AI Gateway 上线 Audited ZDR 层级，可将请求路由和故障转移限制到发布独立零数据保留审计的提供商。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data" target="_blank" rel="noopener">
+            <span class="at">Meta 提出非结构化数据匿名化框架</span>
+            <span class="by">Meta 工程</span>
+            <p class="as">Meta 工程团队介绍一套数据转换技术，用于降低非结构化文本的可识别率，使外部入侵者或内部反向还原尝试重新识别数据的可能性很低。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway" target="_blank" rel="noopener">
+            <span class="at">AI Gateway 上线经审计的零数据保留选项</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">AI Gateway 新增 Audited ZDR 层级，可将请求路由和故障转移限制到发布独立零数据保留审计的提供商；团队可在设置中启用，并提供标准等模式。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← 返回总览</a>
+      <a href="../../archive.html">往期 →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
