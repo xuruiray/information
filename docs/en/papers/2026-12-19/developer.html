@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 Development &amp; Programming · Information Daily 2026-12-19</title>
+<meta name="description" content="A configurable personal daily newspaper for focused reading">
+<link rel="stylesheet" href="../../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>Issue 20261219</span>
+        <span>AI edited · For reading only</span>
+      </div>
+      <h1 class="title">Information Daily</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>December 19, 2026 · Saturday</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="developer.html" aria-current="page">English</a>
+      <a href="../../../papers/2026-12-19/developer.html">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="Daily Editions">
+      <a href="../../index.html">Overview</a>
+      <a href="ai-tech.html">01 AI &amp; LLMs</a>
+      <a href="developer.html" aria-current="page">02 Development &amp; Programming</a>
+      <a href="science-tech.html">03 Science &amp; Technology</a>
+      <a href="startup-product.html">04 Startups &amp; Products</a>
+      <a href="world.html">05 World Affairs</a>
+      <a href="china.html">06 China Watch</a>
+      <a href="finance.html">07 Finance &amp; Wealth</a>
+      <a href="opinion.html">08 Opinion &amp; Analysis</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 Development &amp; Programming</h2>
+      <span class="ed">10 articles / 3 subsections</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="Developer and Programming: Pyodide and Workflow SDK updates, Datasette plugins, and Vercel platform changes">
+      <div class="lead-label">Developer and Programming: Pyodide and Workflow SDK updates, Datasette plugins, and Vercel platform changes</div>
+      <p>This developer and programming briefing covers the ijson-pyodide 3.6.0.post1 stop-gap Pyodide wheel for ijson; Vercel Workflow SDK support for QuickJS state snapshots that remove the default 25,000-event limit per run; new Datasette plugins for importing data from URLs and searching open data portals, plus Datasette Paper for collaborative Markdown editing; custom CodeQL queries in GitHub Code Scanning; and Vercel changes to Observability Plus cache-write counting, Alerts timelines and audit logs, Cron Jobs migration to Schedules, and native Android 16 support in Sandbox.</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>Languages &amp; Frameworks</h3>
+          <span>2 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Languages and frameworks: ijson Pyodide wheel and unlimited Workflow SDK events">
+          <div class="lead-label">Languages and frameworks: ijson Pyodide wheel and unlimited Workflow SDK events</div>
+          <p>ijson-pyodide 3.6.0.post1 provides a stop-gap Pyodide wheel for the ijson streaming JSON parser; Vercel Workflow SDK adds a QuickJS runtime option that restores run state from snapshots instead of replaying the full event log and removes the default 25,000-event limit per run.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/18/ijson-pyodide" target="_blank" rel="noopener">
+            <span class="at">ijson-pyodide 3.6.0.post1</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Simon Willison released ijson-pyodide 3.6.0.post1 as a stop-gap WebAssembly/Pyodide wheel for the ijson streaming JSON parser, with a pyproject.toml dependency example.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run" target="_blank" rel="noopener">
+            <span class="at">Workflow SDK now supports unlimited events per run</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel&#39;s Workflow SDK can opt into a QuickJS runtime that snapshots and restores run state, removing the default 25,000-event limit for long-running agent and chat runs.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>Open Source &amp; Tools</h3>
+          <span>4 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Open source and tools: Datasette plugins and custom CodeQL queries">
+          <div class="lead-label">Open source and tools: Datasette plugins and custom CodeQL queries</div>
+          <p>Datasette Advent Day 18 introduced datasette-import-from-url for importing CSV, TSV and JSON from URLs and datasette-open-data-search for searching Socrata open data portals and pre-filling import addresses; datasette-unsafe-root-for-all 0.1a0 returns a root actor for every request to aid local testing; Datasette Paper enables collaborative Markdown editing inside Datasette; and GitHub Code Scanning supports custom CodeQL queries through advanced setup.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/18/search-open-data-portals" target="_blank" rel="noopener">
+            <span class="at">Search open data portals and import data into Datasette (Datasette Advent Day 18)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Two new Datasette plugins: datasette-import-from-url adds a UI for importing CSV, TSV and JSON from URLs, while datasette-open-data-search searches Socrata portals and pre-fills the import form.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all" target="_blank" rel="noopener">
+            <span class="at">datasette-unsafe-root-for-all 0.1a0</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">A minimal Datasette plugin, datasette-unsafe-root-for-all 0.1a0, returns a root actor for every request to help local development and plugin testing.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning" target="_blank" rel="noopener">
+            <span class="at">Adding custom CodeQL queries to Code Scanning</span>
+            <span class="by">GitHub 博客</span>
+            <p class="as">GitHub Blog explains how developers can configure options in advanced setup and add custom CodeQL queries to Code Scanning for code security.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/17/datasette-paper" target="_blank" rel="noopener">
+            <span class="at">Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Alex Garcia demonstrated Datasette Paper, a plugin that enables collaborative Markdown document editing inside Datasette, on day 17 of the Datasette Advent series.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>Infrastructure &amp; Data</h3>
+          <span>4 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Infrastructure and data: Vercel observability, alerts and Cron updates">
+          <div class="lead-label">Infrastructure and data: Vercel observability, alerts and Cron updates</div>
+          <p>Vercel Observability Plus no longer counts ISR or Image Optimization cache writes as CDN Requests, showing ISR writes separately; Vercel Alerts adds timelines with issue start time, detection duration, publication time and completion time after Vercel Agent investigation; Cron Jobs are becoming Schedules with per-job timezones, preview testing, run history, pause and on-demand runs; and Vercel Sandbox can run Android 16 natively on arm64 sandboxes using a Vercel Labs public image.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests" target="_blank" rel="noopener">
+            <span class="at">Observability Plus no longer counts cache writes as CDN Requests</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel&#39;s Observability Plus will no longer count ISR or Image Optimization cache writes as CDN Requests; ISR writes appear separately as ISR Writes events.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts" target="_blank" rel="noopener">
+            <span class="at">Timelines and audit logs for Vercel Alerts</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Alerts now includes a timeline for each alert showing when an issue began, detection duration and publication time, plus completion time if Vercel Agent investigated.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules" target="_blank" rel="noopener">
+            <span class="at">Vercel Cron Jobs will migrate to Schedules</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Cron Jobs are becoming Schedules, adding per-job timezones, preview testing, run history, pause and on-demand runs, plus dynamic creation via SDK, CLI or API.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/run-android-in-vercel-sandbox" target="_blank" rel="noopener">
+            <span class="at">Run Android in Vercel Sandbox</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Sandbox can now run Android 16 natively on arm64 sandboxes using a Vercel Labs public image, with screen-relay streaming to the browser and adb included.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← Back to overview</a>
+      <a href="../../archive.html">Archive →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 开发与编程 · 信息日报 2026-12-18</title>
+<title>02 开发与编程 · 信息日报 2026-12-19</title>
 <meta name="description" content="面向个人阅读的可配置中文日报">
 <link rel="stylesheet" href="../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>第 20261218 期</span>
+        <span>第 20261219 期</span>
         <span>AI 编纂 · 仅供阅读</span>
       </div>
       <h1 class="title">信息日报</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>2026年12月18日 星期五</span></div>
+      <div class="dateline"><span>2026年12月19日 星期六</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,42 +40,36 @@
 
     <header class="pagehead category-head">
       <h2>02 开发与编程</h2>
-      <span class="ed">9 条 / 3 个细分</span>
+      <span class="ed">10 条 / 3 个细分</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="开发与编程：语言框架、开源工具与基础设施更新">
-      <div class="lead-label">开发与编程：语言框架、开源工具与基础设施更新</div>
-      <p>本期聚焦开发工具链与平台更新：re2-pyodide 补齐 Emscripten wheel，Go 1.28 发布候选版，Workflow SDK 支持单次运行无限事件；Agent Plugins 1.1 带来可移植钩子，Datasette 相关插件更新，Vercel Flags 可查看 SDK 密钥使用情况；Meta 提出非结构化数据匿名化框架，AI Gateway 上线经审计的零数据保留选项。</p>
+    <section class="briefing-panel category-briefing" aria-label="开发与编程：Pyodide 与 Workflow SDK 更新、Datasette 插件及 Vercel 平台改进">
+      <div class="lead-label">开发与编程：Pyodide 与 Workflow SDK 更新、Datasette 插件及 Vercel 平台改进</div>
+      <p>本期开发与编程内容包括：ijson-pyodide 3.6.0.post1 为 ijson 提供 Pyodide 临时 wheel；Vercel Workflow SDK 支持通过 QuickJS 快照恢复状态并取消单次运行 25,000 事件默认上限；Datasette 新增从 URL 导入数据和搜索开放数据门户等插件，并展示协作编辑 Markdown 的 Datasette Paper；GitHub Code Scanning 支持自定义 CodeQL 查询；Vercel 调整 Observability Plus 缓存写入统计、为 Alerts 增加时间线与审计日志、将 Cron Jobs 迁移为 Schedules，并支持在 Sandbox 中原生运行 Android 16。</p>
     </section>
 
     <div class="subsection-stack">
       <section class="subsection-block" id="languages-frameworks">
         <header class="subsection-head">
           <h3>语言与框架</h3>
-          <span>3 条</span>
+          <span>2 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="语言与框架：re2-pyodide、Go 1.28 RC 与 Workflow SDK 更新">
-          <div class="lead-label">语言与框架：re2-pyodide、Go 1.28 RC 与 Workflow SDK 更新</div>
-          <p>re2-pyodide v1.1.20261208 为 Google re2 正则库补齐 Emscripten 平台 wheel；Go 1.28 发布候选版；Workflow SDK 可通过 QuickJS 运行时快照与恢复状态，启用后不再适用默认的 25,000 事件上限。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="语言与框架：ijson Pyodide wheel 与 Workflow SDK 无限事件">
+          <div class="lead-label">语言与框架：ijson Pyodide wheel 与 Workflow SDK 无限事件</div>
+          <p>ijson-pyodide 3.6.0.post1 为 ijson 流式 JSON 解析库提供 Pyodide 临时 wheel；Vercel Workflow SDK 新增 QuickJS 运行时选项，通过快照恢复运行状态而非重放完整事件日志，并取消单次运行 25,000 事件的默认上限。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://simonwillison.net/2026/Dec/17/re2-pyodide" target="_blank" rel="noopener">
-            <span class="at">re2-pyodide v1.1.20261208 发布，补齐 Emscripten 平台 wheel</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/18/ijson-pyodide" target="_blank" rel="noopener">
+            <span class="at">ijson-pyodide 3.6.0.post1 发布，为 ijson 提供 Pyodide 临时 wheel</span>
             <span class="by">Simon Willison</span>
-            <p class="as">re2-pyodide 发布 v1.1.20261208，为 Google re2 正则库提供 PyPI wheels；此前几乎覆盖所有平台，但缺少 Emscripten 构建，此次补齐。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://go.dev/doc/go1.28" target="_blank" rel="noopener">
-            <span class="at">Go 1.28 发布候选版</span>
-            <span class="by">Hacker News</span>
-            <p class="as">Go 1.28 Release Candidate 已发布；Hacker News 条目显示 186 分、72 条评论，原文指向 go.dev 的 Go 1.28 文档。</p>
+            <p class="as">发布 ijson-pyodide 3.6.0.post1，为 ijson 流式 JSON 解析库提供 Pyodide 临时 wheel。</p>
             <span class="more">阅读全文 →</span>
           </a>
           <a class="art" href="https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run" target="_blank" rel="noopener">
-            <span class="at">Workflow SDK 支持单次运行无限事件</span>
+            <span class="at">Workflow SDK 支持单次运行无限事件，QuickJS 快照替代完整重放</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Workflow SDK 现可启用 QuickJS 运行时，通过快照与恢复运行状态替代重放完整事件日志；启用后恢复保持快速，Vercel 默认的 25,000 事件上限不再适用。</p>
+            <p class="as">Vercel 的 Workflow SDK 可选择 QuickJS 运行时，通过快照恢复状态而非重放完整事件日志，取消 25,000 事件默认上限。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -85,34 +79,34 @@
           <h3>开源与工具</h3>
           <span>4 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="开源与工具：Agent Plugins、Datasette 插件与 Vercel Flags 更新">
-          <div class="lead-label">开源与工具：Agent Plugins、Datasette 插件与 Vercel Flags 更新</div>
-          <p>Agent Plugins 1.1 支持将钩子与技能、MCP 服务器配置打包，在多个兼容客户端中执行检查、提供上下文并自动化步骤；datasette-enrichments-re2 0.2a0 新增 Datasette Agent 提示、预期编辑预览及 Pyodide/WebAssembly 支持；Datasette Paper 支持在 Datasette 内协作编辑 Markdown；Vercel Flags 可查看每个 SDK 密钥最近的 flag 评估。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="开源与工具：Datasette 插件与自定义 CodeQL 查询">
+          <div class="lead-label">开源与工具：Datasette 插件与自定义 CodeQL 查询</div>
+          <p>Datasette Advent 第18天发布 datasette-import-from-url 和 datasette-open-data-search 两个插件，分别支持从 URL 导入 CSV、TSV、JSON 以及搜索 Socrata 开放数据门户并预填导入地址；datasette-unsafe-root-for-all 0.1a0 为所有请求返回 root 身份以便本地测试；Datasette Paper 支持在 Datasette 内协作编辑 Markdown 文档；GitHub Code Scanning 可通过高级设置添加自定义 CodeQL 查询。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents" target="_blank" rel="noopener">
-            <span class="at">Agent Plugins 1.1 为代理带来可移植钩子</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Agent Plugins 1.1 发布，插件作者可将钩子与技能、MCP 服务器配置一起打包，在兼容客户端中执行检查、提供上下文并自动化步骤；已支持 ChatGPT、Codex、GitHub Copilot 等客户端。</p>
+          <a class="art" href="https://simonwillison.net/2026/Dec/18/search-open-data-portals" target="_blank" rel="noopener">
+            <span class="at">Datasette 新增两个插件：从 URL 导入数据并搜索开放数据门户</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette Advent 第18天发布两个插件：一个从 URL 导入 CSV、TSV、JSON，另一个搜索 Socrata 开放数据门户并预填导入地址。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2" target="_blank" rel="noopener">
-            <span class="at">datasette-enrichments-re2 0.2a0 发布</span>
+          <a class="art" href="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all" target="_blank" rel="noopener">
+            <span class="at">datasette-unsafe-root-for-all 0.1a0：为本地测试提供 root 会话</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Datasette 插件 datasette-enrichments-re2 发布 0.2a0，用于对 SQLite 数据执行 re2 正则转换；新增 Datasette Agent 提示、预期编辑预览，并在 Pyodide/WebAssembly 下使用新的 re2-pyodide 库。</p>
+            <p class="as">Datasette 插件 datasette-unsafe-root-for-all 0.1a0 为所有请求返回 root 身份，便于本地测试新插件。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning" target="_blank" rel="noopener">
+            <span class="at">GitHub 代码扫描支持添加自定义 CodeQL 查询</span>
+            <span class="by">GitHub 博客</span>
+            <p class="as">GitHub 博客介绍如何在高级设置中配置选项并添加自定义 CodeQL 查询，用于代码扫描。</p>
             <span class="more">阅读全文 →</span>
           </a>
           <a class="art" href="https://simonwillison.net/2026/Dec/17/datasette-paper" target="_blank" rel="noopener">
-            <span class="at">Datasette Paper：Datasette 内的协作文档插件</span>
+            <span class="at">Datasette Paper：在 Datasette 内协作编辑 Markdown 文档</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Datasette Advent 第 17 天由客座演示者 Alex Garcia 展示 Datasette Paper 插件，可在 Datasette 内编辑 Markdown 文档并支持多人协作。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage" target="_blank" rel="noopener">
-            <span class="at">Vercel Flags 现可查看 SDK 密钥使用情况</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Flags 在仪表盘和 Vercel CLI 中显示每个 SDK 密钥最近的 flag 评估；撤销密钥前可检查其使用情况，避免影响仍依赖它的应用；需 Vercel CLI 69.2.0 或更高版本。</p>
+            <p class="as">Datasette Advent 第17天展示 Datasette Paper 插件，可在 Datasette 内协作编辑 Markdown 文档。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -120,24 +114,36 @@
       <section class="subsection-block" id="infra-data">
         <header class="subsection-head">
           <h3>基础设施与数据</h3>
-          <span>2 条</span>
+          <span>4 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="基础设施与数据：Meta 匿名化框架与 AI Gateway 审计型 ZDR">
-          <div class="lead-label">基础设施与数据：Meta 匿名化框架与 AI Gateway 审计型 ZDR</div>
-          <p>Meta 工程团队提出非结构化数据匿名化框架，通过数据转换降低文本可识别率；AI Gateway 上线 Audited ZDR 层级，可将请求路由和故障转移限制到发布独立零数据保留审计的提供商。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="基础设施与数据：Vercel 可观测性、告警与 Cron 更新">
+          <div class="lead-label">基础设施与数据：Vercel 可观测性、告警与 Cron 更新</div>
+          <p>Vercel Observability Plus 不再将 ISR 或图片优化缓存写入计为 CDN Requests，ISR 写入单独显示；Vercel Alerts 新增时间线，展示问题开始时间、检测耗时、发布时间及 Vercel Agent 调查的完成时间；Cron Jobs 将迁移为 Schedules，支持按任务设置时区、预览测试、运行历史、暂停和按需触发；Vercel Sandbox 可通过 Vercel Labs 公共镜像在 arm64 沙箱中原生运行 Android 16。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data" target="_blank" rel="noopener">
-            <span class="at">Meta 提出非结构化数据匿名化框架</span>
-            <span class="by">Meta 工程</span>
-            <p class="as">Meta 工程团队介绍一套数据转换技术，用于降低非结构化文本的可识别率，使外部入侵者或内部反向还原尝试重新识别数据的可能性很低。</p>
+          <a class="art" href="https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests" target="_blank" rel="noopener">
+            <span class="at">Vercel Observability Plus 不再将缓存写入计为 CDN 请求</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel：Observability Plus 不再将 ISR 或图片优化缓存写入计为 CDN Requests，ISR 写入单独显示。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway" target="_blank" rel="noopener">
-            <span class="at">AI Gateway 上线经审计的零数据保留选项</span>
+          <a class="art" href="https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts" target="_blank" rel="noopener">
+            <span class="at">Vercel Alerts 新增时间线与审计日志</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">AI Gateway 新增 Audited ZDR 层级，可将请求路由和故障转移限制到发布独立零数据保留审计的提供商；团队可在设置中启用，并提供标准等模式。</p>
+            <p class="as">Vercel Alerts 为每个告警提供时间线，可查看问题开始时间、检测耗时和发布时间，并在 Vercel Agent 调查后查看完成时间。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules" target="_blank" rel="noopener">
+            <span class="at">Vercel Cron Jobs 将迁移为 Schedules</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Cron Jobs 将升级为 Schedules，支持按任务设时区、预览测试、运行历史、暂停或按需触发，并可用 SDK、CLI 或 API 创建。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/run-android-in-vercel-sandbox" target="_blank" rel="noopener">
+            <span class="at">Vercel Sandbox 可直接运行 Android 16</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Labs 公共镜像可在 arm64 沙箱原生运行 Android 16，无需模拟器；screen-relay 将屏幕串流到浏览器，并含 adb。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
