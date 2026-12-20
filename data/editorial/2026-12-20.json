@@ -1,0 +1,2380 @@
+{
+  "date": "2026-12-20",
+  "sections": [
+    {
+      "id": "ai-tech",
+      "subsections": [
+        {
+          "id": "frontier-ai",
+          "articles": [
+            {
+              "url": "https://openai.com/index/faster-inference-with-etched",
+              "title": "OpenAI 模型在 Etched 芯片上加速推理，Kimi-K3 内核达性能上限 97%",
+              "summary": "OpenAI 表示，其模型在 Etched 芯片上实现推理加速；团队用 28 小时构建并优化 Kimi-K3 内核，达到预估性能上限的 97%。",
+              "title_en": "From better models to faster inference with Etched",
+              "summary_en": "OpenAI says its models sped up inference on Etched chips; the team built and optimized a Kimi-K3 kernel in 28 hours to reach 97% of its estimated performance ceiling.",
+              "topic_evidence": "they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling",
+              "reason": "给出具体芯片推理优化结果和耗时数据，直接对应前沿模型的推理效率。",
+              "reason_en": "Provides concrete chip inference optimization results and timing, directly relevant to frontier-model inference efficiency.",
+              "score": 6.2
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+              "title": "Thinking Machines 限量预览实时 AI 模型",
+              "summary": "Murati 的 Thinking Machines 在经历起伏的一年后，推出此前预告的实时 AI 模型，并开放有限预览。",
+              "title_en": "Thinking Machines launches its real-time AI model in limited preview",
+              "summary_en": "After a bumpy year, Murati’s Thinking Machines launched the real-time AI model it had said was coming, opening a limited preview.",
+              "topic_evidence": "launches its real-time AI model in limited preview",
+              "reason": "报道新模型进入有限预览，属于前沿模型发布动态。",
+              "reason_en": "Reports a new model entering limited preview, a frontier-model release update.",
+              "score": 4.95
+            },
+            {
+              "url": "https://openai.com/index/introducing-gpt-live-1-2",
+              "title": "OpenAI 推出 GPT-Live-1.2，支持全双工视频",
+              "summary": "OpenAI 发布 GPT-Live-1.2，为 ChatGPT 和 OpenAI API 带来全双工视频能力，可在实时聆听和回应的同时看到用户分享的内容。",
+              "title_en": "Introducing GPT-Live-1.2 with full-duplex video",
+              "summary_en": "OpenAI introduced GPT-Live-1.2, bringing full-duplex video to ChatGPT and the OpenAI API so it can see shared content while listening and responding in real time.",
+              "topic_evidence": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
+              "reason": "具体的新模型能力发布，涉及实时多模态交互。",
+              "reason_en": "Concrete new model-capability launch involving real-time multimodal interaction.",
+              "score": 4.2
+            },
+            {
+              "url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
+              "title": "Google Gemini Helium 上线 Vercel AI Gateway",
+              "summary": "Google 的 Gemini Helium 在 AI Gateway 上线，作为 Gemini Hydrogen 的继任者，面向编码代理、并行子代理任务和高频自动化，号称更快且更省 token，价格相同。",
+              "title_en": "Gemini Helium now available on AI Gateway",
+              "summary_en": "Google’s Gemini Helium is now available on AI Gateway, succeeding Gemini Hydrogen as a faster, more token-efficient option at the same price for coding agents and automation.",
+              "topic_evidence": "It succeeds Gemini Hydrogen as a faster, more token-efficient option at the same token price for coding agents, parallel subagent tasks, and high-volume automation.",
+              "reason": "新模型上线并给出相对前代的效率与价格信息。",
+              "reason_en": "New model availability with efficiency and pricing details versus its predecessor.",
+              "score": 5.9
+            }
+          ]
+        },
+        {
+          "id": "ai-products",
+          "articles": [
+            {
+              "url": "https://openai.com/index/how-we-built-intelligent-ui",
+              "title": "OpenAI 详解 ChatGPT 智能界面背后的技术栈",
+              "summary": "OpenAI 介绍 ChatGPT 中 Intelligent UI 的构建方式，采用新的响应格式、服务端编译器、客户端运行时和平台原生渲染器。",
+              "title_en": "How we built Intelligent UI in ChatGPT",
+              "summary_en": "OpenAI explains how it built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+              "topic_evidence": "built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers",
+              "reason": "披露 ChatGPT 产品界面的具体工程实现，属于 AI 产品平台。",
+              "reason_en": "Discloses concrete engineering behind a ChatGPT product interface, fitting AI products and platforms.",
+              "score": 4.2
+            },
+            {
+              "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+              "title": "Vercel Token Pass 降至每月 5 美元，可用最高 100 美元 token",
+              "summary": "Vercel 的 Token Pass 改为每月每团队订阅，面向 AI Gateway 上的精选开放权重模型，现有两档：5 美元/月可用最高 100 美元额度，20 美元/月可用最高 200 美元额度。",
+              "title_en": "Token Pass now starts at $5 for up to $100 in tokens",
+              "summary_en": "Vercel’s Token Pass is now a monthly per-team subscription for featured open-weight models on AI Gateway, with a $5 tier offering up to $100 in tokens and a $20 Plus tier.",
+              "topic_evidence": "Token Pass is a monthly, per-team subscription for featured open-weight models through AI Gateway. It now comes in two tiers",
+              "reason": "平台订阅与定价变化，直接影响 AI Gateway 模型使用。",
+              "reason_en": "Platform subscription and pricing change directly affecting AI Gateway model usage.",
+              "score": 3.9
+            },
+            {
+              "url": "https://openai.com/business/customer-stories/qodo",
+              "title": "Qodo 用 GPT-5.6/6 将代码审查提速 1.5 倍、token 减少 50%",
+              "summary": "Qodo 的客户案例称，GPT-5.6 相比 GPT-5.5 加快代码审查并减少 token 使用，GPT-6 将用户实际处理的缺陷发现比例提高 20%。",
+              "title_en": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+              "summary_en": "Qodo’s customer story says GPT-5.6 speeds up code reviews and cuts token use versus GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+              "topic_evidence": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+              "reason": "提供代码审查场景的具体性能和效果数据。",
+              "reason_en": "Provides concrete performance and outcome data for code-review use.",
+              "score": 3.2
+            },
+            {
+              "url": "https://openai.com/index/market-beyond-your-means",
+              "title": "OpenAI 推出 ChatGPT 营销插件",
+              "summary": "OpenAI 为 ChatGPT 推出 Marketing 插件，可将客户研究转化为活动简报、品牌邮件、广告和视频。",
+              "title_en": "Market beyond your means",
+              "summary_en": "OpenAI launched a Marketing plugin for ChatGPT that turns customer research into campaign briefs, on-brand emails, ads, and videos.",
+              "topic_evidence": "turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+              "reason": "具体的新插件发布，属于 AI 产品功能更新。",
+              "reason_en": "A concrete new plugin launch, fitting an AI product feature update.",
+              "score": 3.2
+            }
+          ]
+        },
+        {
+          "id": "ai-research-governance",
+          "articles": [
+            {
+              "url": "https://openai.com/index/human-oversight-of-ai-research",
+              "title": "OpenAI 衡量人类对代理式 AI 研究的监督",
+              "summary": "OpenAI 发布研究，衡量 AI 研究过程中的人类监督，追踪 Codex 在设计实验时做出的决策，以及研究人员识别这些决策的频率。",
+              "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+              "summary_en": "OpenAI measured human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+              "topic_evidence": "tracking the decisions Codex makes when designing experiments and how often researchers can identify them",
+              "reason": "直接研究代理式 AI 研究中的人类监督与评估问题。",
+              "reason_en": "Directly studies human oversight and evaluation in agent-mediated AI research.",
+              "score": 6.2
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+              "title": "Anthropic 主张放缓 AI 开发，华尔街却押注加速",
+              "summary": "华尔街预计 Anthropic 收入将达万亿美元，但该公司、安全研究人员和立法者正推动限制日益强大 AI 模型的开发节奏。",
+              "title_en": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+              "summary_en": "Wall Street projects trillion-dollar revenues for Anthropic, even as the company, safety researchers, and lawmakers push to restrict the pace of increasingly powerful AI models.",
+              "topic_evidence": "the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+              "reason": "反映前沿模型开发节奏与安全治理之间的张力。",
+              "reason_en": "Captures tension between frontier-model development pace and safety governance.",
+              "score": 5.95
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+              "title": "FAA 举报人称 AI 系统部署令空管人员“困惑且沮丧”",
+              "summary": "一名美国联邦航空管理局空管人员称，AI 工具 SMART 系统的“仓促整合”让同事感到“困惑且沮丧”。",
+              "title_en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+              "summary_en": "An FAA air traffic controller said the “hasty integration” of an AI tool called the SMART system has left colleagues “confused and frustrated.”",
+              "topic_evidence": "the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+              "reason": "涉及 AI 系统在安全关键场景的部署与人员反馈。",
+              "reason_en": "Covers AI deployment in a safety-critical setting and staff feedback.",
+              "score": 3.95
+            },
+            {
+              "url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+              "title": "LangChain 的 raven-1 评估模型在 AI Gateway 免费上线",
+              "summary": "LangChain 的 raven-1 在 AI Gateway 上线，免费至 2026 年 12 月 31 日；它是轨迹模型，用于评估完整代理运行记录，含消息、工具调用和结果，支持 500 万 token 上下文。",
+              "title_en": "raven-1 now available on AI Gateway for free",
+              "summary_en": "LangChain’s raven-1 is available free on AI Gateway through December 31, 2026; the trajectory model evaluates full agent runs, including messages, tool calls, and results, with a 5M-token context window.",
+              "topic_evidence": "It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an agent run, including its messages, tool calls, and tool results.",
+              "reason": "评估代理轨迹的专用模型，属于研究与评测工具。",
+              "reason_en": "A specialized model for evaluating agent trajectories, fitting research and evaluation tools.",
+              "score": 5.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "developer",
+      "subsections": [
+        {
+          "id": "languages-frameworks",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+              "title": "ijson-pyodide 3.6.0.post1 发布：为 ijson 提供 Pyodide/WASM 轮子",
+              "summary": "Simon Willison 发布 ijson-pyodide 3.6.0.post1，填补 ijson 在 PyPI 缺少 WebAssembly/Pyodide 轮子的空档，并给出 pyproject.toml 条件依赖写法。",
+              "title_en": "ijson-pyodide 3.6.0.post1",
+              "summary_en": "Simon Willison released ijson-pyodide 3.6.0.post1 as a stop-gap Pyodide/WebAssembly wheel for the ijson streaming JSON parser, with a pyproject.toml conditional dependency example.",
+              "topic_evidence": "the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI",
+              "reason": "直接涉及 Python 库的 WebAssembly/Pyodide 打包与条件依赖配置，属于语言与框架版块。",
+              "reason_en": "Directly covers a Python library's WebAssembly/Pyodide packaging and conditional dependency configuration.",
+              "score": 6.1
+            },
+            {
+              "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+              "title": "Vercel Workflow SDK 支持每次运行无限事件，可选 QuickJS 快照运行时",
+              "summary": "Workflow SDK 运行可选用 QuickJS 运行时，以状态快照替代重放完整事件日志；启用后恢复不随日志增长变慢，Vercel 默认 25,000 事件上限不再适用。",
+              "title_en": "Workflow SDK now supports unlimited events per run",
+              "summary_en": "Workflow SDK runs can opt into a QuickJS runtime that snapshots and restores state instead of replaying the event log, removing Vercel's default 25,000-event limit for long-running agents and chats.",
+              "topic_evidence": "Workflow SDK runs can now opt into the QuickJS runtime",
+              "reason": "涉及 SDK 运行时、状态快照与事件数量限制，直接属于开发语言与框架。",
+              "reason_en": "Covers SDK runtime, state snapshotting, and event limits, directly relevant to languages and frameworks.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "open-source-tools",
+          "articles": [
+            {
+              "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+              "title": "GitHub 介绍如何在 Code Scanning 中添加自定义 CodeQL 查询",
+              "summary": "GitHub 博客说明如何在高级设置中配置选项并加入自定义 CodeQL 查询，用于代码扫描；文章提供配置步骤，面向需要扩展代码安全检查的开发者。",
+              "title_en": "Adding custom CodeQL queries to Code Scanning",
+              "summary_en": "GitHub's post explains configuring advanced setup options and adding custom CodeQL queries to Code Scanning, aimed at developers extending code security checks.",
+              "topic_evidence": "Learn how to configure options in the advanced setup and add custom CodeQL queries.",
+              "reason": "具体介绍 GitHub 代码扫描中自定义 CodeQL 查询的配置方法，属开源与工具。",
+              "reason_en": "Concrete guide to configuring custom CodeQL queries in GitHub code scanning, fitting open-source and tools.",
+              "score": 4.0
+            },
+            {
+              "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+              "title": "Datasette Advent 第19天：datasette.io 与降临节日历如何构建在 Datasette 上",
+              "summary": "文章介绍 datasette.io 如何运行在 Datasette 之上，新的降临节日历如何工作，以及视频文字稿页面如何用 MacWhisper 和 Claude Code 构建。",
+              "title_en": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+              "summary_en": "A behind-the-scenes look at running datasette.io on Datasette, how the new advent calendar works, and how video transcript pages are built with MacWhisper and Claude Code.",
+              "topic_evidence": "how datasette.io runs on top of Datasette",
+              "reason": "展示开源项目自身站点与插件的架构实现，信息具体，属于开源与工具。",
+              "reason_en": "Shows the architecture behind an open-source project's own site and plugins, fitting open-source and tools.",
+              "score": 4.1
+            },
+            {
+              "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+              "title": "Datasette Advent 第18天：搜索开放数据门户并导入数据",
+              "summary": "第18天 Advent 推出两个 Datasette 插件：一个提供粘贴 CSV、TSV、JSON URL 导入表格的界面，另一个搜索 Socrata 政府开放数据门户并预填导入界面。",
+              "title_en": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+              "summary_en": "Two new Datasette plugins: datasette-import-from-url offers a UI to paste CSV, TSV, or JSON URLs into a table, while datasette-open-data-search searches Socrata portals and pre-fills imports.",
+              "topic_evidence": "datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table",
+              "reason": "具体介绍两个 Datasette 数据导入与开放数据搜索插件，属开源与工具。",
+              "reason_en": "Covers two Datasette plugins for data import and open-data search, fitting open-source and tools.",
+              "score": 3.1
+            },
+            {
+              "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
+              "title": "Datasette Advent 第17天：Datasette Paper 协作式 Markdown 文档插件",
+              "summary": "Datasette Advent 第17天由 Alex Garcia 演示 Datasette Paper 插件，支持在 Datasette 内协作编辑 Markdown 文档，并可多人同时编辑。",
+              "title_en": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+              "summary_en": "Guest presenter Alex Garcia demonstrates Datasette Paper, a plugin enabling collaborative Markdown document editing with multiple users inside Datasette.",
+              "topic_evidence": "Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper",
+              "reason": "介绍具体 Datasette 插件的协作编辑能力，属开源与工具。",
+              "reason_en": "Introduces a specific Datasette plugin's collaborative editing capability, fitting open-source and tools.",
+              "score": 3.1
+            }
+          ]
+        },
+        {
+          "id": "infra-data",
+          "articles": [
+            {
+              "url": "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
+              "title": "Vercel Observability Plus 不再将缓存写入计为 CDN 请求",
+              "summary": "为与 CDN 计费对齐，Observability Plus 不再把 ISR 或图片优化缓存写入计为 CDN Requests；ISR 缓存写入将单独显示为 ISR Writes。",
+              "title_en": "Observability Plus no longer counts cache writes as CDN Requests",
+              "summary_en": "Vercel Observability Plus no longer counts ISR or Image Optimization cache writes as CDN Requests events, and ISR cache writes now appear separately as ISR Writes.",
+              "topic_evidence": "Observability Plus no longer counts ISR or Image Optimization cache writes as CDN Requests events",
+              "reason": "涉及可观测性计费口径与 CDN 缓存事件，属基础设施与数据。",
+              "reason_en": "Covers observability billing semantics and CDN cache events, fitting infrastructure and data.",
+              "score": 3.9
+            },
+            {
+              "url": "https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts",
+              "title": "Vercel Alerts 增加时间线与审计日志",
+              "summary": "Vercel Alerts 现在为每个警报提供时间线，可查看问题开始时间、检测耗时和警报发布时间；若由 Vercel Agent 调查，还能看到调查完成时间。",
+              "title_en": "Timelines and audit logs for Vercel Alerts",
+              "summary_en": "Vercel Alerts now gives each alert a timeline showing issue start, detection time, and publication time, plus when Vercel Agent finished investigating, if used.",
+              "topic_evidence": "Each alert has a timeline",
+              "reason": "具体说明警报时间线与调查审计信息，属基础设施可观测性。",
+              "reason_en": "Describes alert timelines and investigation audit details, fitting infrastructure observability.",
+              "score": 3.9
+            },
+            {
+              "url": "https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules",
+              "title": "Vercel Cron Jobs 将迁移为 Schedules",
+              "summary": "Vercel Cron Jobs 将变为 Schedules：任务可设时区，可在预览或自定义环境测试后部署，并有独立运行历史，支持暂停、按需运行及通过 SDK、CLI 或 API 创建。",
+              "title_en": "Vercel Cron Jobs will migrate to Schedules",
+              "summary_en": "Vercel Cron Jobs are becoming Schedules, adding per-job time zones, preview and custom-environment testing, run history, pause and on-demand runs, and dynamic creation via SDK, CLI, or API.",
+              "topic_evidence": "Vercel Cron Jobs are becoming Schedules.",
+              "reason": "介绍定时任务平台的调度、测试与 API 变化，属基础设施。",
+              "reason_en": "Covers scheduling, testing, and API changes for cron jobs on the platform, fitting infrastructure.",
+              "score": 3.9
+            },
+            {
+              "url": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+              "title": "Vercel Sandbox 可直接运行 Android 16",
+              "summary": "Vercel Sandbox 可用 Vercel Labs 公共镜像运行 Android 16，原生运行于 iad1 的 arm64 沙箱而无需模拟器；镜像通过 screen-relay 串流屏幕到浏览器，并包含 adb。",
+              "title_en": "Run Android in Vercel Sandbox",
+              "summary_en": "Vercel Sandbox now runs Android 16 natively on arm64 sandboxes in iad1 using a public Vercel Labs image, streaming the screen to a browser and including adb.",
+              "topic_evidence": "You can now run Android 16 in Vercel Sandbox with a public image from Vercel Labs.",
+              "reason": "涉及沙箱运行环境、镜像与远程调试，属基础设施与数据。",
+              "reason_en": "Covers sandbox runtime images and remote debugging, fitting infrastructure and data.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science-tech",
+      "subsections": [
+        {
+          "id": "chips-hardware",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+              "title": "工程师开发无需活动部件的新型扬声器技术",
+              "summary": "研究人员开发出一种无需机械活动部件的扬声器技术，通过操控空气中的声波产生沉浸式音频，或为音乐制作与演出带来新方式。",
+              "title_en": "Engineers create revolutionary new sound technology that could transform music",
+              "summary_en": "Researchers have developed a speaker technology that manipulates sound waves in the air to create immersive audio without moving parts, potentially opening new possibilities for music production and performance.",
+              "topic_evidence": "speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts",
+              "reason": "该技术属于声学硬件器件创新，直接涉及扬声器结构与音频输出方式，适合芯片与硬件版块。",
+              "reason_en": "This is an acoustic hardware innovation involving speaker structure and audio output, making it suitable for the chips and hardware subsection.",
+              "score": 3.8
+            }
+          ]
+        },
+        {
+          "id": "space-energy-robotics",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+              "title": "研究称水熊虫若避开紫外线可在火星存活逾千年",
+              "summary": "研究指出，处于休眠状态的水熊虫若得到适当屏蔽、避免紫外线辐射，可能在火星存活超过1000年；它们对火星土壤的脆弱性也提供线索。",
+              "title_en": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+              "summary_en": "Research suggests tardigrades could survive on Mars for more than 1,000 years if shielded from ultraviolet radiation while dormant, while their vulnerability to Martian soil offers clues about Earth life elsewhere.",
+              "topic_evidence": "could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state",
+              "reason": "文章讨论地球生物在火星环境中的存活条件，直接涉及地外生命与火星探测背景，适合航天版块。",
+              "reason_en": "The article examines survival conditions for Earth organisms on Mars, directly relevant to astrobiology and Mars exploration, so it fits the space subsection.",
+              "score": 2.85
+            }
+          ]
+        },
+        {
+          "id": "science-research",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+              "title": "AI或可通过语音在不到一分钟内发现阿尔茨海默病早期迹象",
+              "summary": "科学家正在开发一种AI筛查工具，通过分析人的说话方式识别痴呆和阿尔茨海默病的隐蔽迹象，有望在常规筛查前数年发现细微认知变化。",
+              "title_en": "AI could spot early signs of Alzheimer’s in under a minute",
+              "summary_en": "Scientists are developing an AI screening tool that analyzes speech to detect subtle signs of dementia and Alzheimer’s disease, potentially years before conventional screening methods.",
+              "topic_evidence": "AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak",
+              "reason": "文章报告了基于语音分析的阿尔茨海默病早期筛查研究，属于医学与健康相关的科学研究。",
+              "reason_en": "The article reports research on speech-analysis screening for early Alzheimer’s disease, fitting medical and health-related scientific research.",
+              "score": 3.8
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+              "title": "AI“语音时钟”或可反映大脑和身体的衰老速度",
+              "summary": "科学家基于近3000人的语音开发出AI“语音时钟”，发现声音和言语模式显得比实际年龄更老的人，也表现出加速衰老和认知功能较差的迹象。",
+              "title_en": "Your voice may reveal how fast your brain and body are aging",
+              "summary_en": "Scientists have developed an AI “speech clock” that analyzes speech from nearly 3,000 people and links voices that sound older than actual age to accelerated aging and poorer cognitive function.",
+              "topic_evidence": "AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia",
+              "reason": "研究以近3000人的语音数据关联生物学衰老与认知功能，属于健康与衰老相关科学研究。",
+              "reason_en": "The study links speech data from nearly 3,000 people to biological aging and cognitive function, making it health and aging research.",
+              "score": 3.8
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+              "title": "研究发现雄蜂精液含保护蜂群免受寄生虫感染的酸性物质",
+              "summary": "加州大学河滨分校研究人员发现，雄蜂精液中的保护性酸性物质可阻止破坏蜜蜂肠道、导致蜜蜂饥饿的微孢子虫Nosema传播。",
+              "title_en": "Honeybee semen contains a secret weapon against a deadly parasite",
+              "summary_en": "Researchers at UC Riverside found that male honeybees produce protective acids in seminal fluid that prevent the spread of Nosema, a parasite that damages bee guts and can cause starvation.",
+              "topic_evidence": "male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema",
+              "reason": "文章报告关于蜜蜂精液防御寄生虫的具体生物学发现，直接属于生命科学研究。",
+              "reason_en": "The article reports a specific biological finding about honeybee seminal fluid defending against a parasite, directly fitting life-science research.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+              "title": "日本附近板块作用力或加速下加利福尼亚半岛脱离墨西哥",
+              "summary": "先进模拟显示，日本附近两个相互作用的俯冲带在太平洋产生额外应力，可能加速加利福尼亚湾的形成，帮助解释下加利福尼亚半岛约1200万年前脱离墨西哥。",
+              "title_en": "How powerful forces near Japan helped rip Baja California away from Mexico",
+              "summary_en": "Advanced computer simulations suggest two interacting subduction zones near Japan generated extra stress across the Pacific, potentially helping accelerate the formation of the Gulf of California about 12 million years ago.",
+              "topic_evidence": "two interacting subduction zones generated additional stress across the vast Pacific Ocean",
+              "reason": "研究用计算机模拟解释板块作用与加利福尼亚湾形成，属于地质与地球科学研究。",
+              "reason_en": "The study uses computer simulations to explain tectonic forces and Gulf of California formation, fitting geology and Earth-science research.",
+              "score": 2.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "startup-product",
+      "subsections": [
+        {
+          "id": "funding-ma",
+          "articles": []
+        },
+        {
+          "id": "startup-strategy",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "subsections": [
+        {
+          "id": "geopolitics",
+          "articles": [
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+              "title": "埃及将在与特朗普“和平委员会”达成协议后为加沙培训新警察部队",
+              "summary": "特朗普“和平委员会”称，已与埃及达成协议，为加沙培训新的民事警察部队，作为建立替代哈马斯统治的安全安排的一步。",
+              "title_en": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+              "summary_en": "Donald Trump’s Board of Peace says Egypt has agreed to train a new civilian police force for Gaza, a step toward security arrangements meant to replace Hamas rule.",
+              "topic_evidence": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+              "reason": "涉及加沙战后安全安排与埃及培训警察的具体协议，直接属于地缘与安全。",
+              "reason_en": "Covers a concrete agreement on post-war Gaza security and Egyptian police training, directly fitting geopolitics and security.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+              "title": "罗马尼亚指责俄罗斯袭击北约成员国水域三艘货船",
+              "summary": "罗马尼亚称俄罗斯袭击其水域内三艘货船；欧洲对俄针对支持乌克兰国家的行动日益担忧。",
+              "title_en": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+              "summary_en": "Romania accused Russia of attacking three cargo ships in its waters, amid growing European concern over Russian actions against countries backing Ukraine.",
+              "topic_evidence": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+              "reason": "涉及北约成员国水域遭袭指控与俄乌战争外溢风险，属地缘与安全。",
+              "reason_en": "Concerns an alleged attack in NATO-member waters and spillover risks from the Russia-Ukraine war, fitting geopolitics and security.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+              "title": "乌克兰称已确定基辅汽车炸弹案嫌疑人，一名高级将领身亡",
+              "summary": "乌克兰官员称，已锁定一名嫌疑人，拟缺席指控其恐怖主义罪名；此前基辅一辆汽车爆炸致一名高级将领死亡，官员未公布姓名。",
+              "title_en": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+              "summary_en": "Ukrainian officials say they have identified a suspect in the Kyiv car bombing that killed a senior general and plan to charge him in absentia with terrorism; the suspect’s name was not released.",
+              "topic_evidence": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+              "reason": "报道基辅汽车炸弹案调查进展及高级将领死亡，属战争与安全事件。",
+              "reason_en": "Reports an investigation development in the Kyiv car bombing that killed a senior general, fitting war and security coverage.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+              "title": "俄罗斯称乌克兰袭击通往克里米亚的俄罗斯桥梁",
+              "summary": "俄罗斯称乌克兰袭击了通往克里米亚的一座俄罗斯桥梁，列车服务一度暂停，但损害程度尚不清楚。",
+              "title_en": "Ukraine strikes Russian bridge to Crimea, Russia says",
+              "summary_en": "Russia says Ukraine struck a Russian bridge to Crimea, temporarily suspending train services; the extent of the damage remains unclear.",
+              "topic_evidence": "Ukraine strikes Russian bridge to Crimea, Russia says",
+              "reason": "涉及俄乌战争中的桥梁袭击与交通中断，属地缘与安全。",
+              "reason_en": "Concerns a bridge strike and transport disruption in the Russia-Ukraine war, fitting geopolitics and security.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+              "title": "美国对以色列约60亿美元军售计划引发民主党高层愤怒",
+              "summary": "美国国务院称将向四个盟友出售78亿美元武器，其中对以色列约60亿美元军售计划引发一名民主党高层愤怒。",
+              "title_en": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+              "summary_en": "The State Department says it will sell $7.8bn in weapons to four allies; a top Democrat expressed outrage over the roughly $6bn arms plan for Israel.",
+              "topic_evidence": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+              "reason": "涉及美国对以色列军售及盟友武器出口，属国际安全与地缘政治。",
+              "reason_en": "Concerns US arms sales to Israel and weapons transfers to allies, fitting international security and geopolitics.",
+              "score": 3.0
+            }
+          ]
+        },
+        {
+          "id": "government-policy",
+          "articles": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+              "title": "数千人参加以色列针对新政府迄今最大规模抗议",
+              "summary": "数千人参加以色列针对新政府迄今最大规模抗议；警方称29名警员受伤、20多人被捕，示威者点燃篝火并封锁公路。",
+              "title_en": "Thousands join Israel’s biggest protest yet against new government",
+              "summary_en": "Thousands joined Israel’s largest protest so far against the new government; police said 29 officers were injured and more than 20 people arrested as demonstrators lit bonfires and blocked a highway.",
+              "topic_evidence": "Thousands join Israel’s biggest protest yet against new government",
+              "reason": "报道以色列新政府面临的大规模抗议及警民冲突，属政府与政策。",
+              "reason_en": "Reports a large protest against Israel’s new government and clashes with police, fitting government and policy.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+              "title": "伊拉克民兵抗议政府解除武装命令",
+              "summary": "伊拉克政府发布解除武装命令后，什叶派武装“真主旅”的支持者在巴士拉集会抗议，反对该命令。",
+              "title_en": "Iraqi militias protest government disarmament order",
+              "summary_en": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra to protest a government disarmament order, after the government issued the directive.",
+              "topic_evidence": "Iraqi militias protest government disarmament order",
+              "reason": "涉及伊拉克政府解除民兵武装的政策及武装团体抗议，属政府与政策。",
+              "reason_en": "Concerns Iraq’s policy order to disarm militias and protests by armed-group supporters, fitting government and policy.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+              "title": "联合国秘书长古特雷斯告别，称“对世界现状深感不安”",
+              "summary": "即将卸任的联合国秘书长古特雷斯告别时表示，他对世界现状深感不安，但仍对多边主义的力量抱有坚定信念。",
+              "title_en": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
+              "summary_en": "Outgoing UN Secretary-General António Guterres said he leaves office deeply troubled by the state of the world but with an “abiding faith in the power of multilateralism.”",
+              "topic_evidence": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
+              "reason": "涉及联合国秘书长卸任表态与多边主义前景，属政府与政策中的联合国事务。",
+              "reason_en": "Concerns the outgoing UN secretary-general’s farewell remarks and the outlook for multilateralism, fitting UN and policy coverage.",
+              "score": 3.85
+            }
+          ]
+        },
+        {
+          "id": "global-society",
+          "articles": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+              "title": "塞尔维亚就造成16人死亡的工厂爆炸寻求国际协助调查",
+              "summary": "塞尔维亚就造成16人死亡的工厂爆炸寻求国际协助调查，称不排除任何原因；报道称美国官员将矛头指向俄罗斯间谍。",
+              "title_en": "Serbia seeks international help to investigate factory explosion",
+              "summary_en": "Serbia is seeking international help to investigate a factory explosion that killed 16 people, saying no cause is ruled out; US officials are alleged to blame Russian spies.",
+              "topic_evidence": "Serbia seeks international help to investigate factory explosion",
+              "reason": "涉及重大工厂爆炸、人员死亡及国际调查协助，属全球社会紧急事件。",
+              "reason_en": "Concerns a deadly factory explosion and a request for international investigative help, fitting global society and emergencies.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+              "title": "厄尔尼诺加剧严重干旱，斐济延长灾害状态",
+              "summary": "厄尔尼诺加剧严重干旱，斐济延长灾害状态；全国超过65%的监测水源处于临界水平，供水也受到威胁。",
+              "title_en": "Fiji extends state of disaster as El Niño fuels severe drought",
+              "summary_en": "Fiji extended its state of disaster as El Niño fuels severe drought, with more than 65% of monitored water sources at critical levels and water supplies under threat.",
+              "topic_evidence": "Fiji extends state of disaster as El Niño fuels severe drought",
+              "reason": "报道气候驱动的严重干旱、水源告急与灾害状态延长，属全球社会与气候。",
+              "reason_en": "Reports climate-driven severe drought, critical water sources and an extended disaster state, fitting global society and climate.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+              "title": "巴西数据中心热潮引发气候争议",
+              "summary": "巴西成为美国科技公司建设数据中心的热点；政府正考虑为化石燃料供电的数据中心提供税收优惠，引发当地对气候倒退的担忧。",
+              "title_en": "Data centers are booming in Brazil. A climate fight is brewing",
+              "summary_en": "Brazil is a hotspot for US tech companies building data centers; as the government weighs tax breaks for fossil-fuel-powered facilities, Brazilians worry the policy could set back climate goals.",
+              "topic_evidence": "Data centers are booming in Brazil. A climate fight is brewing",
+              "reason": "涉及数据中心扩张、化石燃料供电税收优惠与气候争议，属全球社会。",
+              "reason_en": "Concerns data-center expansion, tax breaks for fossil-fuel-powered facilities and climate controversy, fitting global society.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+              "title": "联合国警告：赤道几内亚可能将美国遣返男子送回厄立特里亚",
+              "summary": "联合国专家称，曾在美国寻求庇护但被遣送至赤道几内亚的厄立特里亚男子菲尔蒙·吉尔梅，被告知将被送回本国；此前美国法官裁定不得将其遣返。",
+              "title_en": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+              "summary_en": "UN experts say an Eritrean man deported by the US to Equatorial Guinea has been told he will be sent back to Eritrea, despite a US judge ruling he could not be removed.",
+              "topic_evidence": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+              "reason": "涉及遣返、庇护保护与联合国警告，属全球社会中的移民与人权议题。",
+              "reason_en": "Concerns deportation, asylum protection and a UN warning, fitting global society, migration and human rights.",
+              "score": 3.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "subsections": [
+        {
+          "id": "china-policy",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751768.shtml",
+              "title": "战略引领：2026年中美元首互动的重要时刻",
+              "summary": "新华社报道，习近平主席在出席二十国集团领导人峰会期间，应邀出席美国总统特朗普举行的晚宴，双方实现年内第四次会晤。",
+              "title_en": "Strategic guidance: key moments in China-U.S. presidential interactions in 2026",
+              "summary_en": "Xinhua reports that President Xi Jinping, attending the G20 summit, was invited to a dinner hosted by U.S. President Trump, marking their fourth meeting this year.",
+              "topic_evidence": "双方实现年内4次会晤",
+              "reason": "报道中美元首年内第四次会晤，属中国对外政策与高层互动的重要节点。",
+              "reason_en": "Reports the fourth Xi-Trump meeting of the year, a key moment in China's diplomacy and leadership interactions.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml",
+              "title": "王毅发布中方支持世界人工智能合作组织发展的务实举措",
+              "summary": "外交部长王毅在上海出席世界人工智能合作组织理事会全体会议，表示中国政府将作为东道国为合作组织开展工作提供全力支持。",
+              "title_en": "Wang Yi unveils practical measures to support World AI Cooperation Organization",
+              "summary_en": "Foreign Minister Wang Yi, at a council meeting in Shanghai, said China as host country will fully support the World Artificial Intelligence Cooperation Organization's work.",
+              "topic_evidence": "中国政府将为合作组织开展工作提供全力支持",
+              "reason": "涉及中国对国际AI治理组织的支持举措，兼具外交与科技政策信息。",
+              "reason_en": "Covers China's support measures for an international AI governance body, combining foreign and tech policy.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751914.shtml",
+              "title": "明年国家将适当提高城乡居民和退休人员基本养老金",
+              "summary": "中央财办副主任韩文秀在第18届中国经济年会上表示，2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金，并向待遇较低群体倾斜。",
+              "title_en": "China to raise basic pensions for urban-rural residents and retirees next year",
+              "summary_en": "Han Wenxiu, deputy director of the Central Financial and Economic Affairs Commission office, said China will appropriately raise basic pensions for urban-rural residents and retirees in 2027, tilted toward lower-income groups.",
+              "topic_evidence": "2027年，国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+              "reason": "明确民生政策调整与时间表，直接关系城乡居民和退休人员待遇。",
+              "reason_en": "Gives a clear livelihood-policy adjustment and timetable affecting urban-rural residents and retirees.",
+              "score": 3.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml",
+              "title": "中央农村工作会议部署明年“三农”工作",
+              "summary": "中央农村工作会议闭幕，会议分析当前“三农”工作形势，并对做好明年“三农”工作作出重要部署。",
+              "title_en": "Central rural work conference outlines next year's agriculture, rural areas and farmers work",
+              "summary_en": "The Central Rural Work Conference concluded, analyzing the current situation in agriculture, rural areas and farmers and making key deployments for next year's work.",
+              "topic_evidence": "对做好明年“三农”工作作出重要部署",
+              "reason": "中央层面年度农业农村工作部署，属重要政策信号。",
+              "reason_en": "Annual central-level deployment for agriculture and rural work, an important policy signal.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "china-industry-local",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751808.shtml",
+              "title": "中国建成世界最大规模强流质子超导直线加速器",
+              "summary": "中科院近代物理所承担的国家重大科技基础设施CiADS迎来节点，超导直线加速器在4K液氦低温下实现真空全线贯通，标志世界最大规模强流质子超导直线加速器建成。",
+              "title_en": "China completes world's largest high-current proton superconducting linac",
+              "summary_en": "The Institute of Modern Physics, Chinese Academy of Sciences, says its CiADS facility has achieved a vacuum full-line breakthrough at 4K liquid-helium temperature, completing the world's largest high-current proton superconducting linac.",
+              "topic_evidence": "世界上最大规模的强流质子超导直线加速器建成",
+              "reason": "报道国家重大科技基础设施关键节点，体现中国大科学装置建设进展。",
+              "reason_en": "Reports a key milestone in a national major science facility, showing progress in China's large scientific infrastructure.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751916.shtml",
+              "title": "重庆江龙高速建成通车，加密三峡库区高速路网",
+              "summary": "据云阳县交通运输委员会消息，重庆江龙高速12月20日建成通车，当天24时起向社会车辆开放通行，将加密三峡库区高速路网。",
+              "title_en": "Chongqing's Jianglong expressway opens, densifying expressway network in Three Gorges reservoir area",
+              "summary_en": "The Jianglong Expressway in Chongqing opened to traffic on Dec. 20, with vehicles allowed from midnight, densifying the expressway network in the Three Gorges reservoir area, local transport authorities said.",
+              "topic_evidence": "重庆江龙高速建成通车",
+              "reason": "地方交通基础设施通车，直接改善三峡库区路网联通。",
+              "reason_en": "A local transport infrastructure opening that directly improves road connectivity in the Three Gorges reservoir area.",
+              "score": 4.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751895.shtml",
+              "title": "云南与印尼巴厘生态农旅合作项目落成交接",
+              "summary": "云南省驻印尼商务代表处消息，“心联通 云南行”巴厘省生态农旅合作项目在塔巴南县落成交接，内容涉及光伏照明与有机农业提升。",
+              "title_en": "Yunnan-Bali eco-agriculture and tourism cooperation project completed and handed over",
+              "summary_en": "A Yunnan-funded eco-agriculture and tourism project in Bali's Tabanan regency was completed and handed over, covering photovoltaic lighting and organic farming improvements, a Yunnan trade office said.",
+              "topic_evidence": "生态农旅合作(光伏照明与有机农业提升)项目于当日在巴厘省塔巴南县落成交接",
+              "reason": "地方对外合作项目落地，涉及光伏与有机农业，具有产业和地方开放信息。",
+              "reason_en": "A local international cooperation project in solar lighting and organic farming, offering industry and local-opening information.",
+              "score": 4.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751887.shtml",
+              "title": "浙江玉环2026年首批出口文旦运往加拿大",
+              "summary": "12月19日，浙江台州玉环市2026年首批出口文旦集中装车，600箱精选文旦运往广东深圳后出口加拿大市场。",
+              "title_en": "First 2026 batch of Yuhuan pomelos exported to Canada",
+              "summary_en": "Yuhuan city in Zhejiang loaded 600 boxes of selected pomelos on Dec. 19, sending them via Shenzhen for export to the Canadian market, the first such batch in 2026.",
+              "topic_evidence": "600箱经过精挑细选的优质文旦被有序搬上货运车辆，随即运往广东深圳，然后再次出口加拿大市场",
+              "reason": "地方农产品出口具体批次，反映县域产业与外贸动态。",
+              "reason_en": "A concrete local agricultural export batch, reflecting county-level industry and trade activity.",
+              "score": 3.75
+            }
+          ]
+        },
+        {
+          "id": "china-society-law",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751920.shtml",
+              "title": "浙江645个艺术自习室向公众开放，盘活公共文化空间",
+              "summary": "浙江省文化馆艺术自习室自2024年3月开放以来受到欢迎，浙江已建645个艺术自习室，盘活场馆闲置资源，成为公共文化服务新载体。",
+              "title_en": "Zhejiang opens 645 art study rooms to public, revitalizing public cultural spaces",
+              "summary_en": "Zhejiang has 645 art study rooms; the one at the provincial cultural center has drawn visitors since March 2024, revitalizing idle venue resources and serving public cultural needs.",
+              "topic_evidence": "浙江645个艺术自习室",
+              "reason": "公共文化服务创新案例，具体数量与开放时间明确。",
+              "reason_en": "A concrete public cultural service innovation with clear numbers and opening date.",
+              "score": 3.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751883.shtml",
+              "title": "专家团队赴甘肃会宁震区开展次生地质灾害应急调查",
+              "summary": "兰州大学与甘肃省科学院等13人专家团队在白银市会宁县震中区域开展次生地质灾害应急调查。",
+              "title_en": "Expert team conducts emergency survey of secondary geological hazards in Huining quake zone",
+              "summary_en": "A 13-member expert team from Lanzhou University and the Gansu Academy of Sciences is surveying secondary geological hazards in the epicentral area of Huining County, Baiyin.",
+              "topic_evidence": "在甘肃白银市会宁县震中区域，开展次生地质灾害应急调查",
+              "reason": "震后次生灾害应急调查，关系灾区安全与防灾处置。",
+              "reason_en": "Post-quake emergency survey of secondary hazards, relevant to disaster area safety and response.",
+              "score": 3.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751907.shtml",
+              "title": "中通快递全面自查自纠，暂停涉事网店国际业务",
+              "summary": "中国新闻网报道，总台报道有反馈，中通快递已开展全面自查自纠，并暂停涉事网店的相关国际业务。",
+              "title_en": "ZTO Express launches self-inspection, suspends international business of involved online store",
+              "summary_en": "After a CCTV report, ZTO Express said it has launched a comprehensive self-inspection and suspended the international business of the online store involved.",
+              "topic_evidence": "中通快递全面自查自纠 暂停涉事网店国际业务",
+              "reason": "企业回应报道并暂停涉事业务，属快递行业监管与社会反馈案例。",
+              "reason_en": "A company response suspending involved business, an example of courier-sector scrutiny and public feedback.",
+              "score": 2.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751889.shtml",
+              "title": "外卖“偷换主料”调查：价差最高达10倍",
+              "summary": "啄木鸟消费观察报道，外卖中存在“偷换主料”现象，价差最高达10倍，报道揭开三道障眼法。",
+              "title_en": "Takeaway food ingredient substitution uncovered, with price gaps up to 10 times",
+              "summary_en": "A consumer investigation reveals takeaway vendors substituting main ingredients, with price differences of up to 10 times, and details three deceptive tactics.",
+              "topic_evidence": "价差最高10倍：揭开外卖“偷换主料”的三道障眼法",
+              "reason": "消费领域调查报道，涉及外卖食品安全与消费者权益。",
+              "reason_en": "A consumer investigation into takeaway food safety and consumer rights.",
+              "score": 2.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "subsections": [
+        {
+          "id": "markets-assets",
+          "articles": [
+            {
+              "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+              "title": "美国证交会发布更新版市场统计，IPO与增发募资额上升",
+              "summary": "美国证交会经济与风险分析部发布更新版美国资本市场统计与数据可视化，覆盖多个关键板块，并指出IPO及后续发行募资额明显增加。",
+              "title_en": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+              "summary_en": "The SEC’s Division of Economic and Risk Analysis published updated U.S. capital-markets statistics and visualizations, noting a notable increase in proceeds raised through IPOs and follow-on offerings.",
+              "topic_evidence": "a notable increase in the proceeds raised through",
+              "reason": "美国证交会官方发布资本市场统计数据，直接反映IPO与增发募资变化，属于市场与资产小版。",
+              "reason_en": "Official SEC capital-markets data directly tracks IPO and follow-on fundraising, fitting the markets and assets subsection.",
+              "score": 5.7
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+              "title": "AI债券洪流中，对冲基金在投资级公司债市场影响力上升",
+              "summary": "彭博报道，随着华尔街日益依赖快钱买家吸收空前规模的AI相关债务，对冲基金在购买投资级公司债方面扮演更大角色。",
+              "title_en": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+              "summary_en": "Hedge funds are taking a larger role in buying high-grade corporate bonds as Wall Street leans on fast-money buyers to absorb an unprecedented wave of AI-related debt.",
+              "topic_evidence": "Hedge funds are taking a bigger role in purchasing high-grade corporate bonds",
+              "reason": "报道直接描述AI相关公司债供给增加及对冲基金在投资级债市的角色变化，属于市场与资产小版。",
+              "reason_en": "The report directly covers rising AI-related corporate bond supply and hedge funds’ changing role in high-grade credit, fitting the markets and assets subsection.",
+              "score": 5.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
+              "title": "加密股票经历黑客、AI担忧与政治因素交织的艰难一年",
+              "summary": "彭博报道，12月初加密股票跌至多年低位，比特币回吐2024年大选后的全部涨幅；文章将这一年概括为黑客事件、AI担忧与政治因素交织的一年。",
+              "title_en": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+              "summary_en": "Bloomberg reports crypto stocks fell to multi-year lows in early December and Bitcoin erased its post-2024-election gains, capping a year marked by hacks, AI fears and politics.",
+              "topic_evidence": "crypto stocks sank to the lowest level in years",
+              "reason": "文章具体描述加密股票与比特币年内表现及影响因素，属于市场与资产小版。",
+              "reason_en": "The article details the annual performance of crypto stocks and Bitcoin and the factors behind it, fitting the markets and assets subsection.",
+              "score": 5.0
+            },
+            {
+              "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+              "title": "美银：网络安全股是几乎在所有情景下都能取胜的“反向AI交易”",
+              "summary": "美银分析师称，无论AI支出加速、持平还是放缓，网络安全需求都会维持，因为有能力的大模型仍会落入攻击者手中，因此将其视为“反向AI交易”。",
+              "title_en": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+              "summary_en": "BofA analysts argue cybersecurity stocks are a “contra-AI trade” that can win in almost any scenario, because capable models remain available to attackers whether AI spending accelerates, flattens or slows.",
+              "topic_evidence": "cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario",
+              "reason": "该文给出美银对网络安全股与AI支出关系的具体投资观点，直接属于市场与资产小版。",
+              "reason_en": "The article presents BofA’s specific investment view on cybersecurity stocks and their relationship to AI spending, directly fitting the markets and assets subsection.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+              "title": "香港IPO热潮降温，仍有600宗交易在排队",
+              "summary": "彭博报道，香港多年来最大募资热潮正在降温，仍有600宗交易排队；在AI交易走弱与监管审查加强之际，其全球上市中心复苏前景受质疑。",
+              "title_en": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+              "summary_en": "Hong Kong’s largest fundraising boom in years is losing steam, with 600 deals waiting, raising questions about its revival as a global listing hub as the AI trade falters and regulatory scrutiny intensifies.",
+              "topic_evidence": "Hong Kong’s biggest fundraising boom in years is losing steam",
+              "reason": "报道具体反映香港IPO募资热度和在审交易情况，属于市场与资产小版。",
+              "reason_en": "The report specifically covers Hong Kong IPO fundraising momentum and the pipeline of pending deals, fitting the markets and assets subsection.",
+              "score": 3.0
+            }
+          ]
+        },
+        {
+          "id": "macro-policy",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
+              "title": "美联储将透过温和回落看待其首选通胀指标",
+              "summary": "彭博经济报道，美联储青睐的潜在通胀指标上月可能有所放缓，但决策者预计仍不足以偏离继续加息的路径。",
+              "title_en": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+              "summary_en": "The Federal Reserve’s preferred underlying inflation gauge probably moderated last month, but likely not enough for policymakers to consider departing from their path of higher interest rates.",
+              "topic_evidence": "The Federal Reserve’s favored gauge of underlying inflation probably moderated last month",
+              "reason": "文章聚焦美联储首选通胀指标及利率路径判断，直接属于宏观与政策小版。",
+              "reason_en": "The article focuses on the Federal Reserve’s preferred inflation gauge and its rate-path implications, directly fitting the macro and policy subsection.",
+              "score": 5.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
+              "title": "世界经济最新：欧洲央行与日本央行年底加息",
+              "summary": "彭博经济报道，欧洲央行和日本央行在美国联邦储备理事会类似行动一周后上调利率，全球主要经济体货币官员正致力于遏制通胀。",
+              "title_en": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
+              "summary_en": "The European Central Bank and Bank of Japan raised interest rates a week after the U.S. Federal Reserve’s similar move, as monetary officials in major economies seek to curb inflation.",
+              "topic_evidence": "The European Central Bank and Bank of Japan raised interest rates",
+              "reason": "报道覆盖欧洲央行与日本央行加息这一具体货币政策行动，属于宏观与政策小版。",
+              "reason_en": "The report covers the specific monetary-policy actions of the ECB and BOJ raising rates, fitting the macro and policy subsection.",
+              "score": 5.95
+            }
+          ]
+        },
+        {
+          "id": "wealth-regulation",
+          "articles": [
+            {
+              "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+              "title": "美国证交会废除《全国市场系统条例》第611条和第610(e)条",
+              "summary": "美国证交会通过修正案，废除《全国市场系统条例》第611条和第610(e)条；前者限制全国市场系统股票的交易穿越，后者包含锁定与交叉报价限制。",
+              "title_en": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+              "summary_en": "The SEC adopted amendments to rescind Regulation NMS Rules 611 and 610(e); Rule 611 restricted trade-throughs for national market system stocks, while Rule 610(e) contained locking and crossing restrictions.",
+              "topic_evidence": "adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS",
+              "reason": "美国证交会正式废除市场结构规则，直接涉及证券监管与交易规则，归入理财与监管小版。",
+              "reason_en": "The SEC formally rescinded market-structure rules, directly involving securities regulation and trading rules, fitting the wealth and regulation subsection.",
+              "score": 6.7
+            },
+            {
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+              "title": "美联储理事会就更新银行监管中20多项固定美元门槛征求意见",
+              "summary": "美联储理事会邀请公众就一项提案发表意见，该提案拟更新其银行监管规则中20多项固定美元门槛，以反映经济变化。",
+              "title_en": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+              "summary_en": "The Federal Reserve Board invited comment on a proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy.",
+              "topic_evidence": "proposal to update more than 20 fixed-dollar thresholds across its banking regulations",
+              "reason": "美联储就银行监管固定门槛调整公开征求意见，属于金融监管动态，归入理财与监管小版。",
+              "reason_en": "The Federal Reserve is seeking comment on adjusting fixed-dollar thresholds in banking rules, a financial-regulation development fitting the wealth and regulation subsection.",
+              "score": 4.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "subsections": [
+        {
+          "id": "tech-opinion",
+          "articles": [
+            {
+              "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+              "title": "博客文章主张不要支付 Claude API 费率",
+              "summary": "博客文章《Don't pay Claude API rates》在 Hacker News 获得 590 分和 277 条评论，讨论开发者是否应支付 Claude API 费用。",
+              "title_en": "Blog post argues against paying Claude API rates",
+              "summary_en": "A blog post titled \"Don't pay Claude API rates\" drew 590 points and 277 comments on Hacker News, discussing whether developers should pay Claude API fees.",
+              "topic_evidence": "Don't pay Claude API rates",
+              "reason": "该文是直接讨论 AI API 定价策略的博客评论，属于技术观点，且社区讨论热度高。",
+              "reason_en": "This is a blog commentary directly discussing AI API pricing strategy, fitting tech opinion with high community engagement.",
+              "score": 2.9
+            },
+            {
+              "url": "https://quin.fyi/posts/what-code-looks-like.html",
+              "title": "盲人开发者视角下的代码呈现",
+              "summary": "博客文章《What code looks like when you're blind》从盲人视角描述代码的呈现方式，在 Hacker News 获得 279 分和 38 条评论。",
+              "title_en": "What code looks like when you're blind",
+              "summary_en": "A blog post, \"What code looks like when you're blind,\" describes how code appears from a blind developer's perspective, drawing 279 points and 38 comments on Hacker News.",
+              "topic_evidence": "What code looks like when you're blind",
+              "reason": "文章以个人视角探讨编程可访问性，属于技术观点类博客随笔。",
+              "reason_en": "The essay explores programming accessibility from a personal perspective, fitting tech opinion commentary.",
+              "score": 2.9
+            },
+            {
+              "url": "https://twitter.com/mark_k/status/2134189805395120497",
+              "title": "推文称 Anthropic 正成为科学自由重大威胁",
+              "summary": "一条推文及后续讨论认为 Anthropic 正在成为科学自由的最大威胁之一，在 Hacker News 获得 2204 分和 760 条评论。",
+              "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
+              "summary_en": "A tweet and follow-up discussion argue that Anthropic is becoming one of the greatest threats to scientific freedom, drawing 2,204 points and 760 comments on Hacker News.",
+              "topic_evidence": "Anthropic is becoming one of the greatest threats to scientific freedom",
+              "reason": "该内容直接批评 AI 公司对科学自由的影响，属于技术与社会交叉的观点评论，讨论热度极高。",
+              "reason_en": "The content directly critiques an AI company's impact on scientific freedom, making it a high-engagement tech-society opinion piece.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "business-society",
+          "articles": [
+            {
+              "url": "https://news.ycombinator.com/item?id=50968901",
+              "title": "HN 用户称 LinkedIn 以欺诈手段推销 Premium",
+              "summary": "Hacker News 用户发帖称 LinkedIn 利用“服务”功能进行欺诈以推销 Premium，并描述服务请求队列的运作方式。",
+              "title_en": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+              "summary_en": "A Hacker News user alleges LinkedIn uses its \"services\" feature fraudulently to sell Premium, describing how the service request queue works.",
+              "topic_evidence": "LinkedIn is resorting to fraud to sell premium",
+              "reason": "该帖直接评论 LinkedIn 的商业行为与用户诱导策略，属于商业与社会评论。",
+              "reason_en": "The post directly comments on LinkedIn's business practices and user inducement tactics, fitting business and society commentary.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "community-discussion",
+          "articles": [
+            {
+              "url": "https://github.com/the-shop/mitnc",
+              "title": "GitHub 出现禁止 Claude 使用的 MIT 变体许可证",
+              "summary": "GitHub 项目提出 MITNC-1.0 许可证，在 MIT 许可证基础上增加禁止 Claude 使用的条款，在 Hacker News 获得 1777 分和 425 条评论。",
+              "title_en": "MIT + NO CLAUDE License (MITNC-1.0)",
+              "summary_en": "A GitHub project proposes the MITNC-1.0 license, adding a clause to the MIT license that prohibits Claude usage; it drew 1,777 points and 425 comments on Hacker News.",
+              "topic_evidence": "MIT + NO CLAUDE License (MITNC-1.0)",
+              "reason": "该许可证提案在社区引发大量讨论，涉及 AI 工具使用条款，适合社区讨论版块。",
+              "reason_en": "The license proposal sparked extensive community discussion about AI tool usage terms, fitting the community discussion subsection.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "original_title": "From better models to faster inference with Etched",
+      "original_summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "topic_evidence": "they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "model",
+        "openai",
+        "inference"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+      "original_title": "Thinking Machines launches its real-time AI model in limited preview",
+      "original_summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+      "topic_evidence": "launches its real-time AI model in limited preview",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "ai",
+        "model"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "original_title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "original_summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "topic_evidence": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "openai"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
+      "original_title": "Gemini Helium now available on AI Gateway",
+      "original_summary": "Gemini Helium from Google (google/gemini-helium) is now available on AI Gateway. It succeeds Gemini Hydrogen as a faster, more token-efficient option at the same token price for coding agents, parallel subagent tasks, and high-volume automation.Coding and subagents: Suited for targeted edits, bug fixes, UI iteration, and parallel tool calls when a larger reasoning model is more than the task needs.1M-token multimodal context: Handles text, images, video, and PDFs with tool calling, structured outputs, and Google Search grounding.Five thinking levels: Supports minimal, low, medium, high (default), and xhigh, so you can trade off latency and reasoning depth per request.Use google/gemini-helium as the model name:To use it in Claude Code, Codex, Cursor, and more, install the latest Vercel CLI and run setup:Then select google/gemini-helium in the agent. See the coding agents guide for details.Try Gemini Helium in the model playground.AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in custom reporting, Zero Data Retention support, budgets for API keys, routing rules, and more.AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests.You can view all language models available on AI Gateway. Read more",
+      "topic_evidence": "It succeeds Gemini Hydrogen as a faster, more token-efficient option at the same token price for coding agents, parallel subagent tasks, and high-volume automation.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "ai",
+        "model",
+        "agent",
+        "inference"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "original_title": "How we built Intelligent UI in ChatGPT",
+      "original_summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "topic_evidence": "built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "chatgpt",
+        "platform"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+      "original_title": "Token Pass now starts at $5 for up to $100 in tokens",
+      "original_summary": "Vercel Token Pass is a monthly, per-team subscription for featured open-weight models through AI Gateway. It now comes in two tiers, available on Hobby and Pro:Token Pass ($5/month): Up to $100 in monthly model usage, capped at 20% of your allowance per five-hour window (starting on your first request).Token Pass Plus ($20/month): Up to $200 in monthly model usage with no five-hour cap.Token Pass works in any coding agent or app connected to AI Gateway, including fx, Pi, Cline, Command Code, and apps built with the AI SDK. Every request served through Token Pass has Zero Data Retention.These tiers replace the previous Token Pass plan, which is no longer available to new customers. Existing subscribers keep their current plan at launch.Subscribe to Token Pass or read the Token Pass documentation. Read more",
+      "topic_evidence": "Token Pass is a monthly, per-team subscription for featured open-weight models through AI Gateway. It now comes in two tiers",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "launch"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "original_title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "original_summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "topic_evidence": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "original_title": "Market beyond your means",
+      "original_summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "topic_evidence": "turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "chatgpt"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "original_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "original_summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "topic_evidence": "tracking the decisions Codex makes when designing experiments and how often researchers can identify them",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "research"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+      "original_title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "original_summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "topic_evidence": "the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "safety"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "original_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "original_summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "topic_evidence": "the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+      "original_title": "raven-1 now available on AI Gateway for free",
+      "original_summary": "raven-1 from LangChain is now available on AI Gateway, free through December 31, 2026. It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an agent run, including its messages, tool calls, and tool results.With a 5M-token context window, it takes long runs whole instead of making you truncate or summarize them, answers yes/no, multiple-choice, and score questions about them in one call, and returns probabilities rather than generated text.Each answer can include evidence spans that point to the messages and tool calls behind it, so you can go straight to the part of a trajectory that explains a result. In the AI SDK, spans are returned in providerMetadata.langchain.evidence, each with a relevance score and the message and position it came from.raven-1 reads trajectories as OpenAI Chat Completions or LangSmith message histories, and plain text is sent as a single user message.Call it through the AI SDK, the OpenAI-compatible Decisions API, or the TypeSafe-compatible API.Use langchain/raven-1 as the model name:Try raven-1 in the model playground, or see the decision models documentation for request formats and question types.AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. Decision requests appear in request logs, count toward budgets, and can use decision fallbacks.AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests.You can view all decision models available on AI Gateway. Read more",
+      "topic_evidence": "It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an agent run, including its messages, tool calls, and tool results.",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "developer",
+      "subsection": "languages-frameworks",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+      "original_title": "ijson-pyodide 3.6.0.post1",
+      "original_summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel. Tags: pyodide , webassembly , python , projects , json , datasette-lite",
+      "topic_evidence": "the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "python",
+        "library"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "languages-frameworks",
+      "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+      "original_title": "Workflow SDK now supports unlimited events per run",
+      "original_summary": "Workflow SDK runs can now opt into the QuickJS runtime, which snapshots and restores run state instead of replaying the full event log. With snapshotting enabled, resumes stay fast as the log grows, and the default 25,000-event limit on Vercel no longer applies.This fits runs that accumulate events without a natural end, like agents and chat sessions that process one message at a time, or workflows that poll in a loop.Why durable execution engines cap event logsDurable execution engines have long limited how much history a single run can accumulate. On the default node:vm runtime, each resume replays the full event log. For a run that resumes after every event, the cumulative work of replaying that history grows quadratically.Snapshot and restore keep resume time roughly constantOnce a run reaches the snapshot threshold, QuickJS saves its state when the run suspends and restores it on the next resume. It only needs to replay the events recorded since that snapshot. Work that splits naturally into independent units is still a good fit for child workflows.Enable it per deployment or per runTo enable QuickJS for new runs, add this environment variable to your Vercel project and redeploy:You can also choose the runtime per run by passing it to start():Runs already in progress keep the runtime they started on.QuickJS is opt-in because a few globals aren't available in workflow functions and short runs can be slower than on node:vm, though most workflow code runs unchanged.Read the QuickJS runtime documentation to get started. Read more",
+      "topic_evidence": "Workflow SDK runs can now opt into the QuickJS runtime",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+      "original_title": "Adding custom CodeQL queries to Code Scanning",
+      "original_summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+      "topic_evidence": "Learn how to configure options in the advanced setup and add custom CodeQL queries.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "github"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+      "original_title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "original_summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+      "topic_evidence": "how datasette.io runs on top of Datasette",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "github"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+      "original_title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "original_summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette , datasette-lite",
+      "topic_evidence": "datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
+      "original_title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "original_summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table and that table will be embedded in the document, or use slash commands to add custom SQL queries. The video ends by showing a custom embed plugin that adds a custom Leaflet-powered view of a row stored in the earthquakes table: Tags: youtube , markdown , datasette , alex-garcia",
+      "topic_evidence": "Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
+      "original_title": "Observability Plus no longer counts cache writes as CDN Requests",
+      "original_summary": "To align with CDN billing, Observability Plus no longer counts ISR or Image Optimization cache writes as CDN Requests events:Image Optimization cache writes no longer count as billable Observability Plus events.ISR cache writes now appear separately as ISR Writes events.For Pro teams using Flat Rate CDN, these ISR Writes events remain included through January 19, 2027. Starting January 20, they will be billed separately through Observability Plus at $1.20 per million events. Any remaining monthly Pro credit applies.For teams not using Flat Rate CDN, ISR-event charges are unchanged.For most teams on Flat Rate CDN, the Observability Plus bill stays the same or goes down. Infrastructure charges are unchanged.Review your Observability usage or learn more about tracked events. You can also exclude projects from Observability Plus. Excluded projects stop generating billable Plus events and return to standard Observability, losing access to Plus features. Read more",
+      "topic_evidence": "Observability Plus no longer counts ISR or Image Optimization cache writes as CDN Requests events",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "infrastructure"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts",
+      "original_title": "Timelines and audit logs for Vercel Alerts",
+      "original_summary": "You can now follow an issue from start to resolution in Vercel Alerts.Each alert has a timeline, so you can see when an issue started, how long it took us to detect it, and when we published the alert. If Vercel Agent investigated the issue, you can also see when it finished.Expand Alert Published or Critical Alert Published to see your monitor’s current notification destinations. On Enterprise, Audit Logs now record which destinations we targeted when we published the alert.For example, if you’ve changed Slack channels since an incident, the timeline shows the channel you use today, while the audit log shows the one we targeted at the time. Neither confirms delivery.Instead of filtering your team’s entire audit log, you can now export a CSV for a single alert group. The CSV includes events from the past 90 days, such as when an investigation finished or an alert was resolved.Enterprise team members with access to the alert and audit log permissions can export the CSV using the download icon in the timeline or the Vercel CLI.Learn more about Audit Logs. Read more",
+      "topic_evidence": "Each alert has a timeline",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules",
+      "original_title": "Vercel Cron Jobs will migrate to Schedules",
+      "original_summary": "Vercel Cron Jobs are becoming Schedules.With Schedules, you can set a timezone for each job and test changes in Preview or a custom environment before deploying to production. Each job has its own run history in the dashboard, and you can pause it or run it on demand without redeploying. You can also create Schedules dynamically via SDK, CLI, or API.Getting startedExisting jobs will migrate automatically after June 30, 2027, once Schedules is generally available. Scheduled runs will continue uninterrupted, with no action required from you.You can continue defining jobs with the crons key in vercel.json. Your existing GET route handlers and vercel crons commands will work as before.If you’d like to migrate early and try the public beta, move each job from the crons array to schedules in vercel.json. Give it a name like daily-digest and keep the same path and schedule.A schedule sends POST requests by default. Add \"requestMethod\": \"GET\" so it calls your existing route handler the same way your Cron Job does:The migration guide shows how to test your schedule and explains how start times vary by plan.Pricing and limitsSchedules have the following rates and limits by plan:PlanRunsSchedule creationsPro and EnterpriseFrom $5 per millionFrom $10 per millionHobbyUp to 5,000 per monthUp to 500 per monthThe current Hobby limits apply per team, per billing period. If you exceed either limit, we skip scheduled runs for the rest of that period.Learn more in the Schedules documentation. Read more",
+      "topic_evidence": "Vercel Cron Jobs are becoming Schedules.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+      "original_title": "Run Android in Vercel Sandbox",
+      "original_summary": "You can now run Android 16 in Vercel Sandbox with a public image from Vercel Labs. Android runs natively on arm64 sandboxes in iad1, so you don’t need an emulator.The image uses screen-relay to stream the phone’s screen to your browser, where you can control it with your mouse and keyboard.It also includes Android Debug Bridge (adb), so you or your agent can install apps, simulate taps and swipes, and take screenshots from the terminal.Each example runs android-up to boot Android and start screen-relay. When the phone is ready, the command prints a viewer link (LIVE_URL) that you can open in Chrome, Edge, or Safari.Keep the link private. It contains an access token that lets anyone with the link view and control the phone.Your apps and files stay on the phone when you restart Android or stop and resume the sandbox. To erase them and start fresh, run android-up --wait --reset inside the sandbox.Learn more about running Android in Vercel Sandbox. Read more",
+      "topic_evidence": "You can now run Android 16 in Vercel Sandbox with a public image from Vercel Labs.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "science-tech",
+      "subsection": "chips-hardware",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+      "original_title": "Engineers create revolutionary new sound technology that could transform music",
+      "original_summary": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an entirely new frontier in music production and performance.",
+      "topic_evidence": "speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "original_title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+      "original_summary": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprising vulnerability to Martian soil, could reveal important clues about the survival of Earth-based life on other planets.",
+      "topic_evidence": "could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+      "original_title": "AI could spot early signs of Alzheimer’s in under a minute",
+      "original_summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screening methods.",
+      "topic_evidence": "AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "scientists"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+      "original_title": "Your voice may reveal how fast your brain and body are aging",
+      "original_summary": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function. Speech even reflected the cumulative effects of lifelong social hardships.",
+      "topic_evidence": "AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "researchers",
+        "scientists",
+        "health"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+      "original_title": "Honeybee semen contains a secret weapon against a deadly parasite",
+      "original_summary": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.",
+      "topic_evidence": "male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "researchers",
+        "scientists"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+      "original_title": "How powerful forces near Japan helped rip Baja California away from Mexico",
+      "original_summary": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.",
+      "topic_evidence": "two interacting subduction zones generated additional stress across the vast Pacific Ocean",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+      "original_title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "original_summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours. Continue reading...",
+      "topic_evidence": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "war",
+        "security"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "original_summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "topic_evidence": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "europe"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "original_summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "topic_evidence": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "original_title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "original_summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "topic_evidence": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "original_summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "topic_evidence": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+      "original_title": "Thousands join Israel’s biggest protest yet against new government",
+      "original_summary": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
+      "topic_evidence": "Thousands join Israel’s biggest protest yet against new government",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+      "original_title": "Iraqi militias protest government disarmament order",
+      "original_summary": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+      "topic_evidence": "Iraqi militias protest government disarmament order",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+      "original_title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
+      "original_summary": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralism.\"",
+      "topic_evidence": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Serbia seeks international help to investigate factory explosion",
+      "original_summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "topic_evidence": "Serbia seeks international help to investigate factory explosion",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "international"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "original_summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "topic_evidence": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+      "original_title": "Data centers are booming in Brazil. A climate fight is brewing",
+      "original_summary": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
+      "topic_evidence": "Data centers are booming in Brazil. A climate fight is brewing",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "climate"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "original_title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "original_summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he could not be sent back to Eritrea because he faces persecution. A press statement from the office of the UN high commissioner for human rights said authorities in Equatorial Guinea told Filimon Ghirmay – who had previously been issued documents by the UN refugee agency – that a flight had been booked for his deportation back to Eritrea on Sunday. Continue reading...",
+      "topic_evidence": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751768.shtml",
+      "original_title": "战略引领，2026年中美元首互动的重要时刻",
+      "original_summary": "新华社北京12月17日电(记者乔继红 孙浩)当地时间12月15日晚，迈阿密多拉尔庄园，在此间出席二十国集团领导人峰会的习近平主席应邀出席美国总统特朗普举行的晚宴，双方实现年内4次会晤。",
+      "topic_evidence": "双方实现年内4次会晤",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml",
+      "original_title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
+      "original_summary": "2026年12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，作为东道国，中国政府将为合作组织开展工作提供全力支持。",
+      "topic_evidence": "中国政府将为合作组织开展工作提供全力支持",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "外交部",
+        "政府"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751914.shtml",
+      "original_title": "明年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+      "original_summary": "第18届中国经济年会(2026—2027)今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，2027年，国家将适当提高城乡居民基础养老金和退休人员基本养老金，并向待遇较低的群体倾斜。",
+      "topic_evidence": "2027年，国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml",
+      "original_title": "持续筑牢农业农村发展基础",
+      "original_summary": "刚刚闭幕的中央农村工作会议，全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神，分析当前“三农”工作面临的形势，对做好明年“三农”工作作出重要部署。",
+      "topic_evidence": "对做好明年“三农”工作作出重要部署",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751808.shtml",
+      "original_title": "中国建成世界最大规模强流质子超导直线加速器",
+      "original_summary": "中新社北京12月19日电 (记者 孙自法)记者19日从中国科学院近代物理研究所获悉，由该所承担建设的国家重大科技基础设施——加速器驱动嬗变研究装置(CiADS)近日迎来里程碑节点，其超导直线加速器顺利实现4K液氦低温下真空全线贯通，标志着世界上最大规模的强流质子超导直线加速器建成。",
+      "topic_evidence": "世界上最大规模的强流质子超导直线加速器建成",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "科技"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751916.shtml",
+      "original_title": "重庆江龙高速建成通车 加密三峡库区高速路网",
+      "original_summary": "中新网重庆12月20日电 (张旭)据云阳县交通运输委员会消息，12月20日，重庆江龙高速建成通车，将于当天24时起向社会车辆开放通行。",
+      "topic_evidence": "重庆江龙高速建成通车",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751895.shtml",
+      "original_title": "中国云南与印尼巴厘生态农旅合作项目落成交接",
+      "original_summary": "中新网昆明12月19日电 (罗婕)云南省驻印度尼西亚(雅加达)商务代表处19日消息，“心联通 云南行”印度尼西亚巴厘省生态农旅合作(光伏照明与有机农业提升)项目于当日在巴厘省塔巴南县落成交接。",
+      "topic_evidence": "生态农旅合作(光伏照明与有机农业提升)项目于当日在巴厘省塔巴南县落成交接",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751887.shtml",
+      "original_title": "“甜蜜”出海 浙江玉环2026年首批出口文旦运往加拿大",
+      "original_summary": "中新网台州12月20日电(周健 苏彬辉 吴铭)果香盈箱，扬帆出海。12月19日下午，浙江台州玉环市2026年首批出口文旦在玉环文旦花开共富工坊内集中装车。600箱经过精挑细选的优质文旦被有序搬上货运车辆，随即运往广东深圳，然后再次出口加拿大市场。",
+      "topic_evidence": "600箱经过精挑细选的优质文旦被有序搬上货运车辆，随即运往广东深圳，然后再次出口加拿大市场",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751920.shtml",
+      "original_title": "浙江645个艺术自习室，为普通人留一盏灯",
+      "original_summary": "中新网杭州12月20日电 夜幕低垂，西湖文化广场灯火渐次亮起。浙江省文化馆四楼琴房走廊里，错落的琴声此起彼伏——有初学者磕磕绊绊的练习曲，有行云流水的古典乐章，也有耳熟能详的流行旋律。自2024年3月开放以来，这里的“艺术自习室”越来越受欢迎，不仅盘活了场馆闲置资源，更成为城市公共文化服务的一张暖心名片。",
+      "topic_evidence": "浙江645个艺术自习室",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751883.shtml",
+      "original_title": "专家团队赴会宁震区开展次生地质灾害应急调查",
+      "original_summary": "中新网兰州12月20日电 连日来，兰州大学地质科学与矿产资源学院师生团队联合甘肃省科学院地质自然灾害防治研究所科研人员组成13人野外工作专家团队，在甘肃白银市会宁县震中区域，开展次生地质灾害应急调查。",
+      "topic_evidence": "在甘肃白银市会宁县震中区域，开展次生地质灾害应急调查",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751907.shtml",
+      "original_title": "中通快递全面自查自纠 暂停涉事网店国际业务",
+      "original_summary": "总台报道有反馈丨中通快递全面自查自纠 暂停涉事网店国际业务",
+      "topic_evidence": "中通快递全面自查自纠 暂停涉事网店国际业务",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751889.shtml",
+      "original_title": "价差最高10倍：揭开外卖“偷换主料”的三道障眼法",
+      "original_summary": "啄木鸟消费观察|价差最高10倍：揭开外卖“偷换主料”的三道障眼法",
+      "topic_evidence": "价差最高10倍：揭开外卖“偷换主料”的三道障眼法",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+      "original_title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+      "original_summary": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…",
+      "topic_evidence": "a notable increase in the proceeds raised through",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "market",
+        "markets"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+      "original_title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+      "original_summary": "Hedge funds are taking a bigger role in purchasing high-grade corporate bonds as Wall Street increasingly leans on fast-money buyers to absorb an unprecedented wave of AI debt.",
+      "topic_evidence": "Hedge funds are taking a bigger role in purchasing high-grade corporate bonds",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "bond",
+        "bonds"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
+      "original_title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+      "original_summary": "In early December, crypto stocks sank to the lowest level in years, Bitcoin gave up all of the gains it experienced after the 2024 election and Bitwise Asset Management Chief Investment Officer Matt Hougan’s phone wouldn’t stop ringing.",
+      "topic_evidence": "crypto stocks sank to the lowest level in years",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "original_title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "original_summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+      "topic_evidence": "cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+      "original_title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+      "original_summary": "Hong Kong’s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the artificial intelligence trade falters and regulatory scrutiny intensifies.",
+      "topic_evidence": "Hong Kong’s biggest fundraising boom in years is losing steam",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
+      "original_title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+      "original_summary": "The Federal Reserve’s favored gauge of underlying inflation probably moderated last month, yet likely not enough for policymakers to consider a detour from their path of higher interest rates.",
+      "topic_evidence": "The Federal Reserve’s favored gauge of underlying inflation probably moderated last month",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "inflation",
+        "fed",
+        "federal reserve",
+        "rates"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
+      "original_title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
+      "original_summary": "The European Central Bank and Bank of Japan raised interest rates a week after a similar move by the US Federal Reserve as monetary officials in the world’s top economies aim to curb inflation.",
+      "topic_evidence": "The European Central Bank and Bank of Japan raised interest rates",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "economy",
+        "inflation",
+        "federal reserve",
+        "rates",
+        "central bank"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "original_title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "original_summary": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+      "topic_evidence": "adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "sec",
+        "regulation"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "original_title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "original_summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "topic_evidence": "proposal to update more than 20 fixed-dollar thresholds across its banking regulations",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "regulation"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "original_title": "Don't pay Claude API rates",
+      "original_summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 590 # Comments: 277",
+      "topic_evidence": "Don't pay Claude API rates",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "original_title": "What code looks like when you're blind",
+      "original_summary": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 279 # Comments: 38",
+      "topic_evidence": "What code looks like when you're blind",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "original_title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "original_summary": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2204 # Comments: 760",
+      "topic_evidence": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "business-society",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "original_title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "original_summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view. Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notifications with the name of the person and what service they requested from you. Once this person sends a request for a service, you no longer can contact them directly and need a premium subscription to do so. All this makes sense from their POV to prevent people from bypassing a premium subscription. However, I took the bait after I had received a number of requests in the last 1 week alone, some connections looked genuinely useful and lived in my area. The second I paid for the subscription, my requests list vanished. These weren't requests from people stagnant there for days or weeks, I subscribed in like 10 minutes of that notification. My requests list was empty and LinkedIn pretended nobody had sent me a request, even. At first, I gave them the benefit of doubt and thought it was a bug. So, I researched and found out that this is not just a bug, but a known sales tactic. Premium has many offerings, and if you don't opt in for their highest premium package (which I did) it won't show you the list. I tried downgrading/upgrading different plans and it didn't change my requests list at all. Finally someone on Reddit mentioned it's the same old dating site tactic - Pretend to show you blurred faces of users that don't exist to get you to upgrade. I was extremely pissed off, so I cancelled my subscription instantly as this was just fraud. What they told me, sold me was not what I got. I never got the list I was promised. So, I tried to open a support ticket. No response. I tried their chat support. It's AI and refuses to escalate to a real human member. I tried to seek a refund, it threw an error and asked me to call customer service. Finally called my credit card company and told them to start the chargeback process for fraud and shared evidence with them. Eventually LinkedIn support got back and after trying to upsell a couple more times, gave up and offered me a refund. LinkedIn never used to be this scummy, just sharing as a warning for anyone who might be considering getting the premium. Comments URL: https://news.ycombinator.com/item?id=50968901 Points: 540 # Comments: 98",
+      "topic_evidence": "LinkedIn is resorting to fraud to sell premium",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://github.com/the-shop/mitnc",
+      "original_title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "original_summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1777 # Comments: 425",
+      "topic_evidence": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    }
+  ],
+  "topic_review": [
+    {
+      "id": "ai-tech/ai-products/https://openai.com/business/customer-stories/qodo",
+      "section": "AI 与大模型",
+      "subsection": "AI 产品与平台",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "original_title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "original_summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "topic_evidence": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "approved": true,
+      "evidence": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5",
+      "reason": "客户案例展示GPT-5.6在代码审查中的速度与token效率，以及GPT-6提高有效缺陷发现占比，属于AI产品与平台的应用成效。"
+    },
+    {
+      "id": "ai-tech/ai-research-governance/https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "section": "AI 与大模型",
+      "subsection": "研究与治理",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "original_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "original_summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "topic_evidence": "the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "approved": true,
+      "evidence": "the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "reason": "主事件是FAA部署AI工具SMART引发的治理争议，举报人称仓促整合造成空管员困惑和沮丧，直接属于AI研究与治理。"
+    },
+    {
+      "id": "ai-tech/ai-research-governance/https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+      "section": "AI 与大模型",
+      "subsection": "研究与治理",
+      "url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+      "original_title": "raven-1 now available on AI Gateway for free",
+      "original_summary": "raven-1 from LangChain is now available on AI Gateway, free through December 31, 2026. It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an agent run, including its messages, tool calls, and tool results.With a 5M-token context window, it takes long runs whole instead of making you truncate or summarize them, answers yes/no, multiple-choice, and score questions about them in one call, and returns probabilities rather than generated text.Each answer can include evidence spans that point to the messages and tool calls behind it, so you can go straight to the part of a trajectory that explains a result. In the AI SDK, spans are returned in providerMetadata.langchain.evidence, each with a relevance score and the message and position it came from.raven-1 reads trajectories as OpenAI Chat Completions or LangSmith message histories, and plain text is sent as a single user message.Call it through the AI SDK, the OpenAI-compatible Decisions API, or the TypeSafe-compatible API.Use langchain/raven-1 as the model name:Try raven-1 in the model playground, or see the decision models documentation for request formats and question types.AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. Decision requests appear in request logs, count toward budgets, and can use decision fallbacks.AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests.You can view all decision models available on AI Gateway. Read more",
+      "topic_evidence": "It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an agent run, including its messages, tool calls, and tool results.",
+      "approved": false,
+      "evidence": "raven-1 from LangChain is now available on AI Gateway",
+      "reason": "主事件是LangChain的轨迹决策模型raven-1在AI Gateway上线，属于AI产品与平台，不是研究与治理。"
+    },
+    {
+      "id": "developer/languages-frameworks/https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+      "section": "开发与编程",
+      "subsection": "语言与框架",
+      "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+      "original_title": "Workflow SDK now supports unlimited events per run",
+      "original_summary": "Workflow SDK runs can now opt into the QuickJS runtime, which snapshots and restores run state instead of replaying the full event log. With snapshotting enabled, resumes stay fast as the log grows, and the default 25,000-event limit on Vercel no longer applies.This fits runs that accumulate events without a natural end, like agents and chat sessions that process one message at a time, or workflows that poll in a loop.Why durable execution engines cap event logsDurable execution engines have long limited how much history a single run can accumulate. On the default node:vm runtime, each resume replays the full event log. For a run that resumes after every event, the cumulative work of replaying that history grows quadratically.Snapshot and restore keep resume time roughly constantOnce a run reaches the snapshot threshold, QuickJS saves its state when the run suspends and restores it on the next resume. It only needs to replay the events recorded since that snapshot. Work that splits naturally into independent units is still a good fit for child workflows.Enable it per deployment or per runTo enable QuickJS for new runs, add this environment variable to your Vercel project and redeploy:You can also choose the runtime per run by passing it to start():Runs already in progress keep the runtime they started on.QuickJS is opt-in because a few globals aren't available in workflow functions and short runs can be slower than on node:vm, though most workflow code runs unchanged.Read the QuickJS runtime documentation to get started. Read more",
+      "topic_evidence": "Workflow SDK runs can now opt into the QuickJS runtime",
+      "approved": true,
+      "evidence": "Workflow SDK runs can now opt into the QuickJS runtime",
+      "reason": "Workflow SDK新增QuickJS运行时并取消单次运行事件上限，是开发框架能力更新，直接属于语言与框架。"
+    },
+    {
+      "id": "developer/open-source-tools/https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+      "section": "开发与编程",
+      "subsection": "开源与工具",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+      "original_title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "original_summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette , datasette-lite",
+      "topic_evidence": "datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table",
+      "approved": true,
+      "evidence": "Two new plugins for Datasette Advent today: datasette-import-from-url",
+      "reason": "主事件是两个新的Datasette插件提供开放数据搜索和导入功能，属于开源与工具。"
+    },
+    {
+      "id": "developer/open-source-tools/https://simonwillison.net/2026/Dec/17/datasette-paper",
+      "section": "开发与编程",
+      "subsection": "开源与工具",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
+      "original_title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "original_summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table and that table will be embedded in the document, or use slash commands to add custom SQL queries. The video ends by showing a custom embed plugin that adds a custom Leaflet-powered view of a row stored in the earthquakes table: Tags: youtube , markdown , datasette , alex-garcia",
+      "topic_evidence": "Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper",
+      "approved": true,
+      "evidence": "collaborative document editing plugin for Datasette, Datasette Paper",
+      "reason": "主事件是Datasette Paper协作式Markdown文档编辑插件发布，属于开源与工具。"
+    },
+    {
+      "id": "developer/infra-data/https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts",
+      "section": "开发与编程",
+      "subsection": "基础设施与数据",
+      "url": "https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts",
+      "original_title": "Timelines and audit logs for Vercel Alerts",
+      "original_summary": "You can now follow an issue from start to resolution in Vercel Alerts.Each alert has a timeline, so you can see when an issue started, how long it took us to detect it, and when we published the alert. If Vercel Agent investigated the issue, you can also see when it finished.Expand Alert Published or Critical Alert Published to see your monitor’s current notification destinations. On Enterprise, Audit Logs now record which destinations we targeted when we published the alert.For example, if you’ve changed Slack channels since an incident, the timeline shows the channel you use today, while the audit log shows the one we targeted at the time. Neither confirms delivery.Instead of filtering your team’s entire audit log, you can now export a CSV for a single alert group. The CSV includes events from the past 90 days, such as when an investigation finished or an alert was resolved.Enterprise team members with access to the alert and audit log permissions can export the CSV using the download icon in the timeline or the Vercel CLI.Learn more about Audit Logs. Read more",
+      "topic_evidence": "Each alert has a timeline",
+      "approved": true,
+      "evidence": "Each alert has a timeline",
+      "reason": "Vercel Alerts新增告警时间线和审计日志，属于平台运维与监控基础设施功能。"
+    },
+    {
+      "id": "developer/infra-data/https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules",
+      "section": "开发与编程",
+      "subsection": "基础设施与数据",
+      "url": "https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules",
+      "original_title": "Vercel Cron Jobs will migrate to Schedules",
+      "original_summary": "Vercel Cron Jobs are becoming Schedules.With Schedules, you can set a timezone for each job and test changes in Preview or a custom environment before deploying to production. Each job has its own run history in the dashboard, and you can pause it or run it on demand without redeploying. You can also create Schedules dynamically via SDK, CLI, or API.Getting startedExisting jobs will migrate automatically after June 30, 2027, once Schedules is generally available. Scheduled runs will continue uninterrupted, with no action required from you.You can continue defining jobs with the crons key in vercel.json. Your existing GET route handlers and vercel crons commands will work as before.If you’d like to migrate early and try the public beta, move each job from the crons array to schedules in vercel.json. Give it a name like daily-digest and keep the same path and schedule.A schedule sends POST requests by default. Add \"requestMethod\": \"GET\" so it calls your existing route handler the same way your Cron Job does:The migration guide shows how to test your schedule and explains how start times vary by plan.Pricing and limitsSchedules have the following rates and limits by plan:PlanRunsSchedule creationsPro and EnterpriseFrom $5 per millionFrom $10 per millionHobbyUp to 5,000 per monthUp to 500 per monthThe current Hobby limits apply per team, per billing period. If you exceed either limit, we skip scheduled runs for the rest of that period.Learn more in the Schedules documentation. Read more",
+      "topic_evidence": "Vercel Cron Jobs are becoming Schedules.",
+      "approved": true,
+      "evidence": "Vercel Cron Jobs are becoming Schedules.",
+      "reason": "主事件是Vercel定时任务迁移为Schedules并增加时区、运行历史和动态创建能力，属于基础设施与数据。"
+    },
+    {
+      "id": "developer/infra-data/https://vercel.com/changelog/run-android-in-vercel-sandbox",
+      "section": "开发与编程",
+      "subsection": "基础设施与数据",
+      "url": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+      "original_title": "Run Android in Vercel Sandbox",
+      "original_summary": "You can now run Android 16 in Vercel Sandbox with a public image from Vercel Labs. Android runs natively on arm64 sandboxes in iad1, so you don’t need an emulator.The image uses screen-relay to stream the phone’s screen to your browser, where you can control it with your mouse and keyboard.It also includes Android Debug Bridge (adb), so you or your agent can install apps, simulate taps and swipes, and take screenshots from the terminal.Each example runs android-up to boot Android and start screen-relay. When the phone is ready, the command prints a viewer link (LIVE_URL) that you can open in Chrome, Edge, or Safari.Keep the link private. It contains an access token that lets anyone with the link view and control the phone.Your apps and files stay on the phone when you restart Android or stop and resume the sandbox. To erase them and start fresh, run android-up --wait --reset inside the sandbox.Learn more about running Android in Vercel Sandbox. Read more",
+      "topic_evidence": "You can now run Android 16 in Vercel Sandbox with a public image from Vercel Labs.",
+      "approved": true,
+      "evidence": "You can now run Android 16 in Vercel Sandbox with a public image from Vercel Labs.",
+      "reason": "Vercel Sandbox新增运行Android 16镜像的能力，属于基础设施与数据平台功能。"
+    },
+    {
+      "id": "science-tech/chips-hardware/https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+      "section": "科技与科学",
+      "subsection": "芯片与硬件",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+      "original_title": "Engineers create revolutionary new sound technology that could transform music",
+      "original_summary": "Researchers have developed a revolutionary speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts. The innovation could open up an entirely new frontier in music production and performance.",
+      "topic_evidence": "speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts",
+      "approved": true,
+      "evidence": "speaker technology that manipulates sound waves in the air to produce rich, immersive audio effects without moving parts",
+      "reason": "主事件是无需运动部件、通过操控声波发声的新型扬声器技术，属于音频硬件技术。"
+    },
+    {
+      "id": "science-tech/space-energy-robotics/https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "section": "科技与科学",
+      "subsection": "航天能源与机器人",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "original_title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+      "original_summary": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprising vulnerability to Martian soil, could reveal important clues about the survival of Earth-based life on other planets.",
+      "topic_evidence": "could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state",
+      "approved": false,
+      "evidence": "could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state",
+      "reason": "主事件是缓步动物在火星环境生存条件的航天生物学研究，不是航天工程、能源或机器人，应归科学研究。"
+    },
+    {
+      "id": "science-tech/science-research/https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+      "section": "科技与科学",
+      "subsection": "科学研究",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+      "original_title": "How powerful forces near Japan helped rip Baja California away from Mexico",
+      "original_summary": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.",
+      "topic_evidence": "two interacting subduction zones generated additional stress across the vast Pacific Ocean",
+      "approved": true,
+      "evidence": "two interacting subduction zones generated additional stress across the vast Pacific Ocean",
+      "reason": "主事件是通过计算机模拟研究俯冲带对加利福尼亚湾形成的地质作用，属于科学研究。"
+    },
+    {
+      "id": "world/geopolitics/https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "地缘与安全",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "original_summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "topic_evidence": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "approved": true,
+      "evidence": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "reason": "主事件是乌克兰确认基辅汽车炸弹袭击高级将领的嫌疑人，属于地缘与安全。"
+    },
+    {
+      "id": "world/geopolitics/https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "地缘与安全",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "original_title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "original_summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "topic_evidence": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "approved": true,
+      "evidence": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "reason": "主事件是乌克兰袭击通往克里米亚的俄罗斯桥梁，属于战争与地缘安全。"
+    },
+    {
+      "id": "world/geopolitics/https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "地缘与安全",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "original_summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "topic_evidence": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "approved": true,
+      "evidence": "US plan to ship $6bn in arms to Israel",
+      "reason": "主事件是美国计划向以色列等盟友出售武器及美国政界反应，属于地缘与安全。"
+    },
+    {
+      "id": "world/government-policy/https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+      "section": "国际事务",
+      "subsection": "政府与政策",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+      "original_title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
+      "original_summary": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralism.\"",
+      "topic_evidence": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
+      "approved": false,
+      "evidence": "bids farewell 'deeply troubled by the state of our world'",
+      "reason": "主事件是联合国秘书长古特雷斯离任告别表态，属于人物离任和评论，并非具体政府行动、制度或政策讨论，不应归政府与政策。"
+    },
+    {
+      "id": "world/global-society/https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "original_summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "topic_evidence": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "approved": true,
+      "evidence": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "reason": "主事件是厄尔尼诺引发严重干旱，斐济延长灾难状态并威胁供水，属于全球社会的气候灾害议题。"
+    },
+    {
+      "id": "world/global-society/https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "original_title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "original_summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he could not be sent back to Eritrea because he faces persecution. A press statement from the office of the UN high commissioner for human rights said authorities in Equatorial Guinea told Filimon Ghirmay – who had previously been issued documents by the UN refugee agency – that a flight had been booked for his deportation back to Eritrea on Sunday. Continue reading...",
+      "topic_evidence": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "approved": true,
+      "evidence": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "reason": "主事件是被美国驱逐的厄立特里亚人可能被赤道几内亚送回原籍，涉及难民保护和人权，属于全球社会。"
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/gn/2026/12-19/10751768.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751768.shtml",
+      "original_title": "战略引领，2026年中美元首互动的重要时刻",
+      "original_summary": "新华社北京12月17日电(记者乔继红 孙浩)当地时间12月15日晚，迈阿密多拉尔庄园，在此间出席二十国集团领导人峰会的习近平主席应邀出席美国总统特朗普举行的晚宴，双方实现年内4次会晤。",
+      "topic_evidence": "双方实现年内4次会晤",
+      "approved": false,
+      "evidence": "双方实现年内4次会晤",
+      "reason": "主事件是中美元首会晤的外交互动，未提出具体政策或监管行动，应归国际地缘议题而非中国政策与监管。"
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/sh/2026/12-20/10751914.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751914.shtml",
+      "original_title": "明年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+      "original_summary": "第18届中国经济年会(2026—2027)今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，2027年，国家将适当提高城乡居民基础养老金和退休人员基本养老金，并向待遇较低的群体倾斜。",
+      "topic_evidence": "2027年，国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+      "approved": true,
+      "evidence": "2027年，国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+      "reason": "中央财办官员明确宣布2027年提高养老金并向低收入群体倾斜，属于具体民生政策。"
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml",
+      "original_title": "持续筑牢农业农村发展基础",
+      "original_summary": "刚刚闭幕的中央农村工作会议，全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神，分析当前“三农”工作面临的形势，对做好明年“三农”工作作出重要部署。",
+      "topic_evidence": "对做好明年“三农”工作作出重要部署",
+      "approved": true,
+      "evidence": "对做好明年“三农”工作作出重要部署",
+      "reason": "主事件是中央农村工作会议对明年三农工作作出政策部署，属于政策与监管。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-20/10751916.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751916.shtml",
+      "original_title": "重庆江龙高速建成通车 加密三峡库区高速路网",
+      "original_summary": "中新网重庆12月20日电 (张旭)据云阳县交通运输委员会消息，12月20日，重庆江龙高速建成通车，将于当天24时起向社会车辆开放通行。",
+      "topic_evidence": "重庆江龙高速建成通车",
+      "approved": true,
+      "evidence": "重庆江龙高速建成通车",
+      "reason": "主事件是重庆江龙高速建成通车并加密三峡库区路网，属于地方基础设施与产业。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-20/10751895.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751895.shtml",
+      "original_title": "中国云南与印尼巴厘生态农旅合作项目落成交接",
+      "original_summary": "中新网昆明12月19日电 (罗婕)云南省驻印度尼西亚(雅加达)商务代表处19日消息，“心联通 云南行”印度尼西亚巴厘省生态农旅合作(光伏照明与有机农业提升)项目于当日在巴厘省塔巴南县落成交接。",
+      "topic_evidence": "生态农旅合作(光伏照明与有机农业提升)项目于当日在巴厘省塔巴南县落成交接",
+      "approved": true,
+      "evidence": "生态农旅合作(光伏照明与有机农业提升)项目于当日在巴厘省塔巴南县落成交接",
+      "reason": "主事件是云南与印尼巴厘生态农旅合作项目落成交接，属于地方产业与对外合作项目。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-20/10751887.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751887.shtml",
+      "original_title": "“甜蜜”出海 浙江玉环2026年首批出口文旦运往加拿大",
+      "original_summary": "中新网台州12月20日电(周健 苏彬辉 吴铭)果香盈箱，扬帆出海。12月19日下午，浙江台州玉环市2026年首批出口文旦在玉环文旦花开共富工坊内集中装车。600箱经过精挑细选的优质文旦被有序搬上货运车辆，随即运往广东深圳，然后再次出口加拿大市场。",
+      "topic_evidence": "600箱经过精挑细选的优质文旦被有序搬上货运车辆，随即运往广东深圳，然后再次出口加拿大市场",
+      "approved": true,
+      "evidence": "600箱经过精挑细选的优质文旦被有序搬上货运车辆，随即运往广东深圳，然后再次出口加拿大市场",
+      "reason": "主事件是浙江玉环首批文旦出口加拿大，属于地方农业产业与外贸活动。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/12-20/10751920.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751920.shtml",
+      "original_title": "浙江645个艺术自习室，为普通人留一盏灯",
+      "original_summary": "中新网杭州12月20日电 夜幕低垂，西湖文化广场灯火渐次亮起。浙江省文化馆四楼琴房走廊里，错落的琴声此起彼伏——有初学者磕磕绊绊的练习曲，有行云流水的古典乐章，也有耳熟能详的流行旋律。自2024年3月开放以来，这里的“艺术自习室”越来越受欢迎，不仅盘活了场馆闲置资源，更成为城市公共文化服务的一张暖心名片。",
+      "topic_evidence": "浙江645个艺术自习室",
+      "approved": true,
+      "evidence": "浙江645个艺术自习室",
+      "reason": "主事件是浙江建设645个艺术自习室提供公共文化服务，属于社会民生议题。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/12-20/10751883.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751883.shtml",
+      "original_title": "专家团队赴会宁震区开展次生地质灾害应急调查",
+      "original_summary": "中新网兰州12月20日电 连日来，兰州大学地质科学与矿产资源学院师生团队联合甘肃省科学院地质自然灾害防治研究所科研人员组成13人野外工作专家团队，在甘肃白银市会宁县震中区域，开展次生地质灾害应急调查。",
+      "topic_evidence": "在甘肃白银市会宁县震中区域，开展次生地质灾害应急调查",
+      "approved": true,
+      "evidence": "在甘肃白银市会宁县震中区域，开展次生地质灾害应急调查",
+      "reason": "主事件是专家团队赴会宁震区开展次生地质灾害应急调查，属于社会应急与防灾。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/12-20/10751907.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751907.shtml",
+      "original_title": "中通快递全面自查自纠 暂停涉事网店国际业务",
+      "original_summary": "总台报道有反馈丨中通快递全面自查自纠 暂停涉事网店国际业务",
+      "topic_evidence": "中通快递全面自查自纠 暂停涉事网店国际业务",
+      "approved": true,
+      "evidence": "中通快递全面自查自纠 暂停涉事网店国际业务",
+      "reason": "主事件是中通快递针对媒体报道开展自查并暂停涉事网点国际业务，属于企业合规与社会治理。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/12-20/10751889.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751889.shtml",
+      "original_title": "价差最高10倍：揭开外卖“偷换主料”的三道障眼法",
+      "original_summary": "啄木鸟消费观察|价差最高10倍：揭开外卖“偷换主料”的三道障眼法",
+      "topic_evidence": "价差最高10倍：揭开外卖“偷换主料”的三道障眼法",
+      "approved": true,
+      "evidence": "价差最高10倍：揭开外卖“偷换主料”的三道障眼法",
+      "reason": "主事件是调查外卖商家偷换主料、价差高达十倍的消费欺诈问题，属于社会与法治。"
+    },
+    {
+      "id": "finance/markets-assets/https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+      "section": "财经理财",
+      "subsection": "市场与资产",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+      "original_title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+      "original_summary": "Hong Kong’s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the artificial intelligence trade falters and regulatory scrutiny intensifies.",
+      "topic_evidence": "Hong Kong’s biggest fundraising boom in years is losing steam",
+      "approved": true,
+      "evidence": "Hong Kong’s biggest fundraising boom in years is losing steam",
+      "reason": "主事件是香港IPO热潮降温并直接影响上市融资市场，属于市场与资产。"
+    },
+    {
+      "id": "opinion/tech-opinion/https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "original_title": "Don't pay Claude API rates",
+      "original_summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 590 # Comments: 277",
+      "topic_evidence": "Don't pay Claude API rates",
+      "approved": true,
+      "evidence": "Don't pay Claude API rates",
+      "reason": "主事件是一篇关于Claude API定价的评论文章，直接属于技术观点。"
+    },
+    {
+      "id": "opinion/tech-opinion/https://quin.fyi/posts/what-code-looks-like.html",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "original_title": "What code looks like when you're blind",
+      "original_summary": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 279 # Comments: 38",
+      "topic_evidence": "What code looks like when you're blind",
+      "approved": true,
+      "evidence": "What code looks like when you're blind",
+      "reason": "主事件是盲人视角下编程体验的技术评论文章，属于技术观点。"
+    },
+    {
+      "id": "opinion/tech-opinion/https://twitter.com/mark_k/status/2134189805395120497",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "original_title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "original_summary": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2204 # Comments: 760",
+      "topic_evidence": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "approved": true,
+      "evidence": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "reason": "主事件是针对Anthropic与科研自由的批评性观点，属于技术观点。"
+    },
+    {
+      "id": "opinion/business-society/https://news.ycombinator.com/item?id=50968901",
+      "section": "观点与社论",
+      "subsection": "商业与社会评论",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "original_title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "original_summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view. Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notifications with the name of the person and what service they requested from you. Once this person sends a request for a service, you no longer can contact them directly and need a premium subscription to do so. All this makes sense from their POV to prevent people from bypassing a premium subscription. However, I took the bait after I had received a number of requests in the last 1 week alone, some connections looked genuinely useful and lived in my area. The second I paid for the subscription, my requests list vanished. These weren't requests from people stagnant there for days or weeks, I subscribed in like 10 minutes of that notification. My requests list was empty and LinkedIn pretended nobody had sent me a request, even. At first, I gave them the benefit of doubt and thought it was a bug. So, I researched and found out that this is not just a bug, but a known sales tactic. Premium has many offerings, and if you don't opt in for their highest premium package (which I did) it won't show you the list. I tried downgrading/upgrading different plans and it didn't change my requests list at all. Finally someone on Reddit mentioned it's the same old dating site tactic - Pretend to show you blurred faces of users that don't exist to get you to upgrade. I was extremely pissed off, so I cancelled my subscription instantly as this was just fraud. What they told me, sold me was not what I got. I never got the list I was promised. So, I tried to open a support ticket. No response. I tried their chat support. It's AI and refuses to escalate to a real human member. I tried to seek a refund, it threw an error and asked me to call customer service. Finally called my credit card company and told them to start the chargeback process for fraud and shared evidence with them. Eventually LinkedIn support got back and after trying to upsell a couple more times, gave up and offered me a refund. LinkedIn never used to be this scummy, just sharing as a warning for anyone who might be considering getting the premium. Comments URL: https://news.ycombinator.com/item?id=50968901 Points: 540 # Comments: 98",
+      "topic_evidence": "LinkedIn is resorting to fraud to sell premium",
+      "approved": true,
+      "evidence": "LinkedIn is resorting to fraud to sell premium",
+      "reason": "主事件是Hacker News用户批评LinkedIn以欺诈式销售手法推销Premium，属于商业与社会评论。"
+    }
+  ],
+  "topic_approvals": [
+    [
+      "ai-tech",
+      "ai-products",
+      "https://openai.com/business/customer-stories/qodo"
+    ],
+    [
+      "ai-tech",
+      "ai-research-governance",
+      "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-20/10751887.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-20/10751895.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-20/10751916.shtml"
+    ],
+    [
+      "china",
+      "china-policy",
+      "https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml"
+    ],
+    [
+      "china",
+      "china-policy",
+      "https://www.chinanews.com.cn/sh/2026/12-20/10751914.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/12-20/10751883.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/12-20/10751889.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/12-20/10751907.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/12-20/10751920.shtml"
+    ],
+    [
+      "developer",
+      "infra-data",
+      "https://vercel.com/changelog/run-android-in-vercel-sandbox"
+    ],
+    [
+      "developer",
+      "infra-data",
+      "https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts"
+    ],
+    [
+      "developer",
+      "infra-data",
+      "https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules"
+    ],
+    [
+      "developer",
+      "languages-frameworks",
+      "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run"
+    ],
+    [
+      "developer",
+      "open-source-tools",
+      "https://simonwillison.net/2026/Dec/17/datasette-paper"
+    ],
+    [
+      "developer",
+      "open-source-tools",
+      "https://simonwillison.net/2026/Dec/18/search-open-data-portals"
+    ],
+    [
+      "finance",
+      "markets-assets",
+      "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting"
+    ],
+    [
+      "opinion",
+      "business-society",
+      "https://news.ycombinator.com/item?id=50968901"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "https://quin.fyi/posts/what-code-looks-like.html"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "https://twitter.com/mark_k/status/2134189805395120497"
+    ],
+    [
+      "science-tech",
+      "chips-hardware",
+      "https://www.sciencedaily.com/releases/2026/12/261217005658.htm"
+    ],
+    [
+      "science-tech",
+      "science-research",
+      "https://www.sciencedaily.com/releases/2026/12/261214215233.htm"
+    ],
+    [
+      "world",
+      "geopolitics",
+      "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "geopolitics",
+      "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "geopolitics",
+      "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation"
+    ]
+  ]
+}

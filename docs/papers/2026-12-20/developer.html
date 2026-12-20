@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 开发与编程 · 信息日报 2026-12-20</title>
+<meta name="description" content="面向个人阅读的可配置中文日报">
+<link rel="stylesheet" href="../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>第 20261220 期</span>
+        <span>AI 编纂 · 仅供阅读</span>
+      </div>
+      <h1 class="title">信息日报</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>2026年12月20日 星期日</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="../../en/papers/2026-12-20/developer.html">English</a>
+      <a href="developer.html" aria-current="page">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="本期版面">
+      <a href="../../index.html">总览</a>
+      <a href="ai-tech.html">01 AI 与大模型</a>
+      <a href="developer.html" aria-current="page">02 开发与编程</a>
+      <a href="science-tech.html">03 科技与科学</a>
+      <a href="startup-product.html">04 创业与产品</a>
+      <a href="world.html">05 国际事务</a>
+      <a href="china.html">06 中国观察</a>
+      <a href="finance.html">07 财经理财</a>
+      <a href="opinion.html">08 观点与社论</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 开发与编程</h2>
+      <span class="ed">10 条 / 3 个细分</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="开发与编程日报：Pyodide 轮子、Datasette 插件与 Vercel 平台更新">
+      <div class="lead-label">开发与编程日报：Pyodide 轮子、Datasette 插件与 Vercel 平台更新</div>
+      <p>本期涵盖 ijson-pyodide 3.6.0.post1 为 ijson 提供 Pyodide/WASM 轮子，Vercel Workflow SDK 可选 QuickJS 快照运行时以取消默认 25,000 事件上限；GitHub 说明如何添加自定义 CodeQL 查询，Datasette Advent 第17至19天介绍协作 Markdown、开放数据门户搜索与导入以及 datasette.io 的构建方式；Vercel 还更新 Observability Plus 缓存写入计法、Alerts 时间线与审计日志、Cron Jobs 迁移为 Schedules，并支持在 Sandbox 原生运行 Android 16。</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>语言与框架</h3>
+          <span>2 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="语言与框架：ijson-pyodide 3.6.0.post1 与 Workflow SDK 无限事件">
+          <div class="lead-label">语言与框架：ijson-pyodide 3.6.0.post1 与 Workflow SDK 无限事件</div>
+          <p>Simon Willison 发布 ijson-pyodide 3.6.0.post1，为 ijson 流式 JSON 解析器补充 Pyodide/WebAssembly 轮子，并展示 pyproject.toml 条件依赖写法。Vercel Workflow SDK 允许运行选用 QuickJS 快照运行时，以状态快照替代重放完整事件日志，使恢复不随日志增长变慢，并取消默认 25,000 事件上限。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/18/ijson-pyodide" target="_blank" rel="noopener">
+            <span class="at">ijson-pyodide 3.6.0.post1 发布：为 ijson 提供 Pyodide/WASM 轮子</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Simon Willison 发布 ijson-pyodide 3.6.0.post1，填补 ijson 在 PyPI 缺少 WebAssembly/Pyodide 轮子的空档，并给出 pyproject.toml 条件依赖写法。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run" target="_blank" rel="noopener">
+            <span class="at">Vercel Workflow SDK 支持每次运行无限事件，可选 QuickJS 快照运行时</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Workflow SDK 运行可选用 QuickJS 运行时，以状态快照替代重放完整事件日志；启用后恢复不随日志增长变慢，Vercel 默认 25,000 事件上限不再适用。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>开源与工具</h3>
+          <span>4 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="开源与工具：自定义 CodeQL 查询与 Datasette Advent 第17至19天">
+          <div class="lead-label">开源与工具：自定义 CodeQL 查询与 Datasette Advent 第17至19天</div>
+          <p>GitHub 博客说明如何在 Code Scanning 高级设置中添加自定义 CodeQL 查询。Datasette Advent 第17至19天分别介绍 Datasette Paper 协作式 Markdown 文档插件、两个用于搜索 Socrata 开放数据门户并导入 CSV/TSV/JSON URL 的插件，以及 datasette.io 与降临节日历如何构建在 Datasette 上，并涉及用 MacWhisper 和 Claude Code 构建视频文字稿页面。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning" target="_blank" rel="noopener">
+            <span class="at">GitHub 介绍如何在 Code Scanning 中添加自定义 CodeQL 查询</span>
+            <span class="by">GitHub 博客</span>
+            <p class="as">GitHub 博客说明如何在高级设置中配置选项并加入自定义 CodeQL 查询，用于代码扫描；文章提供配置步骤，面向需要扩展代码安全检查的开发者。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/19/datasette-io" target="_blank" rel="noopener">
+            <span class="at">Datasette Advent 第19天：datasette.io 与降临节日历如何构建在 Datasette 上</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">文章介绍 datasette.io 如何运行在 Datasette 之上，新的降临节日历如何工作，以及视频文字稿页面如何用 MacWhisper 和 Claude Code 构建。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/18/search-open-data-portals" target="_blank" rel="noopener">
+            <span class="at">Datasette Advent 第18天：搜索开放数据门户并导入数据</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">第18天 Advent 推出两个 Datasette 插件：一个提供粘贴 CSV、TSV、JSON URL 导入表格的界面，另一个搜索 Socrata 政府开放数据门户并预填导入界面。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/17/datasette-paper" target="_blank" rel="noopener">
+            <span class="at">Datasette Advent 第17天：Datasette Paper 协作式 Markdown 文档插件</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette Advent 第17天由 Alex Garcia 演示 Datasette Paper 插件，支持在 Datasette 内协作编辑 Markdown 文档，并可多人同时编辑。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>基础设施与数据</h3>
+          <span>4 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="基础设施与数据：Vercel 计费、警报、计划任务与 Android Sandbox 更新">
+          <div class="lead-label">基础设施与数据：Vercel 计费、警报、计划任务与 Android Sandbox 更新</div>
+          <p>Vercel Observability Plus 不再把 ISR 或图片优化缓存写入计为 CDN Requests，ISR 缓存写入单独显示为 ISR Writes。Vercel Alerts 增加时间线与审计日志，时间线显示问题开始、检测和警报发布时间，以及 Vercel Agent 调查完成时间。Cron Jobs 将迁移为 Schedules，支持时区、预览或自定义环境测试、独立运行历史、暂停、按需运行及通过 SDK、CLI 或 API 创建。Vercel Sandbox 可通过 Vercel Labs 公共镜像在 iad1 的 arm64 沙箱原生运行 Android 16，并将屏幕串流到浏览器，包含 adb。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests" target="_blank" rel="noopener">
+            <span class="at">Vercel Observability Plus 不再将缓存写入计为 CDN 请求</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">为与 CDN 计费对齐，Observability Plus 不再把 ISR 或图片优化缓存写入计为 CDN Requests；ISR 缓存写入将单独显示为 ISR Writes。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts" target="_blank" rel="noopener">
+            <span class="at">Vercel Alerts 增加时间线与审计日志</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Alerts 现在为每个警报提供时间线，可查看问题开始时间、检测耗时和警报发布时间；若由 Vercel Agent 调查，还能看到调查完成时间。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-cron-jobs-will-migrate-to-schedules" target="_blank" rel="noopener">
+            <span class="at">Vercel Cron Jobs 将迁移为 Schedules</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Cron Jobs 将变为 Schedules：任务可设时区，可在预览或自定义环境测试后部署，并有独立运行历史，支持暂停、按需运行及通过 SDK、CLI 或 API 创建。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/run-android-in-vercel-sandbox" target="_blank" rel="noopener">
+            <span class="at">Vercel Sandbox 可直接运行 Android 16</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Sandbox 可用 Vercel Labs 公共镜像运行 Android 16，原生运行于 iad1 的 arm64 沙箱而无需模拟器；镜像通过 screen-relay 串流屏幕到浏览器，并包含 adb。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← 返回总览</a>
+      <a href="../../archive.html">往期 →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
