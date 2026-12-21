@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 开发与编程 · 信息日报 2026-12-21</title>
+<meta name="description" content="面向个人阅读的可配置中文日报">
+<link rel="stylesheet" href="../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>第 20261221 期</span>
+        <span>AI 编纂 · 仅供阅读</span>
+      </div>
+      <h1 class="title">信息日报</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>2026年12月21日 星期一</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="../../en/papers/2026-12-21/developer.html">English</a>
+      <a href="developer.html" aria-current="page">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="本期版面">
+      <a href="../../index.html">总览</a>
+      <a href="ai-tech.html">01 AI 与大模型</a>
+      <a href="developer.html" aria-current="page">02 开发与编程</a>
+      <a href="science-tech.html">03 科技与科学</a>
+      <a href="startup-product.html">04 创业与产品</a>
+      <a href="world.html">05 国际事务</a>
+      <a href="china.html">06 中国观察</a>
+      <a href="finance.html">07 财经理财</a>
+      <a href="opinion.html">08 观点与社论</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 开发与编程</h2>
+      <span class="ed">5 条 / 3 个细分</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="开发与编程：Pyodide 打包、Datasette 工具链与 CodeQL 自定义查询">
+      <div class="lead-label">开发与编程：Pyodide 打包、Datasette 工具链与 CodeQL 自定义查询</div>
+      <p>本期收录 ijson-pyodide 3.6.0.post1 临时 WebAssembly wheel；Datasette Lite 发布 Web Component 与 npm 包，datasette.io 与 Advent 日历的构建方式得到介绍，Datasette 新增链接导入和开放数据门户搜索插件；GitHub Code Scanning 支持添加自定义 CodeQL 查询。</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>语言与框架</h3>
+          <span>1 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="ijson-pyodide 3.6.0.post1 为 Pyodide 提供临时 WebAssembly wheel">
+          <div class="lead-label">ijson-pyodide 3.6.0.post1 为 Pyodide 提供临时 WebAssembly wheel</div>
+          <p>作者发布 ijson-pyodide 3.6.0.post1，为尚无 WebAssembly/Pyodide wheel 的 ijson 流式 JSON 解析库提供临时包，并给出在 pyproject.toml 中配置平台条件依赖的示例。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/18/ijson-pyodide" target="_blank" rel="noopener">
+            <span class="at">ijson-pyodide 3.6.0.post1 发布：为 Pyodide 提供临时 WebAssembly wheel</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">作者发布 ijson-pyodide 3.6.0.post1，为尚无 WebAssembly/Pyodide wheel 的 ijson 流式 JSON 解析库提供临时包，并给出 pyproject.toml 平台条件依赖示例。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>开源与工具</h3>
+          <span>3 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Datasette Lite 组件化、datasette.io 架构与自定义 CodeQL 查询">
+          <div class="lead-label">Datasette Lite 组件化、datasette.io 架构与自定义 CodeQL 查询</div>
+          <p>Datasette Lite 发布 datasette-lite npm 包与 Web Component，简化在自有网站自托管；文章介绍 datasette.io 和新版 Advent 日历如何构建在 Datasette 之上，以及视频文字稿页面使用 MacWhisper 和 Claude Code 的方式；GitHub Code Scanning 支持在高级设置中添加自定义 CodeQL 查询。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component" target="_blank" rel="noopener">
+            <span class="at">Datasette Lite 发布 Web Component 与 npm 包</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette Lite 可借助 Pyodide 和 WebAssembly 在浏览器中运行 Datasette；作者发布 datasette-lite npm 包，简化在自有网站自托管该 Web Component 的流程。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/19/datasette-io" target="_blank" rel="noopener">
+            <span class="at">datasette.io 与 Advent 日历如何构建在 Datasette 上</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">文章介绍 datasette.io 如何运行在 Datasette 之上、新版 Advent 日历的实现方式，以及视频文字稿页面如何用 MacWhisper 和 Claude Code 构建。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning" target="_blank" rel="noopener">
+            <span class="at">GitHub Code Scanning 支持添加自定义 CodeQL 查询</span>
+            <span class="by">GitHub 博客</span>
+            <p class="as">GitHub 博客介绍如何在高级设置中配置选项，并向 Code Scanning 添加自定义 CodeQL 查询，以进行项目特定的代码安全扫描。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>基础设施与数据</h3>
+          <span>1 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Datasette 新增链接导入与开放数据门户搜索插件">
+          <div class="lead-label">Datasette 新增链接导入与开放数据门户搜索插件</div>
+          <p>Datasette 推出两个插件：datasette-import-from-url 提供粘贴 CSV、TSV、JSON 链接并导入表格的界面；datasette-open-data-search 可搜索 Socrata 开放数据门户并预填导入链接。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/18/search-open-data-portals" target="_blank" rel="noopener">
+            <span class="at">Datasette 新增插件：搜索开放数据门户并导入数据</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette 推出两个插件：datasette-import-from-url 提供粘贴 CSV、TSV、JSON 链接并导入表格的界面；datasette-open-data-search 可搜索 Socrata 开放数据门户并预填导入链接。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← 返回总览</a>
+      <a href="../../archive.html">往期 →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
