@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 开发与编程 · 信息日报 2026-12-23</title>
+<meta name="description" content="面向个人阅读的可配置中文日报">
+<link rel="stylesheet" href="../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>第 20261223 期</span>
+        <span>AI 编纂 · 仅供阅读</span>
+      </div>
+      <h1 class="title">信息日报</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>2026年12月23日 星期三</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="../../en/papers/2026-12-23/developer.html">English</a>
+      <a href="developer.html" aria-current="page">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="本期版面">
+      <a href="../../index.html">总览</a>
+      <a href="ai-tech.html">01 AI 与大模型</a>
+      <a href="developer.html" aria-current="page">02 开发与编程</a>
+      <a href="science-tech.html">03 科技与科学</a>
+      <a href="startup-product.html">04 创业与产品</a>
+      <a href="world.html">05 国际事务</a>
+      <a href="china.html">06 中国观察</a>
+      <a href="finance.html">07 财经理财</a>
+      <a href="opinion.html">08 观点与社论</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 开发与编程</h2>
+      <span class="ed">10 条 / 3 个细分</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="开发与编程：安全修复、性能优化与云端实践">
+      <div class="lead-label">开发与编程：安全修复、性能优化与云端实践</div>
+      <p>本期开发与编程内容涵盖多项工具更新与工程实践：asgi-gzip 0.4 跟进 Starlette 的 gzip 压缩实现，safehttpx 讨论用户提供 URL 的 SSRF 风险与安全获取；datasette-export-database 0.3a3 修复恶意文件名可能触发的代码执行漏洞，Vercel CLI 新增 httpstat 延迟排查，Git 2.98 提升大型仓库推送与 alternates 性能，Datasette Files 增加文件存储管理；基础设施方面，Vercel Sandbox 删除改为等待会话关闭，Meta 加速向后量子密码学迁移，Datasette 用 OpenTelemetry 追踪并索引修复慢 SQL，Vercel CI 任务可通过 OIDC 访问 AWS、Google Cloud 和 Azure。</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>语言与框架</h3>
+          <span>2 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="ASGI 压缩更新与用户 URL 安全获取">
+          <div class="lead-label">ASGI 压缩更新与用户 URL 安全获取</div>
+          <p>asgi-gzip 0.4 跟进 Starlette 最新 gzip 压缩实现，包括在线程中处理大响应压缩任务，但 Pyodide 因平台限制除外。safehttpx 研究讨论 Web 应用发起用户指定 HTTP 请求时的 SSRF 风险，以及安全获取并流式传输这类 URL 的方法。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/22/asgi-gzip" target="_blank" rel="noopener">
+            <span class="at">asgi-gzip 0.4 跟进 Starlette 压缩实现</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">asgi-gzip 0.4 跟进 Starlette 最新 gzip 压缩实现，包括在线程中处理大响应压缩任务；Pyodide 因平台限制除外。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/21/safehttpx-evaluation" target="_blank" rel="noopener">
+            <span class="at">safehttpx：安全获取并流式传输用户提供的 URL</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">safehttpx 研究讨论在 Web 应用内发起用户指定 HTTP 请求时的 SSRF 风险，以及安全获取和流式传输这类 URL 的方法。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>开源与工具</h3>
+          <span>4 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Datasette 安全修复、Git 2.98 与 Vercel 延迟排查">
+          <div class="lead-label">Datasette 安全修复、Git 2.98 与 Vercel 延迟排查</div>
+          <p>datasette-export-database 0.3a3 修复恶意文件名可能导致代码执行的安全漏洞，该问题由 Claude Opus 5.6 在插件集成到另一项目时发现。Vercel CLI 69.5.0 起可在已链接项目运行 httpstat 查看部署响应耗时，缺少独立工具时回退到 curl，并输出 DNS、连接、TLS、首字节等阶段耗时。Git 2.98 加快向大型仓库推送并改善通过 alternates 共享对象仓库的性能，同时为 Git 3.0 做准备。Datasette Files 插件增加文件存储与管理，文件可存入 BLOB 表、文件系统或对象存储，并可附加到现有行或按上传文件建表。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/22/datasette-export-database" target="_blank" rel="noopener">
+            <span class="at">datasette-export-database 0.3a3 修复恶意文件名导致的代码执行漏洞</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">datasette-export-database 0.3a3 修复安全漏洞：导出带恶意文件名的数据库可能触发代码执行。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat" target="_blank" rel="noopener">
+            <span class="at">Vercel CLI 新增 httpstat 命令排查请求延迟</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel CLI 69.5.0 起可在已链接项目用 httpstat 查看部署响应耗时；未安装独立工具时改用 curl，输出 DNS、连接、TLS、首字节等阶段耗时。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://blog.github.com/open-source/git/highlights-from-git-2-98" target="_blank" rel="noopener">
+            <span class="at">Git 2.98 提升大型仓库推送与 alternates 性能</span>
+            <span class="by">GitHub 博客</span>
+            <p class="as">Git 2.98 加快向大型仓库推送，并改善通过 alternates 共享对象仓库的性能；项目同时为 Git 3.0 做准备。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/21/datasette-files" target="_blank" rel="noopener">
+            <span class="at">Datasette Files 插件为 Datasette 增加文件存储管理</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">datasette-files 插件为 Datasette 增加文件存储与管理：文件可存入 BLOB 表、文件系统或对象存储，并可附加到现有行或按上传文件建表。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>基础设施与数据</h3>
+          <span>4 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="沙箱关闭等待、后量子迁移与 OIDC 云访问">
+          <div class="lead-label">沙箱关闭等待、后量子迁移与 OIDC 云访问</div>
+          <p>Vercel Sandbox 删除请求现等待当前会话停止并释放资源，成功后可立即重新挂载 Vercel Drive，避免会话仍在关闭时出现 409 drive_attached。Meta 表示正加速从纯经典公钥密码迁移到经审核的后量子保护，并提到近期 AI 辅助密码分析对现有加密标准安全余量取得进展。Alex Garcia 在 Datasette Advent 视频中用 OpenTelemetry 追踪基于 700 万条航班数据的仪表盘慢 SQL 查询，并通过添加索引修复。Vercel CI 任务可用短期 OIDC 令牌访问 AWS、Google Cloud 和 Azure，无需保存云访问密钥，凭据会写入各云 SDK 与 CLI 的默认位置。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown" target="_blank" rel="noopener">
+            <span class="at">Vercel Sandbox 删除操作改为等待会话关闭</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Sandbox 删除请求现等待当前会话停止并释放资源，成功后可立即重新挂载 Vercel Drive，避免因会话仍在关闭而出现 409 drive_attached。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography" target="_blank" rel="noopener">
+            <span class="at">Meta 加速向后量子密码学迁移</span>
+            <span class="by">Meta 工程</span>
+            <p class="as">Meta 表示正加速从纯经典公钥密码迁移到经审核的后量子保护，并提到近期 AI 辅助密码分析对现有加密标准安全余量取得进展。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces" target="_blank" rel="noopener">
+            <span class="at">Datasette 用 OpenTelemetry 追踪慢 SQL 并以索引修复</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">在 Datasette Advent 视频中，Alex Garcia 用 OpenTelemetry 追踪一个基于 700 万条航班数据的仪表盘慢 SQL 查询，并通过添加索引修复。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc" target="_blank" rel="noopener">
+            <span class="at">Vercel CI 任务可通过 OIDC 访问 AWS、谷歌云和 Azure</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel CI 任务可用短期 OIDC 令牌访问 AWS、Google Cloud 和 Azure，无需保存云访问密钥；凭据写入各云 SDK 与 CLI 默认位置。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← 返回总览</a>
+      <a href="../../archive.html">往期 →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>

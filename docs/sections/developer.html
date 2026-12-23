@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 开发与编程 · 信息日报 2026-12-22</title>
+<title>02 开发与编程 · 信息日报 2026-12-23</title>
 <meta name="description" content="面向个人阅读的可配置中文日报">
 <link rel="stylesheet" href="../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>第 20261222 期</span>
+        <span>第 20261223 期</span>
         <span>AI 编纂 · 仅供阅读</span>
       </div>
       <h1 class="title">信息日报</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>2026年12月22日 星期二</span></div>
+      <div class="dateline"><span>2026年12月23日 星期三</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,30 +40,36 @@
 
     <header class="pagehead category-head">
       <h2>02 开发与编程</h2>
-      <span class="ed">9 条 / 3 个细分</span>
+      <span class="ed">10 条 / 3 个细分</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="开发与编程：Vercel 扩展调度与可观测性，Git 2.98 与后量子密码迁移推进">
-      <div class="lead-label">开发与编程：Vercel 扩展调度与可观测性，Git 2.98 与后量子密码迁移推进</div>
-      <p>本期聚焦开发工具链和基础设施更新。Vercel 为 Schedules 推出 Python 公开测试版并支持容器运行时，为 CLI 增加 httpstat 延迟诊断，让 CI 任务通过短期 OIDC 令牌访问 AWS、Google Cloud 和 Azure，并为 Chat SDK 增加可选 OpenTelemetry 追踪与指标。开源方面，Datasette Lite 以 npm 包和 Web Component 形式简化自托管，Git 2.98 提升大仓库推送和 alternates 性能，Earendil 发布开源智能体操作系统 Pi Roam。Meta 则因近期 AI 辅助密码分析进展而加速向后量子密码迁移。</p>
+    <section class="briefing-panel category-briefing" aria-label="开发与编程：安全修复、性能优化与云端实践">
+      <div class="lead-label">开发与编程：安全修复、性能优化与云端实践</div>
+      <p>本期开发与编程内容涵盖多项工具更新与工程实践：asgi-gzip 0.4 跟进 Starlette 的 gzip 压缩实现，safehttpx 讨论用户提供 URL 的 SSRF 风险与安全获取；datasette-export-database 0.3a3 修复恶意文件名可能触发的代码执行漏洞，Vercel CLI 新增 httpstat 延迟排查，Git 2.98 提升大型仓库推送与 alternates 性能，Datasette Files 增加文件存储管理；基础设施方面，Vercel Sandbox 删除改为等待会话关闭，Meta 加速向后量子密码学迁移，Datasette 用 OpenTelemetry 追踪并索引修复慢 SQL，Vercel CI 任务可通过 OIDC 访问 AWS、Google Cloud 和 Azure。</p>
     </section>
 
     <div class="subsection-stack">
       <section class="subsection-block" id="languages-frameworks">
         <header class="subsection-head">
           <h3>语言与框架</h3>
-          <span>1 条</span>
+          <span>2 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="语言与框架：Vercel Schedules Python SDK 进入公开测试版">
-          <div class="lead-label">语言与框架：Vercel Schedules Python SDK 进入公开测试版</div>
-          <p>Vercel 发布 Schedules SDK 的 Python 公开测试版，支持随代码部署并直接运行 Python 函数的静态调度，以及运行时创建、面向 Vercel Queues 主题的动态调度。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="ASGI 压缩更新与用户 URL 安全获取">
+          <div class="lead-label">ASGI 压缩更新与用户 URL 安全获取</div>
+          <p>asgi-gzip 0.4 跟进 Starlette 最新 gzip 压缩实现，包括在线程中处理大响应压缩任务，但 Pyodide 因平台限制除外。safehttpx 研究讨论 Web 应用发起用户指定 HTTP 请求时的 SSRF 风险，以及安全获取并流式传输这类 URL 的方法。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/changelog/vercel-schedules-sdk-is-now-available-in-python" target="_blank" rel="noopener">
-            <span class="at">Vercel Schedules SDK 推出 Python 公开测试版</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel 宣布 Schedules SDK 的 Python 版本进入公开测试，支持静态和动态调度。静态调度随代码部署，可直接运行 Python 函数；动态调度在运行时创建，目标是 Vercel Queues 主题。</p>
+          <a class="art" href="https://simonwillison.net/2026/Dec/22/asgi-gzip" target="_blank" rel="noopener">
+            <span class="at">asgi-gzip 0.4 跟进 Starlette 压缩实现</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">asgi-gzip 0.4 跟进 Starlette 最新 gzip 压缩实现，包括在线程中处理大响应压缩任务；Pyodide 因平台限制除外。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/21/safehttpx-evaluation" target="_blank" rel="noopener">
+            <span class="at">safehttpx：安全获取并流式传输用户提供的 URL</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">safehttpx 研究讨论在 Web 应用内发起用户指定 HTTP 请求时的 SSRF 风险，以及安全获取和流式传输这类 URL 的方法。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -73,34 +79,34 @@
           <h3>开源与工具</h3>
           <span>4 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="开源与工具：Vercel httpstat、Datasette Lite 组件、Git 2.98 与 Pi Roam">
-          <div class="lead-label">开源与工具：Vercel httpstat、Datasette Lite 组件、Git 2.98 与 Pi Roam</div>
-          <p>Vercel CLI 69.5.0 起新增 httpstat 命令检查部署延迟，未安装独立 httpstat 时自动回退到 curl，并输出 DNS、连接、TLS 和首字节等阶段耗时。Datasette Lite 通过新的 datasette-lite npm 包以 Web Component 形式简化自托管，使其借助 Pyodide 和 WebAssembly 在浏览器中运行。Git 2.98 加快向大型仓库推送并改善通过 alternates 共享对象的仓库性能。Earendil 在获得 2500 万美元种子轮融资后发布开源智能体操作系统 Pi Roam。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Datasette 安全修复、Git 2.98 与 Vercel 延迟排查">
+          <div class="lead-label">Datasette 安全修复、Git 2.98 与 Vercel 延迟排查</div>
+          <p>datasette-export-database 0.3a3 修复恶意文件名可能导致代码执行的安全漏洞，该问题由 Claude Opus 5.6 在插件集成到另一项目时发现。Vercel CLI 69.5.0 起可在已链接项目运行 httpstat 查看部署响应耗时，缺少独立工具时回退到 curl，并输出 DNS、连接、TLS、首字节等阶段耗时。Git 2.98 加快向大型仓库推送并改善通过 alternates 共享对象仓库的性能，同时为 Git 3.0 做准备。Datasette Files 插件增加文件存储与管理，文件可存入 BLOB 表、文件系统或对象存储，并可附加到现有行或按上传文件建表。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat" target="_blank" rel="noopener">
-            <span class="at">Vercel CLI 新增 httpstat 延迟诊断功能</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel CLI 69.5.0 起可在已关联项目中用 httpstat 检查部署响应速度；未安装独立 httpstat 时 CLI 自动改用 curl，输出 HTTP 状态码和 DNS、连接、TLS、首字节等阶段耗时。</p>
+          <a class="art" href="https://simonwillison.net/2026/Dec/22/datasette-export-database" target="_blank" rel="noopener">
+            <span class="at">datasette-export-database 0.3a3 修复恶意文件名导致的代码执行漏洞</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">datasette-export-database 0.3a3 修复安全漏洞：导出带恶意文件名的数据库可能触发代码执行。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component" target="_blank" rel="noopener">
-            <span class="at">Datasette Lite 发布 Web Component 与 npm 包</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">Datasette Lite 现在可通过新发布的 datasette-lite npm 包以 Web Component 形式自托管，让 Datasette 完全在浏览器中借助 Pyodide 和 WebAssembly 运行。此前自托管流程缺乏文档且较为复杂。</p>
+          <a class="art" href="https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat" target="_blank" rel="noopener">
+            <span class="at">Vercel CLI 新增 httpstat 命令排查请求延迟</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel CLI 69.5.0 起可在已链接项目用 httpstat 查看部署响应耗时；未安装独立工具时改用 curl，输出 DNS、连接、TLS、首字节等阶段耗时。</p>
             <span class="more">阅读全文 →</span>
           </a>
           <a class="art" href="https://blog.github.com/open-source/git/highlights-from-git-2-98" target="_blank" rel="noopener">
-            <span class="at">Git 2.98 发布：提升大仓库推送与 alternates 性能</span>
+            <span class="at">Git 2.98 提升大型仓库推送与 alternates 性能</span>
             <span class="by">GitHub 博客</span>
-            <p class="as">Git 2.98 加快向大型仓库推送的速度，并改善通过 alternates 共享对象的仓库性能；项目也在为 Git 3.0 做准备。</p>
+            <p class="as">Git 2.98 加快向大型仓库推送，并改善通过 alternates 共享对象仓库的性能；项目同时为 Git 3.0 做准备。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system" target="_blank" rel="noopener">
-            <span class="at">Earendil 发布开源智能体操作系统 Pi Roam</span>
-            <span class="by">TechCrunch AI</span>
-            <p class="as">开发编码工具 Pi 的 Earendil 获得 2500 万美元种子轮融资，并推出开源智能体操作系统 Pi Roam。</p>
+          <a class="art" href="https://simonwillison.net/2026/Dec/21/datasette-files" target="_blank" rel="noopener">
+            <span class="at">Datasette Files 插件为 Datasette 增加文件存储管理</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">datasette-files 插件为 Datasette 增加文件存储与管理：文件可存入 BLOB 表、文件系统或对象存储，并可附加到现有行或按上传文件建表。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -110,34 +116,34 @@
           <h3>基础设施与数据</h3>
           <span>4 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="基础设施与数据：Meta 推进后量子迁移，Vercel 增强 CI 与调度能力">
-          <div class="lead-label">基础设施与数据：Meta 推进后量子迁移，Vercel 增强 CI 与调度能力</div>
-          <p>Meta 表示，近期 AI 辅助密码分析在现有加密标准的安全裕度上取得进展，因此加速从纯经典公钥密码向经过审查的后量子保护过渡。Vercel CI 任务可通过短期 OIDC 令牌访问 AWS、Google Cloud 和 Azure，并以 ci:oidc:aws、ci:oidc:gcp 或 ci:oidc:azure 标签启用，无需存储长期云访问密钥。Chat SDK 增加可选的 OpenTelemetry 追踪和指标，覆盖 webhook、事件处理、锁、去重和发出帖子等环节。Vercel Schedules 现可在容器中直接运行任意语言的脚本和二进制程序，通过 vercel.json 指定 Dockerfile、命令和 cron 表达式。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="沙箱关闭等待、后量子迁移与 OIDC 云访问">
+          <div class="lead-label">沙箱关闭等待、后量子迁移与 OIDC 云访问</div>
+          <p>Vercel Sandbox 删除请求现等待当前会话停止并释放资源，成功后可立即重新挂载 Vercel Drive，避免会话仍在关闭时出现 409 drive_attached。Meta 表示正加速从纯经典公钥密码迁移到经审核的后量子保护，并提到近期 AI 辅助密码分析对现有加密标准安全余量取得进展。Alex Garcia 在 Datasette Advent 视频中用 OpenTelemetry 追踪基于 700 万条航班数据的仪表盘慢 SQL 查询，并通过添加索引修复。Vercel CI 任务可用短期 OIDC 令牌访问 AWS、Google Cloud 和 Azure，无需保存云访问密钥，凭据会写入各云 SDK 与 CLI 的默认位置。</p>
         </section>
 
         <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown" target="_blank" rel="noopener">
+            <span class="at">Vercel Sandbox 删除操作改为等待会话关闭</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Sandbox 删除请求现等待当前会话停止并释放资源，成功后可立即重新挂载 Vercel Drive，避免因会话仍在关闭而出现 409 drive_attached。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
           <a class="art" href="https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography" target="_blank" rel="noopener">
-            <span class="at">Meta 加速向后量子密码迁移</span>
+            <span class="at">Meta 加速向后量子密码学迁移</span>
             <span class="by">Meta 工程</span>
-            <p class="as">Meta 表示，近期 AI 辅助密码分析在现有加密标准的安全裕度上取得进展，因此加速从纯经典公钥密码向经过审查的后量子保护过渡，以确保系统和用户的长期安全。</p>
+            <p class="as">Meta 表示正加速从纯经典公钥密码迁移到经审核的后量子保护，并提到近期 AI 辅助密码分析对现有加密标准安全余量取得进展。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces" target="_blank" rel="noopener">
+            <span class="at">Datasette 用 OpenTelemetry 追踪慢 SQL 并以索引修复</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">在 Datasette Advent 视频中，Alex Garcia 用 OpenTelemetry 追踪一个基于 700 万条航班数据的仪表盘慢 SQL 查询，并通过添加索引修复。</p>
             <span class="more">阅读全文 →</span>
           </a>
           <a class="art" href="https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc" target="_blank" rel="noopener">
-            <span class="at">Vercel CI 支持用 OIDC 访问 AWS、GCP 和 Azure</span>
+            <span class="at">Vercel CI 任务可通过 OIDC 访问 AWS、谷歌云和 Azure</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Vercel CI 任务现在可用短期 OIDC 令牌访问 AWS、Google Cloud 和 Azure，无需再把云访问密钥存为 CI 密钥。给任务打上 ci:oidc:aws、ci:oidc:gcp 或 ci:oidc:azure 标签即可。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/chat-sdk-opentelemetry" target="_blank" rel="noopener">
-            <span class="at">Chat SDK 新增 OpenTelemetry 支持</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Chat SDK 现已支持可选的 OpenTelemetry 追踪和指标，用于排查机器人响应缓慢和处理程序失败。Span 覆盖 webhook 处理、事件处理、锁、去重和发出帖子等环节。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime" target="_blank" rel="noopener">
-            <span class="at">Vercel Schedules 支持容器运行时</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Schedules 现可直接在容器中运行命令，可调度任意语言编写的脚本和二进制程序，而无需搭建 HTTP 服务器。在 vercel.json 中指定 Dockerfile 路径、运行命令和 cron 表达式即可。</p>
+            <p class="as">Vercel CI 任务可用短期 OIDC 令牌访问 AWS、Google Cloud 和 Azure，无需保存云访问密钥；凭据写入各云 SDK 与 CLI 默认位置。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>

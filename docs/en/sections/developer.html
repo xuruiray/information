@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 Development &amp; Programming · Information Daily 2026-12-22</title>
+<title>02 Development &amp; Programming · Information Daily 2026-12-23</title>
 <meta name="description" content="A configurable personal daily newspaper for focused reading">
 <link rel="stylesheet" href="../../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>Issue 20261222</span>
+        <span>Issue 20261223</span>
         <span>AI edited · For reading only</span>
       </div>
       <h1 class="title">Information Daily</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>December 22, 2026 · Tuesday</span></div>
+      <div class="dateline"><span>December 23, 2026 · Wednesday</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,30 +40,36 @@
 
     <header class="pagehead category-head">
       <h2>02 Development &amp; Programming</h2>
-      <span class="ed">9 articles / 3 subsections</span>
+      <span class="ed">10 articles / 3 subsections</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="Developer Briefing: Vercel Expands Scheduling and Observability, Git 2.98 and Post-Quantum Migration Advance">
-      <div class="lead-label">Developer Briefing: Vercel Expands Scheduling and Observability, Git 2.98 and Post-Quantum Migration Advance</div>
-      <p>This briefing covers developer tooling and infrastructure updates. Vercel launched a public beta Python SDK for Schedules and added Container Runtime support, introduced an httpstat latency diagnostic in its CLI, enabled short-lived OIDC access to AWS, Google Cloud, and Azure for CI tasks, and added opt-in OpenTelemetry traces and metrics to Chat SDK. In open source, Datasette Lite simplified self-hosting through an npm package and Web Component, Git 2.98 improved large-repository pushes and alternates performance, and Earendil released the open source agentic operating system Pi Roam. Meta is accelerating its migration to post-quantum cryptography, citing recent AI-assisted cryptanalysis progress.</p>
+    <section class="briefing-panel category-briefing" aria-label="Developer &amp; Programming: Security Fixes, Performance Work, and Cloud Practices">
+      <div class="lead-label">Developer &amp; Programming: Security Fixes, Performance Work, and Cloud Practices</div>
+      <p>This developer and programming roundup covers tool updates and engineering practices: asgi-gzip 0.4 catches up with Starlette&#39;s gzip implementation, while safehttpx examines SSRF risks and safe fetching of user-provided URLs; datasette-export-database 0.3a3 fixes a malicious-filename code-execution bug, Vercel CLI adds httpstat latency debugging, Git 2.98 improves pushes into large repositories and alternates performance, and Datasette Files adds file storage management; on infrastructure, Vercel Sandbox deletion now waits for session shutdown, Meta accelerates its post-quantum cryptography migration, Datasette uses OpenTelemetry traces and indexes to fix slow SQL, and Vercel CI tasks can access AWS, Google Cloud and Azure with OIDC.</p>
     </section>
 
     <div class="subsection-stack">
       <section class="subsection-block" id="languages-frameworks">
         <header class="subsection-head">
           <h3>Languages &amp; Frameworks</h3>
-          <span>1 articles</span>
+          <span>2 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Languages and Frameworks: Vercel Schedules Python SDK Enters Public Beta">
-          <div class="lead-label">Languages and Frameworks: Vercel Schedules Python SDK Enters Public Beta</div>
-          <p>Vercel released a public beta Python SDK for Schedules, supporting static schedules deployed with code that run Python functions directly, as well as runtime-created dynamic schedules targeting Vercel Queues topics.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="ASGI Gzip Update and Safe Fetching of User URLs">
+          <div class="lead-label">ASGI Gzip Update and Safe Fetching of User URLs</div>
+          <p>asgi-gzip 0.4 catches up with Starlette&#39;s latest gzip implementation, including running compression tasks for large responses in a thread, except on Pyodide because the platform lacks the required support. safehttpx research examines server-side request forgery risks when a web application makes user-initiated HTTP requests and discusses methods for safely fetching and streaming user-provided URLs.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/changelog/vercel-schedules-sdk-is-now-available-in-python" target="_blank" rel="noopener">
-            <span class="at">Vercel Schedules SDK is now available in Python</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel released a public beta Python SDK for Schedules, supporting static schedules that deploy with code and run Python functions directly, and dynamic schedules created at runtime that target Vercel Queues topics.</p>
+          <a class="art" href="https://simonwillison.net/2026/Dec/22/asgi-gzip" target="_blank" rel="noopener">
+            <span class="at">asgi-gzip 0.4</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">asgi-gzip 0.4 catches up with Starlette&#39;s latest gzip implementation, including running compression tasks for large responses in a thread, except on Pyodide because the platform lacks the required support.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/21/safehttpx-evaluation" target="_blank" rel="noopener">
+            <span class="at">Fetching and streaming user-provided URLs with safehttpx</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">safehttpx research examines server-side request forgery risks when a web application makes user-initiated HTTP requests, and discusses methods for safely fetching and streaming user-provided URLs.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -73,22 +79,22 @@
           <h3>Open Source &amp; Tools</h3>
           <span>4 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Open Source and Tools: Vercel httpstat, Datasette Lite Component, Git 2.98, and Pi Roam">
-          <div class="lead-label">Open Source and Tools: Vercel httpstat, Datasette Lite Component, Git 2.98, and Pi Roam</div>
-          <p>Vercel CLI 69.5.0 adds an httpstat command for deployment latency diagnostics, falling back to curl when standalone httpstat is unavailable and reporting timings for DNS, connection, TLS, and first byte. Datasette Lite simplifies self-hosting as a Web Component through the new datasette-lite npm package, running in the browser via Pyodide and WebAssembly. Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates. Earendil launched the open source agentic operating system Pi Roam after raising $25 million in seed funding.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Datasette Security Fix, Git 2.98, and Vercel Latency Debugging">
+          <div class="lead-label">Datasette Security Fix, Git 2.98, and Vercel Latency Debugging</div>
+          <p>datasette-export-database 0.3a3 fixes a security bug in which exporting a database with a malicious filename could trigger code execution; Claude Opus 5.6 spotted the issue while the plugin was being integrated into another project. Vercel CLI 69.5.0 and later can run httpstat in a linked project to inspect deployment response latency, falling back to curl when the standalone tool is absent and reporting DNS, connection, TLS, first-byte and completion timings. Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while preparing for Git 3.0. datasette-files adds file storage and management to Datasette, with content in a BLOB table, filesystem or object storage, and files attachable to existing rows or used to populate a table.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat" target="_blank" rel="noopener">
-            <span class="at">Debug request latency with Vercel httpstat</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel CLI 69.5.0 adds an httpstat command to measure deployment response latency, automatically falling back to curl if standalone httpstat is not installed. Output includes HTTP status and timings for DNS, connection, TLS, and first byte.</p>
+          <a class="art" href="https://simonwillison.net/2026/Dec/22/datasette-export-database" target="_blank" rel="noopener">
+            <span class="at">datasette-export-database 0.3a3</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">datasette-export-database 0.3a3 fixes a bug where exporting a database with a malicious filename could trigger code execution. Claude Opus 5.6 spotted the issue while the plugin was being integrated into another project.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component" target="_blank" rel="noopener">
-            <span class="at">The &lt;datasette-lite&gt; Web Component</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">The new datasette-lite npm package packages Datasette Lite as a Web Component for self-hosting, running Datasette entirely in the browser via Pyodide and WebAssembly. The previously undocumented, convoluted self-hosting process is simplified.</p>
+          <a class="art" href="https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat" target="_blank" rel="noopener">
+            <span class="at">Debug request latency with vercel httpstat</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel CLI 69.5.0 and later can run httpstat in a linked project to inspect deployment response latency. If the standalone tool is absent, the CLI falls back to curl and reports DNS, connection, TLS, first-byte and completion timings.</p>
             <span class="more">Read more →</span>
           </a>
           <a class="art" href="https://blog.github.com/open-source/git/highlights-from-git-2-98" target="_blank" rel="noopener">
@@ -97,10 +103,10 @@
             <p class="as">Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system" target="_blank" rel="noopener">
-            <span class="at">Earendil releases Pi Roam, an open source agentic operating system</span>
-            <span class="by">TechCrunch AI</span>
-            <p class="as">Earendil, maker of the Pi coding harness, raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.</p>
+          <a class="art" href="https://simonwillison.net/2026/Dec/21/datasette-files" target="_blank" rel="noopener">
+            <span class="at">Datasette Files (Datasette Advent Day 21)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">datasette-files adds file storage and management to Datasette. File content can live in a BLOB table, on the filesystem or in object storage, and files can be attached to existing rows or populate a table.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -110,34 +116,34 @@
           <h3>Infrastructure &amp; Data</h3>
           <span>4 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Infrastructure and Data: Meta Advances Post-Quantum Migration; Vercel Enhances CI and Scheduling">
-          <div class="lead-label">Infrastructure and Data: Meta Advances Post-Quantum Migration; Vercel Enhances CI and Scheduling</div>
-          <p>Meta is accelerating its transition from classical-only public-key cryptography to vetted post-quantum protection, citing recent AI-assisted cryptanalysis progress on the security margins of current encryption standards. Vercel CI tasks can access AWS, Google Cloud, and Azure using short-lived OIDC tokens enabled with ci:oidc:aws, ci:oidc:gcp, or ci:oidc:azure tags, eliminating the need to store long-lived cloud keys. Chat SDK adds opt-in OpenTelemetry traces and metrics covering webhook handling, event processing, locks, deduplication, and outgoing posts. Vercel Schedules can now run scripts and binaries in any language directly in a container, with a Dockerfile, command, and cron expression specified in vercel.json.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Sandbox Shutdown Waiting, Post-Quantum Migration, and OIDC Cloud Access">
+          <div class="lead-label">Sandbox Shutdown Waiting, Post-Quantum Migration, and OIDC Cloud Access</div>
+          <p>Vercel Sandbox deletion now waits for the current session to stop and release resources, so a Vercel Drive can be remounted immediately after deletion succeeds, avoiding 409 drive_attached errors while shutdown is still in progress. Meta says it is accelerating its transition from classical-only public-key cryptography to vetted post-quantum protection, citing recent AI-assisted cryptanalysis progress on the estimated security margins of current encryption standards. In a Datasette Advent video, Alex Garcia uses OpenTelemetry traces to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. Vercel CI tasks can access AWS, Google Cloud and Azure with short-lived OIDC tokens, so cloud access keys no longer need to be stored as CI secrets; credentials are written where each cloud&#39;s SDKs and CLIs look.</p>
         </section>
 
         <div class="columns subsection-columns">
+          <a class="art" href="https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown" target="_blank" rel="noopener">
+            <span class="at">Vercel Sandbox deletion now waits for shutdown</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Sandbox deletion now waits for the current session to stop and release attached resources, so a Vercel Drive can be remounted after deletion succeeds. Previously, a delete could return while shutdown was still in progress, causing 409 drive_attached errors.</p>
+            <span class="more">Read more →</span>
+          </a>
           <a class="art" href="https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography" target="_blank" rel="noopener">
             <span class="at">Accelerating Meta’s Migration to Post-Quantum Cryptography</span>
             <span class="by">Meta 工程</span>
-            <p class="as">Meta is accelerating its transition from classical-only public-key cryptography to vetted post-quantum protection, citing recent AI-assisted cryptanalysis progress on estimated security margins of current encryption standards.</p>
+            <p class="as">Meta says it is accelerating its transition from classical-only public-key cryptography to vetted post-quantum protection, citing recent AI-assisted cryptanalysis progress on the estimated security margins of current encryption standards.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces" target="_blank" rel="noopener">
+            <span class="at">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">In a Datasette Advent video, Alex Garcia uses OpenTelemetry traces to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.</p>
             <span class="more">Read more →</span>
           </a>
           <a class="art" href="https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc" target="_blank" rel="noopener">
             <span class="at">Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Vercel CI tasks can now access AWS, Google Cloud, and Azure using short-lived OIDC tokens, removing the need to store long-lived cloud keys as CI secrets. Tasks are tagged with ci:oidc:aws, ci:oidc:gcp, or ci:oidc:azure.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/chat-sdk-opentelemetry" target="_blank" rel="noopener">
-            <span class="at">Chat SDK now supports OpenTelemetry</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Chat SDK now supports opt-in OpenTelemetry traces and metrics to investigate slow bot responses and failed handlers. Spans cover webhook handling, event processing, locks, deduplication, and outgoing posts.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime" target="_blank" rel="noopener">
-            <span class="at">Vercel Schedules now supports the Container Runtime</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Schedules can now run commands directly in a container, allowing scheduled scripts and binaries in any language without setting up an HTTP server. Static schedules are defined in vercel.json with a Dockerfile path, command, and cron expression.</p>
+            <p class="as">Vercel CI tasks can now access AWS, Google Cloud and Azure with short-lived OIDC tokens, so cloud access keys no longer need to be stored as CI secrets. Credentials are written where each cloud&#39;s SDKs and CLIs look.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
