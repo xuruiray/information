@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 开发与编程 · 信息日报 2026-12-24</title>
+<meta name="description" content="面向个人阅读的可配置中文日报">
+<link rel="stylesheet" href="../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>第 20261224 期</span>
+        <span>AI 编纂 · 仅供阅读</span>
+      </div>
+      <h1 class="title">信息日报</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>2026年12月24日 星期四</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="../../en/papers/2026-12-24/developer.html">English</a>
+      <a href="developer.html" aria-current="page">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="本期版面">
+      <a href="../../index.html">总览</a>
+      <a href="ai-tech.html">01 AI 与大模型</a>
+      <a href="developer.html" aria-current="page">02 开发与编程</a>
+      <a href="science-tech.html">03 科技与科学</a>
+      <a href="startup-product.html">04 创业与产品</a>
+      <a href="world.html">05 国际事务</a>
+      <a href="china.html">06 中国观察</a>
+      <a href="finance.html">07 财经理财</a>
+      <a href="opinion.html">08 观点与社论</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 开发与编程</h2>
+      <span class="ed">10 条 / 3 个细分</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="开发与编程日报：Git 2.98、Datasette 工具更新与后量子密码迁移">
+      <div class="lead-label">开发与编程日报：Git 2.98、Datasette 工具更新与后量子密码迁移</div>
+      <p>本期涵盖 Python 库 asgi-gzip 0.4、Vercel Racing Club 浏览器游戏；Git 2.98 性能改进、Datasette 导出漏洞修复与浏览器内数据库编辑、Vercel Drives 免沙箱访问；以及 Meta 加速后量子密码迁移、Vercel Daemons 自定义环境与 Sandbox 删除修复、Datasette 中用 OpenTelemetry 排查慢 SQL。</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>语言与框架</h3>
+          <span>2 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="语言与框架：asgi-gzip 0.4 与 Vercel Racing Club">
+          <div class="lead-label">语言与框架：asgi-gzip 0.4 与 Vercel Racing Club</div>
+          <p>asgi-gzip 0.4 跟进 Starlette 最新 gzip 压缩实现，并为大响应压缩引入线程执行，Pyodide 平台除外；Vercel Racing Club 是浏览器赛车游戏，对手由八个 AI 模型通过优化循环生成的驾驶程序构成。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/22/asgi-gzip" target="_blank" rel="noopener">
+            <span class="at">asgi-gzip 0.4 发布，跟进 Starlette 最新压缩实现</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Python 库 asgi-gzip 发布 0.4 版，跟进 Starlette 最新 gzip 压缩实现，包括把大响应压缩任务放到线程中执行，但在不支持该能力的 Pyodide 平台除外。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/blog/how-we-built-vercel-racing-club" target="_blank" rel="noopener">
+            <span class="at">Vercel 如何构建浏览器赛车游戏 Vercel Racing Club</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Racing Club 是可在浏览器游玩的赛车游戏，对手是由八个 AI 模型训练出的驾驶程序；这些模型运行优化循环，编写驾驶汽车的程序。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>开源与工具</h3>
+          <span>4 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="开源与工具：Git 2.98、Datasette 更新与 Vercel Drives">
+          <div class="lead-label">开源与工具：Git 2.98、Datasette 更新与 Vercel Drives</div>
+          <p>Git 2.98 提升大型仓库推送与 alternates 共享对象性能；datasette-export-database 0.3a3 修复恶意文件名可能触发代码执行的问题；Datasette Edit 提供浏览器内 SQLite 数据库编辑；Vercel Drives 无需启动 Sandbox 即可通过 API、SDK 或 CLI 读写文件。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://blog.github.com/open-source/git/highlights-from-git-2-98" target="_blank" rel="noopener">
+            <span class="at">Git 2.98 提升大型仓库推送与 alternates 性能，并为 Git 3.0 做准备</span>
+            <span class="by">GitHub 博客</span>
+            <p class="as">Git 2.98 版本重点提升向大型仓库推送的性能，并改善通过 alternates 共享对象的仓库表现，同时项目继续为 Git 3.0 做准备。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/22/datasette-export-database" target="_blank" rel="noopener">
+            <span class="at">datasette-export-database 0.3a3 修复恶意文件名可能触发代码执行的漏洞</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">插件 datasette-export-database 发布 0.3a3，修复导出数据库时恶意文件名可能触发代码执行的问题；该漏洞由 Claude Opus 5.6 在集成插件时发现。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/23/datasette-edit" target="_blank" rel="noopener">
+            <span class="at">Datasette Edit 推出浏览器内 SQLite 数据库编辑工具</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Datasette Edit 提供浏览器内创建、修改和清理 SQLite 数据库文件的新方式，由 Datasette Lite 的 WebAssembly/Pyodide 方案演化而来，旨在支持私有文件操作。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox" target="_blank" rel="noopener">
+            <span class="at">Vercel Drives 无需启动沙箱即可读写文件</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Drives 现在无需启动 Sandbox 就能通过 REST API、JavaScript 与 Python SDK 或 Vercel CLI 读写文件、列出目录并检查文件大小和类型。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>基础设施与数据</h3>
+          <span>4 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="基础设施与数据：后量子迁移、Vercel 更新与 OpenTelemetry 追踪">
+          <div class="lead-label">基础设施与数据：后量子迁移、Vercel 更新与 OpenTelemetry 追踪</div>
+          <p>Meta 因 AI 辅助密码分析进展加快向后量子密码迁移；Vercel Daemons 可在自定义环境运行；Vercel Sandbox 删除会等待会话关闭以释放挂载资源；Datasette 中借助 OpenTelemetry 追踪并修复 700 万条航班数据仪表盘的慢 SQL。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography" target="_blank" rel="noopener">
+            <span class="at">Meta 加速向后量子密码迁移，应对 AI 辅助密码分析进展</span>
+            <span class="by">Meta 工程</span>
+            <p class="as">Meta 工程团队表示，近期 AI 辅助密码分析在现有加密标准的安全余量上取得进展，因此加快从纯经典公钥密码向经审查的后量子保护迁移。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments" target="_blank" rel="noopener">
+            <span class="at">Vercel Daemons 支持在自定义环境中运行</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Daemons 现在可在自定义环境中运行，让预发或 QA 环境复用生产后台工作负载；守护进程跟随通过部署检查的最新就绪部署，部署方式与生产一致。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown" target="_blank" rel="noopener">
+            <span class="at">Vercel Sandbox 删除请求现在会等待会话关闭</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Vercel Sandbox 删除时现在会等待当前会话停止并释放挂载资源，避免此前删除请求先返回、导致新沙箱挂载同一 Drive 时出现 409 drive_attached 错误。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces" target="_blank" rel="noopener">
+            <span class="at">在 Datasette 中用 OpenTelemetry 追踪修复慢 SQL</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Alex Garcia 在 Datasette Advent 视频中演示用 OpenTelemetry 支持，追踪一个基于 700 万条航班数据的仪表盘慢查询，并通过索引修复性能问题。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← 返回总览</a>
+      <a href="../../archive.html">往期 →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
