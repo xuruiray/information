@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>02 Development &amp; Programming · Information Daily 2026-12-25</title>
+<title>02 Development &amp; Programming · Information Daily 2026-12-26</title>
 <meta name="description" content="A configurable personal daily newspaper for focused reading">
 <link rel="stylesheet" href="../../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>Issue 20261225</span>
+        <span>Issue 20261226</span>
         <span>AI edited · For reading only</span>
       </div>
       <h1 class="title">Information Daily</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>December 25, 2026 · Friday</span></div>
+      <div class="dateline"><span>December 26, 2026 · Saturday</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,12 +40,12 @@
 
     <header class="pagehead category-head">
       <h2>02 Development &amp; Programming</h2>
-      <span class="ed">11 articles / 3 subsections</span>
+      <span class="ed">8 articles / 3 subsections</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="Developer &amp; Programming: Nitro v3 launches, Datasette and Vercel tooling updates">
-      <div class="lead-label">Developer &amp; Programming: Nitro v3 launches, Datasette and Vercel tooling updates</div>
-      <p>Nitro v3 is stable and in production at Vercel; Vercel introduces vgpu, a WebGPU library for coding agents, and updates Drives, MCP Observability, Drains and Daemons. The Datasette ecosystem releases asgi-gzip 0.4, datasette-export-database 0.3a3, Datasette Edit and dbshare.town, and adds OpenTelemetry tracing to Datasette to track down slow SQL.</p>
+    <section class="briefing-panel category-briefing" aria-label="Developer: WebGPU agent library, Nitro v3, and Datasette tool updates">
+      <div class="lead-label">Developer: WebGPU agent library, Nitro v3, and Datasette tool updates</div>
+      <p>Vercel introduces vgpu, a WebGPU library designed by and for agents; Nitro v3 is stable and in production at Vercel; and Bun 1.5 is listed as compiling TypeScript and JavaScript to native executables. On the Datasette side, Simon Willison covers the plugin build-and-release workflow and Datasette Edit, dbshare.town publishes SQLite databases over AT Protocol, Vercel Drives adds Sandbox-free access, and Vercel Drains adds delivery health monitoring.</p>
     </section>
 
     <div class="subsection-stack">
@@ -54,28 +54,28 @@
           <h3>Languages &amp; Frameworks</h3>
           <span>3 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Languages &amp; Frameworks: Nitro v3, vgpu and asgi-gzip 0.4">
-          <div class="lead-label">Languages &amp; Frameworks: Nitro v3, vgpu and asgi-gzip 0.4</div>
-          <p>Nitro v3 is stable and in production at Vercel; Vercel introduces vgpu, a WebGPU library designed by and for coding agents; asgi-gzip 0.4 catches up with Starlette’s latest gzip implementation, including running large-response compression in a thread except on Pyodide.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Languages and Frameworks: WebGPU agent library, Nitro v3, and Bun 1.5">
+          <div class="lead-label">Languages and Frameworks: WebGPU agent library, Nitro v3, and Bun 1.5</div>
+          <p>Vercel describes vgpu, a WebGPU library built by and for agents. It notes that shaders can compile and run yet produce wrong images without errors, so agents need feedback when building shaders for vercel.com. Nitro v3 is stable and in production at Vercel; the open source server framework for APIs, web apps, and agents was rewritten on standard Web APIs with a smaller core and faster builds than v2, and can run independently or as an entry point for existing apps. A Product Hunt listing presents Bun 1.5 as compiling TypeScript and JavaScript to native executables; the provided material includes no further release details.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/blog/nitro-v3-on-vercel" target="_blank" rel="noopener">
-            <span class="at">Nitro v3 on Vercel</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Nitro v3 is stable and already in production at Vercel; the open source server framework for APIs, web apps, and agents is a full rewrite on standard Web APIs with a smaller core and faster builds.</p>
-            <span class="more">Read more →</span>
-          </a>
           <a class="art" href="https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents" target="_blank" rel="noopener">
             <span class="at">Building vgpu, a WebGPU library designed by and for agents</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Vercel introduces vgpu, a WebGPU library designed by and for coding agents; the post notes shaders can compile and run successfully while producing a wrong image with no error message, requiring local screenshots for feedback.</p>
+            <p class="as">Vercel describes vgpu, a WebGPU library built by and for agents. It notes that shaders can compile and run yet produce wrong images without errors, so agents need feedback when building shaders for vercel.com.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/22/asgi-gzip" target="_blank" rel="noopener">
-            <span class="at">asgi-gzip 0.4</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">asgi-gzip 0.4 is released, catching up with Starlette’s latest gzip compression implementation, including running compression tasks for large responses in a thread, except on Pyodide.</p>
+          <a class="art" href="https://vercel.com/blog/nitro-v3-on-vercel" target="_blank" rel="noopener">
+            <span class="at">Nitro v3 on Vercel</span>
+            <span class="by">Vercel 博客</span>
+            <p class="as">Nitro v3 is stable and in production at Vercel. The open source server framework for APIs, web apps, and agents was rewritten on standard Web APIs with a smaller core and faster builds than v2.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://www.producthunt.com/products/bun-4" target="_blank" rel="noopener">
+            <span class="at">Bun 1.5</span>
+            <span class="by">Product Hunt</span>
+            <p class="as">Bun 1.5 appears on Product Hunt with the description that it compiles TypeScript and JavaScript to native executables; the provided material includes no further release details.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -83,36 +83,24 @@
       <section class="subsection-block" id="open-source-tools">
         <header class="subsection-head">
           <h3>Open Source &amp; Tools</h3>
-          <span>4 articles</span>
+          <span>2 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Open Source &amp; Tools: Sandbox-free Vercel Drives access and observability updates">
-          <div class="lead-label">Open Source &amp; Tools: Sandbox-free Vercel Drives access and observability updates</div>
-          <p>Vercel Drives can now be read and written without starting a sandbox via REST API, JavaScript and Python SDKs, or the Vercel CLI; datasette-export-database 0.3a3 fixes a code-execution issue triggered by a malicious filename; MCP Observability adds response-size metrics; Vercel Drains adds 24-hour delivery status, configuration and up to seven days of volume and failure-rate charts.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Open Source and Tools: Datasette plugin workflow and Sandbox-free Vercel Drives">
+          <div class="lead-label">Open Source and Tools: Datasette plugin workflow and Sandbox-free Vercel Drives</div>
+          <p>Simon Willison walks through building and releasing a Datasette plugin using the datasette-plugin cookiecutter template, GitHub Actions, and Claude Code; the example datasette-sparklines plugin turns JSON arrays of numbers into inline charts. Vercel Drives now allow reading and writing files without starting a sandbox. Users can upload, download, and back up files via REST API, JavaScript and Python SDKs, or Vercel CLI, and can list directories or inspect file sizes and types.</p>
         </section>
 
         <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins" target="_blank" rel="noopener">
+            <span class="at">How I build and release Datasette plugins (Datasette Advent Day 25)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Simon Willison walks through building and releasing a Datasette plugin using the datasette-plugin cookiecutter template, GitHub Actions, and Claude Code; the example datasette-sparklines plugin turns JSON arrays of numbers into inline charts.</p>
+            <span class="more">Read more →</span>
+          </a>
           <a class="art" href="https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox" target="_blank" rel="noopener">
             <span class="at">Vercel Drives are now accessible without a Sandbox</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Drives can now be read and written without starting a sandbox, through REST API, JavaScript and Python SDKs, or the Vercel CLI for uploads, downloads, directory listings, and file metadata.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/22/datasette-export-database" target="_blank" rel="noopener">
-            <span class="at">datasette-export-database 0.3a3</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">Release 0.3a3 fixes a bug where exporting a database with a malicious filename could trigger code execution; the issue was spotted by Claude Opus 5.6 during integration.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/mcp-observability-now-shows-response-sizes" target="_blank" rel="noopener">
-            <span class="at">MCP Observability now shows response sizes</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel’s MCP Observability now reports response sizes, showing how much data an MCP server returns to clients and helping identify tools or methods that consume an agent’s context window.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains" target="_blank" rel="noopener">
-            <span class="at">Monitor delivery health for Vercel Drains</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Drains settings now show a live status for each drain based on the last 24 hours of deliveries, with configuration, recent changes, up to seven days of volume and failure-rate charts, and CLI access.</p>
+            <p class="as">Vercel Drives now allow reading and writing files without starting a sandbox. Users can upload, download, and back up files via REST API, JavaScript and Python SDKs, or Vercel CLI, and list directories or inspect file sizes and types.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -120,36 +108,30 @@
       <section class="subsection-block" id="infra-data">
         <header class="subsection-head">
           <h3>Infrastructure &amp; Data</h3>
-          <span>4 articles</span>
+          <span>3 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Infrastructure &amp; Data: Datasette ecosystem and Vercel Daemons">
-          <div class="lead-label">Infrastructure &amp; Data: Datasette ecosystem and Vercel Daemons</div>
-          <p>Datasette Edit offers a new way to create, modify and clean SQLite database files at edit.datasette.io; dbshare.town shares SQLite databases via the AT Protocol with Datasette Lite integration; Datasette adds OpenTelemetry support, used in a demo to track down a slow SQL query in a dashboard built on 7 million flights; Vercel Daemons can now run background workloads in custom environments such as staging or QA.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Infrastructure and Data: Datasette Edit, dbshare.town, and Vercel Drains monitoring">
+          <div class="lead-label">Infrastructure and Data: Datasette Edit, dbshare.town, and Vercel Drains monitoring</div>
+          <p>Datasette Edit is a new way to use Datasette for creating, modifying, and cleaning SQLite database files. It evolved from browser-based Datasette Lite, which uses WebAssembly and Pyodide, toward private file manipulation. Alex Garcia&#39;s dbshare.town publishes SQLite databases using the AT Protocol behind Bluesky; the video covers how it works, its integration with Datasette Lite, and how AT Protocol removes the need to host data. Vercel Drains settings now show a live status for each drain based on deliveries in the last 24 hours. Detail pages include configuration, recent changes, and charts for delivery volume and failure rate over up to seven days, with CLI access.</p>
         </section>
 
         <div class="columns subsection-columns">
           <a class="art" href="https://simonwillison.net/2026/Dec/23/datasette-edit" target="_blank" rel="noopener">
             <span class="at">Datasette Edit (Datasette Advent Day 23)</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Datasette Edit, at edit.datasette.io, offers a new way to create, modify, and clean SQLite database files; it evolved from Datasette Lite’s WebAssembly and Pyodide approach and aims to support private file manipulation.</p>
+            <p class="as">Datasette Edit offers a new way to use Datasette for creating, modifying, and cleaning SQLite database files. It evolved from browser-based Datasette Lite, which uses WebAssembly and Pyodide, toward private file manipulation.</p>
             <span class="more">Read more →</span>
           </a>
           <a class="art" href="https://simonwillison.net/2026/Dec/24/dbshare-town" target="_blank" rel="noopener">
             <span class="at">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</span>
             <span class="by">Simon Willison</span>
-            <p class="as">Alex Garcia’s dbshare.town publishes SQLite databases using the AT Protocol behind Bluesky; the demo shows how it works, its Datasette Lite integration, and why separate hosting is not needed.</p>
+            <p class="as">Alex Garcia&#39;s dbshare.town publishes SQLite databases using the AT Protocol behind Bluesky. The video covers how it works, its integration with Datasette Lite, and how AT Protocol removes the need to host data.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces" target="_blank" rel="noopener">
-            <span class="at">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</span>
-            <span class="by">Simon Willison</span>
-            <p class="as">Alex Garcia added OpenTelemetry support to Datasette; in a demo he uses it to track down a slow SQL query in a dashboard built on 7 million flights and fixes it with indexes.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments" target="_blank" rel="noopener">
-            <span class="at">Vercel Daemons now run in custom environments</span>
+          <a class="art" href="https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains" target="_blank" rel="noopener">
+            <span class="at">Monitor delivery health for Vercel Drains</span>
             <span class="by">Vercel 博客</span>
-            <p class="as">Vercel Daemons can now run in custom environments, letting teams run the same background workloads in staging or QA as in production; daemons follow the newest ready deployment that passed Deployment Checks, with up to 50 per environment.</p>
+            <p class="as">Vercel Drains settings now show a live status for each drain based on deliveries in the last 24 hours. Detail pages include configuration, recent changes, and charts for delivery volume and failure rate over up to seven days.</p>
             <span class="more">Read more →</span>
           </a>
         </div>

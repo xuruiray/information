@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>01 AI 与大模型 · 信息日报 2026-12-26</title>
+<meta name="description" content="面向个人阅读的可配置中文日报">
+<link rel="stylesheet" href="../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="ai-tech">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>第 20261226 期</span>
+        <span>AI 编纂 · 仅供阅读</span>
+      </div>
+      <h1 class="title">信息日报</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>2026年12月26日 星期六</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="../../en/papers/2026-12-26/ai-tech.html">English</a>
+      <a href="ai-tech.html" aria-current="page">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="本期版面">
+      <a href="../../index.html">总览</a>
+      <a href="ai-tech.html" aria-current="page">01 AI 与大模型</a>
+      <a href="developer.html">02 开发与编程</a>
+      <a href="science-tech.html">03 科技与科学</a>
+      <a href="startup-product.html">04 创业与产品</a>
+      <a href="world.html">05 国际事务</a>
+      <a href="china.html">06 中国观察</a>
+      <a href="finance.html">07 财经理财</a>
+      <a href="opinion.html">08 观点与社论</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>01 AI 与大模型</h2>
+      <span class="ed">12 条 / 3 个细分</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="AI 与大模型：智能体运营、边缘记忆与安全治理新框架">
+      <div class="lead-label">AI 与大模型：智能体运营、边缘记忆与安全治理新框架</div>
+      <p>Anthropic 内部由数万智能体参与运营，人类员工正努力追赶；多项研究分别提出离散扩散模型的 MCMC 引导重掩码、参数量低于 1 亿的医疗问答模型，发现搜索智能体首轮查询已含标准答案数字，并显示静态 token 查表可恢复路由 FFN 的大部分增益。产品侧出现面向边缘设备的 HandyMem 对话记忆系统，以及可验证测量 LLM 应用成本节省的 BV-SALA。治理与评测方面，Sam Altman 提议设立新联邦机构；研究提出将超级对齐重构为可信自动研究助手、PARF 自动化红队框架、推理时注意力操控白盒威胁模型，以及 PeerEval 同行评审榜单。</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="frontier-ai">
+        <header class="subsection-head">
+          <h3>前沿模型</h3>
+          <span>5 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="前沿模型：智能体运营与多项模型推理研究">
+          <div class="lead-label">前沿模型：智能体运营与多项模型推理研究</div>
+          <p>Anthropic 内部由数万智能体参与运营，人类员工正努力跟上其节奏；研究提出 MCMC 引导重掩码以控制离散扩散模型并行生成偏差，设计参数量低于 1 亿的仅解码器医疗问答模型，并发现四个语言模型在 34% 至 61% 的日常问答会话中，首轮查询在未见结果前已包含标准答案数字；另有研究显示静态 token 查表可承载路由 FFN 的大部分增益。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up" target="_blank" rel="noopener">
+            <span class="at">Anthropic 内部：AI 智能体主导运营，人类努力追赶</span>
+            <span class="by">TechCrunch AI</span>
+            <p class="as">据员工和两名驻场独立研究者报告，首家上市的 AI 公司 Anthropic 由数万个智能体参与运营，人类员工正努力跟上其节奏。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.39913" target="_blank" rel="noopener">
+            <span class="at">MCMC 引导重掩码：离散扩散模型的偏差受控并行推理</span>
+            <span class="by">arXiv 机器学习</span>
+            <p class="as">论文针对掩码扩散模型并行生成中的重掩码自纠错机制，提出 MCMC 引导方法，以在并行 token 更新下控制偏差并改善生成质量。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.39824" target="_blank" rel="noopener">
+            <span class="at">面向医疗问答的纳米级医学基础模型设计与分析</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">研究提出可复现流程，从零设计并分析参数量低于 1 亿的仅解码器医疗问答语言模型，整合合成数据生成、架构超参调优和三层评估方法。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.40000" target="_blank" rel="noopener">
+            <span class="at">搜索智能体在见到结果前已写出部分答案</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">研究分析四个语言模型在 1,499 次日常问答会话中的首轮查询，发现 34% 至 61% 的会话在未看到任何结果前，查询已包含标准答案中的数字。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.39962" target="_blank" rel="noopener">
+            <span class="at">查表即可：静态 token 表承载路由 FFN 的大部分增益</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">研究从训练好的路由器提取查表，丢弃模型权重后训练新模型，发现仅凭每个 token 类型通常使用哪些前馈单元组，就能恢复路由 FFN 的大部分收益。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="ai-products">
+        <header class="subsection-head">
+          <h3>AI 产品与平台</h3>
+          <span>2 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="AI 产品与平台：边缘对话记忆与成本节省计量">
+          <div class="lead-label">AI 产品与平台：边缘对话记忆与成本节省计量</div>
+          <p>HandyMem 面向手机 AI 助手，将过往对话记忆保存在设备端以兼顾隐私与离线使用，并处理记忆写入模型与回答模型共享芯片和电池的资源竞争；BV-SALA 提出开源核心 SDK 与网关，将优化机制与用量计费结合，以互斥计费类别可验证地比较 LLM 应用成本节省。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://arxiv.org/abs/2612.39825" target="_blank" rel="noopener">
+            <span class="at">HandyMem：面向边缘设备的实时对话记忆系统</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">HandyMem 面向手机 AI 助手，将过往对话记忆保存在设备端以兼顾隐私与离线使用，并处理记忆写入模型与回答模型共享芯片和电池的问题。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.39856" target="_blank" rel="noopener">
+            <span class="at">BV-SALA 节省层：可验证测量 LLM 应用成本节省</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">论文提出开源核心 SDK 与网关 BV-SALA，将既有优化机制与用量计费结合，把提供商用量划分为互斥计费类别，以可验证方式比较 LLM 应用成本。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="ai-research-governance">
+        <header class="subsection-head">
+          <h3>研究与治理</h3>
+          <span>5 条</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="研究与治理：联邦机构提议、自动研究对齐与安全评测">
+          <div class="lead-label">研究与治理：联邦机构提议、自动研究对齐与安全评测</div>
+          <p>Sam Altman 在 X 发文提议设立新联邦机构，称 AI 安全需要联邦政府关注，并表示模型在某些重要方面已比人更聪明；论文提出将超级对齐重构为可长期可信工作的自动研究助手，发布四阶段 PARF 自动化红队框架，提出推理时区域级注意力操控的白盒威胁模型，并推出 PeerEval 开放工具包与榜单，让模型互相评审以减轻单一评审偏好。</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government" target="_blank" rel="noopener">
+            <span class="at">Sam Altman 提议设立新联邦机构，称 AI 安全“需要联邦政府关注”</span>
+            <span class="by">TechCrunch AI</span>
+            <p class="as">Sam Altman 在 X 发文提议设立新的联邦机构，并称 AI 安全需要联邦政府关注；他表示模型在某些重要方面已比人更聪明。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.39815" target="_blank" rel="noopener">
+            <span class="at">安全自动化研究：将超级对齐问题重构为可信自动研究助手</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">论文提出将超级对齐问题从控制超级智能，重构为创建可长时间可信工作的自动化研究助手，以应对推理与问题求解接近人类水平时的对齐研究自动化机会。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.39937" target="_blank" rel="noopener">
+            <span class="at">面向大语言模型的策略驱动自动化红队框架</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">论文提出 PARF 框架，将自动化红队流程分为四个阶段，覆盖从安全策略到攻击及评估的完整路径，以便比较不同红队方法。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.39943" target="_blank" rel="noopener">
+            <span class="at">推理时注意力操控：开放权重模型的白盒安全威胁</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">论文提出基于区域级注意力操控的白盒威胁模型，在推理时引导或切断内部注意力，以测试开放权重语言模型的拒绝行为，补充仅看对抗提示的鲁棒性评估。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.39779" target="_blank" rel="noopener">
+            <span class="at">PeerEval：以同行评审排名 LLM 的开放工具包与榜单</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">PeerEval 是开放工具包和公共榜单，让每个模型回答同一问题并互相评审，以减轻单一评审模型偏好自身答案对 LLM 排名的影响。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← 返回总览</a>
+      <a href="../../archive.html">往期 →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>

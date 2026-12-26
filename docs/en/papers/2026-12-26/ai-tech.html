@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>01 AI &amp; LLMs · Information Daily 2026-12-26</title>
+<meta name="description" content="A configurable personal daily newspaper for focused reading">
+<link rel="stylesheet" href="../../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="ai-tech">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>Issue 20261226</span>
+        <span>AI edited · For reading only</span>
+      </div>
+      <h1 class="title">Information Daily</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>December 26, 2026 · Saturday</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="ai-tech.html" aria-current="page">English</a>
+      <a href="../../../papers/2026-12-26/ai-tech.html">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="Daily Editions">
+      <a href="../../index.html">Overview</a>
+      <a href="ai-tech.html" aria-current="page">01 AI &amp; LLMs</a>
+      <a href="developer.html">02 Development &amp; Programming</a>
+      <a href="science-tech.html">03 Science &amp; Technology</a>
+      <a href="startup-product.html">04 Startups &amp; Products</a>
+      <a href="world.html">05 World Affairs</a>
+      <a href="china.html">06 China Watch</a>
+      <a href="finance.html">07 Finance &amp; Wealth</a>
+      <a href="opinion.html">08 Opinion &amp; Analysis</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>01 AI &amp; LLMs</h2>
+      <span class="ed">12 articles / 3 subsections</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="AI &amp; LLMs: Agents Run Operations, Edge Memory, and New Safety Governance Frameworks">
+      <div class="lead-label">AI &amp; LLMs: Agents Run Operations, Edge Memory, and New Safety Governance Frameworks</div>
+      <p>At Anthropic, tens of thousands of agents help run operations while human employees try to keep up. New research proposes MCMC-guided remasking for discrete diffusion, sub-100-million-parameter medical QA models, finds that search agents&#39; first queries contain gold-answer numbers in 34%–61% of sessions, and shows that a static token lookup table recovers much of a routed FFN&#39;s gain. On the product side, HandyMem offers on-device conversational memory for edge devices, and BV-SALA provides verifiable measurement of LLM application cost savings. In governance and evaluation, Sam Altman proposes a new federal agency; researchers reframe superalignment as trustworthy automated research assistants, introduce the PARF automated red-teaming framework, a white-box inference-time attention manipulation threat model, and the PeerEval peer-review leaderboard.</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="frontier-ai">
+        <header class="subsection-head">
+          <h3>Frontier Models</h3>
+          <span>5 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Frontier Models: Agent Operations and New Inference Research">
+          <div class="lead-label">Frontier Models: Agent Operations and New Inference Research</div>
+          <p>Inside Anthropic, tens of thousands of agents participate in operations while human employees struggle to keep up. Research proposes MCMC-guided remasking to control bias in parallel generation for discrete diffusion models, designs sub-100-million-parameter decoder-only medical QA models, and finds that in 34%–61% of everyday-question sessions, four language models&#39; first queries contain a number from the gold answer before any search result is seen. Another study shows a static token lookup table carries most of a routed FFN&#39;s gain.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up" target="_blank" rel="noopener">
+            <span class="at">Inside Anthropic, AI agents run the show and humans try to catch up</span>
+            <span class="by">TechCrunch AI</span>
+            <p class="as">According to employees and two reports by independent researchers embedded at Anthropic, the first publicly traded AI company is operated by tens of thousands of agents while humans struggle to keep up.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.39913" target="_blank" rel="noopener">
+            <span class="at">MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference</span>
+            <span class="by">arXiv 机器学习</span>
+            <p class="as">The paper proposes MCMC-guided remasking for masked diffusion models, aiming to control bias in parallel token generation and clarify remasking behavior under parallel updates.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.39824" target="_blank" rel="noopener">
+            <span class="at">Design and Analysis of Nano Medical Foundation Models</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">The study presents a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only medical QA language models, combining synthetic data generation, hyperparameter tuning, and a three-level evaluation methodology.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.40000" target="_blank" rel="noopener">
+            <span class="at">A Good Hunch: Search Agents Write Part of the Answer Before They See a Result</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">Analyzing 1,499 sessions of four language models on everyday questions, the study finds that in 34% to 61% of sessions the first queries, written before any result, contain a number from the gold answer.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.39962" target="_blank" rel="noopener">
+            <span class="at">Look It Up: A Static Token Table Carries Most of a Routed FFN&#39;s Gain</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">Researchers extract a lookup table from a trained router, discard model weights, and train a new model; knowing which feed-forward groups each token type usually uses recovers much of the routed FFN&#39;s gain.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="ai-products">
+        <header class="subsection-head">
+          <h3>AI Products &amp; Platforms</h3>
+          <span>2 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="AI Products &amp; Platforms: Edge Conversational Memory and Cost-Savings Measurement">
+          <div class="lead-label">AI Products &amp; Platforms: Edge Conversational Memory and Cost-Savings Measurement</div>
+          <p>HandyMem is an on-device conversational memory system for phone AI assistants, keeping past conversational memory on-device for privacy and offline use and addressing contention when the memory-writing model shares one chip and battery with the answering model. BV-SALA introduces an open-core SDK and gateway that combines optimization mechanisms with usage accounting, specifying provider usage as disjoint billable categories to verifiably measure LLM application cost savings.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://arxiv.org/abs/2612.39825" target="_blank" rel="noopener">
+            <span class="at">HandyMem: A Live Conversational Memory System for Edge Devices</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">HandyMem is a live conversational memory system for phone AI assistants that keeps memory on-device for privacy and offline use, addressing contention when the memory-writing model shares one chip and battery with the answering model.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.39856" target="_blank" rel="noopener">
+            <span class="at">BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">The paper introduces BV-SALA, an open-core SDK and gateway that combines optimization mechanisms with usage accounting, specifying provider usage as disjoint billable categories for verifiable measurement of LLM application cost savings.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="ai-research-governance">
+        <header class="subsection-head">
+          <h3>Research &amp; Governance</h3>
+          <span>5 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Research &amp; Governance: Federal Agency Proposal, Automated Research Alignment, and Safety Evaluation">
+          <div class="lead-label">Research &amp; Governance: Federal Agency Proposal, Automated Research Alignment, and Safety Evaluation</div>
+          <p>Sam Altman proposed a new federal agency in a post on X, saying AI safety requires the attention of the federal government and that models are now smarter than people in some important ways. Research reframes superalignment as trustworthy automated research assistants that can work over long horizons, introduces the four-stage PARF automated red-teaming framework, proposes a white-box threat model based on region-level attention manipulation at inference time, and launches PeerEval, an open toolkit and leaderboard where models review one another to reduce single-judge self-preference.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government" target="_blank" rel="noopener">
+            <span class="at">Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’</span>
+            <span class="by">TechCrunch AI</span>
+            <p class="as">Sam Altman proposed a new federal agency in a post on X, saying AI safety “requires the attention of the federal government” and that models are now smarter than people in some important ways.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.39815" target="_blank" rel="noopener">
+            <span class="at">Safe Automated Research</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">The thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants that can work over long horizons as AI reasoning approaches human level.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.39937" target="_blank" rel="noopener">
+            <span class="at">A Policy-Driven Automated Red-Teaming Framework for Large Language Models</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">The paper introduces PARF, a policy-driven automated red-teaming framework that defines the red-teaming process in four stages, covering the path from safety policy to attack and assessment to make methods comparable.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.39943" target="_blank" rel="noopener">
+            <span class="at">Inference-Time Attention Manipulation</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">The paper introduces a white-box threat model based on region-level attention manipulation, steering or cutting internal attention at inference time to test refusal behavior in open-weight language models beyond adversarial-prompt robustness.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.39779" target="_blank" rel="noopener">
+            <span class="at">PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">PeerEval is an open toolkit and public leaderboard that ranks LLMs by peer review, with every model answering the same questions, to reduce a single judge&#39;s self-preference in evaluations.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← Back to overview</a>
+      <a href="../../archive.html">Archive →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>

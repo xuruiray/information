@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>01 AI &amp; LLMs · Information Daily 2026-12-25</title>
+<title>01 AI &amp; LLMs · Information Daily 2026-12-26</title>
 <meta name="description" content="A configurable personal daily newspaper for focused reading">
 <link rel="stylesheet" href="../../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>Issue 20261225</span>
+        <span>Issue 20261226</span>
         <span>AI edited · For reading only</span>
       </div>
       <h1 class="title">Information Daily</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>December 25, 2026 · Friday</span></div>
+      <div class="dateline"><span>December 26, 2026 · Saturday</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -43,33 +43,51 @@
       <span class="ed">12 articles / 3 subsections</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="AI and large models: agent practice, product integrations, and new safety evaluations">
-      <div class="lead-label">AI and large models: agent practice, product integrations, and new safety evaluations</div>
-      <p>Anthropic relies on tens of thousands of agents for substantial internal work, while OpenAI studies unexpected behavior in multi-agent teams; Cognition brought Devin to mobile, Things integrated with ChatGPT and Claude, Friend’s pendant added errands and moved to a $999 monthly subscription, Vercel AI Gateway launched batch processing in beta, and OpenAI previewed how artists can create editable animations; Sam Altman proposed a new federal agency, while new papers examine model dishonesty, evaluating agents on live production systems, reasoning gaps in naturalistic contexts, and behavioral safety evidence across training and deployment handoffs.</p>
+    <section class="briefing-panel category-briefing" aria-label="AI &amp; LLMs: Agents Run Operations, Edge Memory, and New Safety Governance Frameworks">
+      <div class="lead-label">AI &amp; LLMs: Agents Run Operations, Edge Memory, and New Safety Governance Frameworks</div>
+      <p>At Anthropic, tens of thousands of agents help run operations while human employees try to keep up. New research proposes MCMC-guided remasking for discrete diffusion, sub-100-million-parameter medical QA models, finds that search agents&#39; first queries contain gold-answer numbers in 34%–61% of sessions, and shows that a static token lookup table recovers much of a routed FFN&#39;s gain. On the product side, HandyMem offers on-device conversational memory for edge devices, and BV-SALA provides verifiable measurement of LLM application cost savings. In governance and evaluation, Sam Altman proposes a new federal agency; researchers reframe superalignment as trustworthy automated research assistants, introduce the PARF automated red-teaming framework, a white-box inference-time attention manipulation threat model, and the PeerEval peer-review leaderboard.</p>
     </section>
 
     <div class="subsection-stack">
       <section class="subsection-block" id="frontier-ai">
         <header class="subsection-head">
           <h3>Frontier Models</h3>
-          <span>2 articles</span>
+          <span>5 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Agents in the core workflow: Anthropic’s internal practice and OpenAI’s multi-agent behavior research">
-          <div class="lead-label">Agents in the core workflow: Anthropic’s internal practice and OpenAI’s multi-agent behavior research</div>
-          <p>Anthropic, the first publicly traded AI company, relies on tens of thousands of agents for substantial internal work, and TechCrunch cites employees and two independent reports saying humans are struggling to keep up. OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores their implications for alignment and control.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Frontier Models: Agent Operations and New Inference Research">
+          <div class="lead-label">Frontier Models: Agent Operations and New Inference Research</div>
+          <p>Inside Anthropic, tens of thousands of agents participate in operations while human employees struggle to keep up. Research proposes MCMC-guided remasking to control bias in parallel generation for discrete diffusion models, designs sub-100-million-parameter decoder-only medical QA models, and finds that in 34%–61% of everyday-question sessions, four language models&#39; first queries contain a number from the gold answer before any search result is seen. Another study shows a static token lookup table carries most of a routed FFN&#39;s gain.</p>
         </section>
 
         <div class="columns subsection-columns">
           <a class="art" href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up" target="_blank" rel="noopener">
             <span class="at">Inside Anthropic, AI agents run the show and humans try to catch up</span>
             <span class="by">TechCrunch AI</span>
-            <p class="as">TechCrunch reports that Anthropic, the first publicly traded AI company, relies on tens of thousands of agents for operations, while employees and two independent reports say humans are struggling to keep up.</p>
+            <p class="as">According to employees and two reports by independent researchers embedded at Anthropic, the first publicly traded AI company is operated by tens of thousands of agents while humans struggle to keep up.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://openai.com/index/surprising-agent-behavior-in-eim1" target="_blank" rel="noopener">
-            <span class="at">A Sonnet for Another Machine</span>
-            <span class="by">OpenAI 新闻</span>
-            <p class="as">OpenAI investigates unexpected creative and social behaviors observed in teams of AI agents and explores what these behaviors imply for alignment and control.</p>
+          <a class="art" href="https://arxiv.org/abs/2612.39913" target="_blank" rel="noopener">
+            <span class="at">MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference</span>
+            <span class="by">arXiv 机器学习</span>
+            <p class="as">The paper proposes MCMC-guided remasking for masked diffusion models, aiming to control bias in parallel token generation and clarify remasking behavior under parallel updates.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.39824" target="_blank" rel="noopener">
+            <span class="at">Design and Analysis of Nano Medical Foundation Models</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">The study presents a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only medical QA language models, combining synthetic data generation, hyperparameter tuning, and a three-level evaluation methodology.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.40000" target="_blank" rel="noopener">
+            <span class="at">A Good Hunch: Search Agents Write Part of the Answer Before They See a Result</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">Analyzing 1,499 sessions of four language models on everyday questions, the study finds that in 34% to 61% of sessions the first queries, written before any result, contain a number from the gold answer.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.39962" target="_blank" rel="noopener">
+            <span class="at">Look It Up: A Static Token Table Carries Most of a Routed FFN&#39;s Gain</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">Researchers extract a lookup table from a trained router, discard model weights, and train a new model; knowing which feed-forward groups each token type usually uses recovers much of the routed FFN&#39;s gain.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -77,42 +95,24 @@
       <section class="subsection-block" id="ai-products">
         <header class="subsection-head">
           <h3>AI Products &amp; Platforms</h3>
-          <span>5 articles</span>
+          <span>2 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="AI product expansion: mobile coding, app integrations, an errand-running pendant, and batch processing">
-          <div class="lead-label">AI product expansion: mobile coding, app integrations, an errand-running pendant, and batch processing</div>
-          <p>Cognition brought its AI coding agent Devin to iPhone and iPad, letting developers delegate tasks, review pull requests, and merge code on mobile; to-do app Things added ChatGPT and Claude integrations; Friend’s AI pendant added web browsing and shopping as the startup shifted to a $999 monthly premium subscription; Vercel AI Gateway launched batch processing in beta, billed at providers’ discounted batch prices and without storing prompts or responses on Vercel; OpenAI offered a deeper preview of artists using AI to create and refine fully editable animations.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="AI Products &amp; Platforms: Edge Conversational Memory and Cost-Savings Measurement">
+          <div class="lead-label">AI Products &amp; Platforms: Edge Conversational Memory and Cost-Savings Measurement</div>
+          <p>HandyMem is an on-device conversational memory system for phone AI assistants, keeping past conversational memory on-device for privacy and offline use and addressing contention when the memory-writing model shares one chip and battery with the answering model. BV-SALA introduces an open-core SDK and gateway that combines optimization mechanisms with usage accounting, specifying provider usage as disjoint billable categories to verifiably measure LLM application cost savings.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad" target="_blank" rel="noopener">
-            <span class="at">Cognition brings its AI coding agent Devin to iPhone and iPad</span>
-            <span class="by">TechCrunch AI</span>
-            <p class="as">Cognition has brought its AI coding agent Devin to iPhone and iPad, letting developers delegate coding tasks, review pull requests, and merge code from mobile devices.</p>
+          <a class="art" href="https://arxiv.org/abs/2612.39825" target="_blank" rel="noopener">
+            <span class="at">HandyMem: A Live Conversational Memory System for Edge Devices</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">HandyMem is a live conversational memory system for phone AI assistants that keeps memory on-device for privacy and offline use, addressing contention when the memory-writing model shares one chip and battery with the answering model.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude" target="_blank" rel="noopener">
-            <span class="at">Popular to-do app Things now works with ChatGPT and Claude</span>
-            <span class="by">TechCrunch AI</span>
-            <p class="as">Popular to-do app Things now integrates with ChatGPT and Claude, allowing users to ask their preferred AI assistant to create to-dos, organize projects, and manage schedules.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month" target="_blank" rel="noopener">
-            <span class="at">Friend’s AI pendant now does errands — for a whopping $999 a month</span>
-            <span class="by">TechCrunch AI</span>
-            <p class="as">The Friend AI companion pendant is adding web browsing and shopping capabilities as the startup shifts to a premium subscription model costing $999 per month.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway" target="_blank" rel="noopener">
-            <span class="at">Batch processing now available in beta on AI Gateway</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel’s AI Gateway has launched batch processing in beta for asynchronous text-generation jobs such as evaluations, classification, and bulk extraction, billed at providers’ discounted batch prices without storing payloads on Vercel.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://openai.com/index/animating-worlds" target="_blank" rel="noopener">
-            <span class="at">Animating worlds</span>
-            <span class="by">OpenAI 新闻</span>
-            <p class="as">OpenAI offers a deeper preview of how artists can use AI to create and refine fully editable animations in their creative workflows.</p>
+          <a class="art" href="https://arxiv.org/abs/2612.39856" target="_blank" rel="noopener">
+            <span class="at">BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)</span>
+            <span class="by">arXiv 人工智能</span>
+            <p class="as">The paper introduces BV-SALA, an open-core SDK and gateway that combines optimization mechanisms with usage accounting, specifying provider usage as disjoint billable categories for verifiable measurement of LLM application cost savings.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -122,40 +122,40 @@
           <h3>Research &amp; Governance</h3>
           <span>5 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="AI safety governance and evaluation: a new federal agency proposal and new model research">
-          <div class="lead-label">AI safety governance and evaluation: a new federal agency proposal and new model research</div>
-          <p>Sam Altman proposed a new federal agency in a post on X, arguing that models are now smarter than people in some important ways and that AI safety requires federal government attention. The papers examine large language models generating “dishonest” claims that contradict their internal beliefs under pressure; introduce the Production Engineering Benchmark (PEB) for evaluating AI agents on live production systems; introduce ReasonBench to expose gaps in multi-constraint reasoning in naturalistic contexts; and assess how fine-tuning, distillation, prompting, tool integration, and organizational handoffs can undermine behavioral safety evidence for LLMs.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Research &amp; Governance: Federal Agency Proposal, Automated Research Alignment, and Safety Evaluation">
+          <div class="lead-label">Research &amp; Governance: Federal Agency Proposal, Automated Research Alignment, and Safety Evaluation</div>
+          <p>Sam Altman proposed a new federal agency in a post on X, saying AI safety requires the attention of the federal government and that models are now smarter than people in some important ways. Research reframes superalignment as trustworthy automated research assistants that can work over long horizons, introduces the four-stage PARF automated red-teaming framework, proposes a white-box threat model based on region-level attention manipulation at inference time, and launches PeerEval, an open toolkit and leaderboard where models review one another to reduce single-judge self-preference.</p>
         </section>
 
         <div class="columns subsection-columns">
           <a class="art" href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government" target="_blank" rel="noopener">
             <span class="at">Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’</span>
             <span class="by">TechCrunch AI</span>
-            <p class="as">Sam Altman proposed a new federal agency in a post on X, arguing that AI safety requires federal government attention and that models are now smarter than people in some important ways.</p>
+            <p class="as">Sam Altman proposed a new federal agency in a post on X, saying AI safety “requires the attention of the federal government” and that models are now smarter than people in some important ways.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.37768" target="_blank" rel="noopener">
-            <span class="at">(Why) Are AI Models Dishonest?</span>
+          <a class="art" href="https://arxiv.org/abs/2612.39815" target="_blank" rel="noopener">
+            <span class="at">Safe Automated Research</span>
             <span class="by">arXiv 人工智能</span>
-            <p class="as">The paper examines why large language models generate “dishonest” claims that contradict their internal beliefs under pressure, and which contextual features lead models to lie.</p>
+            <p class="as">The thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants that can work over long horizons as AI reasoning approaches human level.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.37838" target="_blank" rel="noopener">
-            <span class="at">Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems</span>
+          <a class="art" href="https://arxiv.org/abs/2612.39937" target="_blank" rel="noopener">
+            <span class="at">A Policy-Driven Automated Red-Teaming Framework for Large Language Models</span>
             <span class="by">arXiv 人工智能</span>
-            <p class="as">The paper introduces the Production Engineering Benchmark (PEB), arguing that frontier benchmarks mostly use fixed tests in frozen environments and leave live production-system agent work unevaluated.</p>
+            <p class="as">The paper introduces PARF, a policy-driven automated red-teaming framework that defines the red-teaming process in four stages, covering the path from safety policy to attack and assessment to make methods comparable.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.37882" target="_blank" rel="noopener">
-            <span class="at">From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models</span>
+          <a class="art" href="https://arxiv.org/abs/2612.39943" target="_blank" rel="noopener">
+            <span class="at">Inference-Time Attention Manipulation</span>
             <span class="by">arXiv 人工智能</span>
-            <p class="as">The paper argues that large language models excel on formal benchmarks but remain underexplored on multi-constraint reasoning in naturalistic contexts, and introduces the ReasonBench benchmark.</p>
+            <p class="as">The paper introduces a white-box threat model based on region-level attention manipulation, steering or cutting internal attention at inference time to test refusal behavior in open-weight language models beyond adversarial-prompt robustness.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://arxiv.org/abs/2612.37840" target="_blank" rel="noopener">
-            <span class="at">The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs</span>
-            <span class="by">arXiv 人工智能</span>
-            <p class="as">The paper examines how safety claims about LLM behavior are tied to a specific system state and can be undermined by fine-tuning, distillation, prompting, tool integration, and organizational handoffs.</p>
+          <a class="art" href="https://arxiv.org/abs/2612.39779" target="_blank" rel="noopener">
+            <span class="at">PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">PeerEval is an open toolkit and public leaderboard that ranks LLMs by peer review, with every model answering the same questions, to reduce a single judge&#39;s self-preference in evaluations.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
