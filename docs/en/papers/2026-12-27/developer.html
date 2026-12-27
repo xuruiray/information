@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 Development &amp; Programming · Information Daily 2026-12-27</title>
+<meta name="description" content="A configurable personal daily newspaper for focused reading">
+<link rel="stylesheet" href="../../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="developer">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>Issue 20261227</span>
+        <span>AI edited · For reading only</span>
+      </div>
+      <h1 class="title">Information Daily</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>December 27, 2026 · Sunday</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="developer.html" aria-current="page">English</a>
+      <a href="../../../papers/2026-12-27/developer.html">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="Daily Editions">
+      <a href="../../index.html">Overview</a>
+      <a href="ai-tech.html">01 AI &amp; LLMs</a>
+      <a href="developer.html" aria-current="page">02 Development &amp; Programming</a>
+      <a href="science-tech.html">03 Science &amp; Technology</a>
+      <a href="startup-product.html">04 Startups &amp; Products</a>
+      <a href="world.html">05 World Affairs</a>
+      <a href="china.html">06 China Watch</a>
+      <a href="finance.html">07 Finance &amp; Wealth</a>
+      <a href="opinion.html">08 Opinion &amp; Analysis</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>02 Development &amp; Programming</h2>
+      <span class="ed">4 articles / 3 subsections</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="Bazel Rust Port Discussion and Datasette Ecosystem Updates">
+      <div class="lead-label">Bazel Rust Port Discussion and Datasette Ecosystem Updates</div>
+      <p>This briefing covers the Project Skymetal discussion on incrementally porting Bazel from Java to Rust, plus Datasette ecosystem updates: a plugin build-and-release workflow, the datasette-sparklines 0.1 release, and sharing SQLite databases over the AT Protocol via dbshare.town.</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="languages-frameworks">
+        <header class="subsection-head">
+          <h3>Languages &amp; Frameworks</h3>
+          <span>1 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Bazel&#39;s Incremental Java-to-Rust Porting Effort">
+          <div class="lead-label">Bazel&#39;s Incremental Java-to-Rust Porting Effort</div>
+          <p>A Hacker News discussion covers Project Skymetal, an effort to incrementally port Bazel from Java to Rust. The listing reports 168 points and 31 comments, without further implementation details.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://github.com/bazelbuild/bazel/issues/32824" target="_blank" rel="noopener">
+            <span class="at">Project Skymetal: Incrementally Porting Bazel from Java to Rust</span>
+            <span class="by">Hacker News</span>
+            <p class="as">A Hacker News discussion covers Project Skymetal, an effort to incrementally port Bazel from Java to Rust. The listing reports 168 points and 31 comments, without further implementation details.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="open-source-tools">
+        <header class="subsection-head">
+          <h3>Open Source &amp; Tools</h3>
+          <span>2 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Datasette Plugin Workflow and sparklines Release">
+          <div class="lead-label">Datasette Plugin Workflow and sparklines Release</div>
+          <p>Simon Willison describes a workflow for building and shipping Datasette plugins with the datasette-plugin template, GitHub Actions and Claude Code, and releases datasette-sparklines 0.1, which he built while recording a video; the demo plugin renders numeric arrays as small charts.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins" target="_blank" rel="noopener">
+            <span class="at">How I Build and Release Datasette Plugins (Datasette Advent Day 25)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Simon Willison describes his workflow for building and shipping a new Datasette plugin with the datasette-plugin cookiecutter template, GitHub Actions and Claude Code; the demo plugin renders numeric arrays as charts.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://simonwillison.net/2026/Dec/25/datasette-sparklines" target="_blank" rel="noopener">
+            <span class="at">datasette-sparklines 0.1</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Simon Willison released datasette-sparklines 0.1, the Datasette plugin he built while recording a video; the release note lists the version and a datasette tag.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="infra-data">
+        <header class="subsection-head">
+          <h3>Infrastructure &amp; Data</h3>
+          <span>1 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Sharing SQLite Databases over AT Protocol with dbshare.town">
+          <div class="lead-label">Sharing SQLite Databases over AT Protocol with dbshare.town</div>
+          <p>Alex Garcia&#39;s dbshare.town supports publishing SQLite databases over the AT Protocol behind Bluesky; the demo covers how it works, Datasette Lite integration and avoiding self-hosting.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/24/dbshare-town" target="_blank" rel="noopener">
+            <span class="at">Sharing SQLite Databases with Others on dbshare.town (Datasette Advent Day 24)</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">Alex Garcia&#39;s dbshare.town project lets users publish SQLite databases over the AT Protocol behind Bluesky; the demo covers how it works, Datasette Lite integration and avoiding self-hosting.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← Back to overview</a>
+      <a href="../../archive.html">Archive →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
