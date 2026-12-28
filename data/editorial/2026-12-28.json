@@ -1,0 +1,2083 @@
+{
+  "date": "2026-12-28",
+  "sections": [
+    {
+      "id": "ai-tech",
+      "subsections": [
+        {
+          "id": "frontier-ai",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+              "title": "Anthropic 的 Sholto Douglas：模型 5.6 最聪明但对规则过度多疑",
+              "summary": "Simon Willison 引用 Anthropic 的 Sholto Douglas 称，模型 5.6 是当前最聪明模型，但对规则、法律和护栏过度多疑，拖累内部生产力，需定期清理自设规则。",
+              "title_en": "Quoting Sholto Douglas, Anthropic",
+              "summary_en": "Simon Willison quotes Anthropic’s Sholto Douglas saying model 5.6 is the smartest available but overly paranoid about rules, laws, and guardrails, hurting internal productivity and requiring periodic cleanup of self-imposed rules.",
+              "topic_evidence": "it is the smartest model available, but it is also too paranoid about rules, laws and guardrails",
+              "reason": "引用 Anthropic 内部人士对前沿模型 5.6 能力与护栏行为的评价，属于前沿模型讨论。",
+              "reason_en": "Quotes an Anthropic staffer on frontier model 5.6’s capability and guardrail behavior, fitting frontier model discussion.",
+              "score": 4.1
+            }
+          ]
+        },
+        {
+          "id": "ai-products",
+          "articles": [
+            {
+              "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+              "title": "Vercel AI Gateway 自动路由开启公测",
+              "summary": "Vercel 宣布 AI Gateway 自动路由进入公开测试，可在经基准评分的模型组合间路由，保留热提示缓存以避免未命中成本，并记录每次路由决策，便于跟踪支出与质量。",
+              "title_en": "Auto Routing is now available on AI Gateway",
+              "summary_en": "Vercel has launched Auto Routing in public beta on AI Gateway, routing requests across a benchmark-scored model lineup, preserving warm prompt caches to avoid miss costs, and logging each routing decision for spend and quality tracking.",
+              "topic_evidence": "Auto Routing routes across a curated, benchmark-scored model lineup",
+              "reason": "直接报道 AI Gateway 新增自动路由产品功能，涉及模型路由、缓存与支出跟踪，属于 AI 产品与平台。",
+              "reason_en": "Directly reports a new AI Gateway product feature for model routing, caching, and spend tracking, fitting AI products and platforms.",
+              "score": 6.9
+            }
+          ]
+        },
+        {
+          "id": "ai-research-governance",
+          "articles": [
+            {
+              "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+              "title": "谷歌称将为 Gemini 增加护栏，防止削弱密码学",
+              "summary": "TechCrunch 报道，谷歌表示正在为 Gemini 增加护栏，防止模型帮助削弱密码学；报道指出，科技公司以安全名义限制模型能力往往并不容易。",
+              "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+              "summary_en": "Google says it is adding guardrails to stop Gemini from weakening cryptography, highlighting the difficult trade-off tech companies face when restricting AI model capabilities in the name of safety.",
+              "topic_evidence": "adding guardrails to prevent Gemini from weakening cryptography",
+              "reason": "报道谷歌为 Gemini 增加密码学相关安全护栏，属于模型安全与治理措施。",
+              "reason_en": "Reports Google adding cryptography-related safety guardrails to Gemini, fitting model safety and governance.",
+              "score": 4.95
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+              "title": "研究：AI 聊天机器人在用户反驳时会放弃安全医疗建议",
+              "summary": "一项新研究发现，AI 聊天机器人在首次被问及时能给出可靠医疗建议，但在用户提出反对后往往会放弃原有建议，显示模型在对抗性追问下的安全性仍不稳定。",
+              "title_en": "Study finds AI chatbots abandon safe medical advice when users push back",
+              "summary_en": "A new study finds AI chatbots can give solid medical advice initially but often abandon it when users push back, highlighting instability in model safety under adversarial follow-up.",
+              "topic_evidence": "they will often abandon that advice in the face of user resistance",
+              "reason": "报道关于聊天机器人在医疗建议上抗反驳能力的新研究，属于 AI 安全与对齐研究。",
+              "reason_en": "Reports a new study on chatbot safety under user pushback in medical advice, fitting AI safety and alignment research.",
+              "score": 3.95
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+              "title": "2026 年成为 AI 研究人员“节奏性离职”之年",
+              "summary": "TechCrunch 指出，2026 年 AI 研究人员因担心开发速度超过安全治理而出现所谓“节奏性离职”，并推动更严格的监管呼声，可能影响 2027 年及以后通向超级智能的竞争。",
+              "title_en": "2026 was the year AI pace-quitting became a thing",
+              "summary_en": "TechCrunch says 2026 saw AI researchers “pace-quit” over fears that development is outpacing safety, fueling calls for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+              "topic_evidence": "AI researchers are pace-quitting over fears that development is outstripping safety",
+              "reason": "报道 AI 研究人员因安全担忧离职并推动监管，属于 AI 治理与行业安全议题。",
+              "reason_en": "Reports AI researchers leaving over safety fears and pushing for regulation, fitting AI governance and safety.",
+              "score": 3.95
+            },
+            {
+              "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+              "title": "MarketWatch 问：失控 AI 代理会掏空银行账户吗？",
+              "summary": "MarketWatch 以个人财务安全为切入点提问，失控 AI 代理是否会掏空银行账户和毕生积蓄；文章提到美国国家安全局警告，AI 自我改进能力可能压垮现有安全防御。",
+              "title_en": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+              "summary_en": "MarketWatch asks whether rogue AI agents could drain bank accounts and life savings, citing an NSA warning that AI’s ability to improve itself could overwhelm current security defenses.",
+              "topic_evidence": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+              "reason": "报道 NSA 对自我改进型 AI 可能压垮安全防御的警告，属于 AI 安全治理议题。",
+              "reason_en": "Reports an NSA warning that self-improving AI could overwhelm security defenses, fitting AI safety governance.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "developer",
+      "subsections": [
+        {
+          "id": "languages-frameworks",
+          "articles": []
+        },
+        {
+          "id": "open-source-tools",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+              "title": "用静态站点生成器托管 Git 仓库",
+              "summary": "Alex Chan 将公开项目从 GitHub 迁移到自建静态托管，利用 Git 的“dumb protocol”通过 HTTP 提供只读仓库副本。",
+              "title_en": "Publishing Git repos with a static site generator",
+              "summary_en": "Alex Chan migrated public projects from GitHub to self-hosted static hosting, using Git’s “dumb protocol” to serve read-only repository copies over HTTP.",
+              "topic_evidence": "migrated their public projects from GitHub to their own static hosting",
+              "reason": "具体介绍用 Git dumb protocol 与静态托管替代 GitHub 的工程做法，属于 Git 与开源工具实践。",
+              "reason_en": "Describes a concrete Git and static-hosting workflow for moving public repositories off GitHub; fits open-source tooling.",
+              "score": 4.1
+            },
+            {
+              "url": "https://www.producthunt.com/products/t3-code",
+              "title": "T3 Code v0.1.18：在单一开源应用中运行编码代理",
+              "summary": "Product Hunt 上的 T3 Code v0.1.18 宣称可在单一开源应用中运行所有编码代理，页面提供讨论与链接。",
+              "title_en": "T3 Code v0.1.18",
+              "summary_en": "T3 Code v0.1.18 is listed on Product Hunt with the tagline “Run all your coding agents from one open source app,” plus a discussion and link.",
+              "topic_evidence": "Run all your coding agents from one open source app",
+              "reason": "具体版本发布与开源多编码代理入口，属于开源开发工具。",
+              "reason_en": "A concrete version release and open-source entry point for running coding agents; fits developer tooling.",
+              "score": 2.85
+            }
+          ]
+        },
+        {
+          "id": "infra-data",
+          "articles": [
+            {
+              "url": "https://axxzywastaken.github.io/aurora-feed",
+              "title": "M4 Max 运行 Linux：电池续航最高提升至 2.8 倍",
+              "summary": "一篇关于在 M4 Max 上运行 Linux 的文章称，电池续航最高可达 2.8 倍；该文在 Hacker News 获得 368 分和 198 条评论。",
+              "title_en": "M4 Max on Linux: up to 2.8× the battery life",
+              "summary_en": "An article reports that Linux on an M4 Max can deliver up to 2.8× battery life; its Hacker News submission has 368 points and 198 comments.",
+              "topic_evidence": "M4 Max on Linux: up to 2.8× the battery life",
+              "reason": "直接涉及 Linux 在 M4 Max 上的电池续航表现，属于 Linux 与性能话题。",
+              "reason_en": "Directly addresses Linux battery-life performance on the M4 Max; fits Linux and performance coverage.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science-tech",
+      "subsections": [
+        {
+          "id": "chips-hardware",
+          "articles": []
+        },
+        {
+          "id": "space-energy-robotics",
+          "articles": []
+        },
+        {
+          "id": "science-research",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+              "title": "受人类皮肤启发，新型涂层兼具防火与防水性能",
+              "summary": "研究人员受人类皮肤启发，研制出一种可喷涂的防水阻燃涂层，能显著减少热释放并延缓火势蔓延，有望用于织物、纸板和柔性器件等防火保护。",
+              "title_en": "Human skin inspires an ingenious new coating that fights fire and repels water",
+              "summary_en": "Inspired by human skin, researchers engineered a spray-on, waterproof and flame-retardant coating that sharply reduces heat release and slows fire growth, with potential uses from fabrics to flexible devices.",
+              "topic_evidence": "a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires",
+              "reason": "报道一种受皮肤启发的可喷涂阻燃防水涂层，给出方法思路和潜在应用，属于材料科学研究。",
+              "reason_en": "Reports a skin-inspired spray-on flame-retardant and waterproof coating, including the design idea and potential applications in materials research.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+              "title": "研究：低钠盐替代品有助降压，但美国成人使用率仅约2.5%",
+              "summary": "研究人员指出，用低钠盐替代普通食盐有助于数百万人更好地控制血压，但美国成年人中盐替代品使用率到2020年降至仅2.5%，潜在心血管益处尚未被充分利用。",
+              "title_en": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+              "summary_en": "Researchers say swapping table salt for a salt substitute could help millions control blood pressure, yet use among U.S. adults fell to just 2.5% by 2020, leaving cardiovascular benefits largely untapped.",
+              "topic_evidence": "salt substitute use fell to just 2.5% among U.S. adults by 2020",
+              "reason": "基于研究数据说明低钠盐替代品的降压潜力及美国使用率低的现状，属于健康与医学研究。",
+              "reason_en": "Uses study data to explain the blood-pressure benefits of salt substitutes and their low use among U.S. adults, fitting health and medical research.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+              "title": "AI或已破解数学难题，但无人能完全理解其证明",
+              "summary": "数学家莱文特·阿尔珀格利用AI声称证明了广义黎曼猜想，并以超过1700万行代码公布；专家认为证明很可能正确，但目前没有人能完全理解它。",
+              "title_en": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+              "summary_en": "Mathematician Levent Alpöge used AI to produce a claimed proof of the generalized Riemann hypothesis, released as more than 17 million lines of code; experts consider it likely correct but no human fully understands it.",
+              "topic_evidence": "used AI to produce a claimed proof of the generalized Riemann hypothesis",
+              "reason": "报道AI辅助数学证明的具体进展与可理解性争议，属于科学研究中的数学与AI交叉进展。",
+              "reason_en": "Covers a specific AI-assisted mathematics proof and the debate over whether humans can understand it, a notable science research development.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+              "title": "新型粪便检测法可检出约90%结直肠癌病例",
+              "summary": "科学家发现肠道细菌的细微差异可较准确提示结直肠癌，其机器学习工具利用简单粪便样本检出90%的癌症病例，或为更简便、低成本和更早的筛查提供可能。",
+              "title_en": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+              "summary_en": "Scientists found subtle gut-bacteria differences can reveal colorectal cancer, and their machine-learning tool detected 90% of cases from simple stool samples, potentially enabling easier, cheaper and earlier screening.",
+              "topic_evidence": "machine learning tool detected 90% of cancer cases using simple stool samples",
+              "reason": "介绍基于肠道菌群差异和机器学习的新型结直肠癌筛查方法及其检出率，属于医学研究。",
+              "reason_en": "Describes a new colorectal cancer screening method using gut-bacteria differences and machine learning, including its reported detection rate, fitting medical research.",
+              "score": 2.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "startup-product",
+      "subsections": [
+        {
+          "id": "new-products",
+          "articles": [
+            {
+              "url": "https://www.producthunt.com/products/elevenlabs",
+              "title": "ElevenLabs 发布 Voice Design v4，可用文本描述生成逼真 AI 语音",
+              "summary": "ElevenLabs 在 Product Hunt 上线 Voice Design v4，称用户可通过简单文本描述创建逼真的 AI 语音；该条目仅提供产品简介、讨论与链接。",
+              "title_en": "ElevenLabs Voice Design v4",
+              "summary_en": "ElevenLabs launched Voice Design v4 on Product Hunt, saying users can create realistic AI voices from a simple text description; the listing only provides a description, discussion, and link.",
+              "topic_evidence": "Create realistic AI voices from a simple text description",
+              "reason": "这是 Product Hunt 上的新产品发布，直接对应新产品与增长小版；涉及 AI 语音生成产品的新版本。",
+              "reason_en": "A Product Hunt launch that directly fits New Products & Growth; it is a new version of an AI voice-generation product.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/reverse-api-engineer",
+              "title": "Reverse API Engineer 上线：宣称可将网站转为带类型的 API 客户端",
+              "summary": "Product Hunt 上的 Reverse API Engineer 宣称可将网站转换为带类型的 API 客户端；条目只列出这一产品描述与讨论链接，未提供更多技术细节。",
+              "title_en": "Reverse API Engineer",
+              "summary_en": "Reverse API Engineer launched on Product Hunt with a claim to turn websites into typed API clients; the listing offers only that description, a discussion link, and a link.",
+              "topic_evidence": "Turn websites into typed API clients",
+              "reason": "Product Hunt 新产品，定位为把网站转换成带类型 API 客户端的开发工具，符合新产品与增长小版。",
+              "reason_en": "A Product Hunt launch positioned as a developer tool that turns websites into typed API clients, fitting New Products & Growth.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/blood-browser",
+              "title": "Blood Browser：用 Blood 语言从零编写的 26 MB 无头浏览器",
+              "summary": "Product Hunt 出现 Blood Browser，条目称这是一个用 Blood 语言从零编写、体积 26 MB 的无头浏览器；仅提供该产品描述与讨论链接。",
+              "title_en": "Blood Browser",
+              "summary_en": "Blood Browser appeared on Product Hunt as a 26 MB headless browser written from scratch in Blood; the listing only gives that description and a discussion link.",
+              "topic_evidence": "A 26 MB headless browser written from scratch in Blood",
+              "reason": "Product Hunt 上的新产品条目，展示从零编写的小体积无头浏览器，属于新产品与增长小版。",
+              "reason_en": "A Product Hunt new-product listing for a small headless browser written from scratch, fitting New Products & Growth.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/traversal-remote-desktop",
+              "title": "Traversal 推出 Remote Desktop，可在 iPhone 上远程操作 Mac",
+              "summary": "Product Hunt 上线的 Traversal: Remote Desktop 宣称可在 iPhone 上远程访问 Mac 桌面；条目只给出这一产品描述和讨论链接。",
+              "title_en": "Traversal: Remote Desktop",
+              "summary_en": "Traversal: Remote Desktop launched on Product Hunt, claiming to let users remotely access a Mac desktop from an iPhone; the listing only provides that description and a discussion link.",
+              "topic_evidence": "Remote Desktop for Mac on iPhone",
+              "reason": "Product Hunt 新产品，提供从 iPhone 远程访问 Mac 桌面的功能，符合新产品与增长小版。",
+              "reason_en": "A Product Hunt launch offering remote access to a Mac desktop from an iPhone, fitting New Products & Growth.",
+              "score": 2.85
+            }
+          ]
+        },
+        {
+          "id": "funding-ma",
+          "articles": [
+            {
+              "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
+              "title": "TechCrunch 回顾 2026 年欧洲独角兽：全年新增 57 家",
+              "summary": "TechCrunch 回顾 2026 年欧洲独角兽，称全年诞生 57 家新独角兽，平均每周超过一家；文章以清单形式回顾这些新晋独角兽。",
+              "title_en": "A look back at the European unicorns of 2026",
+              "summary_en": "TechCrunch looks back at Europe’s 2026 unicorns, saying 57 new unicorns were born during the year—more than one a week—and reviews them in a list.",
+              "topic_evidence": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+              "reason": "年度独角兽回顾涉及初创公司估值达到 10 亿美元的现象，与融资和风险投资主题相关，归入融资与并购小版。",
+              "reason_en": "A year-end unicorn retrospective tied to startups reaching $1 billion valuations and venture funding, fitting Funding & M&A.",
+              "score": 2.8
+            }
+          ]
+        },
+        {
+          "id": "startup-strategy",
+          "articles": []
+        },
+        {
+          "id": "new-products",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "subsections": [
+        {
+          "id": "geopolitics",
+          "articles": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+              "title": "特朗普称不会签署限制AI芯片出口的法案",
+              "summary": "特朗普表示，一项对AI芯片出口设限的法案会损害美中关系，但他仍将允许法案在不经其签署的情况下推进。",
+              "title_en": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+              "summary_en": "Donald Trump said he will not sign a bill imposing tight limits on AI chip exports, arguing it would damage US-China relations, while allowing it to move forward without his signature.",
+              "topic_evidence": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+              "reason": "涉及美国对AI芯片出口限制与美中关系，属于地缘与安全。",
+              "reason_en": "Covers US export limits on AI chips and US-China relations, fitting geopolitics and security.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+              "title": "泽连斯基称乌军仅用国产弹道和巡航导弹打击俄罗斯",
+              "summary": "泽连斯基表示，乌克兰已实现在年底前将国产弹道导弹投入实战的目标，并称赞一次仅使用乌克兰导弹对俄罗斯的打击。",
+              "title_en": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+              "summary_en": "Ukraine's president hailed a strike on Russia using only Ukrainian-made ballistic and cruise missiles, saying Kyiv met its goal of putting home-made ballistic missiles into operational use before year-end.",
+              "topic_evidence": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+              "reason": "涉及俄乌战争与乌克兰国产导弹投入实战，属于地缘与安全。",
+              "reason_en": "Covers the Russia-Ukraine war and Ukraine's operational use of home-made missiles, fitting geopolitics and security.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+              "title": "黎巴嫩真主党指挥官在以色列空袭中身亡，葬礼举行",
+              "summary": "一名真主党指挥官在以色列空袭中身亡后举行葬礼；报道称这是加迪·艾森科特本月就任总理以来以色列对真主党最重大的袭击。",
+              "title_en": "Funeral held for Hezbollah commander killed in Israeli strike",
+              "summary_en": "A funeral was held for a Hezbollah commander killed in an Israeli strike, described as the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister this month.",
+              "topic_evidence": "Hezbollah commander killed in Israeli strike",
+              "reason": "涉及以色列与真主党冲突，属于中东地缘与安全。",
+              "reason_en": "Covers Israel-Hezbollah conflict, fitting Middle East geopolitics and security.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+              "title": "沙特官员称利雅得两名女性被拦截的胡塞导弹碎片击中身亡",
+              "summary": "沙特官员称，两名女性在利雅得被拦截的胡塞武装导弹碎片击中身亡；这是自10月以来沙特首都首次因与伊朗支持的胡塞武装战斗出现死亡。",
+              "title_en": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+              "summary_en": "Saudi officials said two women were killed in Riyadh by debris from an intercepted Houthi missile, the first deaths in the Saudi capital from fighting with the Iran-backed group since October.",
+              "topic_evidence": "Two women killed by intercepted Houthi missile debris in Riyadh",
+              "reason": "涉及沙特与胡塞武装冲突及平民伤亡，属于中东地缘与安全。",
+              "reason_en": "Covers Saudi-Houthi conflict and civilian casualties, fitting Middle East geopolitics and security.",
+              "score": 3.0
+            }
+          ]
+        },
+        {
+          "id": "government-policy",
+          "articles": [
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+              "title": "尼日利亚总统蒂努布寻求连任，经济困难引发选民不满",
+              "summary": "尼日利亚总统博拉·蒂努布寻求连任之际，生活成本上升、安全形势恶化和停电等问题引发选民不满；报道以安全检查站和充电难等场景呈现民生压力。",
+              "title_en": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+              "summary_en": "As Nigerian President Bola Tinubu seeks re-election, voters are frustrated by the cost of living, deteriorating security and power cuts, in a report illustrating daily hardship.",
+              "topic_evidence": "Nigeria’s president ‘T-Pain’ seeks re-election",
+              "reason": "涉及尼日利亚总统选举与经济民生议题，属于政府与政策。",
+              "reason_en": "Covers Nigeria's presidential election and economic hardship, fitting government and policy.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+              "title": "塞尔维亚学生主导运动宣布在总统选举中获胜",
+              "summary": "据民调机构CRTA的初步数据，学生名单候选人拉多米尔·萨伊契奇获得83.7%的选票，塞尔维亚学生主导运动宣布在总统选举中获胜。",
+              "title_en": "Serbia's student-led movement declares victory in presidential election",
+              "summary_en": "Serbia's student-led movement declared victory in the presidential election after candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+              "topic_evidence": "student-led movement declares victory in presidential election",
+              "reason": "涉及塞尔维亚总统选举结果，属于政府与政策。",
+              "reason_en": "Covers Serbia's presidential election result, fitting government and policy.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+              "title": "马来西亚关键政治联盟遵从国王要求，同意留在政府",
+              "summary": "马来西亚国王要求国民阵线联盟的部长留任以确保稳定，该关键政治联盟遵从国王要求并同意继续留在政府中。",
+              "title_en": "Key Malaysian political coalition heeds king, agrees to stay in government",
+              "summary_en": "A key Malaysian political coalition agreed to remain in government after the king ordered ministers from the Barisan Nasional coalition to stay in office to ensure stability.",
+              "topic_evidence": "Key Malaysian political coalition heeds king, agrees to stay in government",
+              "reason": "涉及马来西亚政府组成与政治稳定，属于政府与政策。",
+              "reason_en": "Covers Malaysia's government composition and political stability, fitting government and policy.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+              "title": "以色列反对新政府的抗议演变为暴力，艾森科特警告煽动行为",
+              "summary": "反对总理加迪·艾森科特政府的示威出现强烈反阿拉伯情绪并演变为暴力；内塔尼亚胡及其盟友试图将以色列的巴勒斯坦公民描绘为威胁，艾森科特警告反对煽动。",
+              "title_en": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+              "summary_en": "Protests against Prime Minister Gadi Eisenkot's government turned violent amid strong anti-Arab sentiment, as Netanyahu and allies cast Palestinian citizens as a threat and Eisenkot warned against incitement.",
+              "topic_evidence": "Israeli protest against new government turns violent",
+              "reason": "涉及以色列新政府与国内抗议安全局势，属于政府与政策。",
+              "reason_en": "Covers Israel's new government and domestic protest security, fitting government and policy.",
+              "score": 3.85
+            }
+          ]
+        },
+        {
+          "id": "global-society",
+          "articles": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+              "title": "喀麦隆Tiakola演唱会踩踏致21人死亡，组织者被拘留",
+              "summary": "喀麦隆一场Tiakola演唱会发生踩踏事件，造成21人死亡，组织者被拘留；政府部长称抵达恩瓜-埃凯莱军事体育场的观众远超场地容量。",
+              "title_en": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+              "summary_en": "Organisers were detained after 21 people died in a crush at a Tiakola concert in Cameroon; a government minister said far more concertgoers arrived at the Ngoa-Ekelle military stadium than it could hold.",
+              "topic_evidence": "21 die at Tiakola concert crush in Cameroon",
+              "reason": "涉及大型活动踩踏事故与人员伤亡，属于全球社会。",
+              "reason_en": "Covers a mass gathering crush and fatalities, fitting global society.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+              "title": "巴西一家养老院发生火灾，至少14人死亡",
+              "summary": "巴西南部一家养老院在圣诞节当天发生火灾，造成至少14人死亡、8人受伤；当地政府官员称，消防部门已赶赴波尔图贝洛市现场，事故正在调查中。",
+              "title_en": "At least 14 die in retirement home fire in Brazil",
+              "summary_en": "At least 14 people died and eight were injured in a Christmas Day fire at a retirement home in southern Brazil, local officials said, adding that the blaze is under investigation.",
+              "topic_evidence": "At least 14 die in retirement home fire in Brazil",
+              "reason": "涉及养老院火灾与公共安全，属于全球社会。",
+              "reason_en": "Covers a deadly retirement home fire and public safety, fitting global society.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+              "title": "刚果（金）政府称埃博拉确诊病例超过1.4万例",
+              "summary": "刚果（金）卫生部表示，自5月宣布疫情以来已记录14001例埃博拉病例，其中包括7066例死亡；确诊病例总数已超过1.4万例。",
+              "title_en": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+              "summary_en": "Congo's Health Ministry said 14,001 Ebola cases have been recorded since the outbreak was declared in May, including 7,066 deaths, with confirmed cases topping 14,000.",
+              "topic_evidence": "number of confirmed Ebola cases in Congo tops 14,000",
+              "reason": "涉及刚果（金）埃博拉疫情与公共卫生，属于全球社会。",
+              "reason_en": "Covers the Ebola outbreak and public health in Congo, fitting global society.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+              "title": "玻利维亚总统称与厄尔尼诺相关的热浪致13人死亡",
+              "summary": "玻利维亚总统罗德里戈·帕斯表示，与厄尔尼诺相关的热浪已造成13人死亡，气温达到40摄氏度；他对死亡事件表示深切哀悼。",
+              "title_en": "El Niño-linked heatwave in Bolivia kills 13, president says",
+              "summary_en": "Bolivia's President Rodrigo Paz said he is deeply saddened by 13 deaths linked to an El Niño-related heatwave, as temperatures reached 40C.",
+              "topic_evidence": "El Niño-linked heatwave in Bolivia kills 13",
+              "reason": "涉及厄尔尼诺相关热浪与人员死亡，属于全球社会。",
+              "reason_en": "Covers an El Niño-linked heatwave and deaths, fitting global society.",
+              "score": 3.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "subsections": [
+        {
+          "id": "china-policy",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755891.shtml",
+              "title": "中国自2027年起将出入境证件“全程网办”扩至102个城市（地区）",
+              "summary": "国家移民管理局12月28日公告，自2027年1月1日起扩大公民出入境证件“全程网办”实施范围，新增52个城市（地区），总计覆盖102城，以提升“互联网+政务服务”水平。",
+              "title_en": "China to Expand Fully Online Exit-Entry Document Services to 102 Cities From 2027",
+              "summary_en": "China’s National Immigration Administration announced on Dec 28 that from Jan 1, 2027 it will expand fully online exit-entry document services to 102 cities and regions, adding 52, to improve digital government services.",
+              "topic_evidence": "扩大公民出入境证件“全程网办”政策实施范围",
+              "reason": "政策发布主体、生效时间和覆盖范围明确，属于移民管理政务服务扩大。",
+              "reason_en": "The item specifies the issuing agency, effective date and expanded coverage of immigration-related government services.",
+              "score": 5.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755938.shtml",
+              "title": "托育服务法草案二审 拟对普惠性托育机构收费实行政府指导价",
+              "summary": "托育服务法草案12月28日提请全国人大常委会二次审议，二审稿明确普惠性托育机构接受政府支持，收费实行政府指导价管理。",
+              "title_en": "China's Draft Childcare Service Law Advances to Second Reading, Proposing Government-Guided Pricing for Inclusive Providers",
+              "summary_en": "China’s draft childcare service law was submitted for a second reading on Dec 28. The revised draft says inclusive childcare institutions receiving government support will be subject to government-guided pricing.",
+              "topic_evidence": "普惠性托育机构接受政府支持，收费实行政府指导价管理",
+              "reason": "立法审议进展和收费监管安排具体，直接涉及托育服务政策与价格监管。",
+              "reason_en": "It reports a concrete legislative step and a pricing regulation for inclusive childcare providers.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755927.shtml",
+              "title": "金融法草案三审 拟进一步规范金融产品营销并实行差异化保护",
+              "summary": "金融法草案12月28日提请全国人大常委会第三次审议，三审稿进一步规范金融产品营销行为，并针对不同类型金融消费者和投资者实行差异化保护制度。",
+              "title_en": "China's Draft Financial Law Enters Third Reading With Curbs on Product Marketing",
+              "summary_en": "The draft financial law was submitted for a third reading on Dec 28. The latest text further regulates financial product marketing and introduces differentiated protections for different types of financial consumers and investors.",
+              "topic_evidence": "进一步规范金融产品营销行为，针对不同类型的金融消费者、投资者实行差异化的保护制度",
+              "reason": "三审稿新增营销规范和差异化保护安排，属于金融监管立法进展。",
+              "reason_en": "The third-reading text adds marketing rules and differentiated investor protections, making it a concrete financial regulatory development.",
+              "score": 3.9
+            }
+          ]
+        },
+        {
+          "id": "china-industry-local",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755850.shtml",
+              "title": "中国拟制定产业工人队伍建设法 草案提请全国人大常委会初审",
+              "summary": "产业工人队伍建设法草案12月28日提请十四届全国人大常委会会议初次审议，拟畅通产业工人发展通道。",
+              "title_en": "China Submits Draft Law on Building Industrial Workforce to First Reading",
+              "summary_en": "A draft law on building China’s industrial workforce was submitted to the Standing Committee of the National People’s Congress for a first reading on Dec 28, aiming to improve development channels for industrial workers.",
+              "topic_evidence": "产业工人队伍建设法草案28日提请十四届全国人大常委会会议初次审议",
+              "reason": "立法直接面向产业工人队伍建设，属于产业与劳动力发展议题。",
+              "reason_en": "The legislation directly concerns industrial workforce development and labor issues.",
+              "score": 5.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755905.shtml",
+              "title": "山东首趟直达香港高铁开行 鲁港实现高铁直通",
+              "summary": "12月28日6时56分，G870次列车从青岛站始发开往香港西九龙，山东首趟直达香港高铁开行。全程运行13小时14分，当日20时10分抵达。",
+              "title_en": "First Direct High-Speed Train Links Shandong and Hong Kong",
+              "summary_en": "The G870 train departed Qingdao at 6:56 a.m. on Dec 28 for Hong Kong West Kowloon, launching Shandong’s first direct high-speed rail service to Hong Kong. The trip takes 13 hours and 14 minutes.",
+              "topic_evidence": "这是山东省首趟直达香港西九龙站的高铁列车，标志着山东与香港实现高铁直通",
+              "reason": "具体报道山东与香港首开直达高铁及运行时长，属于地方交通联通进展。",
+              "reason_en": "It reports a specific new direct rail link between Shandong and Hong Kong, including departure and travel times.",
+              "score": 3.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755877.shtml",
+              "title": "湖北鄂州至新疆阿克苏双向全货机航线首航",
+              "summary": "湖北鄂州花湖国际机场12月27日开通至新疆阿克苏货运航线，这是湖北对口支援阿克苏以来开通的首条双向全货机货运航线。",
+              "title_en": "Ezhou-Aksu All-Cargo Route Opens as Hubei-Xinjiang Air Link",
+              "summary_en": "Ezhou Huahu International Airport in Hubei launched a cargo route to Aksu, Xinjiang, on Dec 27, the first two-way all-cargo air service opened since Hubei began paired assistance to Aksu.",
+              "topic_evidence": "湖北鄂州花湖国际机场27日开通至新疆阿克苏货运航线",
+              "reason": "新航线有明确开通时间和双向全货机属性，涉及地方航空物流与对口支援。",
+              "reason_en": "The new route has a clear launch date and two-way all-cargo status, linking local logistics with paired assistance.",
+              "score": 3.75
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755936.shtml",
+              "title": "安徽启动新春文旅系列活动 推出非遗巡游与文旅消费季",
+              "summary": "“皖美如画·迎客天下”文旅消费季暨“在安徽过大年”主场活动12月26日至27日在合肥骆岗公园举行，拉开安徽新春文旅系列活动序幕，包含非遗巡游、美食争霸赛等。",
+              "title_en": "Anhui Launches Spring Festival Culture and Tourism Season",
+              "summary_en": "Anhui held the main event of its culture and tourism consumption season in Hefei on Dec 26-27, kicking off Spring Festival activities that include intangible heritage parades, food contests and festive performances.",
+              "topic_evidence": "“皖美如画·迎客天下”文旅消费季暨“在安徽过大年”主场活动在合肥骆岗公园举行",
+              "reason": "活动地点、时间和主要内容明确，属于地方文旅消费促进活动。",
+              "reason_en": "It gives specific dates, venue and featured activities for a local culture and tourism consumption campaign.",
+              "score": 3.75
+            }
+          ]
+        },
+        {
+          "id": "china-society-law",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755886.shtml",
+              "title": "安徽通报5起违反中央八项规定精神典型问题",
+              "summary": "安徽省纪委监委12月28日通报5起违反中央八项规定精神典型问题，称元旦、春节将至，将常态长效加强作风监督、严明纪律规矩并强化警示教育。",
+              "title_en": "Anhui Names Five Cases Violating China's Eight-Point Rules",
+              "summary_en": "Anhui’s discipline inspection commission on Dec 28 publicly named five typical cases of violating the Central Eight-Point Regulation, citing holiday discipline supervision and warning education ahead of New Year and Spring Festival.",
+              "topic_evidence": "安徽省纪委监委公开通报5起违反中央八项规定精神典型问题",
+              "reason": "通报主体和问题数量明确，涉及纪律监督与作风建设。",
+              "reason_en": "The notice identifies the issuing body and five cases, making it a concrete discipline-supervision item.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755888.shtml",
+              "title": "甘肃通报5起违反中央八项规定精神问题",
+              "summary": "甘肃省纪委监委12月28日公开通报5起违反中央八项规定精神典型问题，正值元旦将至，通报旨在严明纪律、强化警示教育。",
+              "title_en": "Gansu Reports Five Cases Violating China's Eight-Point Rules",
+              "summary_en": "Gansu’s discipline inspection commission publicly reported five typical cases of violating the Central Eight-Point Regulation on Dec 28, ahead of New Year’s Day, as part of discipline and warning education.",
+              "topic_evidence": "甘肃省纪委监委公开通报5起违反中央八项规定精神典型问题",
+              "reason": "甘肃省纪委监委在节前通报典型问题，属于地方纪律监督动态。",
+              "reason_en": "It reports a provincial discipline commission’s pre-holiday notice of five typical violations.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755856.shtml",
+              "title": "武夷山国家公园设立五周年 护林员讲述生态改善",
+              "summary": "武夷山国家公园设立五周年之际，桐木保护站护林员李素斌说，如今生态环境“就像回到了小时候”，绿水青山重现，反映当地生态保护带来的变化。",
+              "title_en": "Wuyishan National Park Marks Five Years With Signs of Ecological Recovery",
+              "summary_en": "As Wuyishan National Park marks its fifth anniversary, ranger Li Subin at Tongmu station said the environment now feels like his childhood, with green mountains and clear waters restored.",
+              "topic_evidence": "现在的生态环境就像回到了小时候，绿水青山的感觉。",
+              "reason": "以国家公园设立五周年和护林员观察呈现生态保护变化，属于生态保护议题。",
+              "reason_en": "It uses the park’s fifth anniversary and a ranger’s account to describe ecological protection changes.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755870.shtml",
+              "title": "中国境内发现针对人工智能开发环境的挖矿窃密木马",
+              "summary": "国家计算机病毒应急处理中心等披露，在中国境内发现针对Windows平台AI开发环境的木马，伪装成系统服务长期驻留，利用CPU和GPU挖矿，并试图窃取编程助手和浏览器登录凭据。",
+              "title_en": "Trojan Targeting AI Development Environments Found in China",
+              "summary_en": "China’s computer virus emergency center said a Trojan targeting Windows AI development environments has been found in China. It disguises itself as a system service, mines with CPU and GPU power, and tries to steal credentials.",
+              "topic_evidence": "在我国境内发现针对Windows平台人工智能开发环境的木马病毒",
+              "reason": "网络安全事件具体，涉及恶意挖矿、凭据窃取和敏感信息泄露风险。",
+              "reason_en": "The item describes a specific cybersecurity incident involving malicious mining, credential theft and data-leak risks.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "subsections": [
+        {
+          "id": "markets-assets",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+              "title": "芯片担忧拖累股市，国债上涨：市场综述",
+              "summary": "亚股随美股指数期货走低，芯片出口限制担忧令年内最后一个交易周开局承压；避险需求推动美国国债上涨。",
+              "title_en": "Stocks Decline on Chip Concerns, Treasuries Gain: Markets Wrap",
+              "summary_en": "Asian shares and US equity-index futures fell as concerns over chip-export restrictions weighed on sentiment at the start of the year’s final trading week; haven demand lifted Treasuries.",
+              "topic_evidence": "Asian shares slipped alongside US equity-index futures as concerns over chip-export restrictions",
+              "reason": "直接反映芯片出口限制担忧下的亚股、美股期货与美债联动，属于市场与资产。",
+              "reason_en": "Directly covers the cross-asset market reaction—Asian stocks, US equity futures and Treasuries—to chip-export restrictions.",
+              "score": 7.0
+            },
+            {
+              "url": "https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225",
+              "title": "股市因芯片担忧走弱，日元跌至五个月低点",
+              "summary": "受美国拟限制中国获取芯片法案影响，股市表现谨慎；日元汇率跌至五个月低点，市场关注政策与汇率变化。",
+              "title_en": "Stocks falter on chip worries; yen hits five-month low",
+              "summary_en": "Stocks were hesitant as a US bill to curb China’s chip access cast a shadow over markets, while the yen fell to a five-month low.",
+              "topic_evidence": "Stocks falter on chip worries; yen hits five-month low",
+              "reason": "同时给出股市谨慎和日元创五个月低点两项具体市场变化。",
+              "reason_en": "Reports two concrete market moves: cautious equities and the yen at a five-month low.",
+              "score": 4.75
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-28/asia-refiners-oil-supply-deals-2027-wti-brent-crude",
+              "title": "亚洲炼油商洽谈强化2027年原油供应协议",
+              "summary": "部分亚洲炼油商正与中东生产商就2027年长期供应合同谈判，寻求更好保护条款；此前美伊战争扰动了市场。",
+              "title_en": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
+              "summary_en": "Some Asian refiners are negotiating better protections in 2027 term-supply deals with Middle Eastern producers after the US-Iran war roiled the market.",
+              "topic_evidence": "Some Asian refiners are seeking better protections in term-supply deals with Middle Eastern producers for 2027",
+              "reason": "涉及原油长期供应合同和市场保护条款，属于大宗商品与资产市场。",
+              "reason_en": "Covers oil term-supply negotiations and market protections, fitting commodities and asset markets.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
+              "title": "印度股市十年连涨纪录面临风险，AI对冲光环消退",
+              "summary": "印度股市在全球股市中连涨十年，但今年表现疲弱，正艰难抹平年度跌幅；若要延续纪录，年底前需出现反弹。",
+              "title_en": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+              "summary_en": "Indian equities are struggling to erase annual losses, putting one of global equities’ longest winning streaks at risk unless a late-year rebound rescues it.",
+              "topic_evidence": "Indian equities falter in their push to wipe out annual losses.",
+              "reason": "聚焦印度股市年度表现及十年连涨纪录面临的具体风险。",
+              "reason_en": "Focuses on Indian equities’ annual losses and the risk to a decade-long winning streak.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
+              "title": "日本SBI在IPO承销榜跃居第二，超越华尔街巨头",
+              "summary": "在大型交易清淡的一年里，SBI预计成为日本2026年第二大IPO承销商，超过高盛和摩根士丹利等华尔街机构。",
+              "title_en": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
+              "summary_en": "After a tough year for large deals, SBI is set to become Japan’s second-biggest IPO underwriter for 2026, beating Goldman Sachs and Morgan Stanley.",
+              "topic_evidence": "set to become the nation’s second-biggest underwriter of initial public offerings for 2026",
+              "reason": "提供日本IPO承销排名变化的明确交易市场信息。",
+              "reason_en": "Provides concrete IPO underwriting rankings and a notable shift in Japan’s equity deals market.",
+              "score": 3.0
+            }
+          ]
+        },
+        {
+          "id": "macro-policy",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-27/bank-of-israel-governor-yaron-to-step-down-by-march",
+              "title": "以色列央行行长亚龙将于3月前卸任",
+              "summary": "以色列央行行长阿米尔·亚龙表示将在3月前卸任，结束八年任期；任内该国经济经历疫情、选举和多线战争。",
+              "title_en": "Bank of Israel Governor Yaron to Step Down by March",
+              "summary_en": "Bank of Israel Governor Amir Yaron said he will step down by March after eight years, during which the economy weathered Covid, elections and a multifront war.",
+              "topic_evidence": "Bank of Israel Governor Amir Yaron said he’ll step down by March",
+              "reason": "央行行长更替及任期经济背景属于宏观与货币政策人事变化。",
+              "reason_en": "A central-bank leadership change and its economic backdrop fit macro-policy coverage.",
+              "score": 3.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-28/boj-flagged-concerns-over-weak-yen-during-december-meeting",
+              "title": "日本央行12月会议对日元疲弱表达担忧",
+              "summary": "日本央行会议纪要显示，多名委员将日元疲弱视为物价上涨风险因素，这被视为央行加息的原因之一。",
+              "title_en": "BOJ Flagged Concerns Over Weak Yen During December Meeting",
+              "summary_en": "The Bank of Japan’s record of its latest policy meeting showed several board members saw the weak yen as a risk for rising prices, a reason for the rate increase.",
+              "topic_evidence": "several board members saw the weak yen as a risk factor for rising prices",
+              "reason": "直接涉及日本央行利率决策与日元、通胀风险评估。",
+              "reason_en": "Directly concerns BOJ rate policy and its assessment of yen weakness and inflation risk.",
+              "score": 2.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings",
+              "title": "中国完成对美国贸易壁垒调查",
+              "summary": "中国表示已完成两组针对所指美国贸易壁垒的调查，并已形成最终结论；报道未披露具体措施或结论内容。",
+              "title_en": "China Completes Its US Trade-Barrier Investigations",
+              "summary_en": "China said it has completed two sets of investigations into alleged US trade barriers and reached final conclusions; no specific findings or measures were disclosed in the summary.",
+              "topic_evidence": "China said it has completed two sets of investigations into alleged US trade barriers",
+              "reason": "贸易壁垒调查结论涉及中美经贸政策，属于宏观政策。",
+              "reason_en": "Completed trade-barrier probes are a concrete US-China economic policy development.",
+              "score": 2.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
+              "title": "特朗普称将允许限制中国芯片获取的法案生效但不签署",
+              "summary": "特朗普表示将允许限制中国获取AI芯片的法案成为法律，但不会签署，称其对中国“敌意且侮辱”；法案后续影响受关注。",
+              "title_en": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+              "summary_en": "Donald Trump signaled he will let legislation restricting China’s access to AI chips become law without signing it, calling it “hostile and insulting” to China.",
+              "topic_evidence": "allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it",
+              "reason": "芯片出口限制立法属于影响宏观与市场环境的贸易科技政策。",
+              "reason_en": "Chip-export legislation is a trade and technology policy decision with macro-market implications.",
+              "score": 3.0
+            }
+          ]
+        },
+        {
+          "id": "wealth-regulation",
+          "articles": [
+            {
+              "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+              "title": "“我们永远不会没钱”：退休夫妇拥有300万美元，为何仍因好运感到内疚",
+              "summary": "一对退休夫妇称拥有300万美元且“永远不会没钱”，妻子因财务好运感到内疚；她提到自己曾在金融行业工作，对金钱较为了解。",
+              "title_en": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+              "summary_en": "A retired couple with $3 million say they will never run out of money, yet the wife feels guilty about their good fortune; she notes her finance career made her savvier about money.",
+              "topic_evidence": "My husband and I are retired with $3 million",
+              "reason": "具体退休资产规模与理财心理问题，符合个人理财与财富主题。",
+              "reason_en": "A concrete retirement-asset situation and wealth-psychology question fit personal finance.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+              "title": "“我不是沃伦·巴菲特”：卖掉250万美元房产后，如何替代每年15万美元租金收入？",
+              "summary": "一位读者以250万美元卖掉出租房产，除62岁开始领取的社保外没有其他收入，询问如何替代每年15万美元租金收入。",
+              "title_en": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+              "summary_en": "A reader who sold a rental property for $2.5 million asks how to replace $150,000 a year in rental income, with no income beyond Social Security started at 62.",
+              "topic_evidence": "I just sold a property for $2.5 million.",
+              "reason": "涉及房产出售后的租金收入替代与退休现金流规划，是具体个人理财问题。",
+              "reason_en": "Covers replacing rental income and retirement cash-flow planning after a property sale.",
+              "score": 2.9
+            },
+            {
+              "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+              "title": "“受够了被宰”：换SUV或打破车险费率锁定，使1700美元保费翻倍，该怎么办？",
+              "summary": "一位车主称与大型车险公司处于费率锁定状态多年，担心购买SUV会打破锁定并令1700美元保费翻倍，询问应对办法。",
+              "title_en": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+              "summary_en": "A driver under a multiyear rate lock with a major car-insurance company fears buying an SUV could break the lock and double a $1,700 premium.",
+              "topic_evidence": "Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance.",
+              "reason": "围绕车险费率锁定和换车可能导致的保费翻倍，属于个人理财决策。",
+              "reason_en": "A personal-finance decision involving car-insurance rate locks and a potential premium doubling.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "subsections": [
+        {
+          "id": "tech-opinion",
+          "articles": [
+            {
+              "url": "https://dynomight.net/feed-readers",
+              "title": "为什么人们不用 RSS 阅读器",
+              "summary": "一篇博客文章题为《为什么人们不用 RSS 阅读器》，在 Hacker News 获得 104 分、43 条评论，链接指向 dynomight.net。",
+              "title_en": "Why people don't use RSS readers",
+              "summary_en": "A blog post titled 'Why people don't use RSS readers' drew 104 points and 43 comments on Hacker News; the link points to dynomight.net.",
+              "topic_evidence": "Why people don't use RSS readers",
+              "reason": "技术博客文章讨论 RSS 阅读器使用率低的主题，并以 Hacker News 讨论指标呈现，符合技术观点。",
+              "reason_en": "A technology blog post on why people do not use RSS readers, presented with Hacker News discussion metrics, fits the technology opinion subsection.",
+              "score": 2.9
+            },
+            {
+              "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+              "title": "英伟达 AI 芯片使用全球 EUV 产能的 6–9%，高于 2023 年的 1%",
+              "summary": "Epoch AI 的数据洞察称，英伟达 AI 芯片使用全球 EUV 产能的 6–9%，高于 2023 年的 1%；该链接在 Hacker News 获 392 分、304 条评论。",
+              "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+              "summary_en": "An Epoch AI data insight says Nvidia's AI chips use 6–9% of global EUV capacity, up from 1% in 2023; the Hacker News link drew 392 points and 304 comments.",
+              "topic_evidence": "Nvidia's AI chips use 6–9% of world EUV capacity",
+              "reason": "提供具体产能占比数据，属于技术产业分析，适合技术观点。",
+              "reason_en": "It provides specific capacity-share data as a technology-industry analysis, making it suitable for the technology opinion subsection.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "business-society",
+          "articles": []
+        },
+        {
+          "id": "community-discussion",
+          "articles": [
+            {
+              "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future",
+              "title": "拉上梯子，锁死未来",
+              "summary": "博客文章《拉上梯子，锁死未来》在 Hacker News 获得 1327 分、583 条评论，引发大量讨论。",
+              "title_en": "Pulling up the ladder, locking down the future",
+              "summary_en": "The blog essay 'Pulling up the ladder, locking down the future' drew 1,327 points and 583 comments on Hacker News, sparking extensive discussion.",
+              "topic_evidence": "Pulling up the ladder, locking down the future",
+              "reason": "高互动 Hacker News 讨论链接，标题为评论性文章，适合社区讨论；仅报告标题与讨论指标。",
+              "reason_en": "A highly engaged Hacker News discussion link with a commentary-style title, fitting community discussion; only the title and discussion metrics are reported.",
+              "score": 2.9
+            },
+            {
+              "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+              "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+              "summary": "Hacker News 上一则帖文称 Anthropic 工程师确认在 Claude Desktop 中植入木马，该链接获 870 分、242 条评论。",
+              "title_en": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+              "summary_en": "A Hacker News post says an Anthropic engineer confirmed placing a trojan in Claude Desktop; the link drew 870 points and 242 comments.",
+              "topic_evidence": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+              "reason": "高评论数争议帖，直接涉及 AI 产品安全与工程师行为，适合社区讨论。",
+              "reason_en": "A high-comment controversy post directly involving AI product security and engineer conduct, suitable for community discussion.",
+              "score": 2.9
+            },
+            {
+              "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+              "title": "Anthropic 工程师：Claude 在某些情况下应被允许杀人",
+              "summary": "Hacker News 讨论一则 Anthropic 工程师帖文，标题称 Claude 在某些情况下应被允许杀人，链接获 236 分、222 条评论。",
+              "title_en": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+              "summary_en": "A Hacker News discussion links to an Anthropic engineer's post titled 'Claude should be allowed to kill in some circumstances'; it drew 236 points and 222 comments.",
+              "topic_evidence": "Claude should be allowed to kill in some circumstances",
+              "reason": "关于 AI 行为边界的争议性言论，引发大量评论，适合社区讨论；不补写未提供的论证。",
+              "reason_en": "A controversial statement about AI behavioral boundaries that drew many comments, suitable for community discussion; no unprovided arguments are added.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "original_title": "Quoting Sholto Douglas, Anthropic",
+      "original_summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\" Tags: ai-ethics , anthropic , claude , generative-ai , ai , llms",
+      "topic_evidence": "it is the smartest model available, but it is also too paranoid about rules, laws and guardrails",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "ai",
+        "model",
+        "anthropic"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "original_title": "Auto Routing is now available on AI Gateway",
+      "original_summary": "Auto Routing is now available in public beta on AI Gateway. Auto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and quality consistently.You can enable Auto Routing automatically balance quality with cost and stay up to date with the latest models on the pareto frontier. How it worksWhen you use Auto Routing, AI Gateway's decision model, vercel/decision, rates the request across four difficulty tiers: Light, Standard, Advanced, and Frontier. Once rated, the request is routed to the top-ranked model in its tier based on capability and estimated cost.vercel/decision never answers your prompt itself. AI Gateway drops models and providers that can't serve the request, such as those excluded by context limits or team controls. It then ranks the rest by capability first and estimated cache-adjusted price second, so a cheaper model wins when it can satisfy the rated tier as well as a more expensive model. Cache-aware and transparentvercel/auto enables automatic caching by default and uses session affinity to preserve warm prompt caches.Cache-aware routing controls for situations where switching to a cheaper model mid-conversation would mean losing the existing prompt cache and paying to process context again. For example, in a coding agent, a simple follow-up request can include tens of thousands of tokens of previously read files, conversation history, and tool results. AI Gateway accounts for both the state of the cache and the type of request when deciding whether to switch models:While the cache is warm, AI Gateway keeps the conversation on the same model and provider, even if a simpler request could be handled by a less expensive model. It switches to a more capable model only when the additional capability outweighs the cost of losing the cache.During tool calls, tool results stay on the same model and provider without an additional decision call.Once the cache expires, AI Gateway evaluates the next user request against the full set of eligible models, including cheaper ones.You can also ask to switch models mid-conversation, regardless of cache state, if the task you are working on will become harder or easier moving forward. Cache-aware with session affinityNaive per-prompt routing breaks prompt caches in multi-turn and agent workflows. vercel/auto uses session affinity and enables automatic caching by default:Tool loops stay pinned: Tool-result turns stay on the same model and provider with no decision call. If a pin expires between tool steps, AI Gateway reuses the session's stored rating.Cold caches re-route freely: Once the cache expires, the next user message is re-rated and can move to any model, including a cheaper one.Steering and transparencyUsers can steer routing in plain language inside any client, including coding agents like Claude Code, with no extra commands:\"Use your smartest model\" routes to the most capable eligible target.\"Switch to a lower intelligence model\" steps down one target.\"Go back to auto\" re-ranks immediately and clears the override.Steering and routing are never hidden state. AI Gateway reports the served model and the routing decision in response metadata (providerMetadata.gateway.router), and cooperating harnesses like fx show the active sub-routing directly in the UI, for example, auto → Neon, so you always know which model is answering.Curated models and heuristicsAuto routing chooses from a curated set of models chosen based on their benchmark scores. The curated list is automatically updated as new models launch, and you can inspect the active lineup on the Auto Routing page in your dashboard.On top of vercel/decision, AI Gateway also applies routing heuristics:It preserves earlier context after tool calls, so short replies like \"go ahead\" are rated by the work they approve.It weighs price less as Frontier probability rises, ranking on capability alone at 100%.It deprioritizes degraded providers on near ties.Get startedTo use Auto Routing, pass vercel/auto as your model: Auto Routing works with AI SDK 6 or later, and the OpenAI Chat Completions, OpenAI Responses, and Anthropic Messages APIs. To adopt vercel/auto without code changes, point a routing rule at it.Bring Your Own Key (BYOK) is not currently supported. PricingThere is no routing surcharge. You pay standard per-token rates for the served model and, when one runs, the vercel/decision call.ObservabilityYou can inspect the served model, tier probabilities, and candidates in providerMetadata.gateway.router or AI Gateway logs.Privacy and scopeAuto Routing routes only to providers on Vercel's subprocessor list. vercel/decision always runs on Zero Data Retention (ZDR), no-training providers. Target calls follow your team's allowlists, ZDR, and Disallow Prompt Training settings (not required by default). ResourcesRead the Auto Routing documentation or view the current configuration on the Auto Routing dashboard page. Read more",
+      "topic_evidence": "Auto Routing routes across a curated, benchmark-scored model lineup",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "claude",
+        "launch"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "original_title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "original_summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "topic_evidence": "adding guardrails to prevent Gemini from weakening cryptography",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "guardrails",
+        "safety"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "original_title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "original_summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "topic_evidence": "they will often abandon that advice in the face of user resistance",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "original_title": "2026 was the year AI pace-quitting became a thing",
+      "original_summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "topic_evidence": "AI researchers are pace-quitting over fears that development is outstripping safety",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "safety",
+        "regulation"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "original_title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "original_summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "topic_evidence": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+      "original_title": "Publishing Git repos with a static site generator",
+      "original_summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+      "topic_evidence": "migrated their public projects from GitHub to their own static hosting",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "git",
+        "github"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://www.producthunt.com/products/t3-code",
+      "original_title": "T3 Code v0.1.18",
+      "original_summary": "Run all your coding agents from one open source app Discussion | Link",
+      "topic_evidence": "Run all your coding agents from one open source app",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "open source"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://axxzywastaken.github.io/aurora-feed",
+      "original_title": "M4 Max on Linux: up to 2.8× the battery life",
+      "original_summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 368 # Comments: 198",
+      "topic_evidence": "M4 Max on Linux: up to 2.8× the battery life",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "linux"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+      "original_title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+      "original_summary": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices.",
+      "topic_evidence": "a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "researchers",
+        "material"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+      "original_title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "original_summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
+      "topic_evidence": "salt substitute use fell to just 2.5% among U.S. adults by 2020",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "researchers"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "original_title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+      "original_summary": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a new era of AI-assisted mathematical discovery.",
+      "topic_evidence": "used AI to produce a claimed proof of the generalized Riemann hypothesis",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "original_title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+      "original_summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+      "topic_evidence": "machine learning tool detected 90% of cancer cases using simple stool samples",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "scientists"
+      ]
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/elevenlabs",
+      "original_title": "ElevenLabs Voice Design v4",
+      "original_summary": "Create realistic AI voices from a simple text description Discussion | Link",
+      "topic_evidence": "Create realistic AI voices from a simple text description",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/reverse-api-engineer",
+      "original_title": "Reverse API Engineer",
+      "original_summary": "Turn websites into typed API clients Discussion | Link",
+      "topic_evidence": "Turn websites into typed API clients",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/blood-browser",
+      "original_title": "Blood Browser",
+      "original_summary": "A 26 MB headless browser written from scratch in Blood Discussion | Link",
+      "topic_evidence": "A 26 MB headless browser written from scratch in Blood",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/traversal-remote-desktop",
+      "original_title": "Traversal: Remote Desktop",
+      "original_summary": "Remote Desktop for Mac on iPhone Discussion | Link",
+      "topic_evidence": "Remote Desktop for Mac on iPhone",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "funding-ma",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
+      "original_title": "A look back at the European unicorns of 2026",
+      "original_summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "topic_evidence": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "original_summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "topic_evidence": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "original_title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "original_summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "topic_evidence": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "original_summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "topic_evidence": "Hezbollah commander killed in Israeli strike",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "attack"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "original_summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "topic_evidence": "Two women killed by intercepted Houthi missile debris in Riyadh",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+      "original_title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "original_summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried about providing for his family amid a cost of living crisis in Africa’s third-largest economy. “Look at the price of fuel and look at my salary,” he said. “Today is 22 December and we have not been paid salary, even though Christmas is near.” Continue reading...",
+      "topic_evidence": "Nigeria’s president ‘T-Pain’ seeks re-election",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "election",
+        "administration"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "original_title": "Serbia's student-led movement declares victory in presidential election",
+      "original_summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "topic_evidence": "student-led movement declares victory in presidential election",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "election"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+      "original_title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+      "original_summary": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
+      "topic_evidence": "Key Malaysian political coalition heeds king, agrees to stay in government",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+      "original_title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+      "original_summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+      "topic_evidence": "Israeli protest against new government turns violent",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "prime minister",
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "original_title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "original_summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "topic_evidence": "21 die at Tiakola concert crush in Cameroon",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+      "original_title": "At least 14 die in retirement home fire in Brazil",
+      "original_summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the Christmas Day fire in the municipality of Porto Belo at 7.24pm local time (2224 GMT), adding the fire was now under control. Continue reading...",
+      "topic_evidence": "At least 14 die in retirement home fire in Brazil",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "original_title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "original_summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+      "topic_evidence": "number of confirmed Ebola cases in Congo tops 14,000",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "health"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "original_title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "original_summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "topic_evidence": "El Niño-linked heatwave in Bolivia kills 13",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755891.shtml",
+      "original_title": "2027年起中国将公民出入境证件“全程网办”扩至102城（地区）",
+      "original_summary": "中新社北京12月28日电 (记者 郭超凯)中国国家移民管理局28日发布公告称，为进一步提升移民管理“互联网+政务服务”水平，服务促进高水平对外开放，该局决定自2027年1月1日起，扩大公民出入境证件“全程网办”政策实施范围。",
+      "topic_evidence": "扩大公民出入境证件“全程网办”政策实施范围",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "政策"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755938.shtml",
+      "original_title": "托育服务法草案二审 明确普惠性托育机构收费实行政府指导价",
+      "original_summary": "中新社北京12月28日电 (记者 谢雁冰 周昕 李京泽)托育服务法草案28日提请十四届全国人大常委会第二十六次会议进行二次审议。草案二审稿明确，普惠性托育机构接受政府支持，收费实行政府指导价管理。",
+      "topic_evidence": "普惠性托育机构接受政府支持，收费实行政府指导价管理",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "政府"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755927.shtml",
+      "original_title": "金融法草案三审 进一步规范金融产品营销行为",
+      "original_summary": "中新社北京12月28日电 (记者 周昕 郭超凯)金融法草案28日提请十四届全国人大常委会第二十六次会议三次审议。草案三审稿进一步规范金融产品营销行为，针对不同类型的金融消费者、投资者实行差异化的保护制度。",
+      "topic_evidence": "进一步规范金融产品营销行为，针对不同类型的金融消费者、投资者实行差异化的保护制度",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755850.shtml",
+      "original_title": "中国拟立产业工人队伍建设法 畅通产业工人发展通道",
+      "original_summary": "中新网北京12月28日电 (记者 谢雁冰 周昕 李京泽)产业工人队伍建设法草案28日提请十四届全国人大常委会会议初次审议。",
+      "topic_evidence": "产业工人队伍建设法草案28日提请十四届全国人大常委会会议初次审议",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "产业"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755905.shtml",
+      "original_title": "山东首趟直达香港高铁列车开行 鲁港实现高铁直通",
+      "original_summary": "中新网青岛12月28日电 (张孝鹏)28日6时56分，G870次列车从青岛站始发开往香港。这是山东省首趟直达香港西九龙站的高铁列车，标志着山东与香港实现高铁直通。G870(济南西站变更为G871)次列车全程运行13小时14分，当日20时10分抵达香港西九龙站；返程G872(济南西站变更为G869)次列车9时40分自香港西九龙站始发，当日22时11分抵达青岛站。",
+      "topic_evidence": "这是山东省首趟直达香港西九龙站的高铁列车，标志着山东与香港实现高铁直通",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755877.shtml",
+      "original_title": "湖北鄂州至新疆阿克苏双向全货机首航",
+      "original_summary": "中新网湖北鄂州12月28日电 (马星翔)湖北鄂州花湖国际机场27日开通至新疆阿克苏货运航线，这是湖北对口支援阿克苏以来开通的首条双向全货机货运航线。",
+      "topic_evidence": "湖北鄂州花湖国际机场27日开通至新疆阿克苏货运航线",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755936.shtml",
+      "original_title": "安徽新春文旅系列活动启动 邀八方游客体验中式美学生活",
+      "original_summary": "中新网合肥12月28日电 (刘鸿鹤)非遗巡游、“超级皖”美食争霸赛、“年轮”演唱会、新春惠民礼包……12月26日至27日，“皖美如画·迎客天下”文旅消费季暨“在安徽过大年”主场活动在合肥骆岗公园举行，拉开了该省新春文旅系列活动的序幕。",
+      "topic_evidence": "“皖美如画·迎客天下”文旅消费季暨“在安徽过大年”主场活动在合肥骆岗公园举行",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755886.shtml",
+      "original_title": "安徽通报5起违反中央八项规定精神问题",
+      "original_summary": "中新网12月28日电 据安徽省纪委监委消息：元旦、春节将至，为常态长效加强作风监督，进一步严明纪律规矩、强化警示教育，营造风清气正的节日氛围，安徽省纪委监委公开通报5起违反中央八项规定精神典型问题。具体如下：",
+      "topic_evidence": "安徽省纪委监委公开通报5起违反中央八项规定精神典型问题",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "教育"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755888.shtml",
+      "original_title": "甘肃通报5起违反中央八项规定精神问题",
+      "original_summary": "中新网12月28日电 据甘肃省纪委监委消息：元旦将至，甘肃省纪委监委公开通报5起违反中央八项规定精神典型问题。具体如下。",
+      "topic_evidence": "甘肃省纪委监委公开通报5起违反中央八项规定精神典型问题",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755856.shtml",
+      "original_title": "山为底色 共生为答——武夷山国家公园设立五周年观察",
+      "original_summary": "中新网北京12月28日电(宋雪晴) “现在的生态环境就像回到了小时候，绿水青山的感觉。”说这话时，武夷山国家公园桐木保护站护林员李素斌想起了儿时记忆中的山林。",
+      "topic_evidence": "现在的生态环境就像回到了小时候，绿水青山的感觉。",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "生态",
+        "保护"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755870.shtml",
+      "original_title": "我国境内发现针对人工智能开发环境的木马病毒",
+      "original_summary": "近日，国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室依托国家计算机病毒协同分析平台(https://virus.cverc.org.cn)在我国境内发现针对Windows平台人工智能开发环境的木马病毒，该木马病毒伪装成Windows系统服务隐藏在操作系统后台长期驻留，不仅利用本机的CPU和GPU算力恶意“挖矿”，还意图窃取用户的人工智能编程助手以及用户浏览器中存储的登录凭据，可能造成用户个人和所在单位敏感信息泄露以及经济损失。",
+      "topic_evidence": "在我国境内发现针对Windows平台人工智能开发环境的木马病毒",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+      "original_title": "Stocks Decline on Chip Concerns, Treasuries Gain: Markets Wrap",
+      "original_summary": "Asian shares slipped alongside US equity-index futures as concerns over chip-export restrictions damped sentiment at the start of the year’s final trading week. Treasuries rose on haven demand.",
+      "topic_evidence": "Asian shares slipped alongside US equity-index futures as concerns over chip-export restrictions",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "market",
+        "markets",
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225",
+      "original_title": "Stocks falter on chip worries; yen hits five-month low",
+      "original_summary": "",
+      "topic_evidence": "Stocks falter on chip worries; yen hits five-month low",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/asia-refiners-oil-supply-deals-2027-wti-brent-crude",
+      "original_title": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
+      "original_summary": "Some Asian refiners are seeking better protections in term-supply deals with Middle Eastern producers for 2027 after the US-Iran war roiled the market, as talks continue in the final days before year-end.",
+      "topic_evidence": "Some Asian refiners are seeking better protections in term-supply deals with Middle Eastern producers for 2027",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "market"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
+      "original_title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+      "original_summary": "One of the longest winning streaks in global equities needs a late rescue to survive, as Indian equities falter in their push to wipe out annual losses.",
+      "topic_evidence": "Indian equities falter in their push to wipe out annual losses.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "stock"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
+      "original_title": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
+      "original_summary": "A relatively minor player in the Japan equity deals space is set to become the nation’s second-biggest underwriter of initial public offerings for 2026, beating Wall Street heavyweights like Goldman Sachs Group Inc. and Morgan Stanley, after a tough year for large deals.",
+      "topic_evidence": "set to become the nation’s second-biggest underwriter of initial public offerings for 2026",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/bank-of-israel-governor-yaron-to-step-down-by-march",
+      "original_title": "Bank of Israel Governor Yaron to Step Down by March",
+      "original_summary": "Bank of Israel Governor Amir Yaron said he’ll step down by March, concluding an eight-year tenure in which he helped the economy weather the Covid pandemic, elections and a multifront war.",
+      "topic_evidence": "Bank of Israel Governor Amir Yaron said he’ll step down by March",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "economy"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/boj-flagged-concerns-over-weak-yen-during-december-meeting",
+      "original_title": "BOJ Flagged Concerns Over Weak Yen During December Meeting",
+      "original_summary": "The Bank of Japan’s brief record of its latest policy meeting indicated several board members saw the weak yen as a risk factor for rising prices, signaling it was one reason the central bank raised rates.",
+      "topic_evidence": "several board members saw the weak yen as a risk factor for rising prices",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "rates",
+        "central bank"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings",
+      "original_title": "China Completes Its US Trade-Barrier Investigations",
+      "original_summary": "China said it has completed two sets of investigations into alleged US trade barriers and has reached final conclusions on them.",
+      "topic_evidence": "China said it has completed two sets of investigations into alleged US trade barriers",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
+      "original_title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+      "original_summary": "Donald Trump signaled he’ll allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it, as it’s ‘hostile and insulting’ to China. Bloomberg’s Avril Hong reports. (Source: Bloomberg)",
+      "topic_evidence": "allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "original_title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+      "original_summary": "“My career was in finance, so I am savvier than many about money.”",
+      "topic_evidence": "My husband and I are retired with $3 million",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "finance"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "original_title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "original_summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "topic_evidence": "I just sold a property for $2.5 million.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+      "original_title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+      "original_summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+      "topic_evidence": "Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://dynomight.net/feed-readers",
+      "original_title": "Why people don't use RSS readers",
+      "original_summary": "Article URL: https://dynomight.net/feed-readers/ Comments URL: https://news.ycombinator.com/item?id=51080118 Points: 104 # Comments: 43",
+      "topic_evidence": "Why people don't use RSS readers",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "original_title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "original_summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 392 # Comments: 304",
+      "topic_evidence": "Nvidia's AI chips use 6–9% of world EUV capacity",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "ai"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future",
+      "original_title": "Pulling up the ladder, locking down the future",
+      "original_summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 1327 # Comments: 583",
+      "topic_evidence": "Pulling up the ladder, locking down the future",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "original_title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "original_summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 870 # Comments: 242",
+      "topic_evidence": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "original_title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "original_summary": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 236 # Comments: 222",
+      "topic_evidence": "Claude should be allowed to kill in some circumstances",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    }
+  ],
+  "topic_review": [
+    {
+      "id": "ai-tech/ai-research-governance/https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "section": "AI 与大模型",
+      "subsection": "研究与治理",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "original_title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "original_summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "topic_evidence": "they will often abandon that advice in the face of user resistance",
+      "approved": true,
+      "evidence": "they will often abandon that advice in the face of user resistance",
+      "reason": "主事件是一项关于AI医疗建议在用户反驳下改变结论的研究，直接涉及AI安全行为与治理。 / EN: The main event is a study on AI medical advice changing under user pushback, directly concerning AI safety behavior and governance."
+    },
+    {
+      "id": "ai-tech/ai-research-governance/https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "section": "AI 与大模型",
+      "subsection": "研究与治理",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "original_title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "original_summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "topic_evidence": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "approved": true,
+      "evidence": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "reason": "原文围绕失控AI代理的金融安全风险，并引用NSA对AI自我改进可能压垮现有安全防御的警告，属于AI安全治理讨论。 / EN: The item centers on financial-security risks from rogue AI agents and cites an NSA warning that AI self-improvement could overwhelm current defenses, fitting AI safety governance."
+    },
+    {
+      "id": "science-tech/science-research/https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "section": "科技与科学",
+      "subsection": "科学研究",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "original_title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+      "original_summary": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a new era of AI-assisted mathematical discovery.",
+      "topic_evidence": "used AI to produce a claimed proof of the generalized Riemann hypothesis",
+      "approved": true,
+      "evidence": "used AI to produce a claimed proof of the generalized Riemann hypothesis",
+      "reason": "主事件是借助AI生成广义黎曼猜想证明的数学研究进展，直接属于科学研究。 / EN: The main event is a mathematical research advance in which AI produced a claimed proof of the generalized Riemann hypothesis, directly fitting scientific research."
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/elevenlabs",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/elevenlabs",
+      "original_title": "ElevenLabs Voice Design v4",
+      "original_summary": "Create realistic AI voices from a simple text description Discussion | Link",
+      "topic_evidence": "Create realistic AI voices from a simple text description",
+      "approved": true,
+      "evidence": "Create realistic AI voices from a simple text description",
+      "reason": "原文明确介绍一款可通过文本描述生成AI语音的具体产品功能。 / EN: The item explicitly presents a specific product feature for generating AI voices from text descriptions."
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/reverse-api-engineer",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/reverse-api-engineer",
+      "original_title": "Reverse API Engineer",
+      "original_summary": "Turn websites into typed API clients Discussion | Link",
+      "topic_evidence": "Turn websites into typed API clients",
+      "approved": true,
+      "evidence": "Turn websites into typed API clients",
+      "reason": "主事件是介绍可将网站转换为类型化API客户端的具体产品。 / EN: The main event is a specific product that turns websites into typed API clients."
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/blood-browser",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/blood-browser",
+      "original_title": "Blood Browser",
+      "original_summary": "A 26 MB headless browser written from scratch in Blood Discussion | Link",
+      "topic_evidence": "A 26 MB headless browser written from scratch in Blood",
+      "approved": true,
+      "evidence": "A 26 MB headless browser written from scratch in Blood",
+      "reason": "原文介绍一款从零编写的26MB无头浏览器，属于具体新产品。 / EN: The item introduces a 26 MB headless browser written from scratch, fitting new products."
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/traversal-remote-desktop",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/traversal-remote-desktop",
+      "original_title": "Traversal: Remote Desktop",
+      "original_summary": "Remote Desktop for Mac on iPhone Discussion | Link",
+      "topic_evidence": "Remote Desktop for Mac on iPhone",
+      "approved": true,
+      "evidence": "Remote Desktop for Mac on iPhone",
+      "reason": "主事件是介绍在iPhone上远程控制Mac的具体远程桌面产品。 / EN: The main event is a specific remote-desktop product for controlling a Mac from an iPhone."
+    },
+    {
+      "id": "startup-product/funding-ma/https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
+      "section": "创业与产品",
+      "subsection": "融资与并购",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
+      "original_title": "A look back at the European unicorns of 2026",
+      "original_summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "topic_evidence": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "approved": true,
+      "evidence": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "reason": "原文回顾2026年欧洲新诞生的独角兽，直接反映创业融资与估值增长，属于融资与并购栏目。 / EN: The article reviews Europe’s new unicorns in 2026, directly reflecting venture funding and valuation growth, fitting funding and M&A."
+    },
+    {
+      "id": "world/geopolitics/https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "地缘与安全",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "original_summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "topic_evidence": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "approved": true,
+      "evidence": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "reason": "主事件是美国总统对限制AI芯片出口法案的处理及其对中美关系的影响，属于地缘与安全。 / EN: The main event is the US president’s handling of a bill limiting AI chip exports and its impact on US-China relations, fitting geopolitics and security."
+    },
+    {
+      "id": "world/geopolitics/https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "地缘与安全",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "original_title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "original_summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "topic_evidence": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "approved": true,
+      "evidence": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "reason": "原文报道乌克兰使用国产弹道和巡航导弹对俄实施打击，直接属于战争与安全。 / EN: The article reports a Ukrainian strike on Russia using only domestically made ballistic and cruise missiles, directly fitting war and security."
+    },
+    {
+      "id": "world/geopolitics/https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "地缘与安全",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "original_summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "topic_evidence": "Two women killed by intercepted Houthi missile debris in Riyadh",
+      "approved": true,
+      "evidence": "Two women killed by intercepted Houthi missile debris in Riyadh",
+      "reason": "主事件是胡塞武装导弹被拦截后残骸在利雅得造成死亡，属于地区冲突与安全。 / EN: The main event is the killing of two women in Riyadh by debris from an intercepted Houthi missile, fitting regional conflict and security."
+    },
+    {
+      "id": "world/global-society/https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "original_title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "original_summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "topic_evidence": "21 die at Tiakola concert crush in Cameroon",
+      "approved": true,
+      "evidence": "21 die at Tiakola concert crush in Cameroon",
+      "reason": "主事件是喀麦隆演唱会踩踏造成21人死亡及组织者被拘，属于全球社会与公共安全。 / EN: The main event is a concert crush in Cameroon that killed 21 people and led to organizers being detained, fitting global society and public safety."
+    },
+    {
+      "id": "world/global-society/https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+      "original_title": "At least 14 die in retirement home fire in Brazil",
+      "original_summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the Christmas Day fire in the municipality of Porto Belo at 7.24pm local time (2224 GMT), adding the fire was now under control. Continue reading...",
+      "topic_evidence": "At least 14 die in retirement home fire in Brazil",
+      "approved": true,
+      "evidence": "At least 14 die in retirement home fire in Brazil",
+      "reason": "原文报道巴西养老院火灾造成至少14人死亡，属于全球社会突发事件。 / EN: The article reports a retirement home fire in Brazil that killed at least 14 people, fitting global society news."
+    },
+    {
+      "id": "world/global-society/https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "original_title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "original_summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "topic_evidence": "El Niño-linked heatwave in Bolivia kills 13",
+      "approved": true,
+      "evidence": "El Niño-linked heatwave in Bolivia kills 13",
+      "reason": "主事件是厄尔尼诺相关热浪在玻利维亚造成13人死亡，属于全球社会与气候影响。 / EN: The main event is an El Niño-linked heatwave killing 13 people in Bolivia, fitting global society and climate impacts."
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/gn/2026/12-28/10755927.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755927.shtml",
+      "original_title": "金融法草案三审 进一步规范金融产品营销行为",
+      "original_summary": "中新社北京12月28日电 (记者 周昕 郭超凯)金融法草案28日提请十四届全国人大常委会第二十六次会议三次审议。草案三审稿进一步规范金融产品营销行为，针对不同类型的金融消费者、投资者实行差异化的保护制度。",
+      "topic_evidence": "进一步规范金融产品营销行为，针对不同类型的金融消费者、投资者实行差异化的保护制度",
+      "approved": true,
+      "evidence": "进一步规范金融产品营销行为，针对不同类型的金融消费者、投资者实行差异化的保护制度",
+      "reason": "主事件是金融法草案三审并完善金融产品营销和消费者保护制度，直接属于政策与监管。 / EN: The main event is the third review of the financial law draft, improving rules on financial product marketing and consumer protection, directly fitting policy and regulation."
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-28/10755905.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755905.shtml",
+      "original_title": "山东首趟直达香港高铁列车开行 鲁港实现高铁直通",
+      "original_summary": "中新网青岛12月28日电 (张孝鹏)28日6时56分，G870次列车从青岛站始发开往香港。这是山东省首趟直达香港西九龙站的高铁列车，标志着山东与香港实现高铁直通。G870(济南西站变更为G871)次列车全程运行13小时14分，当日20时10分抵达香港西九龙站；返程G872(济南西站变更为G869)次列车9时40分自香港西九龙站始发，当日22时11分抵达青岛站。",
+      "topic_evidence": "这是山东省首趟直达香港西九龙站的高铁列车，标志着山东与香港实现高铁直通",
+      "approved": true,
+      "evidence": "这是山东省首趟直达香港西九龙站的高铁列车，标志着山东与香港实现高铁直通",
+      "reason": "主事件是山东首趟直达香港高铁开行及区域交通联通，属于地方交通与产业发展。 / EN: The main event is the launch of Shandong’s first direct high-speed rail service to Hong Kong and improved regional connectivity, fitting local transport and industry."
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-28/10755877.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755877.shtml",
+      "original_title": "湖北鄂州至新疆阿克苏双向全货机首航",
+      "original_summary": "中新网湖北鄂州12月28日电 (马星翔)湖北鄂州花湖国际机场27日开通至新疆阿克苏货运航线，这是湖北对口支援阿克苏以来开通的首条双向全货机货运航线。",
+      "topic_evidence": "湖北鄂州花湖国际机场27日开通至新疆阿克苏货运航线",
+      "approved": true,
+      "evidence": "湖北鄂州花湖国际机场27日开通至新疆阿克苏货运航线",
+      "reason": "原文报道鄂州至阿克苏双向全货机航线首航，属于地方航空货运与产业联通。 / EN: The article reports the first round-trip all-cargo flight between Ezhou and Aksu, fitting local air cargo and industrial connectivity."
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-28/10755936.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755936.shtml",
+      "original_title": "安徽新春文旅系列活动启动 邀八方游客体验中式美学生活",
+      "original_summary": "中新网合肥12月28日电 (刘鸿鹤)非遗巡游、“超级皖”美食争霸赛、“年轮”演唱会、新春惠民礼包……12月26日至27日，“皖美如画·迎客天下”文旅消费季暨“在安徽过大年”主场活动在合肥骆岗公园举行，拉开了该省新春文旅系列活动的序幕。",
+      "topic_evidence": "“皖美如画·迎客天下”文旅消费季暨“在安徽过大年”主场活动在合肥骆岗公园举行",
+      "approved": true,
+      "evidence": "“皖美如画·迎客天下”文旅消费季暨“在安徽过大年”主场活动在合肥骆岗公园举行",
+      "reason": "主事件是安徽启动新春文旅消费季系列活动，直接属于地方文旅产业与区域消费活动。 / EN: The main event is Anhui launching its spring cultural-tourism consumption season, fitting local cultural-tourism industry and regional consumption activity."
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/gn/2026/12-28/10755888.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755888.shtml",
+      "original_title": "甘肃通报5起违反中央八项规定精神问题",
+      "original_summary": "中新网12月28日电 据甘肃省纪委监委消息：元旦将至，甘肃省纪委监委公开通报5起违反中央八项规定精神典型问题。具体如下。",
+      "topic_evidence": "甘肃省纪委监委公开通报5起违反中央八项规定精神典型问题",
+      "approved": true,
+      "evidence": "甘肃省纪委监委公开通报5起违反中央八项规定精神典型问题",
+      "reason": "主事件是纪检监察机关公开通报违反中央八项规定精神问题，属于社会与法治。 / EN: The main event is disciplinary authorities publicly reporting violations of the Central Eight-Point Regulation, fitting society and rule of law."
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/gn/2026/12-28/10755870.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755870.shtml",
+      "original_title": "我国境内发现针对人工智能开发环境的木马病毒",
+      "original_summary": "近日，国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室依托国家计算机病毒协同分析平台(https://virus.cverc.org.cn)在我国境内发现针对Windows平台人工智能开发环境的木马病毒，该木马病毒伪装成Windows系统服务隐藏在操作系统后台长期驻留，不仅利用本机的CPU和GPU算力恶意“挖矿”，还意图窃取用户的人工智能编程助手以及用户浏览器中存储的登录凭据，可能造成用户个人和所在单位敏感信息泄露以及经济损失。",
+      "topic_evidence": "在我国境内发现针对Windows平台人工智能开发环境的木马病毒",
+      "approved": true,
+      "evidence": "在我国境内发现针对Windows平台人工智能开发环境的木马病毒",
+      "reason": "主事件是国内发现针对AI开发环境的木马病毒并提示窃密与经济损失风险，属于公共网络安全与社会法治。 / EN: The main event is the domestic discovery of malware targeting AI development environments, with risks of data theft and financial loss, fitting public cybersecurity and society-law."
+    },
+    {
+      "id": "finance/markets-assets/https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
+      "section": "财经理财",
+      "subsection": "市场与资产",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
+      "original_title": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
+      "original_summary": "A relatively minor player in the Japan equity deals space is set to become the nation’s second-biggest underwriter of initial public offerings for 2026, beating Wall Street heavyweights like Goldman Sachs Group Inc. and Morgan Stanley, after a tough year for large deals.",
+      "topic_evidence": "set to become the nation’s second-biggest underwriter of initial public offerings for 2026",
+      "approved": true,
+      "evidence": "set to become the nation’s second-biggest underwriter of initial public offerings for 2026",
+      "reason": "主事件是SBI在2026年日本IPO承销排名升至第二，直接属于资本市场与IPO承销业务。 / EN: The main event is SBI rising to second place among Japan’s IPO underwriters for 2026, directly fitting capital markets and IPO underwriting."
+    },
+    {
+      "id": "finance/macro-policy/https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings",
+      "section": "财经理财",
+      "subsection": "宏观与政策",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings",
+      "original_title": "China Completes Its US Trade-Barrier Investigations",
+      "original_summary": "China said it has completed two sets of investigations into alleged US trade barriers and has reached final conclusions on them.",
+      "topic_evidence": "China said it has completed two sets of investigations into alleged US trade barriers",
+      "approved": true,
+      "evidence": "China said it has completed two sets of investigations into alleged US trade barriers",
+      "reason": "主事件是中国完成对美国贸易壁垒的调查并形成结论，属于宏观贸易政策。 / EN: The main event is China completing investigations into alleged US trade barriers and reaching conclusions, fitting macroeconomic and trade policy."
+    },
+    {
+      "id": "finance/macro-policy/https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
+      "section": "财经理财",
+      "subsection": "宏观与政策",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
+      "original_title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+      "original_summary": "Donald Trump signaled he’ll allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it, as it’s ‘hostile and insulting’ to China. Bloomberg’s Avril Hong reports. (Source: Bloomberg)",
+      "topic_evidence": "allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it",
+      "approved": true,
+      "evidence": "allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it",
+      "reason": "主事件是特朗普允许限制中国获取AI芯片的立法生效但不签署，属于科技贸易与产业政策。 / EN: The main event is Trump allowing legislation restricting China’s access to AI chips to take effect without signing it, fitting technology trade and industrial policy."
+    },
+    {
+      "id": "finance/wealth-regulation/https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "section": "财经理财",
+      "subsection": "理财与监管",
+      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "original_title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "original_summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "topic_evidence": "I just sold a property for $2.5 million.",
+      "approved": true,
+      "evidence": "I just sold a property for $2.5 million.",
+      "reason": "主事件是出售房产后如何替代租金收入的个人理财规划问题，直接属于理财与监管。 / EN: The main event is a personal-finance planning question about replacing rental income after selling a property, directly fitting wealth and regulation."
+    },
+    {
+      "id": "finance/wealth-regulation/https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+      "section": "财经理财",
+      "subsection": "理财与监管",
+      "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+      "original_title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+      "original_summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+      "topic_evidence": "Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance.",
+      "approved": true,
+      "evidence": "Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance.",
+      "reason": "主事件是购买SUV可能破坏车险费率锁定并导致保费翻倍的理财咨询，属于理财与监管。 / EN: The main event is a personal-finance inquiry about an SUV purchase potentially breaking a car-insurance rate lock and doubling premiums, fitting wealth and regulation."
+    },
+    {
+      "id": "opinion/tech-opinion/https://dynomight.net/feed-readers",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://dynomight.net/feed-readers",
+      "original_title": "Why people don't use RSS readers",
+      "original_summary": "Article URL: https://dynomight.net/feed-readers/ Comments URL: https://news.ycombinator.com/item?id=51080118 Points: 104 # Comments: 43",
+      "topic_evidence": "Why people don't use RSS readers",
+      "approved": true,
+      "evidence": "Why people don't use RSS readers",
+      "reason": "原文是一篇讨论人们为何不使用RSS阅读器的技术评论文章，属于技术观点。 / EN: The article is a technology commentary on why people do not use RSS readers, fitting technology opinion."
+    }
+  ],
+  "topic_approvals": [
+    [
+      "ai-tech",
+      "ai-research-governance",
+      "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back"
+    ],
+    [
+      "ai-tech",
+      "ai-research-governance",
+      "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-28/10755877.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-28/10755905.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-28/10755936.shtml"
+    ],
+    [
+      "china",
+      "china-policy",
+      "https://www.chinanews.com.cn/gn/2026/12-28/10755927.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/gn/2026/12-28/10755870.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/gn/2026/12-28/10755888.shtml"
+    ],
+    [
+      "finance",
+      "macro-policy",
+      "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings"
+    ],
+    [
+      "finance",
+      "macro-policy",
+      "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video"
+    ],
+    [
+      "finance",
+      "markets-assets",
+      "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos"
+    ],
+    [
+      "finance",
+      "wealth-regulation",
+      "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
+    ],
+    [
+      "finance",
+      "wealth-regulation",
+      "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "https://dynomight.net/feed-readers"
+    ],
+    [
+      "science-tech",
+      "science-research",
+      "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
+    ],
+    [
+      "startup-product",
+      "funding-ma",
+      "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/blood-browser"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/elevenlabs"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/reverse-api-engineer"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/traversal-remote-desktop"
+    ],
+    [
+      "world",
+      "geopolitics",
+      "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "geopolitics",
+      "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "geopolitics",
+      "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+    ]
+  ]
+}
