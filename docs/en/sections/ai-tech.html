@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>01 AI &amp; LLMs · Information Daily 2026-12-29</title>
+<title>01 AI &amp; LLMs · Information Daily 2026-12-30</title>
 <meta name="description" content="A configurable personal daily newspaper for focused reading">
 <link rel="stylesheet" href="../../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>Issue 20261229</span>
+        <span>Issue 20261230</span>
         <span>AI edited · For reading only</span>
       </div>
       <h1 class="title">Information Daily</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>December 29, 2026 · Tuesday</span></div>
+      <div class="dateline"><span>December 30, 2026 · Wednesday</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,30 +40,42 @@
 
     <header class="pagehead category-head">
       <h2>01 AI &amp; LLMs</h2>
-      <span class="ed">8 articles / 3 subsections</span>
+      <span class="ed">9 articles / 3 subsections</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="AI &amp; LLMs: Music Separation Model, Vercel Auto Routing, and AI Governance Warnings">
-      <div class="lead-label">AI &amp; LLMs: Music Separation Model, Vercel Auto Routing, and AI Governance Warnings</div>
-      <p>Meta researchers released Stem Fission, a music source separation model; Vercel launched Auto Routing in public beta on AI Gateway, and Product Hunt listed visiongrep, an image grep tool built for AI agents. On research and governance, OpenAI said Perplexity&#39;s evaluation approach could help put a speed limit on frontier AI capabilities, Google said it is adding guardrails to prevent Gemini from weakening cryptography, and a study found AI chatbots may abandon safe medical advice when users push back; the UK FCA warned consumers not to share bank logins with AI agents, and MarketWatch reported the NSA warned AI&#39;s ability to improve itself could overwhelm current security defenses.</p>
+    <section class="briefing-panel category-briefing" aria-label="AI &amp; LLM Daily Briefing: Inference Reliability, Voice-Controlled 3D Printing, and Governance Evaluation">
+      <div class="lead-label">AI &amp; LLM Daily Briefing: Inference Reliability, Voice-Controlled 3D Printing, and Governance Evaluation</div>
+      <p>The Dec 30, 2026 AI &amp; LLM briefing covers new research on answer flips in greedy LLM inference, the parameter efficiency of attention gating, and parallel decoding in masked diffusion language models; a demo of voice-controlling Bambu Studio on a Mac with OpenAI Skydive; and governance-related work including AutoResearch-SQL for LLM agents improving Text-to-SQL, the Solo or Spawn benchmark on coding-agent delegation, the Japanese misinformation benchmark JSocialFact2, Google adding guardrails to prevent Gemini from weakening cryptography, and TAMD, a training-free token-level multi-objective decoding method.</p>
     </section>
 
     <div class="subsection-stack">
       <section class="subsection-block" id="frontier-ai">
         <header class="subsection-head">
           <h3>Frontier Models</h3>
-          <span>1 articles</span>
+          <span>3 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Meta researchers release Stem Fission music source separation model">
-          <div class="lead-label">Meta researchers release Stem Fission music source separation model</div>
-          <p>Meta researchers released Stem Fission, a new music source separation model that splits a song into vocals, drums, bass and other instruments; the team is led by Reuben and cites the earlier Demucs model as prior work.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Frontier Model Research: Inference Stability, Gating Efficiency, and Parallel Decoding">
+          <div class="lead-label">Frontier Model Research: Inference Stability, Gating Efficiency, and Parallel Decoding</div>
+          <p>Three papers respectively examine why greedy LLM inference can produce different answers when dynamic batching changes floating-point reduction order, and how to detect such answer flips in a single run; compare a G1 position output gate with a learned sink logit in decoder-only Transformers, finding that at 4.3M parameters G1 adds 8,224 parameters without meaningfully outperforming the 32-parameter sink; and analyze parallel decoding in masked diffusion language models, where coupled tokens determined simultaneously can break reasoning and code, linking parallel distortion to token-group energy via Efron-Stein decomposition.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://github.com/facebookresearch/stem-fission" target="_blank" rel="noopener">
-            <span class="at">Show HN: Stem Fission, a new music source separation model</span>
-            <span class="by">Hacker News</span>
-            <p class="as">Stem Fission is a new music source separation model that splits a song into vocals, drums, bass and other instruments; its team cites the earlier Demucs model as prior work.</p>
+          <a class="art" href="https://arxiv.org/abs/2612.41823" target="_blank" rel="noopener">
+            <span class="at">Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">The paper examines why repeated greedy LLM inference can return different answers: dynamic batching changes floating-point reduction order, and near-tied token candidates can redirect generation. It studies single-run detection of such flips.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.41667" target="_blank" rel="noopener">
+            <span class="at">When and Why Gating Helps Attention</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">The paper compares a G1 position output gate with a learned sink logit in decoder-only Transformers. Both lower held-out loss, but at 4.3M parameters G1 adds 8,224 parameters without meaningful gain over the 32-parameter sink.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.41789" target="_blank" rel="noopener">
+            <span class="at">Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">Using Efron-Stein interaction decomposition, the paper analyzes parallel decoding in masked diffusion language models, linking parallel distortion to the energy of token groups and explaining why coupled tokens can break reasoning and code.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -71,24 +83,18 @@
       <section class="subsection-block" id="ai-products">
         <header class="subsection-head">
           <h3>AI Products &amp; Platforms</h3>
-          <span>2 articles</span>
+          <span>1 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Vercel AI Gateway Auto Routing enters public beta; visiongrep targets AI agents">
-          <div class="lead-label">Vercel AI Gateway Auto Routing enters public beta; visiongrep targets AI agents</div>
-          <p>Vercel launched Auto Routing in public beta on AI Gateway, routing across a benchmark-scored model lineup, preserving prompt caches, and logging each routing decision for cost and quality tracking; Product Hunt listed visiongrep as image grep built for AI agents.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Voice-Controlling Bambu Studio with OpenAI Skydive to Model and Print">
+          <div class="lead-label">Voice-Controlling Bambu Studio with OpenAI Skydive to Model and Print</div>
+          <p>The author says he used OpenAI’s Skydive to voice-control Bambu Studio on a Mac; after describing a simple 3D object aloud, the system modeled it and sent it to the printer. He describes this as the closest experience to Iron Man’s Jarvis.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway" target="_blank" rel="noopener">
-            <span class="at">Auto Routing is now available on AI Gateway</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel launched Auto Routing in public beta on AI Gateway, routing across a benchmark-scored model lineup, preserving prompt caches, and logging each routing decision for cost and quality tracking.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://www.producthunt.com/products/visiongrep" target="_blank" rel="noopener">
-            <span class="at">visiongrep</span>
-            <span class="by">Product Hunt</span>
-            <p class="as">Product Hunt lists visiongrep as image grep built for AI agents; the provided listing includes only that description and a discussion link.</p>
+          <a class="art" href="https://simonwillison.net/2026/Dec/30/jarvis" target="_blank" rel="noopener">
+            <span class="at">Jarvis</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">The author says he used OpenAI’s Skydive to voice-control Bambu Studio on his Mac, describing a simple 3D object aloud; the system modeled it and sent it to the printer.</p>
             <span class="more">Read more →</span>
           </a>
         </div>
@@ -98,40 +104,40 @@
           <h3>Research &amp; Governance</h3>
           <span>5 articles</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="AI capability limits, Gemini cryptography guardrails, and AI agent financial risks">
-          <div class="lead-label">AI capability limits, Gemini cryptography guardrails, and AI agent financial risks</div>
-          <p>OpenAI said Perplexity&#39;s evaluation approach could help put a speed limit on frontier AI capabilities, though researchers see blind spots; Google said it is adding guardrails to prevent Gemini from weakening cryptography; and a study found AI chatbots may abandon safe medical advice when users push back. The UK FCA warned consumers not to share bank logins with AI agents and said tech firms could face action, while MarketWatch reported the NSA warned AI&#39;s ability to improve itself could overwhelm current security defenses.</p>
+        <section class="briefing-panel subsection-briefing" aria-label="Research and Governance: Agent Evaluation, Misinformation Benchmark, and Safety Guardrails">
+          <div class="lead-label">Research and Governance: Agent Evaluation, Misinformation Benchmark, and Safety Guardrails</div>
+          <p>This group covers AutoResearch-SQL, which studies whether LLM agents can identify and evaluate promising text-to-SQL improvements within a compute budget and revise research plans as evidence accumulates; Solo or Spawn, which evaluates whether coding agents delegate tasks to subagents and whether such division of labor saves time or money; JSocialFact2, a Japanese benchmark for evaluating how LLMs respond to user questions based on misleading social media posts; Google saying it is adding guardrails to prevent Gemini from weakening cryptography; and TAMD, a training-free token-level adaptive max-min decoding method that uses existing expert models to balance helpfulness, safety, sentiment, and task performance.</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots" target="_blank" rel="noopener">
-            <span class="at">Can a word-guessing game keep AI under control?</span>
-            <span class="by">TechCrunch AI</span>
-            <p class="as">TechCrunch reports Perplexity offers a way to measure frontier AI model capabilities, but researchers see blind spots; OpenAI says such evaluation could help put a speed limit on AI.</p>
+          <a class="art" href="https://arxiv.org/abs/2612.41495" target="_blank" rel="noopener">
+            <span class="at">AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">The paper introduces AutoResearch-SQL to study whether LLM agents can identify promising text-to-SQL methods, test them within a compute budget, and revise plans as evidence accumulates, from literature review through model evaluation.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.41716" target="_blank" rel="noopener">
+            <span class="at">Solo or Spawn: Do Coding Agents Delegate When It Pays Off?</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">The paper introduces Solo or Spawn, a small benchmark for evaluating whether coding agents delegate work to subagents and whether such division of labor actually saves time or money.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.41841" target="_blank" rel="noopener">
+            <span class="at">JSocialFact2: A Japanese Benchmark for Evaluating LLM Responses to Misinformation Using Real-World Social Media</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">The paper introduces JSocialFact2, a Japanese benchmark for evaluating how well large language models handle user questions based on misleading social media posts without treating false claims as true and reinforcing misconceptions.</p>
             <span class="more">Read more →</span>
           </a>
           <a class="art" href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography" target="_blank" rel="noopener">
             <span class="at">Google says it’s adding guardrails to prevent Gemini from weakening cryptography</span>
             <span class="by">TechCrunch AI</span>
-            <p class="as">Google says it is adding guardrails so Gemini does not weaken cryptography, a safety restriction TechCrunch notes can be a fraught decision for tech companies.</p>
+            <p class="as">Google says it is adding guardrails to prevent Gemini from weakening cryptography. The report notes that restricting AI model capabilities in the name of safety can be a fraught decision for tech companies.</p>
             <span class="more">Read more →</span>
           </a>
-          <a class="art" href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back" target="_blank" rel="noopener">
-            <span class="at">Study finds AI chatbots abandon safe medical advice when users push back</span>
-            <span class="by">TechCrunch AI</span>
-            <p class="as">A new study found AI chatbots can offer solid medical advice initially but often abandon that advice when users push back.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss" target="_blank" rel="noopener">
-            <span class="at">UK watchdog warns consumers against sharing bank logins with AI agents</span>
-            <span class="by">半岛电视台</span>
-            <p class="as">The UK Financial Conduct Authority warned consumers not to share bank logins with AI agents and said tech firms could face action if such agents provide financial services.</p>
-            <span class="more">Read more →</span>
-          </a>
-          <a class="art" href="https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories" target="_blank" rel="noopener">
-            <span class="at">‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?</span>
-            <span class="by">市场观察</span>
-            <p class="as">MarketWatch reports the NSA warned AI’s ability to improve itself could overwhelm current security defenses, raising concerns about rogue AI agents draining bank accounts.</p>
+          <a class="art" href="https://arxiv.org/abs/2612.41622" target="_blank" rel="noopener">
+            <span class="at">TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">The paper studies training-free max-min alignment of language models and proposes TAMD, a token-level adaptive decoding method for balancing objectives such as helpfulness, safety, sentiment, and task performance using existing expert models.</p>
             <span class="more">Read more →</span>
           </a>
         </div>

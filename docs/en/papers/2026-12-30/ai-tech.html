@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>01 AI &amp; LLMs · Information Daily 2026-12-30</title>
+<meta name="description" content="A configurable personal daily newspaper for focused reading">
+<link rel="stylesheet" href="../../../assets/newspaper.css">
+</head>
+<body>
+<div class="stage">
+  <article class="sheet front section-paper" id="ai-tech">
+    <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
+    <header class="masthead">
+      <div class="corners">
+        <span>Issue 20261230</span>
+        <span>AI edited · For reading only</span>
+      </div>
+      <h1 class="title">Information Daily</h1>
+      <div class="subtitle">INFORMATION DAILY</div>
+      <div class="dateline"><span>December 30, 2026 · Wednesday</span></div>
+    </header>
+
+    <nav class="language-switch" aria-label="Language">
+      <a href="ai-tech.html" aria-current="page">English</a>
+      <a href="../../../papers/2026-12-30/ai-tech.html">中文</a>
+    </nav>
+
+    <nav class="edition-nav" aria-label="Daily Editions">
+      <a href="../../index.html">Overview</a>
+      <a href="ai-tech.html" aria-current="page">01 AI &amp; LLMs</a>
+      <a href="developer.html">02 Development &amp; Programming</a>
+      <a href="science-tech.html">03 Science &amp; Technology</a>
+      <a href="startup-product.html">04 Startups &amp; Products</a>
+      <a href="world.html">05 World Affairs</a>
+      <a href="china.html">06 China Watch</a>
+      <a href="finance.html">07 Finance &amp; Wealth</a>
+      <a href="opinion.html">08 Opinion &amp; Analysis</a>
+    </nav>
+
+    <header class="pagehead category-head">
+      <h2>01 AI &amp; LLMs</h2>
+      <span class="ed">9 articles / 3 subsections</span>
+    </header>
+
+    <section class="briefing-panel category-briefing" aria-label="AI &amp; LLM Daily Briefing: Inference Reliability, Voice-Controlled 3D Printing, and Governance Evaluation">
+      <div class="lead-label">AI &amp; LLM Daily Briefing: Inference Reliability, Voice-Controlled 3D Printing, and Governance Evaluation</div>
+      <p>The Dec 30, 2026 AI &amp; LLM briefing covers new research on answer flips in greedy LLM inference, the parameter efficiency of attention gating, and parallel decoding in masked diffusion language models; a demo of voice-controlling Bambu Studio on a Mac with OpenAI Skydive; and governance-related work including AutoResearch-SQL for LLM agents improving Text-to-SQL, the Solo or Spawn benchmark on coding-agent delegation, the Japanese misinformation benchmark JSocialFact2, Google adding guardrails to prevent Gemini from weakening cryptography, and TAMD, a training-free token-level multi-objective decoding method.</p>
+    </section>
+
+    <div class="subsection-stack">
+      <section class="subsection-block" id="frontier-ai">
+        <header class="subsection-head">
+          <h3>Frontier Models</h3>
+          <span>3 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Frontier Model Research: Inference Stability, Gating Efficiency, and Parallel Decoding">
+          <div class="lead-label">Frontier Model Research: Inference Stability, Gating Efficiency, and Parallel Decoding</div>
+          <p>Three papers respectively examine why greedy LLM inference can produce different answers when dynamic batching changes floating-point reduction order, and how to detect such answer flips in a single run; compare a G1 position output gate with a learned sink logit in decoder-only Transformers, finding that at 4.3M parameters G1 adds 8,224 parameters without meaningfully outperforming the 32-parameter sink; and analyze parallel decoding in masked diffusion language models, where coupled tokens determined simultaneously can break reasoning and code, linking parallel distortion to token-group energy via Efron-Stein decomposition.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://arxiv.org/abs/2612.41823" target="_blank" rel="noopener">
+            <span class="at">Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">The paper examines why repeated greedy LLM inference can return different answers: dynamic batching changes floating-point reduction order, and near-tied token candidates can redirect generation. It studies single-run detection of such flips.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.41667" target="_blank" rel="noopener">
+            <span class="at">When and Why Gating Helps Attention</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">The paper compares a G1 position output gate with a learned sink logit in decoder-only Transformers. Both lower held-out loss, but at 4.3M parameters G1 adds 8,224 parameters without meaningful gain over the 32-parameter sink.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.41789" target="_blank" rel="noopener">
+            <span class="at">Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">Using Efron-Stein interaction decomposition, the paper analyzes parallel decoding in masked diffusion language models, linking parallel distortion to the energy of token groups and explaining why coupled tokens can break reasoning and code.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="ai-products">
+        <header class="subsection-head">
+          <h3>AI Products &amp; Platforms</h3>
+          <span>1 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Voice-Controlling Bambu Studio with OpenAI Skydive to Model and Print">
+          <div class="lead-label">Voice-Controlling Bambu Studio with OpenAI Skydive to Model and Print</div>
+          <p>The author says he used OpenAI’s Skydive to voice-control Bambu Studio on a Mac; after describing a simple 3D object aloud, the system modeled it and sent it to the printer. He describes this as the closest experience to Iron Man’s Jarvis.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://simonwillison.net/2026/Dec/30/jarvis" target="_blank" rel="noopener">
+            <span class="at">Jarvis</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">The author says he used OpenAI’s Skydive to voice-control Bambu Studio on his Mac, describing a simple 3D object aloud; the system modeled it and sent it to the printer.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+      <section class="subsection-block" id="ai-research-governance">
+        <header class="subsection-head">
+          <h3>Research &amp; Governance</h3>
+          <span>5 articles</span>
+        </header>
+        <section class="briefing-panel subsection-briefing" aria-label="Research and Governance: Agent Evaluation, Misinformation Benchmark, and Safety Guardrails">
+          <div class="lead-label">Research and Governance: Agent Evaluation, Misinformation Benchmark, and Safety Guardrails</div>
+          <p>This group covers AutoResearch-SQL, which studies whether LLM agents can identify and evaluate promising text-to-SQL improvements within a compute budget and revise research plans as evidence accumulates; Solo or Spawn, which evaluates whether coding agents delegate tasks to subagents and whether such division of labor saves time or money; JSocialFact2, a Japanese benchmark for evaluating how LLMs respond to user questions based on misleading social media posts; Google saying it is adding guardrails to prevent Gemini from weakening cryptography; and TAMD, a training-free token-level adaptive max-min decoding method that uses existing expert models to balance helpfulness, safety, sentiment, and task performance.</p>
+        </section>
+
+        <div class="columns subsection-columns">
+          <a class="art" href="https://arxiv.org/abs/2612.41495" target="_blank" rel="noopener">
+            <span class="at">AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">The paper introduces AutoResearch-SQL to study whether LLM agents can identify promising text-to-SQL methods, test them within a compute budget, and revise plans as evidence accumulates, from literature review through model evaluation.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.41716" target="_blank" rel="noopener">
+            <span class="at">Solo or Spawn: Do Coding Agents Delegate When It Pays Off?</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">The paper introduces Solo or Spawn, a small benchmark for evaluating whether coding agents delegate work to subagents and whether such division of labor actually saves time or money.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.41841" target="_blank" rel="noopener">
+            <span class="at">JSocialFact2: A Japanese Benchmark for Evaluating LLM Responses to Misinformation Using Real-World Social Media</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">The paper introduces JSocialFact2, a Japanese benchmark for evaluating how well large language models handle user questions based on misleading social media posts without treating false claims as true and reinforcing misconceptions.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography" target="_blank" rel="noopener">
+            <span class="at">Google says it’s adding guardrails to prevent Gemini from weakening cryptography</span>
+            <span class="by">TechCrunch AI</span>
+            <p class="as">Google says it is adding guardrails to prevent Gemini from weakening cryptography. The report notes that restricting AI model capabilities in the name of safety can be a fraught decision for tech companies.</p>
+            <span class="more">Read more →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.41622" target="_blank" rel="noopener">
+            <span class="at">TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">The paper studies training-free max-min alignment of language models and proposes TAMD, a token-level adaptive decoding method for balancing objectives such as helpfulness, safety, sentiment, and task performance using existing expert models.</p>
+            <span class="more">Read more →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="colophon">
+      <a href="../../index.html">← Back to overview</a>
+      <a href="../../archive.html">Archive →</a>
+    </footer>
+  </article>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.peel').forEach(function(peel){
+    peel.addEventListener('click', function(){
+      window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>

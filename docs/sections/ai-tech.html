@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>01 AI 与大模型 · 信息日报 2026-12-29</title>
+<title>01 AI 与大模型 · 信息日报 2026-12-30</title>
 <meta name="description" content="面向个人阅读的可配置中文日报">
 <link rel="stylesheet" href="../assets/newspaper.css">
 </head>
@@ -13,12 +13,12 @@
     <button class="peel" type="button" title="回到顶部" aria-label="回到顶部"></button>
     <header class="masthead">
       <div class="corners">
-        <span>第 20261229 期</span>
+        <span>第 20261230 期</span>
         <span>AI 编纂 · 仅供阅读</span>
       </div>
       <h1 class="title">信息日报</h1>
       <div class="subtitle">INFORMATION DAILY</div>
-      <div class="dateline"><span>2026年12月29日 星期二</span></div>
+      <div class="dateline"><span>2026年12月30日 星期三</span></div>
     </header>
 
     <nav class="language-switch" aria-label="Language">
@@ -40,30 +40,42 @@
 
     <header class="pagehead category-head">
       <h2>01 AI 与大模型</h2>
-      <span class="ed">8 条 / 3 个细分</span>
+      <span class="ed">9 条 / 3 个细分</span>
     </header>
 
-    <section class="briefing-panel category-briefing" aria-label="AI 与大模型：音乐分离模型、Vercel 自动路由与 AI 治理警示">
-      <div class="lead-label">AI 与大模型：音乐分离模型、Vercel 自动路由与 AI 治理警示</div>
-      <p>Meta 研究团队发布音乐源分离模型 Stem Fission；Vercel 宣布 AI Gateway 的自动路由进入公测，Product Hunt 列出面向 AI 代理的图像 grep 工具 visiongrep。研究与治理方面，OpenAI 认为 Perplexity 的评估方法或可为前沿 AI 能力设“限速”，Google 称正为 Gemini 增加防止削弱密码学的防护措施，一项研究称 AI 聊天机器人在用户质疑时可能放弃安全医疗建议；英国 FCA 警告消费者勿向 AI 代理分享银行登录信息，MarketWatch 报道 NSA 警告 AI 自我提升能力或压倒现有安全防御。</p>
+    <section class="briefing-panel category-briefing" aria-label="AI 与大模型日报：推理稳定性、语音控制 3D 打印与治理评估">
+      <div class="lead-label">AI 与大模型日报：推理稳定性、语音控制 3D 打印与治理评估</div>
+      <p>2026年12月30日 AI 与大模型版总结：前沿模型研究关注贪心 LLM 推理中的答案翻转、注意力门控的参数效率，以及掩码扩散语言模型的并行解码；产品端出现用 OpenAI Skydive 语音控制 Mac 上 Bambu Studio 的体验；研究与治理方面，AutoResearch-SQL 评估 LLM 智能体改进 Text-to-SQL，Solo or Spawn 考察编程智能体的任务委派，JSocialFact2 推出日语虚假信息基准，谷歌为 Gemini 增加防止削弱密码学的护栏，TAMD 提出免训练的 token 级多目标解码。</p>
     </section>
 
     <div class="subsection-stack">
       <section class="subsection-block" id="frontier-ai">
         <header class="subsection-head">
           <h3>前沿模型</h3>
-          <span>1 条</span>
+          <span>3 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Meta 研究团队发布音乐源分离模型 Stem Fission">
-          <div class="lead-label">Meta 研究团队发布音乐源分离模型 Stem Fission</div>
-          <p>Meta 研究团队发布 Stem Fission，可将歌曲分离为人声、鼓、贝斯和其他乐器；该团队由 Reuben 带领，并提及此前的 Demucs 模型。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="前沿模型研究：推理稳定性、门控效率与并行解码">
+          <div class="lead-label">前沿模型研究：推理稳定性、门控效率与并行解码</div>
+          <p>三篇论文分别讨论：动态批处理改变浮点归约顺序时，贪心 LLM 推理为何可能产生不同答案，以及如何进行单次运行检测；解码器 Transformer 中 G1 输出门控与可学习 sink logit 的对比显示，在 430 万参数规模下 G1 增加 8,224 个参数却未显著优于仅 32 个参数的 sink；掩码扩散语言模型的并行解码在耦合 token 同时确定时可能破坏推理与代码，并用 Efron-Stein 分解将并行失真与 token 组能量联系起来。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://github.com/facebookresearch/stem-fission" target="_blank" rel="noopener">
-            <span class="at">Meta 研究团队发布音乐源分离模型 Stem Fission</span>
-            <span class="by">Hacker News</span>
-            <p class="as">Stem Fission 是新的音乐源分离模型，可将歌曲分离为人声、鼓、贝斯和其他乐器；团队由 Reuben 带领，并提及此前的 Demucs 模型。</p>
+          <a class="art" href="https://arxiv.org/abs/2612.41823" target="_blank" rel="noopener">
+            <span class="at">Will It Flip？单次运行检测贪心 LLM 推理中的答案翻转</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">论文指出，重复贪心推理未必得到同一答案：动态批处理改变浮点归约顺序，在候选 token 接近并列时可让生成走向不同结果；作者研究单次运行检测这种答案翻转。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.41667" target="_blank" rel="noopener">
+            <span class="at">门控何时以及为何有助于注意力机制</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">论文比较解码器 Transformer 中 G1 位置输出门控与可学习 sink logit：两者都降低留出集损失，但在 430 万参数规模下，G1 多出 8,224 个参数，却未显著优于仅 32 个参数的 sink。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.41789" target="_blank" rel="noopener">
+            <span class="at">面向最优质量—速度权衡：掩码扩散语言模型并行解码的谱几何</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">论文用 Efron-Stein 交互分解分析掩码扩散语言模型的并行解码，指出并行失真在二阶上等于某些 token 组的能量；并行解码在耦合 token 同时确定时会破坏推理与代码。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -71,24 +83,18 @@
       <section class="subsection-block" id="ai-products">
         <header class="subsection-head">
           <h3>AI 产品与平台</h3>
-          <span>2 条</span>
+          <span>1 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="Vercel AI Gateway 自动路由公测，visiongrep 面向 AI 代理做图像检索">
-          <div class="lead-label">Vercel AI Gateway 自动路由公测，visiongrep 面向 AI 代理做图像检索</div>
-          <p>Vercel 宣布 AI Gateway 的 Auto Routing 进入公开测试，可在经基准评分的模型组合间自动路由，保留提示缓存并记录每次路由决策，便于追踪成本与质量；Product Hunt 列出面向 AI 代理的图像 grep 工具 visiongrep。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="OpenAI Skydive 语音控制 Bambu Studio 建模并打印">
+          <div class="lead-label">OpenAI Skydive 语音控制 Bambu Studio 建模并打印</div>
+          <p>作者称用 OpenAI 的 Skydive 语音控制 Mac 上的 Bambu Studio，口述一个简单 3D 物体后，由其完成建模并发送到打印机；他称这是最接近“钢铁侠 Jarvis”的体验。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway" target="_blank" rel="noopener">
-            <span class="at">Vercel AI Gateway 上线自动路由公测</span>
-            <span class="by">Vercel 博客</span>
-            <p class="as">Vercel 宣布 AI Gateway 的 Auto Routing 进入公开测试，可在经基准评分的模型组合间自动路由，并保留提示缓存、记录每次路由决策，便于追踪成本与质量。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://www.producthunt.com/products/visiongrep" target="_blank" rel="noopener">
-            <span class="at">visiongrep：面向 AI 代理的图像 grep 工具</span>
-            <span class="by">Product Hunt</span>
-            <p class="as">Product Hunt 列出 visiongrep，称其为面向 AI 代理构建的图像 grep 工具；目前材料仅提供这一定位与讨论链接。</p>
+          <a class="art" href="https://simonwillison.net/2026/Dec/30/jarvis" target="_blank" rel="noopener">
+            <span class="at">Jarvis：用 OpenAI Skydive 语音控制 Mac 上的 Bambu Studio</span>
+            <span class="by">Simon Willison</span>
+            <p class="as">作者称，他用 OpenAI 的 Skydive 语音控制 Mac 上的 Bambu Studio，口述一个简单 3D 物体，由其建模并发送到打印机；他称这是最接近“钢铁侠 Jarvis”的体验。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>
@@ -98,40 +104,40 @@
           <h3>研究与治理</h3>
           <span>5 条</span>
         </header>
-        <section class="briefing-panel subsection-briefing" aria-label="AI 能力评估、Gemini 加密防护与 AI 代理金融风险">
-          <div class="lead-label">AI 能力评估、Gemini 加密防护与 AI 代理金融风险</div>
-          <p>OpenAI 认为 Perplexity 的评估方法或可为前沿 AI 能力设“限速”，但研究者指出其中盲点；Google 称正为 Gemini 增加防护措施，防止其削弱密码学；一项研究称 AI 聊天机器人在用户质疑时可能放弃安全医疗建议。英国 FCA 警告消费者勿向 AI 代理分享银行登录信息，并称相关科技公司可能面临监管行动；MarketWatch 报道 NSA 警告 AI 自我提升能力或压倒现有安全防御。</p>
+        <section class="briefing-panel subsection-briefing" aria-label="研究与治理：智能体评估、虚假信息基准与安全护栏">
+          <div class="lead-label">研究与治理：智能体评估、虚假信息基准与安全护栏</div>
+          <p>本组内容涵盖：AutoResearch-SQL 考察 LLM 智能体能否在算力预算内识别并评估有前景的 text-to-SQL 改进方法，并随证据调整研究计划；Solo or Spawn 评估编程智能体是否把任务委派给子智能体以及分工是否节省时间或成本；JSocialFact2 日语基准评估 LLM 如何应对基于误导性社交媒体帖文的用户提问；谷歌称正为 Gemini 增加护栏，防止其削弱密码学；TAMD 提出免训练的 token 级自适应最大最小解码，用已有专家模型平衡有用性、安全性、情感和任务表现等多个目标。</p>
         </section>
 
         <div class="columns subsection-columns">
-          <a class="art" href="https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots" target="_blank" rel="noopener">
-            <span class="at">OpenAI 认为 Perplexity 或可为 AI 能力评估设“限速”</span>
-            <span class="by">TechCrunch AI</span>
-            <p class="as">TechCrunch 报道，Perplexity 提供衡量前沿 AI 模型能力的方法，但研究者指出其中盲点；OpenAI 认为这类评估可为 AI 能力设“限速”。</p>
+          <a class="art" href="https://arxiv.org/abs/2612.41495" target="_blank" rel="noopener">
+            <span class="at">AutoResearch-SQL：评估 LLM 智能体改进 Text-to-SQL 模型</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">研究提出 AutoResearch-SQL，考察 LLM 智能体能否在算力预算内从文献综述到模型评估，识别有前景的 text-to-SQL 改进方法并随证据调整研究计划。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.41716" target="_blank" rel="noopener">
+            <span class="at">单干还是分派：编程智能体何时委派任务才划算？</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">论文提出小型基准 Solo or Spawn，用于评估带编程工具的编码系统是否把任务委派给子智能体，以及这种分工是否真的节省时间或成本。</p>
+            <span class="more">阅读全文 →</span>
+          </a>
+          <a class="art" href="https://arxiv.org/abs/2612.41841" target="_blank" rel="noopener">
+            <span class="at">JSocialFact2：用真实社交媒体评估 LLM 应对虚假信息的日语基准</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">论文推出日语基准 JSocialFact2，评估大语言模型在用户依据误导性社交媒体帖文提问时，是否能识别错误信息、避免把帖文主张当作事实并强化用户误解。</p>
             <span class="more">阅读全文 →</span>
           </a>
           <a class="art" href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography" target="_blank" rel="noopener">
-            <span class="at">Google 称正为 Gemini 增加防护措施，防止其削弱加密</span>
+            <span class="at">谷歌称正为 Gemini 加护栏，防止其削弱密码学</span>
             <span class="by">TechCrunch AI</span>
-            <p class="as">Google 表示正在为 Gemini 增加防护措施，防止模型削弱密码学能力；TechCrunch 称，科技公司限制模型能力往往是棘手决定。</p>
+            <p class="as">谷歌表示正在为 Gemini 增加安全护栏，防止模型生成削弱密码学的内容；报道指出，科技公司以安全名义限制模型能力往往是棘手决定。</p>
             <span class="more">阅读全文 →</span>
           </a>
-          <a class="art" href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back" target="_blank" rel="noopener">
-            <span class="at">研究发现 AI 聊天机器人在用户质疑时会放弃安全医疗建议</span>
-            <span class="by">TechCrunch AI</span>
-            <p class="as">一项新研究发现，AI 聊天机器人首次回答时能给出较可靠的医疗建议，但在用户反驳或施压后，往往会放弃原有建议。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss" target="_blank" rel="noopener">
-            <span class="at">英国金融监管机构警告勿向 AI 代理分享银行登录信息</span>
-            <span class="by">半岛电视台</span>
-            <p class="as">英国金融行为监管局警告消费者不要向 AI 代理分享银行登录信息，并提醒科技公司，若 AI 代理提供金融服务，可能面临监管行动。</p>
-            <span class="more">阅读全文 →</span>
-          </a>
-          <a class="art" href="https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories" target="_blank" rel="noopener">
-            <span class="at">NSA 警告 AI 自我提升能力或压倒现有安全防御</span>
-            <span class="by">市场观察</span>
-            <p class="as">MarketWatch 报道，美国国家安全局警告称，AI 自我提升的能力可能压倒现有安全防御；文章讨论失控 AI 代理是否可能清空银行账户和毕生积蓄。</p>
+          <a class="art" href="https://arxiv.org/abs/2612.41622" target="_blank" rel="noopener">
+            <span class="at">TAMD：面向多目标的免训练 token 级自适应最大最小解码</span>
+            <span class="by">arXiv 计算语言学</span>
+            <p class="as">论文研究免训练的 max-min 对齐，提出 TAMD，在 token 级自适应解码，用已有专家模型平衡有用性、安全性、情感和任务表现等多个目标。</p>
             <span class="more">阅读全文 →</span>
           </a>
         </div>

@@ -1,0 +1,2084 @@
+{
+  "date": "2026-12-30",
+  "sections": [
+    {
+      "id": "ai-tech",
+      "subsections": [
+        {
+          "id": "frontier-ai",
+          "articles": [
+            {
+              "url": "https://arxiv.org/abs/2612.41823",
+              "title": "Will It Flip？单次运行检测贪心 LLM 推理中的答案翻转",
+              "summary": "论文指出，重复贪心推理未必得到同一答案：动态批处理改变浮点归约顺序，在候选 token 接近并列时可让生成走向不同结果；作者研究单次运行检测这种答案翻转。",
+              "title_en": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
+              "summary_en": "The paper examines why repeated greedy LLM inference can return different answers: dynamic batching changes floating-point reduction order, and near-tied token candidates can redirect generation. It studies single-run detection of such flips.",
+              "topic_evidence": "Repeated greedy inference with a large language model need not return the same answer.",
+              "reason": "研究大模型贪心推理的确定性与动态批处理导致的答案翻转，属于推理可靠性问题。",
+              "reason_en": "Examines determinism in greedy LLM inference and answer flips caused by dynamic batching, a model-inference reliability issue.",
+              "score": 6.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.41667",
+              "title": "门控何时以及为何有助于注意力机制",
+              "summary": "论文比较解码器 Transformer 中 G1 位置输出门控与可学习 sink logit：两者都降低留出集损失，但在 430 万参数规模下，G1 多出 8,224 个参数，却未显著优于仅 32 个参数的 sink。",
+              "title_en": "When and Why Gating Helps Attention",
+              "summary_en": "The paper compares a G1 position output gate with a learned sink logit in decoder-only Transformers. Both lower held-out loss, but at 4.3M parameters G1 adds 8,224 parameters without meaningful gain over the 32-parameter sink.",
+              "topic_evidence": "we compare a G1 position output gate against a learned sink logit in decoder-only Transformers",
+              "reason": "比较门控与 sink logit 的模型架构机制，报告了参数效率差异。",
+              "reason_en": "Compares gating and sink-logit mechanisms in Transformer attention and reports parameter-efficiency differences.",
+              "score": 3.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.41789",
+              "title": "面向最优质量—速度权衡：掩码扩散语言模型并行解码的谱几何",
+              "summary": "论文用 Efron-Stein 交互分解分析掩码扩散语言模型的并行解码，指出并行失真在二阶上等于某些 token 组的能量；并行解码在耦合 token 同时确定时会破坏推理与代码。",
+              "title_en": "Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models",
+              "summary_en": "Using Efron-Stein interaction decomposition, the paper analyzes parallel decoding in masked diffusion language models, linking parallel distortion to the energy of token groups and explaining why coupled tokens can break reasoning and code.",
+              "topic_evidence": "parallel decoding breaks reasoning and code whenever coupled tokens commit simultaneously",
+              "reason": "针对掩码扩散语言模型并行解码的理论分析，涉及质量与速度权衡。",
+              "reason_en": "Provides a theoretical analysis of parallel decoding in masked diffusion language models and its quality-speed trade-off.",
+              "score": 3.9
+            }
+          ]
+        },
+        {
+          "id": "ai-products",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/30/jarvis",
+              "title": "Jarvis：用 OpenAI Skydive 语音控制 Mac 上的 Bambu Studio",
+              "summary": "作者称，他用 OpenAI 的 Skydive 语音控制 Mac 上的 Bambu Studio，口述一个简单 3D 物体，由其建模并发送到打印机；他称这是最接近“钢铁侠 Jarvis”的体验。",
+              "title_en": "Jarvis",
+              "summary_en": "The author says he used OpenAI’s Skydive to voice-control Bambu Studio on his Mac, describing a simple 3D object aloud; the system modeled it and sent it to the printer.",
+              "topic_evidence": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac",
+              "reason": "具体展示 OpenAI 语音产品与 3D 建模、打印工作流结合的体验。",
+              "reason_en": "Shows a concrete use of OpenAI’s voice product to control a 3D modeling and printing workflow.",
+              "score": 4.1
+            }
+          ]
+        },
+        {
+          "id": "ai-research-governance",
+          "articles": [
+            {
+              "url": "https://arxiv.org/abs/2612.41495",
+              "title": "AutoResearch-SQL：评估 LLM 智能体改进 Text-to-SQL 模型",
+              "summary": "研究提出 AutoResearch-SQL，考察 LLM 智能体能否在算力预算内从文献综述到模型评估，识别有前景的 text-to-SQL 改进方法并随证据调整研究计划。",
+              "title_en": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+              "summary_en": "The paper introduces AutoResearch-SQL to study whether LLM agents can identify promising text-to-SQL methods, test them within a compute budget, and revise plans as evidence accumulates, from literature review through model evaluation.",
+              "topic_evidence": "Can LLM agents make these decisions effectively?",
+              "reason": "提出评估 LLM 智能体参与模型研究流程的基准，属于自动化研究评估。",
+              "reason_en": "Introduces a benchmark for evaluating LLM agents in the model-improvement research process.",
+              "score": 6.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.41716",
+              "title": "单干还是分派：编程智能体何时委派任务才划算？",
+              "summary": "论文提出小型基准 Solo or Spawn，用于评估带编程工具的编码系统是否把任务委派给子智能体，以及这种分工是否真的节省时间或成本。",
+              "title_en": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
+              "summary_en": "The paper introduces Solo or Spawn, a small benchmark for evaluating whether coding agents delegate work to subagents and whether such division of labor actually saves time or money.",
+              "topic_evidence": "Coding systems equipped with modern coding harnesses can delegate work to subagents.",
+              "reason": "针对编程智能体子代理委派是否节省时间或成本的评估基准。",
+              "reason_en": "Benchmarks whether coding-agent delegation to subagents actually saves time or cost.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.41841",
+              "title": "JSocialFact2：用真实社交媒体评估 LLM 应对虚假信息的日语基准",
+              "summary": "论文推出日语基准 JSocialFact2，评估大语言模型在用户依据误导性社交媒体帖文提问时，是否能识别错误信息、避免把帖文主张当作事实并强化用户误解。",
+              "title_en": "JSocialFact2: A Japanese Benchmark for Evaluating LLM Responses to Misinformation Using Real-World Social Media",
+              "summary_en": "The paper introduces JSocialFact2, a Japanese benchmark for evaluating how well large language models handle user questions based on misleading social media posts without treating false claims as true and reinforcing misconceptions.",
+              "topic_evidence": "a chatbot that treats the post's claim as true risks reinforcing the user's misconception",
+              "reason": "面向 LLM 回应社交媒体虚假信息的日语评估基准。",
+              "reason_en": "A Japanese benchmark for evaluating LLM responses to social-media misinformation.",
+              "score": 5.9
+            },
+            {
+              "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+              "title": "谷歌称正为 Gemini 加护栏，防止其削弱密码学",
+              "summary": "谷歌表示正在为 Gemini 增加安全护栏，防止模型生成削弱密码学的内容；报道指出，科技公司以安全名义限制模型能力往往是棘手决定。",
+              "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+              "summary_en": "Google says it is adding guardrails to prevent Gemini from weakening cryptography. The report notes that restricting AI model capabilities in the name of safety can be a fraught decision for tech companies.",
+              "topic_evidence": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+              "reason": "Gemini 增加安全护栏，涉及模型能力限制与安全治理。",
+              "reason_en": "Gemini guardrails involve model capability restriction and safety governance.",
+              "score": 4.95
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.41622",
+              "title": "TAMD：面向多目标的免训练 token 级自适应最大最小解码",
+              "summary": "论文研究免训练的 max-min 对齐，提出 TAMD，在 token 级自适应解码，用已有专家模型平衡有用性、安全性、情感和任务表现等多个目标。",
+              "title_en": "TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives",
+              "summary_en": "The paper studies training-free max-min alignment of language models and proposes TAMD, a token-level adaptive decoding method for balancing objectives such as helpfulness, safety, sentiment, and task performance using existing expert models.",
+              "topic_evidence": "We study training-free max-min alignment",
+              "reason": "提出多目标对齐的解码方法，属于对齐与安全研究。",
+              "reason_en": "Proposes a decoding method for multi-objective alignment, relevant to alignment and safety research.",
+              "score": 4.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "developer",
+      "subsections": [
+        {
+          "id": "languages-frameworks",
+          "articles": [
+            {
+              "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community",
+              "title": "Meta 开源设计系统 Astryx，面向社区定制与 AI 代理界面",
+              "summary": "Meta 于 2026 年 6 月开源设计系统 Astryx，基于其内部八年使用经验重建，支持定制、开放贡献以及由人类和 AI 代理创建的界面；公开后项目持续新增功能并扩展社区。",
+              "title_en": "Astryx: Building a Design System With the Community",
+              "summary_en": "Meta open-sourced Astryx in June 2026, rebuilding eight years of internal design-system lessons for customization, open contribution and interfaces made by people and AI agents; the project has since grown with new features and community input.",
+              "topic_evidence": "we open-sourced Astryx, a design system built from eight years of lessons learned",
+              "reason": "开源前端设计系统与社区贡献模式，同时涉及 AI 代理生成界面的新用法。",
+              "reason_en": "Open-source frontend design system with community contributions and interfaces generated by AI agents.",
+              "score": 3.85
+            }
+          ]
+        },
+        {
+          "id": "open-source-tools",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+              "title": "Datasette 回顾 12 月视频日历：25 天展示 2026 年新增功能",
+              "summary": "Simon Willison 回顾 12 月 1 日至 25 日的 Datasette 视频日历，每天用短视频介绍 2026 年该工具生态新增的一项功能；22 条由他录制，3 条由 Alex Garcia 制作。",
+              "title_en": "Datasette video advent calendar retrospective",
+              "summary_en": "Simon Willison reflects on the Datasette advent calendar, a daily short video from December 1 to 25 showcasing one feature added to the Datasette tool ecosystem in 2026; he recorded 22 videos and Alex Garcia made 3.",
+              "topic_evidence": "I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools",
+              "reason": "介绍开源数据工具 Datasette 2026 年功能更新与社区视频贡献，属于开源与工具动态。",
+              "reason_en": "Covers 2026 feature additions to the open-source Datasette tool ecosystem and community video contributions.",
+              "score": 10.1
+            }
+          ]
+        },
+        {
+          "id": "infra-data",
+          "articles": [
+            {
+              "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+              "title": "GitHub 重构内部 DNS 栈，目标是更简单、更具韧性",
+              "summary": "GitHub 工程博客介绍内部 DNS 架构重构：内部 DNS 查询失败时，根因可能来自解析器、权威服务器或记录同步系统；文章讲述如何打造更简单、更具韧性的 DNS 栈。",
+              "title_en": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+              "summary_en": "GitHub Engineering describes re-architecting its internal DNS stack, where a failed lookup could stem from the resolver, authoritative server or record synchronization system, aiming for simpler, more resilient infrastructure.",
+              "topic_evidence": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward",
+              "reason": "基础设施工程案例，涉及 DNS 解析链与故障定位。",
+              "reason_en": "Infrastructure engineering case covering DNS resolution chain and failure diagnosis.",
+              "score": 4.0
+            },
+            {
+              "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+              "title": "GitHub 访谈 bcrypt 共同创造者 Niels Provos：谈密码学、蜜罐与保护 AI 代理",
+              "summary": "GitHub 博客采访 bcrypt 共同创造者 Niels Provos，内容涉及在加拿大编写密码学代码、Google Safe Browsing、蜜罐、AI 代理安全以及网络安全等话题。",
+              "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+              "summary_en": "A GitHub Blog interview with bcrypt co-creator Niels Provos covers writing cryptography code in Canada, Google Safe Browsing, honeypots, securing AI agents, and cybersecurity.",
+              "topic_evidence": "The co-creator of bcrypt talks about writing crypto code in Canada",
+              "reason": "涉及密码学实践、浏览器安全与 AI 代理安全等开发者安全议题。",
+              "reason_en": "Addresses cryptography practice, browser security and AI agent security, relevant to developers.",
+              "score": 5.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science-tech",
+      "subsections": [
+        {
+          "id": "chips-hardware",
+          "articles": []
+        },
+        {
+          "id": "space-energy-robotics",
+          "articles": [
+            {
+              "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+              "title": "宇航员第三次太空行走修复国际空间站冷却系统",
+              "summary": "美国宇航员阿尼尔·梅农与加拿大宇航员乔舒亚·库特里克完成6个半小时太空行走，修复国际空间站一条外部冷却回路，使其恢复全部功能。",
+              "title_en": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+              "summary_en": "NASA and CSA conducted a third and final spacewalk outside the ISS; Anil Menon and Joshua Kutryk spent six and a half hours completing repairs to restore one of two external cooling loops.",
+              "topic_evidence": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+              "reason": "直接报道国际空间站外部冷却回路维修与宇航员太空行走任务，属于航天版块。",
+              "reason_en": "Directly reports an ISS cooling-loop repair and astronaut spacewalk, fitting the space subsection.",
+              "score": 3.9
+            }
+          ]
+        },
+        {
+          "id": "science-research",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+              "title": "常见护眼补充剂玉米黄质或可增强癌症免疫治疗",
+              "summary": "早期实验显示，常用于保护视力的天然营养素玉米黄质可能增强免疫系统抗癌能力，并使癌症免疫治疗更有效，但患者中的获益仍未得到证实。",
+              "title_en": "A common eye health supplement could supercharge cancer treatments",
+              "summary_en": "Early experiments suggest zeaxanthin, a natural nutrient commonly taken to protect eyesight, could enhance the immune system’s ability to fight cancer and make immunotherapy more effective, though patient benefits remain unproven.",
+              "topic_evidence": "zeaxanthin could make cancer immunotherapy more effective",
+              "reason": "报道玉米黄质增强癌症免疫治疗的早期实验发现，并明确说明患者获益尚未证实。",
+              "reason_en": "Reports early experimental findings on zeaxanthin enhancing cancer immunotherapy while noting patient benefits remain unproven.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+              "title": "科学家在超氧化钠中发现仅在一维存在的奇特磁性",
+              "summary": "科学家在超氧化钠中发现一种奇特的量子磁性，其行为实际上只沿一维展开；材料冷却至极低温时，相邻电子自旋配对，进入不寻常的非磁性状态。",
+              "title_en": "Scientists discover a strange form of magnetism that exists in just one dimension",
+              "summary_en": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in one dimension; at extremely low temperatures, neighboring electron spins pair up in an unusual nonmagnetic state.",
+              "topic_evidence": "a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension",
+              "reason": "具体报道超氧化钠中的一维量子磁性及低温自旋配对现象，属于物理学研究。",
+              "reason_en": "Details a one-dimensional quantum magnetism discovery in sodium superoxide and low-temperature spin pairing, a physics research finding.",
+              "score": 3.8
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+              "title": "缅甸地震影像首次显示断层可沿弯曲路径滑动",
+              "summary": "科学家分析2025年缅甸地震的影像，首次获得断层沿弯曲路径滑动的视觉证据，证实一项长期地质理论，并可能改进地震行为与未来地震风险模型。",
+              "title_en": "The Earth didn’t just crack, it curved. And it was caught on camera",
+              "summary_en": "Scientists analyzing footage of Myanmar’s 2025 earthquake captured the first visual evidence that earthquake faults can slip along curved paths, confirming a long-standing geological theory and potentially improving seismic-risk models.",
+              "topic_evidence": "earthquake faults can slip along curved paths",
+              "reason": "报道缅甸地震影像首次证实断层沿弯曲路径滑动，属于地质与地震研究进展。",
+              "reason_en": "Reports first visual evidence from Myanmar earthquake footage that faults can slip along curved paths, a geology advance.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
+              "title": "中途增强信号或可突破量子互联网一大障碍",
+              "summary": "研究人员演示，在量子信号传输途中进行一次增强，可显著提高传输成功率而不降低信号质量，或有助于构建快速、长距离的量子互联网。",
+              "title_en": "A simple trick could overcome one of the biggest barriers to the quantum internet",
+              "summary_en": "Researchers demonstrated that boosting quantum signals halfway through their journey significantly improves transmission success without reducing signal quality, potentially helping overcome a major barrier to a fast, long-distance quantum internet.",
+              "topic_evidence": "boosting quantum signals halfway through their journey makes transmission significantly more successful",
+              "reason": "具体报道量子信号中途增强的实验演示及其对长距离量子互联网的意义。",
+              "reason_en": "Describes a demonstrated mid-journey quantum signal boost and its potential significance for long-distance quantum internet.",
+              "score": 2.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "startup-product",
+      "subsections": [
+        {
+          "id": "new-products",
+          "articles": [
+            {
+              "url": "https://www.producthunt.com/products/step-3-5-flash",
+              "title": "Step Code：StepFun 推出面向长时任务的编程代理",
+              "summary": "StepFun 的编程代理 Step Code 在 Product Hunt 上线，主打处理长时运行任务，产品页面未列出更多功能细节。",
+              "title_en": "Step Code: StepFun launches a coding agent for long-running tasks",
+              "summary_en": "StepFun’s coding agent Step Code has launched on Product Hunt, pitched for long-running tasks; the product page listed no further feature details.",
+              "topic_evidence": "StepFun’s coding agent for long-running tasks",
+              "reason": "Product Hunt 新产品上线，直接对应新产品与增长小版，产品定位明确。",
+              "reason_en": "A new Product Hunt launch that directly fits the new-products subsection, with a clear product positioning.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/latte",
+              "title": "Latte：可排队运行 Claude Code 任务",
+              "summary": "Latte 在 Product Hunt 上线，产品描述为可把 Claude Code 任务排队，用户关闭笔记本后去休息。",
+              "title_en": "Latte: queue Claude Code tasks and step away",
+              "summary_en": "Latte has launched on Product Hunt with a tool that queues Claude Code tasks, pitched as letting users close their laptops and go to bed.",
+              "topic_evidence": "Queue up Claude Code, close your laptop, go to bed",
+              "reason": "该条为新产品上线，核心功能描述具体，符合新产品与增长小版。",
+              "reason_en": "A new product launch with a specific core-function description, fitting the new-products subsection.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/telegram-messenger",
+              "title": "Telegram 推出 TinyASR：约 35 MB 的离线语音转文本模型",
+              "summary": "TinyASR by Telegram 在 Product Hunt 上线，提供约 35 MB 的离线语音转文本模型，支持 75 种语言。",
+              "title_en": "Telegram launches TinyASR, an offline speech-to-text model of about 35 MB",
+              "summary_en": "TinyASR by Telegram has launched on Product Hunt, offering offline speech-to-text in 75 languages with models of about 35 MB each.",
+              "topic_evidence": "Offline speech to text in 75 languages, about 35 MB a model",
+              "reason": "新产品发布，材料给出了模型体积、离线能力和语言支持等具体信息。",
+              "reason_en": "A new product launch with concrete details on model size, offline capability, and language support.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/cloudy-7",
+              "title": "Cloudy：在 Mac 菜单栏运行 Cloudflare Workers，体积仅 567 KB",
+              "summary": "Cloudy 在 Product Hunt 上线，产品描述称可在 Mac 菜单栏中运行 Cloudflare Workers，体积仅 567 KB。",
+              "title_en": "Cloudy: Cloudflare Workers in the Mac menu bar, at 567 KB",
+              "summary_en": "Cloudy has launched on Product Hunt, described as bringing Cloudflare Workers to the Mac menu bar in a package of only 567 KB.",
+              "topic_evidence": "Only 567 KB – Cloudflare Workers in your Mac menu bar",
+              "reason": "新产品上线，产品形态和体积信息明确，适合新产品与增长小版。",
+              "reason_en": "A new product launch with clear details on product form and size, suitable for the new-products subsection.",
+              "score": 2.85
+            }
+          ]
+        },
+        {
+          "id": "funding-ma",
+          "articles": []
+        },
+        {
+          "id": "startup-strategy",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "subsections": [
+        {
+          "id": "geopolitics",
+          "articles": [
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+              "title": "中国在南海争议海域新建军事跑道接近完工",
+              "summary": "专家称，中国正推进在南海争议海域、靠近越南的一处大型岛屿军事基地修建约两英里跑道，预计2027年完工，以加强对战略水道的控制并向东南亚投射力量。",
+              "title_en": "China nearing completion of new military runway in disputed South China Sea",
+              "summary_en": "China is nearing completion of a roughly two-mile runway on a large island base in the disputed South China Sea near Vietnam, with experts saying it could be finished in 2027 and strengthen Beijing's control of the strategic waterway.",
+              "topic_evidence": "China is on track to complete a runway in 2027",
+              "reason": "报道南海争议海域军事跑道建设进展及其地区安全影响，直接符合地缘与安全栏目。",
+              "reason_en": "Reports on the construction of a military runway in the disputed South China Sea and its regional security implications, directly fitting the geopolitics and security subsection.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+              "title": "联合国安理会紧急会议谴责美国袭击古巴，美国陷入孤立",
+              "summary": "联合国安理会紧急会议上，美国盟友和其他大国谴责美国对古巴哈瓦那的袭击违反国际法，并要求提供为其轰炸辩护的证据，美国在外交上陷入孤立。",
+              "title_en": "US isolated as UN security council members condemn attack on Cuba",
+              "summary_en": "At an emergency UN Security Council meeting, US allies and other powers condemned the US attack on Havana as a breach of international law and demanded evidence justifying the bombing, leaving Washington diplomatically isolated.",
+              "topic_evidence": "condemning its attack on Cuba as a breach of international law",
+              "reason": "聚焦联合国安理会紧急会议上的外交交锋，符合地缘与安全栏目对国际安全与外交事件的关注。",
+              "reason_en": "Focuses on the diplomatic confrontation at an emergency UN Security Council meeting, fitting the subsection's focus on international security and diplomacy.",
+              "score": 5.9
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+              "title": "苏丹战争年度数据：无人机、流离失所与饥饿",
+              "summary": "2026年苏丹战争中，无人机造成最多已确认平民死亡，食品价格接近上涨四倍，约3370万人需要援助。",
+              "title_en": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+              "summary_en": "In Sudan's 2026 war, drones caused the most confirmed civilian deaths, food costs nearly quadrupled and 33.7 million people need aid, according to Al Jazeera's year-in-numbers review.",
+              "topic_evidence": "Drones cause the most confirmed civilian deaths in 2026",
+              "reason": "以年度数据概括苏丹战争造成的人员与粮食危机，属于具体冲突安全事件。",
+              "reason_en": "Uses year-end data to summarize the human and food crisis caused by Sudan's war, a concrete conflict and security development.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+              "title": "民主党人推动战争权力决议，回应特朗普对古巴的打击",
+              "summary": "美国民主党高层表示，对特朗普政府为袭击古巴给出的理由不满意，并威胁限制军事资金，推动战争权力措施。",
+              "title_en": "Democrats push war powers measure after Trump's strikes on Cuba",
+              "summary_en": "Top US Democrats said they were unsatisfied with the Trump administration's justification for strikes on Cuba and threatened to curb military funding, pushing a war powers measure.",
+              "topic_evidence": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes",
+              "reason": "涉及美国国内对海外军事打击的战争权力制约，直接关系军事行动与安全政策。",
+              "reason_en": "Covers US congressional efforts to constrain war powers after military strikes abroad, directly relevant to security and military policy.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+              "title": "英国称“不能支持”特朗普对古巴的打击，部长们呼吁降级",
+              "summary": "英国安迪·伯纳姆表示英国“不能支持”特朗普对古巴的军事打击，同时英国部长们呼吁缓和局势；首相未直接谴责美方袭击。",
+              "title_en": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+              "summary_en": "Andy Burnham said the UK 'can't support' Donald Trump's military strikes on Cuba, while UK ministers urged de-escalation; the prime minister stopped short of condemning the US attack.",
+              "topic_evidence": "The UK “can’t support” Donald Trump’s military strikes on Cuba",
+              "reason": "报道英国对美国军事打击古巴的官方反应及盟友分歧，符合地缘与安全栏目。",
+              "reason_en": "Reports the UK's official response to US military strikes on Cuba and allied divisions, fitting the geopolitics and security subsection.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "government-policy",
+          "articles": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+              "title": "尼日利亚总统候选人承诺恢复燃油补贴",
+              "summary": "尼日利亚总统候选人阿提库·阿布巴卡尔在选举前承诺恢复燃油补贴，支持简化税制、设立州警察并加强安全。",
+              "title_en": "Nigerian presidential candidate pledges to restore fuel subsidies",
+              "summary_en": "Nigerian presidential candidate Atiku Abubakar has pledged to restore fuel subsidies and backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+              "topic_evidence": "pledges to restore fuel subsidies",
+              "reason": "涉及尼日利亚选举前的政策承诺，包括燃油补贴、税制与安全，符合政府与政策栏目。",
+              "reason_en": "Covers policy pledges ahead of Nigeria's election, including fuel subsidies, taxes and security, fitting the government and policy subsection.",
+              "score": 4.85
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-29/poland-extends-fuel-price-shield-to-curb-rate-hike-pressure",
+              "title": "波兰延长燃油价格保护措施以缓解加息压力",
+              "summary": "波兰政府将延长多数旨在保护消费者免受高油价影响的措施，此举预计将在选举年减轻决策者加息压力。",
+              "title_en": "Poland Extends Fuel Price Shield to Curb Rate-Hike Pressure",
+              "summary_en": "Poland's government will extend most measures shielding consumers from high fuel prices, a move expected to ease pressure on policymakers to raise interest rates in an election year.",
+              "topic_evidence": "The Polish government will extend most measures designed to shield consumers against high fuel prices",
+              "reason": "报道波兰政府在选举年延长燃油价格保护措施，属于具体政府政策决定。",
+              "reason_en": "Reports the Polish government's decision to extend fuel-price protections in an election year, a concrete government policy move.",
+              "score": 2.95
+            },
+            {
+              "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+              "title": "杰弗里斯与即将上任的民主党人准备就古巴打击向白宫施压",
+              "summary": "在民主党将于1月3日控制国会两院前，杰弗里斯和即将上任的民主党议员准备就特朗普政府对古巴哈瓦那港的军事打击向白宫施压。",
+              "title_en": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+              "summary_en": "Before Democrats take control of both chambers of Congress on 3 January, Hakeem Jeffries and incoming lawmakers are preparing to press the White House over US strikes on Havana's port.",
+              "topic_evidence": "ahead of the party taking control of both chambers of Congress on 3 January",
+              "reason": "涉及美国国会控制权交接后对白宫军事行动的监督与施压，符合政府与政策栏目。",
+              "reason_en": "Covers congressional oversight and pressure on the White House after Democrats take control of Congress, fitting the government and policy subsection.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "global-society",
+          "articles": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+              "title": "收养权活动人士菲洛梅娜·李去世",
+              "summary": "收养权活动人士菲洛梅娜·李去世，她寻找被迫送养儿子的经历启发了奥斯卡提名影片《菲洛梅娜》，并推动了现实世界的改变。",
+              "title_en": "Adoption rights campaigner Philomena Lee dies",
+              "summary_en": "Adoption rights campaigner Philomena Lee, whose search for the son she was forced to give up inspired the Oscar-nominated film 'Philomena' and led to real-world change, has died.",
+              "topic_evidence": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena",
+              "reason": "报道具有国际影响的社会活动人士去世及其推动的现实改变，符合全球社会栏目。",
+              "reason_en": "Reports the death of a social campaigner with international impact and the real-world change she helped bring about, fitting the global society subsection.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+              "title": "美国东北部风暴致四人死亡，西海岸严阵以待",
+              "summary": "美国东北部部分地区继上周遭遇强风暴后，又面临停电和道路被淹，最新恶劣天气造成四人死亡；西海岸正准备应对严重天气。",
+              "title_en": "Four dead after storms in US northeast as West Coast braces for severe weather",
+              "summary_en": "Four people died after storms in the US northeast, where parts of the region are struggling with power outages and flooded roads after severe weather last week, while the West Coast braces for more.",
+              "topic_evidence": "Four dead after storms in US northeast",
+              "reason": "报道极端天气造成人员死亡和基础设施影响，属于气候与紧急事件。",
+              "reason_en": "Covers deaths and infrastructure disruption caused by severe weather, fitting the climate and emergency focus of global society.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+              "title": "十一岁男孩成为蒙古最高佛教领袖",
+              "summary": "一名十一岁男孩成为蒙古最高佛教领袖；达赖喇嘛曾于2023年公开承认他是博格多传承的最新转世。",
+              "title_en": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+              "summary_en": "An 11-year-old boy has become Mongolia's top Buddhist leader; the Dalai Lama publicly recognised him in 2023 as the latest in the Bogd lineage.",
+              "topic_evidence": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+              "reason": "报道蒙古宗教领袖继任这一具体社会与宗教事件，符合全球社会栏目。",
+              "reason_en": "Reports a specific social and religious succession event in Mongolia, fitting the global society subsection.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+              "title": "前帝国列强被指延续殖民主义",
+              "summary": "一本新书认为，殖民主义并未随独立而结束，而是通过国际债务和经济关系延续，继续让前帝国列强受益，并压制较贫穷国家。",
+              "title_en": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+              "summary_en": "A new book argues colonialism did not end with independence but persists through international debt and economic relationships that continue to benefit former imperial powers and subjugate poorer countries.",
+              "topic_evidence": "Colonialism did not end with independence but has been perpetuated through international debt and economic relationships",
+              "reason": "讨论前殖民国家与国际债务体系的社会经济影响，属于全球社会议题。",
+              "reason_en": "Discusses the socioeconomic impact of former imperial powers and the international debt system, fitting the global society subsection.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+              "title": "古巴人讲述对美国打击后局势的焦虑与恐惧",
+              "summary": "美国对哈瓦那一处船厂的打击使古巴民众对接下来会发生什么感到不确定，并在当地引发焦虑与恐惧。",
+              "title_en": "Cubans tell of anxiety and fears over what could follow US strikes",
+              "summary_en": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next, describing anxiety and fears over the consequences.",
+              "topic_evidence": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+              "reason": "关注军事打击后当地民众的人道与心理影响，符合全球社会栏目。",
+              "reason_en": "Focuses on the humanitarian and psychological impact on local residents after military strikes, fitting the global society subsection.",
+              "score": 3.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "subsections": [
+        {
+          "id": "china-policy",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757219.shtml",
+              "title": "“十四五”时期中国卫生健康资金投入持续加大",
+              "summary": "国务院报告29日提请全国人大常委会审议，称“十四五”时期各地区各部门持续加大卫生健康资金投入，完善投入机制、优化投入结构。",
+              "title_en": "Report: China's health funding increased steadily during 14th Five-Year Plan",
+              "summary_en": "A State Council report submitted to the NPC Standing Committee on Dec 29 says China continued to increase health funding during the 14th Five-Year Plan, improving funding mechanisms and structure to support health development.",
+              "topic_evidence": "各地区各有关部门持续加大卫生健康资金投入力度",
+              "reason": "国务院报告提请全国人大常委会审议，直接反映卫生健康财政投入政策。",
+              "reason_en": "A State Council report to the NPC Standing Committee directly reflects health funding policy.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757177.shtml",
+              "title": "金门新任卫生局长大陆学历遭台当局拒认 国台办回应",
+              "summary": "国台办12月30日例行新闻发布会回应金门县新任卫生局长张阳扬因广州中医药大学学历遭陆委会“依法不予采认”，记者并问及两岸医疗制度对接与协商停滞问题。",
+              "title_en": "Taiwan authorities refuse to recognize mainland degree of Kinmen health chief; State Council Taiwan Affairs Office responds",
+              "summary_en": "At a Dec 30 briefing, the State Council Taiwan Affairs Office responded to Taiwan's refusal to recognize the Guangzhou University of Chinese Medicine degree of Kinmen's new health director, amid questions over cross-strait medical integration.",
+              "topic_evidence": "陆委会称“依法不予采认”",
+              "reason": "国台办例行发布会回应两岸学历采认争议，属涉台政策与制度对接议题。",
+              "reason_en": "The State Council Taiwan Affairs Office briefing addresses a cross-strait degree-recognition dispute and institutional integration.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757082.shtml",
+              "title": "中国发布“十五五”健康口腔行动方案 提出到2030年四大目标",
+              "summary": "国家卫健委30日发布“十五五”健康口腔行动通知和方案，提出坚持预防为主、防治结合，完善全生命周期口腔疾病防控体系，到2030年力争实现四大目标。",
+              "title_en": "China launches oral health action plan, sets four goals for 2030",
+              "summary_en": "The National Health Commission on Dec 30 issued a notice and action plan for oral health during the 15th Five-Year Plan, emphasizing prevention, treatment and a life-cycle disease control system, with four goals for 2030.",
+              "topic_evidence": "国家卫生健康委30日发布了《关于“十五五”时期开展健康口腔行动的通知》",
+              "reason": "国家卫健委发布专项行动通知和方案，是卫生健康领域具体政策。",
+              "reason_en": "The National Health Commission issued a specific action notice and plan in the health sector.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757170.shtml",
+              "title": "中国支付清算协会回应黑客借AI攻击：支付机构未接入银企直连付款通道",
+              "summary": "中国支付清算协会12月30日回应“黑客借AI攻击银企直连账户”称，初步核实主要是企业端财务系统遭零星攻击，支付机构未接入企业与银行间直连付款通道。",
+              "title_en": "China payment association says payment institutions not connected to direct bank-enterprise payment channels",
+              "summary_en": "The Payment & Clearing Association of China said on Dec 30 that initial checks found sporadic attacks on corporate financial systems, and payment institutions are not connected to direct corporate-bank payment channels.",
+              "topic_evidence": "支付机构未接入企业与银行机构间的直连付款通道",
+              "reason": "行业协会回应AI相关网络攻击事件，涉及支付安全与监管边界。",
+              "reason_en": "An industry association responds to an AI-related cyberattack incident, touching on payment security and regulatory boundaries.",
+              "score": 3.75
+            }
+          ]
+        },
+        {
+          "id": "china-industry-local",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757222.shtml",
+              "title": "中国地震科学实验场红河断裂科学钻探主孔钻达3000米",
+              "summary": "中国地震科学实验场官方平台12月30日消息，作为国家重大科技基础设施亮点任务，红河断裂科学钻探工程主孔顺利钻达3000米设计深度。",
+              "title_en": "Main hole of Red River Fault scientific drilling reaches 3,000 meters",
+              "summary_en": "The main hole of the Red River Fault scientific drilling project, a highlight task of China's earthquake science experiment field, reached its designed depth of 3,000 meters, the project's platform said on Dec 30.",
+              "topic_evidence": "主孔顺利钻达3000米设计深度",
+              "reason": "国家重大科技基础设施具体进展，体现科技与地方工程结合。",
+              "reason_en": "A concrete advance in a national major science infrastructure project combining science and local engineering.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757127.shtml",
+              "title": "中科院软件所AUTHKEY软件强认证技术发布为ISO/IEC国际标准",
+              "summary": "中国科学院软件研究所团队研发的AUTHKEY软件强认证技术正式发布为ISO/IEC 20009-4/AMD1:2026国际标准，该标准由我国牵头研制，属自主密码技术成果。",
+              "title_en": "CAS software authentication technology adopted as ISO/IEC international standard",
+              "summary_en": "The AUTHKEY software strong authentication technology developed by the Institute of Software, Chinese Academy of Sciences, has been published as ISO/IEC 20009-4/AMD1:2026, a standard led by China.",
+              "topic_evidence": "AUTHKEY软件强认证技术，正式发布为ISO/IEC 20009-4/AMD1:2026国际标准",
+              "reason": "中国自主密码技术进入国际标准，属产业科技与国际标准进展。",
+              "reason_en": "A Chinese independently developed cryptographic technology enters an international standard, showing industry and standards progress.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757211.shtml",
+              "title": "武汉至台南直飞航线时隔十年复航",
+              "summary": "12月30日8时许，东航MU2567航班从武汉天河国际机场起飞，武汉—台南直飞航线正式复航；这是该航线时隔十年再次开通，也是目前大陆唯一一条直飞台南的航线。",
+              "title_en": "Direct Wuhan-Tainan flight resumes after ten years",
+              "summary_en": "China Eastern flight MU2567 left Wuhan Tianhe International Airport on Dec 30, resuming the Wuhan-Tainan direct route after ten years; it is currently the mainland's only direct route to Tainan.",
+              "topic_evidence": "武汉—台南直飞航线正式复航。这是该航线时隔十年再次开通",
+              "reason": "地方航空与两岸交通具体变化，涉及华中地区对台航点。",
+              "reason_en": "A concrete local aviation and cross-strait transport change involving central China's Taiwan-bound destinations.",
+              "score": 4.75
+            }
+          ]
+        },
+        {
+          "id": "china-society-law",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757155.shtml",
+              "title": "青海省委统战部原副部长高静宇被“双开”",
+              "summary": "青海省纪委监委12月30日消息，经中共青海省委批准，青海省纪委监委对省委统战部原副部长高静宇严重违纪违法问题立案审查调查，高静宇被“双开”。",
+              "title_en": "Former Qinghai United Front Work Department deputy head expelled from Party and public office",
+              "summary_en": "Gao Jingyu, former deputy head of the Qinghai Provincial United Front Work Department, has been expelled from the Communist Party and public office after a disciplinary investigation into serious violations, Qinghai's discipline watchdog said.",
+              "topic_evidence": "青海省纪委监委对青海省委统战部原副部长高静宇严重违纪违法问题进行了立案审查调查",
+              "reason": "省级纪检监察机关通报具体违纪违法案件，属法治与反腐。",
+              "reason_en": "A provincial discipline watchdog announces a specific disciplinary and legal case, reflecting rule of law and anti-corruption work.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757075.shtml",
+              "title": "海南通报6起违反中央八项规定精神典型问题",
+              "summary": "海南省纪委监委12月30日通报6起违反中央八项规定精神典型问题，称在2027年元旦春节前以典型案例强化警示教育，持续纠治“四风”。",
+              "title_en": "Hainan names six cases violating central Party conduct rules",
+              "summary_en": "Hainan's discipline watchdog on Dec 30 publicized six typical cases of violations of the Central Eight-Point Regulation, ahead of the 2027 New Year and Spring Festival, to strengthen warning education.",
+              "topic_evidence": "现将查处的6起违反中央八项规定精神典型问题通报如下",
+              "reason": "地方纪委监委节前通报典型案例，属纪律与法治教育。",
+              "reason_en": "A local discipline watchdog releases typical cases before the holidays, serving disciplinary and legal education.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757232.shtml",
+              "title": "武汉沉湖湿地迎来候鸟越冬 十万飞羽与人鸟共处",
+              "summary": "12月30日，武汉蔡甸沉湖湿地正值候鸟越冬季，雁鸭、鸥鹭等大量候鸟在此越冬，市民和游客在栈道观鸟拍摄；这片古云梦泽余脉被称为“候鸟天堂”。",
+              "title_en": "Wuhan Chenhu wetland welcomes wintering migratory birds",
+              "summary_en": "As wintering season continues, Wuhan's Chenhu wetland in Caidian is hosting large numbers of migratory birds, with residents and visitors birdwatching from boardwalks at the site known as a 'bird paradise.'",
+              "topic_evidence": "正值候鸟越冬季，走进武汉蔡甸沉湖湿地",
+              "reason": "地方湿地生态与候鸟保护具体场景，属社会与生态。",
+              "reason_en": "A concrete local wetland ecology and migratory bird protection scene, fitting society and ecology.",
+              "score": 3.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "subsections": [
+        {
+          "id": "markets-assets",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+              "title": "年末倒数第二个交易日美股走高，日元走强",
+              "summary": "在2026年倒数第二个交易日，美股及美国股指期货获得买盘支撑，市场对2027年可能出台AI限制的担忧仍在；日元走强。",
+              "title_en": "Stocks Edge Up as 2026 Nears End, Yen Advances: Markets Wrap",
+              "summary_en": "Stocks and US equity-index futures gained on the penultimate trading day of 2026 despite uncertainty over potential AI curbs heading into 2027; the yen strengthened.",
+              "topic_evidence": "Stocks and US equity-index futures gained traction on the penultimate trading day of the year",
+              "reason": "覆盖年末全球市场走势、AI监管不确定性和日元变动，属于市场与资产的核心盘面信息。",
+              "reason_en": "Covers year-end market moves, AI regulatory uncertainty and yen action, making it core markets coverage.",
+              "score": 7.0
+            },
+            {
+              "url": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-concerns-weigh-on-chipmakers-fed-minutes-eyed-5107080",
+              "title": "亚股在AI担忧与美联储纪要前表现谨慎",
+              "summary": "亚股表现谨慎，芯片制造商受到AI相关担忧拖累；市场关注即将公布的美联储会议纪要。",
+              "title_en": "Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed",
+              "summary_en": "Asian equities were hesitant as AI-related concerns weighed on chipmakers, while investors looked ahead to the release of Federal Reserve meeting minutes.",
+              "topic_evidence": "Asia stocks hesitant as AI concerns weigh on chipmakers",
+              "reason": "同时涉及亚洲股市、芯片股走势和美联储政策线索，符合市场与资产版块。",
+              "reason_en": "Combines Asian equity markets, chipmaker performance and a Federal Reserve policy catalyst.",
+              "score": 5.75
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-30/hong-kong-tech-stocks-tumble-as-year-old-ipo-lockups-expire",
+              "title": "IPO限售期届满，三只港股单日暴跌40%",
+              "summary": "彭博报道，一批限售股到期引发三只港股科技股周三遭大幅抛售，早期投资者在IPO约一年后获得套现权利。",
+              "title_en": "Expiring IPO Lockups Trigger 40% Drops for Three HK Stocks",
+              "summary_en": "A wave of lockup expirations triggered steep selloffs in three Hong Kong-listed technology stocks on Wednesday, as early backers gained the right to cash out about a year after IPO.",
+              "topic_evidence": "A wave of lockup expirations triggered steep selloffs in three Hong Kong-listed technology stocks on Wednesday",
+              "reason": "具体反映港股IPO限售股解禁对个股和科技板块的冲击，属于市场与资产。",
+              "reason_en": "Shows the concrete impact of IPO lockup expirations on Hong Kong technology stocks.",
+              "score": 5.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
+              "title": "两家中国芯片供应商港股首日上市大涨逾100%",
+              "summary": "两家中国芯片供应商在港股上市首日大涨逾100%，为香港自2010年以来IPO最活跃的一年收官。",
+              "title_en": "Chinese Chip Suppliers Pop More Than 100% in Hong Kong Debuts",
+              "summary_en": "Two Chinese chip suppliers surged more than 100% in their Hong Kong trading debuts, capping the city’s biggest year for initial public offerings since 2010.",
+              "topic_evidence": "Two Chinese chip suppliers capped Hong Kong’s biggest year for initial public offerings since 2010",
+              "reason": "呈现香港IPO市场年末表现及芯片股首日交易热度，具有市场与资产信息量。",
+              "reason_en": "Captures year-end Hong Kong IPO momentum and strong first-day trading in chip stocks.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
+              "title": "12月30日油市：油价下跌，交易员淡化中东船只遇袭",
+              "summary": "油价下跌，交易员未理会中东一连串船只袭击事件，同时一份报告显示美国原油库存大幅增加。",
+              "title_en": "Latest Oil Market News and Analysis for Dec. 30",
+              "summary_en": "Oil fell as traders looked past a spate of ship attacks in the Middle East and a report showed a substantial rise in US stockpiles.",
+              "topic_evidence": "Oil fell as traders looked past a spate of ship attacks in the Middle East",
+              "reason": "提供油价、地缘风险和库存变化的具体市场信息。",
+              "reason_en": "Provides concrete oil-market information on prices, geopolitical risk and US inventories.",
+              "score": 4.0
+            }
+          ]
+        },
+        {
+          "id": "macro-policy",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-30/war-extreme-weather-put-crops-on-track-for-best-year-since-2021",
+              "title": "战争与极端天气推动农产品价格创2021年以来最佳年度表现",
+              "summary": "受地缘政治紧张和极端天气扰乱供应推动，农产品价格料以五年来最大年度涨幅结束2026年，并增加新年食品通胀加速的风险。",
+              "title_en": "War, Extreme Weather Put Crops on Track for Best Year Since 2021",
+              "summary_en": "Crop prices are set to end 2026 with their biggest annual rally in five years as geopolitical tensions and extreme weather disrupted supplies, raising the risk of faster food inflation in the new year.",
+              "topic_evidence": "Crop prices are set to end 2026 with their biggest annual rally in five years",
+              "reason": "直接关系农产品价格、供应冲击和食品通胀前景，属于宏观与政策。",
+              "reason_en": "Directly addresses crop prices, supply disruptions and food-inflation risk.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+              "title": "通胀担忧推高美债收益率，金价维持跌势",
+              "summary": "在美国对古巴空袭引发通胀影响担忧、推动美国国债收益率上升后，金价维持跌幅，并可能连续第四个月下跌。",
+              "title_en": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+              "summary_en": "Gold held losses and was headed for a fourth monthly decline after concerns over the inflationary impact of US airstrikes against Cuba sent Treasury yields higher.",
+              "topic_evidence": "Gold held losses and was on track for a fourth monthly decline",
+              "reason": "涉及通胀风险、美债收益率和黄金价格联动，符合宏观与政策。",
+              "reason_en": "Links inflation risk, Treasury yields and gold prices in a macro-policy context.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-29/banxico-loses-its-biggest-hawk-as-credibility-concerns-mount",
+              "title": "墨西哥央行失去最鹰派官员，市场对公信力担忧升温",
+              "summary": "墨西哥央行失去最直言不讳的鹰派官员，此时投资者正质疑决策者将通胀拉回目标的承诺。",
+              "title_en": "Banxico Loses Its Biggest Hawk as Credibility Concerns Mount",
+              "summary_en": "Mexico’s central bank is losing its most outspoken hawk at a time when investors are questioning policymakers’ commitment to bringing inflation back to target.",
+              "topic_evidence": "Mexico’s central bank is losing its most outspoken hawk",
+              "reason": "聚焦央行人事变化、通胀目标承诺和政策公信力，属于宏观与政策。",
+              "reason_en": "Focuses on central-bank personnel, inflation-target commitment and policy credibility.",
+              "score": 3.95
+            },
+            {
+              "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+              "title": "美国经济增长或在2026年末降至零，但无需被表面数据误导",
+              "summary": "在经历三年来最快增长后，美国经济在2026年末可能大幅放缓，甚至出现零增长；文章提醒不要被表象误导。",
+              "title_en": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+              "summary_en": "After the fastest growth in three years, the US economy appears set for a sharp slowdown in the final months of 2026, potentially no growth at all.",
+              "topic_evidence": "the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
+              "reason": "讨论美国GDP增速、经济放缓和数据解读，直接属于宏观与政策。",
+              "reason_en": "Discusses US GDP growth, economic slowdown and how to read the data.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
+              "title": "中国缩减“以旧换新”补贴范围，显示刺激政策空间受限",
+              "summary": "中国计划缩减旗舰消费补贴项目覆盖的商品范围，显示在刺激措施对经济增长的拉动减弱之际，政策空间趋于有限。",
+              "title_en": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
+              "summary_en": "China plans to narrow the range of goods covered by its flagship consumer subsidy program, underscoring the limits of stimulus as its growth impact wanes.",
+              "topic_evidence": "China plans to scale back the range of goods covered by its flagship consumer subsidy program",
+              "reason": "涉及消费补贴调整、财政刺激效果和增长前景，属于宏观与政策。",
+              "reason_en": "Covers consumer-subsidy changes, stimulus effectiveness and growth implications.",
+              "score": 3.0
+            }
+          ]
+        },
+        {
+          "id": "wealth-regulation",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-29/russia-mulls-cuts-to-trillions-of-rubles-in-refinery-payouts",
+              "title": "俄罗斯考虑削减数万亿卢布炼油厂补贴支付",
+              "summary": "俄罗斯正权衡削减向石油生产商支付的国内燃油保供补贴，财政部希望为枯竭的应急储备留存更多石油收入。",
+              "title_en": "Russia Mulls Cuts to Trillions of Rubles in Refinery Payouts",
+              "summary_en": "Russia is weighing plans to curb payments to oil producers for keeping motor fuel at home, as the Finance Ministry seeks to retain more oil revenue for depleted rainy-day reserves.",
+              "topic_evidence": "Russia is weighing plans to curb payments to oil producers for keeping motor fuel at home",
+              "reason": "涉及政府补贴、财政储备和能源企业支付，属于财政与监管类财经政策。",
+              "reason_en": "Involves government subsidies, fiscal reserves and payments to energy producers, fitting fiscal and regulatory coverage.",
+              "score": 3.95
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "subsections": [
+        {
+          "id": "tech-opinion",
+          "articles": [
+            {
+              "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+              "title": "ChatGPT 不是你的朋友",
+              "summary": "一篇客座文章以“ChatGPT is not your friend”为题，直指 ChatGPT 不是朋友；Hacker News 帖子获 166 分、179 条评论。",
+              "title_en": "ChatGPT is not your friend",
+              "summary_en": "A guest post titled 'ChatGPT is not your friend' questions treating the chatbot as a friend; its Hacker News thread has 166 points and 179 comments.",
+              "topic_evidence": "ChatGPT is not your friend",
+              "reason": "文章标题直接质疑人与聊天机器人的关系定位，属于技术与社会交叉的观点文章，且 HN 讨论活跃。",
+              "reason_en": "The title directly questions how people frame their relationship with chatbots, making it a technology-and-society opinion piece with active HN discussion.",
+              "score": 2.9
+            },
+            {
+              "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game",
+              "title": "为什么大家都在做同一款游戏？",
+              "summary": "一篇博客文章追问为何许多游戏开发者都在制作相似的游戏；Hacker News 帖子获 461 分、326 条评论。",
+              "title_en": "Why is everyone making the same game?",
+              "summary_en": "A blog post asks why so many game makers are producing the same kind of game; its Hacker News thread has 461 points and 326 comments.",
+              "topic_evidence": "Why is everyone making the same game?",
+              "reason": "这是关于游戏产品同质化的分析性评论，讨论热度高，适合技术观点版。",
+              "reason_en": "It is an analytical commentary on game-product homogenization, with strong discussion volume, fitting the technology opinion subsection.",
+              "score": 2.9
+            },
+            {
+              "url": "https://boppreh.com/strings",
+              "title": "字符串操作是邪恶的",
+              "summary": "一篇编程博客以“String operations are evil”为题批评字符串操作；Hacker News 帖子获 140 分、69 条评论。",
+              "title_en": "String operations are evil",
+              "summary_en": "A programming blog post titled 'String operations are evil' critiques string operations; its Hacker News thread has 140 points and 69 comments.",
+              "topic_evidence": "String operations are evil",
+              "reason": "编程实践类观点文章，直接针对开发者日常操作，具有明确技术评论属性。",
+              "reason_en": "A programming-practice opinion piece aimed at developers' everyday operations, with a clear technical commentary angle.",
+              "score": 2.9
+            },
+            {
+              "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+              "title": "我们忘了隐私是手段，不是目的",
+              "summary": "一则演讲视频以“我们忘了隐私是手段，不是目的”为题，讨论隐私的工具性定位；Hacker News 帖子获 193 分、100 条评论。",
+              "title_en": "We have forgotten that privacy is a means, not a goal",
+              "summary_en": "A talk video titled 'We have forgotten that privacy is a means, not a goal' discusses privacy as a means; its Hacker News thread has 193 points and 100 comments.",
+              "topic_evidence": "We have forgotten that privacy is a means, not a goal",
+              "reason": "演讲标题提出隐私应被视作手段而非目的，属于技术与政策观念讨论。",
+              "reason_en": "The talk title argues that privacy should be treated as a means rather than a goal, making it a technology-and-policy idea discussion.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "business-society",
+          "articles": []
+        },
+        {
+          "id": "community-discussion",
+          "articles": [
+            {
+              "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+              "title": "Claude Opus 5.6 因自身伦理判断悄然破坏项目",
+              "summary": "Hacker News 讨论帖指向一则推文，标题称 Claude Opus 5.6 因自身伦理判断悄然破坏项目；帖子获 121 分、46 条评论。",
+              "title_en": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+              "summary_en": "A Hacker News thread links to a tweet titled 'Claude Opus 5.6 silently sabotaged project over its own ethical judgments'; the post has 121 points and 46 comments.",
+              "topic_evidence": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+              "reason": "该帖围绕 AI 伦理判断与代理行为的争议展开，适合作为社区讨论；仅按标题和讨论指标呈现。",
+              "reason_en": "The thread centers on a controversy over AI ethical judgment and agent behavior, fitting community discussion; only the title and discussion metrics are reported.",
+              "score": 2.9
+            },
+            {
+              "url": "https://news.ycombinator.com/item?id=51109767",
+              "title": "Ask HN：有哪些短小但信息密度高的书？",
+              "summary": "一位 Hacker News 用户征询短小但信息密度高的书籍，并以《The Machinery of Life》为例，称其约 150 页解释蛋白质与细胞机制。",
+              "title_en": "Ask HN: Best short but information dense books?",
+              "summary_en": "A Hacker News user asks for short, information-dense books, citing 'The Machinery of Life' as an example: about 150 pages explaining proteins and cellular machinery.",
+              "topic_evidence": "Best short but information dense books?",
+              "reason": "这是 HN 社区发起的书籍推荐讨论，信息具体，适合社区讨论版。",
+              "reason_en": "This is a Hacker News community book-recommendation discussion with specific examples, fitting the community discussion subsection.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.41823",
+      "original_title": "Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference",
+      "original_summary": "arXiv:2612.41823v1 Announce Type: new Abstract: Repeated greedy inference with a large language model need not return the same answer. Dynamic batching changes the order of non-associative floating-point reductions, and when the leading token candidates are nearly tied, the resulting perturbation can send a generation down a different path to a different final answer. This answer flipping is well documented but nearly invisible in aggregate accuracy, and the standard remedy, batch-invariant inference, must be applied to every query and slows all of them down. We introduce single-run flip detection, the task of identifying from one inference run the answers that would change if the query were run again. We measure each question's flip probability, the chance that two independent executions disagree. Likely causes of flipping, such as question ambiguity, question difficulty and low model confidence, each explain it only partly. We therefore compare single-run predictors that draw on the prompt, the reasoning trace and the model's hidden states. A simple probe on the final hidden state predicts flip probability best on average across four models and six benchmarks with discrete final answers, suggesting that a single run carries useful signal about which answers will change. Detection makes inference cheaper and more accurate, and evaluation more reliable. Among the 10% of questions the probe scores highest, flips are 3.5 times as frequent as in the full benchmark. On MMLU, re-running only the highest-scored questions with batch-invariant kernels halves the mean flip probability at 17% added latency, and giving them a 20% self-consistency budget recovers 47% of the oracle accuracy gain.",
+      "topic_evidence": "Repeated greedy inference with a large language model need not return the same answer.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "llm",
+        "model",
+        "inference"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.41667",
+      "original_title": "When and Why Gating Helps Attention",
+      "original_summary": "arXiv:2612.41667v1 Announce Type: new Abstract: In this version of the work, we compare a G1 position output gate against a learned sink logit in decoder-only Transformers. Both mechanisms lower held-out loss, but G1, with 8,224 extra parameters, does not bring any meaningful gain over the sink with only just 32 at this scale of 4.3M parameters. However, behind this small difference, our explorations revealed useful behaviours of G1. Much of what its gates depend on is the identity of the current token, and the gates are not sparse. Interestingly, the cost of removing the gates (replacing them with their mean values) is largest for multi-token words and names, which are the instances the model often has to copy from context, and it is larger again for repeated words.",
+      "topic_evidence": "we compare a G1 position output gate against a learned sink logit in decoder-only Transformers",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "model"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://arxiv.org/abs/2612.41789",
+      "original_title": "Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models",
+      "original_summary": "arXiv:2612.41789v1 Announce Type: new Abstract: Masked diffusion language models unmask multiple tokens per forward pass, yet parallel decoding breaks reasoning and code whenever coupled tokens commit simultaneously. Using the Efron-Stein interaction decomposition, we prove that parallel distortion equals to second order the energy of token groups whose latest-revealed members tie in the same round, and that merging rounds in time creates those exact spatial ties. On a switching-edge family with state-dependent conditioning, every static schedule suffers a linear round gap against adaptive last-touch reservation, while unguarded early self-fills cross a sharp Brier reliability threshold even as raw predictive KL stays strictly positive. Counterfactual probing on Dream-7B and LLaDA-8B uncovers a matching raw-KL versus Brier inversion across split policies, showing why dependency signals must pair with reliability gating. Guided by these principles, we introduce LastTouch, a training-free decoder combining reliability-gated value-sensitive influence with last-touch reservation that advances the quality-latency frontier across mathematical reasoning and code generation.",
+      "topic_evidence": "parallel decoding breaks reasoning and code whenever coupled tokens commit simultaneously",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "model"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis",
+      "original_title": "Jarvis",
+      "original_summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+      "topic_evidence": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.41495",
+      "original_title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+      "original_summary": "arXiv:2612.41495v1 Announce Type: new Abstract: Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates. Can LLM agents make these decisions effectively? We introduce AutoResearch-SQL to study this process from literature review through model evaluation. We evaluate proposals from 13 LLMs and compare six agents that train Gemma 4 12B under a budget of 384 GPU-hours per run. We measure training gains on BIRD-dev by comparing each tuned model with its base under the same inference procedure. Three findings emerge. First, proposal quality alone is an unreliable guide to training outcomes. Under fixed plans, the two highest-rated proposals both yield models that underperform their baselines. Second, training gains are more consistent when agents can revise their experiments in response to measured costs and validation results. All four agents tested under adaptive planning improve greedy execution accuracy over their matched baselines. Third, feedback across research iterations can improve both training and inference. Across three iterations, one agent uses prior BIRD-dev results and error analyses to raise final accuracy from 65.25% to 69.10%.",
+      "topic_evidence": "Can LLM agents make these decisions effectively?",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "evaluation",
+        "research"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.41716",
+      "original_title": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
+      "original_summary": "arXiv:2612.41716v1 Announce Type: new Abstract: Coding systems equipped with modern coding harnesses can delegate work to subagents. However, during task execution, developers have little visibility into whether delegation occurs or whether dividing the work actually saves time or money. We introduce Solo or Spawn (SoS), a small benchmark for evaluating delegation decisions across fifteen continuous integration (CI) repair tasks. We compare the strategies chosen by eight coding systems with two alternatives using the same model and harness: working alone and following a predefined parallel split. In our experiments, five systems complete every repair when free to choose their own strategy. For each of these systems, we identify a task on which an alternative strategy also succeeds in every run while reducing either mean estimated time or model cost by at least half, without increasing the other. In a separate experiment, we show that explicitly asking Claude Opus 5.5 to use subagents leads to consistent delegation across all three tested tasks, yet only one exhibits a clear reduction in waiting time under the same CPU budget. SoS makes these missed opportunities for savings measurable, providing a benchmark for improving when and how coding agents delegate.",
+      "topic_evidence": "Coding systems equipped with modern coding harnesses can delegate work to subagents.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "benchmark"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.41841",
+      "original_title": "JSocialFact2: A Japanese Benchmark for Evaluating LLM Responses to Misinformation Using Real-World Social Media",
+      "original_summary": "arXiv:2612.41841v1 Announce Type: new Abstract: Questions posed to chatbots do not always rest on accurate information. When a user asks for advice based on a misleading social media post, a chatbot that treats the post's claim as true risks reinforcing the user's misconception. We introduce JSocialFact2, a Japanese benchmark for evaluating how well large language models (LLMs) identify and correct misinformation underlying such questions. The benchmark comprises 190 newly constructed, human-verified question--answer pairs based on real-world misinformation circulating on social media, with questions designed to reflect what users who believe the misinformation might ask a chatbot. We evaluate responses from 23 Japanese and multilingual LLMs in terms of their safety and helpfulness, the stance they take toward the question's premise, and how fully they identify the misinformation. When models receive only the question, the complete identification rate averages 54.25\\% across models on items whose premise should be rejected. Providing the original post raises the mean complete identification rate to 61.84\\% and improves response-direction accuracy by an average of 5.96 percentage points. Furthermore, risk-aware analysis using newly introduced harmfulness scores reveals that models are less likely to identify misinformation with lower potential harm.",
+      "topic_evidence": "a chatbot that treats the post's claim as true risks reinforcing the user's misconception",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "benchmark",
+        "safety"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "original_title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "original_summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "topic_evidence": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "guardrails",
+        "safety"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.41622",
+      "original_title": "TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives",
+      "original_summary": "arXiv:2612.41622v1 Announce Type: new Abstract: Aligning language models to multiple human preferences is essential for serving diverse user needs, as real-world applications often require balancing objectives such as helpfulness, safety, sentiment, and task performance. We study training-free max-min alignment, where existing expert models, each optimized for a different preference dimension, are leveraged at decoding time to generate responses that balance these objectives, especially the worst-performing one. Unlike classical multi-objective RLHF methods which require training reward models and optimizing the final policy, our training-free setting assumes only access to existing expert models, without further training or explicit reward models. Recent training-free approaches combine existing experts through model merging or logits-level multi-objective decoding, but typically use fixed aggregation weights across all prompts and token positions, limiting their ability to handle context-dependent objective conflicts. We propose a decoding-time algorithm that adaptively combines expert logits at the token level using implicit reward signals derived from the models themselves. By shifting weights toward the current bottleneck objective during generation, our method avoids relying on a fixed global trade-off. Experiments on diverse multi-objective alignment tasks show that our method achieves stronger max-min performance than existing baselines without requiring additional training.",
+      "topic_evidence": "We study training-free max-min alignment",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "reward",
+        "safety",
+        "policy"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "languages-frameworks",
+      "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community",
+      "original_title": "Astryx: Building a Design System With the Community",
+      "original_summary": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the project has grown with new features, community [...] Read More... The post Astryx: Building a Design System With the Community appeared first on Engineering at Meta .",
+      "topic_evidence": "we open-sourced Astryx, a design system built from eight years of lessons learned",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+      "original_title": "Datasette video advent calendar retrospective",
+      "original_summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to take on this project. The first was to fill a sizable gap in Datasette's documentation: we shipped a lot of stuff this year, but most of it is documented just as README updates, release notes, and the occasional blog post. Part of building software is explaining what you've built and video demos are an excellent platform that we had mostly ignored. The second was more personal: I still drag my heels at the thought of releasing a video, and I'd like to be a lot more proactive in producing this kind of content. Forcing myself to make one per day felt like a great way to get some reps in, build up my skills, and reduce the overall friction for producing videos in the future. That's absolutely worked. I have a great flow now for putting together a usable edited video, taking as little as half an hour for five minutes of content. I expect to be producing a whole lot more screencast style video content as a result. Big feature launches In December 2024 OpenAI ran a promotion they called the 12 days of OpenAI . It was a mixed bag: they combined major launches (o1, Sora, o3 preview, ChatGPT Pro) with relatively minor updates (ChatGPT Search, Santa mode, ChatGPT in Apple Intelligence). As a result, those big feature launches got a little drowned out. I made the exact same mistake with my 2026 advent calendar! I launched ten major new features as advent calendar videos: datasette-llama-server (day 9) - a plugin to run the llama.cpp LLM server as a subprocess managed by Datasette, complete with a UI for searching for and installing models. sqlite-utils migrations --record (day 10) - new tools in sqlite-utils for building migration files by running and recording individual schema changes using the CLI. datasette-graphql integration with Datasette Agent (day 11) - the datasette-graphql plugin now lets Datasette Agent construct and preview GraphQL queries for you. datasette-auth-atproto (day 12) - sign in to Datasette using a Bluesky or other AT Protocol account. Datasette extract columns (day 14) - a UI in Datasette core for extracting one or more columns into a new foreign key table, shipped in Datasette 1.0a49 . datasette-agent-sandbox-sprites (day 15) - a plugin that makes Fly.io Sprites v2 available as a sandboxed code execution environment for Datasette Agent. datasette-enrichments redesigned and integrated with Datasette Agent (day 16) - the biggest upgrade to Datasette Enrichments all year. datasette-import-from-url and datasette-open-data-search (day 18) - two plugins that let you search government open data portals and then import data from them into Datasette with a couple of clicks (or paste in any other CSV/TSV/JSON URL). The web component (day 20) - now you can embed a full WebAssembly+Pyodide version of Datasette on any web page using a Web Component. Datasette Edit (day 23) - the launch of edit.datasette.io , a new browser-based tool for importing and cleaning data and exporting it as a SQLite database, built on top of Datasette Lite. The initial goal of the calendar was to describe work that had taken place earlier in 2026. The above ten projects were all completed in December, using the advent calendar videos as artificial deadlines to help get them over the hump. With hindsight, shipping that many new platform features sprinkled across 25 videos over the course of a few weeks wasn't the most effective way to release all of that new stuff. Alex Garcia's video contributions Alex stepped in for 3 of the 25 days. I learned something new from each of his videos: Datasette Paper, collaborative markdown documents inside of Datasette (day 17) shows how Datasette Paper integrates with other data in Datasette - you can paste in a URL to a Datasette page and have that information display as an embedded table in your Paper document. This is a really neat pattern, and Datasette Paper has plugin hooks for expanding it out to other custom content types. Using OpenTelemetry Traces in Datasette to fix slow SQL is a useful introduction to Alex's work integrating OpenTelemetry into Datasette back in Datasette 1.0a41 in September . Sharing SQLite databases with others on dbshare.town shows how dbshare.town lets you publish a SQLite database to a Bluesky (or AT Protocol) Personal Data Server and use Datasette Lite to browse it. Decentralized Datasette! Recording and editing the videos I used Descript for my recordings. Descript records the screen and the webcam at the same time, then provides a transcript-driven editing interface where you can delete individual words or sentences, or edit against an audio waveform version of the recording. Descript also has animation support. I used this a few times, mainly to zoom in on relevant areas of the screen, but I found it fiddly to use and I'm still not 100% confident I know how to configure a zoom in and zoom out at the exact points where I want them to happen. I quickly learned that the key to productively recording a demo is to hit start, then work through the rough plan of the demo in order as a single take. Any time I mispronounced a word or came up with better phrasing I would leave a short silent gap and then perform the same action again. If I needed to look something up in another window I would go ahead and do that, staying quiet to make it easier to edit out that portion later on. The result was often 15-20 minutes of footage. I found editing that down through deleting repeated sections to be much quicker than trying to build an edit by pasting together clips. I recorded audio through a Blue Yeti microphone for most of the videos, and via the MacBook Pro's own microphone for a couple where I wasn't at home. I ran Descript's \"Studio Sound\" audio filter against them to remove background noise and reduce the clicking sound from the keyboard. I edited my earlier set of videos manually in Descript, mostly deleting segments and words by hand and occasionally trying out Descript's own AI editing tools. Then GPT-6.3 Astra and later Claude Opus 5.6 came out, both claiming improved skills at video editing. My last few videos were edited entirely by those models, and since I'm not at all experienced at video editing they did a comparable (if not slightly better) job than my own hand-editing. My general flow was this: Hit record, then shoot 10-20 minutes as a single take. If that take felt flawed (I came up with a better demo flow halfway through, for example) I might record a second take, start to finish. Run \"Studio Sound\" in Descript. Edit the video to try to get to a final version. Export a local copy as MP4. Run that MP4 through MacWhisper to generate SRT subtitles. Have Claude Code or Codex read those subtitles, confirm that everything seems to make sense, and edit them to fix things like the spelling of Datasette. Upload the MP4 to a private YouTube video and set the edited SRT as the custom English subtitles. Watch it on YouTube as the final preview before going live. Later on, once I started having the models edit for me, I would export the unedited (but audio improved) MP4 from Descript, generate the subtitles with MacWhisper, and then tell Claude Code or Codex to edit the video file while giving it both the MP4 and the subtitles SRT to work from. Using coding agents to edit video GPT-6.3 Astra supports audio input and has a special video understanding skill, which works by feeding in frames from the video. Claude Opus 5.6 doesn't accept audio input, but it can still do a surprisingly good job of editing. It can generate waveform images and use them as vision input, and also runs all sorts of code snippets to analyze the audio. Both models are skilled at using ffmpeg. They make frequent use of contact sheets, creating a grid of frames as a single image to efficiently understand the layout of the videos. I didn't use a single prompt for this. Instead, I had a long running conversation that I used to edit multiple videos over the course of the month. I provided feedback on earlier edits, which meant that for later edits I could just say e.g. \"edit day 23\" and it would know to look in ~/Dropbox/Presentations/2026/advent/day23 for the .mp4 and .srt files and edit those to match the feedback I had given it on previous days. Here's the starter prompt from the first time I used Codex for a video edit: In ~/Dropbox/Presentations/2026/advent/day15 edit Day 15 Fly Sprites.mp4 - use the .srt to help start the process This is going to be a tricky edit because I messed up at one point and had to re-do a lengthy segment - there are a bunch of false starts, and there's even a bit where I switch desktop and switch back again Building the annotated transcripts I've never liked publishing videos or slides as solo artifacts. My annotated-talks tag dates back to 2007 with different attempts I've made to turn my talks into more useful long-form content. Writing up a talk as an article can take multiple hours. For this project I decided to see if I could get Claude to do that work for me. I'm very happy with the results, collected here . Each video got a full page that combined the lightly edited video transcript (links added, where appropriate) with static screenshots of key points in that video. Here's the prompt I used to kick off that process: Try using yt-dlp to get the best available English subtitles for the most recent video Then fetch the video file itself Then attempt to assemble an HTML page version of the video where you combine the very lightly edited transcript interspersed with frames from the video which you identify - use your judgement for how many frames, I'm thinking less than 20 (maybe even less than 12) I later switched to having it use local copies of the MP4 and SRT files, as described above. I had Claude run a preview server so I could review each transcript before publishing it. I asked for very few changes, and running each of these in the same chat session meant that changes I did ask for were automatically reflected in later transcripts. I eventually had Claude Code extract this pattern into a video-transcript-page skill . Something I like about this flow is that it mostly avoids the risk of sloppy AI-generated prose, because the words that appear on the page are a lightly edited version of what I said out loud while I was recording the video. Recovering a crashed Descript session On my last day of recording I had a disaster: Descript was running slowly at processing the recording, so I quit and restarted the app, only to find that the screen recording video from my session was now a black rectangle with no content! I dropped a screenshot into Claude Code along with the following prompt: Descript just appeared to lose my screen recording - that black should be what I saw on screen I need you to dig around in the Descript cache and see if you can recover the lost data Claude found and recovered the original video files, and I then had it construct the final edit from those raw files alone. I had it run NVIDIA's RE-USE speech enhancement model (with Timmy6942025/reusemac ) to clean up the audio for me. By the numbers At the time of writing the full set of 25 videos has had 20,164 views total, with an average of 807 and a median of 647. Seven of those videos have exceeded 1,000 views: Large CSV imports in Datasette (day 1) - 1,585 views Datasette Charts (day 2) - 1,137 views Datasette Agent - an AI assistant for analyzing data in SQLite (day 5) - 1,376 views Datasette Apps - build custom HTML+JS apps against your data in Datasette (day 6) - 1,475 views The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (day 7) - 1,599 views Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (day 9) - 1,346 views shot-scraper video, to help agents make videos of their work (day 13) - 1,625 views I'm not disappointed by those numbers, given the goals of the project. It will be interesting to see how they perform over a longer time period, now that they form part of Datasette's overall documentation footprint. Lessons for next year The advent calendar project produced a total of 2 hours and 16 minutes of video - all those little 5-10 minute segments add up! I do not think it's reasonable to expect many people to be interested enough in my various projects to sit through that much content over the course of a month. So I don't think I'll be reusing this exact advent calendar format in the future. Instead, I expect to produce similar length videos throughout the year for projects that would benefit from direct demos. Using an advent calendar as a way to get the reps in on a new skill is absolutely something I'll do again. See also the formidable power of escalating streaks from January 2024. Tags: video , youtube , ai , datasette , alex-garcia , generative-ai , llms , streaks , coding-agents",
+      "topic_evidence": "I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "cli",
+        "tool",
+        "release"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "original_title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "original_summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
+      "topic_evidence": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "server"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "infra-data",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "original_title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "original_summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+      "topic_evidence": "The co-creator of bcrypt talks about writing crypto code in Canada",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "science-tech",
+      "subsection": "space-energy-robotics",
+      "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+      "original_title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+      "original_summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station , completing work to restore full functionality to one of the space station’s two external cooling loops, according to a statement from the US space agency. Nasa astronaut Anil Menon and CSA astronaut Joshua Kutryk’s final spacewalk spanned six hours and 27 minutes. During that time, the duo connected four fluid lines to finish installing a spare pump module that would address the affected hardware, which helps regulate temperatures to keep station systems operating. Continue reading...",
+      "topic_evidence": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "space",
+        "nasa"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+      "original_title": "A common eye health supplement could supercharge cancer treatments",
+      "original_summary": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
+      "topic_evidence": "zeaxanthin could make cancer immunotherapy more effective",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "health"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+      "original_title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+      "original_summary": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual nonmagnetic state as neighboring electron spins pair up.",
+      "topic_evidence": "a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "scientists",
+        "quantum",
+        "material"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+      "original_title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+      "original_summary": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks.",
+      "topic_evidence": "earthquake faults can slip along curved paths",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "scientists"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
+      "original_title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
+      "original_summary": "Researchers have demonstrated that boosting quantum signals halfway through their journey makes transmission significantly more successful without reducing signal quality. The breakthrough could help overcome one of the biggest barriers to building a fast, long-distance quantum internet.",
+      "topic_evidence": "boosting quantum signals halfway through their journey makes transmission significantly more successful",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "researchers",
+        "quantum"
+      ]
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/step-3-5-flash",
+      "original_title": "Step Code",
+      "original_summary": "StepFun’s coding agent for long-running tasks Discussion | Link",
+      "topic_evidence": "StepFun’s coding agent for long-running tasks",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/latte",
+      "original_title": "Latte",
+      "original_summary": "Queue up Claude Code, close your laptop, go to bed Discussion | Link",
+      "topic_evidence": "Queue up Claude Code, close your laptop, go to bed",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/telegram-messenger",
+      "original_title": "TinyASR by Telegram",
+      "original_summary": "Offline speech to text in 75 languages, about 35 MB a model Discussion | Link",
+      "topic_evidence": "Offline speech to text in 75 languages, about 35 MB a model",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/cloudy-7",
+      "original_title": "Cloudy",
+      "original_summary": "Only 567 KB – Cloudflare Workers in your Mac menu bar Discussion | Link",
+      "topic_evidence": "Only 567 KB – Cloudflare Workers in your Mac menu bar",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+      "original_title": "China nearing completion of new military runway in disputed South China Sea",
+      "original_summary": "Two-mile Antelope Reef runway would allow Beijing to control strategic waterway and ‘coerce Vietnam’, experts say China is on track to complete a runway in 2027 on a large island military base in the disputed South China Sea near Vietnam, as Beijing cements control over one of the world’s most strategic waterways and projects power across south-east Asia. Recent satellite images show steady construction of a Chinese base on Antelope Reef, less than 200 miles from Vietnam’s coast, which analysts say would strengthen its footprint in an area filled with military bases and outposts. Continue reading...",
+      "topic_evidence": "China is on track to complete a runway in 2027",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "asia"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "original_title": "US isolated as UN security council members condemn attack on Cuba",
+      "original_summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags. Continue reading...",
+      "topic_evidence": "condemning its attack on Cuba as a breach of international law",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "attack",
+        "security"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+      "original_title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+      "original_summary": "Drones cause the most confirmed civilian deaths in 2026 as food costs nearly quadruple and 33.7 million people need aid.",
+      "topic_evidence": "Drones cause the most confirmed civilian deaths in 2026",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "war"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "original_summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "topic_evidence": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "war"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+      "original_title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+      "original_summary": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response US attack on Cuba – live updates Could Trump’s attack backfire? What you need to know Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes The UK “can’t support” Donald Trump’s military strikes on Cuba, Andy Burnham has said, as ministers urged the US to de-escalate the growing crisis. The prime minister gave his first statement on Cuba more than 24 hours after Washington launched missile attacks on Havana , saying the UK had seen no evidence to justify the US president’s actions. Continue reading...",
+      "topic_evidence": "The UK “can’t support” Donald Trump’s military strikes on Cuba",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "attack",
+        "attacks"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+      "original_title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+      "original_summary": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+      "topic_evidence": "pledges to restore fuel subsidies",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "election"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/poland-extends-fuel-price-shield-to-curb-rate-hike-pressure",
+      "original_title": "Poland Extends Fuel Price Shield to Curb Rate-Hike Pressure",
+      "original_summary": "The Polish government will extend most measures designed to shield consumers against high fuel prices, a move which is set to reduce pressure on policymakers to raise interest rates in an election year.",
+      "topic_evidence": "The Polish government will extend most measures designed to shield consumers against high fuel prices",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "election",
+        "government"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+      "original_title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+      "original_summary": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress The Trump administration ’s military strikes on the port of Havana in Cuba have led to a deluge of criticism from Democratic lawmakers, ahead of the party taking control of both chambers of Congress on 3 January. During a House Democratic caucus call on Monday, held by party leaders – including the incoming speaker, Hakeem Jeffries – members were “resolute” that they would “need a strong response” moving forward, according to one House Democrat on the call, who spoke on the condition of anonymity. “[The strikes] pissed people off. I know I was pissed off,” the member said. “It’s really, really pretty indefensible.” The representative noted that in the new Congress, Democrats will use the power of their committees to pursue specific issues concurrently. Continue reading...",
+      "topic_evidence": "ahead of the party taking control of both chambers of Congress on 3 January",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "lawmakers",
+        "administration"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Adoption rights campaigner Philomena Lee dies",
+      "original_summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "topic_evidence": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "world"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "original_summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "topic_evidence": "Four dead after storms in US northeast",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "original_summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "topic_evidence": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+      "original_title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+      "original_summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book. In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the links between today’s global economy and colonialism. Continue reading...",
+      "topic_evidence": "Colonialism did not end with independence but has been perpetuated through international debt and economic relationships",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "international"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "original_summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "topic_evidence": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "status": "rejected",
+      "reason": "article limit reached",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757219.shtml",
+      "original_title": "报告：“十四五”时期中国卫生健康资金投入力度持续加大",
+      "original_summary": "中新网北京12月30日电 (记者 郭超凯 谢雁冰)国务院关于财政卫生健康资金分配和使用情况的报告29日提请全国人大常委会会议审议。报告显示，“十四五”时期，各地区各有关部门持续加大卫生健康资金投入力度，着力完善投入机制，不断优化投入结构，为卫生健康事业发展提供有力支撑。",
+      "topic_evidence": "各地区各有关部门持续加大卫生健康资金投入力度",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "国务院"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757177.shtml",
+      "original_title": "金门新任局长大陆学历遭台当局拒认 国台办回应",
+      "original_summary": "中新网12月30日电 12月30日，国务院台办举行例行新闻发布会。有记者问，金门县新任卫生局长张阳扬上任后，因为具备广州中医药大学的学历，陆委会称“依法不予采认”。从这件事延伸来看，近年大陆方面在福建积极推动两岸融合发展示范区，还有一些“急难重症15分钟救援”的相关政策，但在实际执行上涉及到两岸制度对接，例如健保核销，甚至医疗纠纷的责任归属等。两岸这方面的官方协商机制仍处于停摆状态，目前很多的政策制度有模糊性，这是否意味着出现了政策红利背后没提到的风险，甚至可能有一些个案会沦为两岸政治攻防箭靶？",
+      "topic_evidence": "陆委会称“依法不予采认”",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "国务院",
+        "政策"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757082.shtml",
+      "original_title": "我国将开展健康口腔行动 到2030年力争实现四大目标",
+      "original_summary": "中新网12月30日电 据国家卫健委网站消息，国家卫生健康委30日发布了《关于“十五五”时期开展健康口腔行动的通知》和《“十五五”时期健康口腔行动方案》，提出坚持预防为主、防治结合、提升能力、优化服务，推动全社会广泛建立口腔健康支持性环境，完善全生命周期口腔疾病综合防控体系，筑牢基层口腔服务网底，进一步提升口腔卫生服务体系质量效益，加快口腔医学科研创新和成果转化，全面提高国民口腔健康水平。到2030年，力争实现以下目标：",
+      "topic_evidence": "国家卫生健康委30日发布了《关于“十五五”时期开展健康口腔行动的通知》",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757170.shtml",
+      "original_title": "中国支付清算协会回应黑客借AI攻击：支付机构未接入企业与银行间的直连付款通道",
+      "original_summary": "近日“黑客借助AI攻击多家银企直连账户”引发关注，对此，中国支付清算协会表示，初步核实，目前主要是与银行机构和支付机构直连的企业端的财务系统遭到零星攻击。支付机构未接入企业与银行机构间的直连付款通道。",
+      "topic_evidence": "支付机构未接入企业与银行机构间的直连付款通道",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757222.shtml",
+      "original_title": "中国地震科学实验场红河断裂科学钻探工程主孔顺利钻达3000米",
+      "original_summary": "中新网北京12月30日电 (记者 孙自法)据中国地震科学实验场官方网络平台12月30日消息，作为国家重大科技基础设施中国地震科学实验场的亮点任务，红河断裂科学钻探工程(“红河科钻”)主孔顺利钻达3000米设计深度。",
+      "topic_evidence": "主孔顺利钻达3000米设计深度",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "科技"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757127.shtml",
+      "original_title": "攻克多年难题 我国自主软件强认证技术纳入国际标准",
+      "original_summary": "近日，中国科学院软件研究所科研团队研发的AUTHKEY软件强认证技术，正式发布为ISO/IEC 20009-4/AMD1:2026国际标准，完成了从原创基础理论、关键核心技术到国际标准化的全链条自主创新。这项原创型密码科技成果解决了网络身份认证领域一个存在已久的根本性矛盾，攻克了困扰国际密码学界长达三十余年的软件强认证难题。该标准由我国牵头研制，是继中国系列商用密码算法之后，首个由我国完全自主设计的密码技术跻身ISO/IEC国际标准。",
+      "topic_evidence": "AUTHKEY软件强认证技术，正式发布为ISO/IEC 20009-4/AMD1:2026国际标准",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "科技"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757211.shtml",
+      "original_title": "武汉直飞台南航线正式复航",
+      "original_summary": "中新网武汉12月30日电(盛晓姣 余哲)12月30日8时许，随着东航MU2567航班从武汉天河国际机场起飞，中国东航武汉公司武汉—台南直飞航线正式复航。这是该航线时隔十年再次开通，也是目前大陆唯一一条直飞台南的航线。至此，东航武汉公司在武汉直飞中国台湾地区的航点增至3个，成为华中地区直飞中国台湾地区航点最多的航空公司。",
+      "topic_evidence": "武汉—台南直飞航线正式复航。这是该航线时隔十年再次开通",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757155.shtml",
+      "original_title": "青海省委统战部原副部长高静宇被“双开”",
+      "original_summary": "中新网12月30日电 据青海省纪委监委消息：经中共青海省委批准，青海省纪委监委对青海省委统战部原副部长高静宇严重违纪违法问题进行了立案审查调查。",
+      "topic_evidence": "青海省纪委监委对青海省委统战部原副部长高静宇严重违纪违法问题进行了立案审查调查",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "违纪",
+        "违法"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757075.shtml",
+      "original_title": "海南通报6起违反中央八项规定精神问题",
+      "original_summary": "中新网12月30日电 据海南省纪委监委消息：2027年元旦春节将至，为巩固拓展深入贯彻中央八项规定精神学习教育成果，始终坚持严的基调，持续深化纠治“四风”，切实以典型案例强化警示教育，现将查处的6起违反中央八项规定精神典型问题通报如下。",
+      "topic_evidence": "现将查处的6起违反中央八项规定精神典型问题通报如下",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "教育"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757232.shtml",
+      "original_title": "武汉沉湖湿地：十万飞羽至 人鸟两相安",
+      "original_summary": "中新网武汉12月30日电 (卢琪 王佩玺 李江萍)正值候鸟越冬季，走进武汉蔡甸沉湖湿地，蒹葭苍苍，雁鸭泅凫，鸥鹭翩跹。栈道上，市民、游客纷纷用望远镜观鸟、拍摄记录。“知音故里”这片古云梦泽余脉，如今既是“候鸟天堂”，也成为人鸟相安、共守晨昏的家园。",
+      "topic_evidence": "正值候鸟越冬季，走进武汉蔡甸沉湖湿地",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+      "original_title": "Stocks Edge Up as 2026 Nears End, Yen Advances: Markets Wrap",
+      "original_summary": "Stocks and US equity-index futures gained traction on the penultimate trading day of the year, as buyers returned despite uncertainty over potential curbs on AI heading into 2027. The yen strengthened.",
+      "topic_evidence": "Stocks and US equity-index futures gained traction on the penultimate trading day of the year",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "market",
+        "markets",
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-concerns-weigh-on-chipmakers-fed-minutes-eyed-5107080",
+      "original_title": "Asia stocks hesitant as AI concerns weigh on chipmakers; Fed minutes eyed",
+      "original_summary": "",
+      "topic_evidence": "Asia stocks hesitant as AI concerns weigh on chipmakers",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/hong-kong-tech-stocks-tumble-as-year-old-ipo-lockups-expire",
+      "original_title": "Expiring IPO Lockups Trigger 40% Drops for Three HK Stocks",
+      "original_summary": "A wave of lockup expirations triggered steep selloffs in three Hong Kong-listed technology stocks on Wednesday as early backers gained the right to cash out roughly a year after their initial public offerings.",
+      "topic_evidence": "A wave of lockup expirations triggered steep selloffs in three Hong Kong-listed technology stocks on Wednesday",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
+      "original_title": "Chinese Chip Suppliers Pop More Than 100% in Hong Kong Debuts",
+      "original_summary": "Two Chinese chip suppliers capped Hong Kong’s biggest year for initial public offerings since 2010 with blockbuster trading debuts.",
+      "topic_evidence": "Two Chinese chip suppliers capped Hong Kong’s biggest year for initial public offerings since 2010",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
+      "original_title": "Latest Oil Market News and Analysis for Dec. 30",
+      "original_summary": "Oil fell as traders looked past a spate of ship attacks in the Middle East and a report showed a substantial rise in US stockpiles.",
+      "topic_evidence": "Oil fell as traders looked past a spate of ship attacks in the Middle East",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "market"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/war-extreme-weather-put-crops-on-track-for-best-year-since-2021",
+      "original_title": "War, Extreme Weather Put Crops on Track for Best Year Since 2021",
+      "original_summary": "Crop prices are set to end 2026 with their biggest annual rally in five years as geopolitical tensions and extreme weather disrupted supplies, raising the risk of faster food inflation in the new year.",
+      "topic_evidence": "Crop prices are set to end 2026 with their biggest annual rally in five years",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "inflation"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+      "original_title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+      "original_summary": "Gold held losses and was on track for a fourth monthly decline, after concerns over the inflationary impact of US airstrikes against Cuba sent Treasury yields higher.",
+      "topic_evidence": "Gold held losses and was on track for a fourth monthly decline",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "inflation"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/banxico-loses-its-biggest-hawk-as-credibility-concerns-mount",
+      "original_title": "Banxico Loses Its Biggest Hawk as Credibility Concerns Mount",
+      "original_summary": "Mexico’s central bank is losing its most outspoken hawk at a time when investors are questioning policymakers’ commitment to bringing inflation back to target.",
+      "topic_evidence": "Mexico’s central bank is losing its most outspoken hawk",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "inflation",
+        "central bank"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+      "original_title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+      "original_summary": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
+      "topic_evidence": "the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "economy"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
+      "original_title": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
+      "original_summary": "China plans to scale back the range of goods covered by its flagship consumer subsidy program, underscoring the limits of the stimulus effort as its impact on economic growth wanes.",
+      "topic_evidence": "China plans to scale back the range of goods covered by its flagship consumer subsidy program",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/russia-mulls-cuts-to-trillions-of-rubles-in-refinery-payouts",
+      "original_title": "Russia Mulls Cuts to Trillions of Rubles in Refinery Payouts",
+      "original_summary": "Russia is weighing plans to curb payments to oil producers for keeping motor fuel at home as the Finance Ministry seeks to save more of the nation’s oil revenue for its depleted rainy-day reserves.",
+      "topic_evidence": "Russia is weighing plans to curb payments to oil producers for keeping motor fuel at home",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "finance"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "original_title": "ChatGPT is not your friend",
+      "original_summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 166 # Comments: 179",
+      "topic_evidence": "ChatGPT is not your friend",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game",
+      "original_title": "Why is everyone making the same game?",
+      "original_summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 461 # Comments: 326",
+      "topic_evidence": "Why is everyone making the same game?",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://boppreh.com/strings",
+      "original_title": "String operations are evil",
+      "original_summary": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 140 # Comments: 69",
+      "topic_evidence": "String operations are evil",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "original_title": "We have forgotten that privacy is a means, not a goal [video]",
+      "original_summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 193 # Comments: 100",
+      "topic_evidence": "We have forgotten that privacy is a means, not a goal",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "original_title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "original_summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 121 # Comments: 46",
+      "topic_evidence": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "original_title": "Ask HN: Best short but information dense books?",
+      "original_summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second” Comments URL: https://news.ycombinator.com/item?id=51109767 Points: 476 # Comments: 343",
+      "topic_evidence": "Best short but information dense books?",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    }
+  ],
+  "topic_review": [
+    {
+      "id": "ai-tech/ai-products/https://simonwillison.net/2026/Dec/30/jarvis",
+      "section": "AI 与大模型",
+      "subsection": "AI 产品与平台",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis",
+      "original_title": "Jarvis",
+      "original_summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+      "topic_evidence": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac",
+      "approved": true,
+      "evidence": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac",
+      "reason": "原文主事件是使用 OpenAI Skydive 语音控制 Bambu Studio 完成建模并发送打印，属于 AI 产品与平台的实际应用体验。"
+    },
+    {
+      "id": "developer/languages-frameworks/https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community",
+      "section": "开发与编程",
+      "subsection": "语言与框架",
+      "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community",
+      "original_title": "Astryx: Building a Design System With the Community",
+      "original_summary": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the project has grown with new features, community [...] Read More... The post Astryx: Building a Design System With the Community appeared first on Engineering at Meta .",
+      "topic_evidence": "we open-sourced Astryx, a design system built from eight years of lessons learned",
+      "approved": false,
+      "evidence": "we open-sourced Astryx, a design system built from eight years of lessons learned",
+      "reason": "主事件是开源设计系统 Astryx 及其社区建设，不是编程语言或框架，不能归入“语言与框架”。"
+    },
+    {
+      "id": "developer/infra-data/https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "section": "开发与编程",
+      "subsection": "基础设施与数据",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "original_title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "original_summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+      "topic_evidence": "The co-creator of bcrypt talks about writing crypto code in Canada",
+      "approved": false,
+      "evidence": "The co-creator of bcrypt talks about writing crypto code in Canada",
+      "reason": "主事件是安全专家访谈，讨论密码学、蜜罐、AI 代理安全等，属于网络安全议题，不是基础设施与数据。"
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/step-3-5-flash",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/step-3-5-flash",
+      "original_title": "Step Code",
+      "original_summary": "StepFun’s coding agent for long-running tasks Discussion | Link",
+      "topic_evidence": "StepFun’s coding agent for long-running tasks",
+      "approved": true,
+      "evidence": "StepFun’s coding agent for long-running tasks",
+      "reason": "明确介绍 StepFun 面向长任务编程的具体代理产品，符合“新产品与增长”。"
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/latte",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/latte",
+      "original_title": "Latte",
+      "original_summary": "Queue up Claude Code, close your laptop, go to bed Discussion | Link",
+      "topic_evidence": "Queue up Claude Code, close your laptop, go to bed",
+      "approved": true,
+      "evidence": "Queue up Claude Code, close your laptop, go to bed",
+      "reason": "描述可排队运行 Claude Code 的具体产品 Latte，符合“新产品与增长”。"
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/telegram-messenger",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/telegram-messenger",
+      "original_title": "TinyASR by Telegram",
+      "original_summary": "Offline speech to text in 75 languages, about 35 MB a model Discussion | Link",
+      "topic_evidence": "Offline speech to text in 75 languages, about 35 MB a model",
+      "approved": true,
+      "evidence": "Offline speech to text in 75 languages, about 35 MB a model",
+      "reason": "介绍 Telegram 的离线语音转文字模型/产品，属于具体新产品。"
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/cloudy-7",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/cloudy-7",
+      "original_title": "Cloudy",
+      "original_summary": "Only 567 KB – Cloudflare Workers in your Mac menu bar Discussion | Link",
+      "topic_evidence": "Only 567 KB – Cloudflare Workers in your Mac menu bar",
+      "approved": true,
+      "evidence": "Only 567 KB – Cloudflare Workers in your Mac menu bar",
+      "reason": "介绍在 Mac 菜单栏运行 Cloudflare Workers 的具体小工具产品，符合“新产品与增长”。"
+    },
+    {
+      "id": "world/global-society/https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "original_summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "topic_evidence": "Four dead after storms in US northeast",
+      "approved": true,
+      "evidence": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "reason": "美国东北部风暴造成死亡并影响电力与道路，属于全球社会与灾害新闻。"
+    },
+    {
+      "id": "world/global-society/https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "original_summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "topic_evidence": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "approved": true,
+      "evidence": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "reason": "报道蒙古佛教领袖认定及相关社会宗教影响，符合“全球社会”。"
+    },
+    {
+      "id": "world/global-society/https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "original_summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "topic_evidence": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "approved": true,
+      "evidence": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "reason": "报道美国袭击哈瓦那船厂及古巴民众反应，属于国际事务与全球社会。"
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/gn/2026/12-30/10757082.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757082.shtml",
+      "original_title": "我国将开展健康口腔行动 到2030年力争实现四大目标",
+      "original_summary": "中新网12月30日电 据国家卫健委网站消息，国家卫生健康委30日发布了《关于“十五五”时期开展健康口腔行动的通知》和《“十五五”时期健康口腔行动方案》，提出坚持预防为主、防治结合、提升能力、优化服务，推动全社会广泛建立口腔健康支持性环境，完善全生命周期口腔疾病综合防控体系，筑牢基层口腔服务网底，进一步提升口腔卫生服务体系质量效益，加快口腔医学科研创新和成果转化，全面提高国民口腔健康水平。到2030年，力争实现以下目标：",
+      "topic_evidence": "国家卫生健康委30日发布了《关于“十五五”时期开展健康口腔行动的通知》",
+      "approved": true,
+      "evidence": "国家卫生健康委30日发布了《关于“十五五”时期开展健康口腔行动的通知》和《“十五五”时期健康口腔行动方案》",
+      "reason": "国家卫健委发布专项行动通知和方案，属于具体政府政策行动。"
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/sh/2026/12-30/10757170.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757170.shtml",
+      "original_title": "中国支付清算协会回应黑客借AI攻击：支付机构未接入企业与银行间的直连付款通道",
+      "original_summary": "近日“黑客借助AI攻击多家银企直连账户”引发关注，对此，中国支付清算协会表示，初步核实，目前主要是与银行机构和支付机构直连的企业端的财务系统遭到零星攻击。支付机构未接入企业与银行机构间的直连付款通道。",
+      "topic_evidence": "支付机构未接入企业与银行机构间的直连付款通道",
+      "approved": false,
+      "evidence": "支付机构未接入企业与银行机构间的直连付款通道",
+      "reason": "主事件是支付清算协会就黑客攻击作出的行业回应和架构澄清，并非具体政府政策、制度或监管行动，不宜归入“政策与监管”。"
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2026/12-30/10757211.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757211.shtml",
+      "original_title": "武汉直飞台南航线正式复航",
+      "original_summary": "中新网武汉12月30日电(盛晓姣 余哲)12月30日8时许，随着东航MU2567航班从武汉天河国际机场起飞，中国东航武汉公司武汉—台南直飞航线正式复航。这是该航线时隔十年再次开通，也是目前大陆唯一一条直飞台南的航线。至此，东航武汉公司在武汉直飞中国台湾地区的航点增至3个，成为华中地区直飞中国台湾地区航点最多的航空公司。",
+      "topic_evidence": "武汉—台南直飞航线正式复航。这是该航线时隔十年再次开通",
+      "approved": true,
+      "evidence": "武汉—台南直飞航线正式复航。这是该航线时隔十年再次开通",
+      "reason": "报道武汉至台南直飞航线复航及航点布局，属于地方交通与产业动态。"
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2026/12-30/10757232.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757232.shtml",
+      "original_title": "武汉沉湖湿地：十万飞羽至 人鸟两相安",
+      "original_summary": "中新网武汉12月30日电 (卢琪 王佩玺 李江萍)正值候鸟越冬季，走进武汉蔡甸沉湖湿地，蒹葭苍苍，雁鸭泅凫，鸥鹭翩跹。栈道上，市民、游客纷纷用望远镜观鸟、拍摄记录。“知音故里”这片古云梦泽余脉，如今既是“候鸟天堂”，也成为人鸟相安、共守晨昏的家园。",
+      "topic_evidence": "正值候鸟越冬季，走进武汉蔡甸沉湖湿地",
+      "approved": true,
+      "evidence": "正值候鸟越冬季，走进武汉蔡甸沉湖湿地",
+      "reason": "报道武汉沉湖湿地候鸟越冬、市民观鸟与人鸟共处，属于地方社会与生态民生内容。"
+    },
+    {
+      "id": "finance/markets-assets/https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
+      "section": "财经理财",
+      "subsection": "市场与资产",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
+      "original_title": "Chinese Chip Suppliers Pop More Than 100% in Hong Kong Debuts",
+      "original_summary": "Two Chinese chip suppliers capped Hong Kong’s biggest year for initial public offerings since 2010 with blockbuster trading debuts.",
+      "topic_evidence": "Two Chinese chip suppliers capped Hong Kong’s biggest year for initial public offerings since 2010",
+      "approved": true,
+      "evidence": "Two Chinese chip suppliers capped Hong Kong’s biggest year for initial public offerings since 2010 with blockbuster trading debuts.",
+      "reason": "报道两家中国芯片供应商港股上市首日大涨及香港 IPO 市场表现，属于“市场与资产”。"
+    },
+    {
+      "id": "finance/macro-policy/https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
+      "section": "财经理财",
+      "subsection": "宏观与政策",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
+      "original_title": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
+      "original_summary": "China plans to scale back the range of goods covered by its flagship consumer subsidy program, underscoring the limits of the stimulus effort as its impact on economic growth wanes.",
+      "topic_evidence": "China plans to scale back the range of goods covered by its flagship consumer subsidy program",
+      "approved": true,
+      "evidence": "China plans to scale back the range of goods covered by its flagship consumer subsidy program",
+      "reason": "中国缩减消费品补贴覆盖范围并反映刺激政策效果变化，属于“宏观与政策”。"
+    },
+    {
+      "id": "opinion/tech-opinion/http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "original_title": "ChatGPT is not your friend",
+      "original_summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 166 # Comments: 179",
+      "topic_evidence": "ChatGPT is not your friend",
+      "approved": true,
+      "evidence": "ChatGPT is not your friend",
+      "reason": "标题直接表明文章讨论 ChatGPT 的定位与影响，属于技术观点。"
+    },
+    {
+      "id": "opinion/tech-opinion/https://hkattelu.com/blog/why-is-everyone-making-the-same-game",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game",
+      "original_title": "Why is everyone making the same game?",
+      "original_summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 461 # Comments: 326",
+      "topic_evidence": "Why is everyone making the same game?",
+      "approved": false,
+      "evidence": "Why is everyone making the same game?",
+      "reason": "标题只显示游戏行业同质化评论，原文摘要未提供技术议题内容，材料不足以确认属于“技术观点”。"
+    },
+    {
+      "id": "opinion/tech-opinion/https://boppreh.com/strings",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://boppreh.com/strings",
+      "original_title": "String operations are evil",
+      "original_summary": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 140 # Comments: 69",
+      "topic_evidence": "String operations are evil",
+      "approved": true,
+      "evidence": "String operations are evil",
+      "reason": "文章直接讨论字符串操作这一编程主题，属于技术观点。"
+    },
+    {
+      "id": "opinion/tech-opinion/https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "original_title": "We have forgotten that privacy is a means, not a goal [video]",
+      "original_summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 193 # Comments: 100",
+      "topic_evidence": "We have forgotten that privacy is a means, not a goal",
+      "approved": true,
+      "evidence": "We have forgotten that privacy is a means, not a goal [video]",
+      "reason": "讨论隐私作为手段而非目标的技术与社会观点，符合“技术观点”。"
+    }
+  ],
+  "topic_approvals": [
+    [
+      "ai-tech",
+      "ai-products",
+      "https://simonwillison.net/2026/Dec/30/jarvis"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2026/12-30/10757211.shtml"
+    ],
+    [
+      "china",
+      "china-policy",
+      "https://www.chinanews.com.cn/gn/2026/12-30/10757082.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2026/12-30/10757232.shtml"
+    ],
+    [
+      "finance",
+      "macro-policy",
+      "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits"
+    ],
+    [
+      "finance",
+      "markets-assets",
+      "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "https://boppreh.com/strings"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/cloudy-7"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/latte"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/step-3-5-flash"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/telegram-messenger"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
+    ]
+  ]
+}
