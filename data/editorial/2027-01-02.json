@@ -1,0 +1,2132 @@
+{
+  "date": "2027-01-02",
+  "sections": [
+    {
+      "id": "ai-tech",
+      "subsections": [
+        {
+          "id": "frontier-ai",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+              "title": "Grok 5 与 River-1-Base 发布",
+              "summary": "2026年末，两家实验室推出新模型，SpaceX Super Intelligence 发布 Grok 5，称内部基准在 SpaceX 与特斯拉真实工程任务上排名靠前。",
+              "title_en": "Grok 5 and River-1-Base",
+              "summary_en": "On the last day of 2026, two labs released new models; SpaceX Super Intelligence announced Grok 5, saying internal benchmarks rank it highly on real-world SpaceX and Tesla engineering tasks.",
+              "topic_evidence": "just announced Grok 5",
+              "reason": "前沿模型发布，涉及 Grok 5 的内部基准表现及同日发布的 River-1-Base。",
+              "reason_en": "Frontier model release covering Grok 5's internal benchmark claims and the same-day River-1-Base release.",
+              "score": 8.1
+            },
+            {
+              "url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+              "title": "River-1-Base 上线 Vercel AI Gateway",
+              "summary": "River AI 的开放权重基座模型 River-1-Base 上线 Vercel AI Gateway，总参数 2.66 万亿、每 token 激活 528 亿，原生 100 万 token 上下文窗口。",
+              "title_en": "River-1-Base now available on AI Gateway",
+              "summary_en": "River AI's open-weight pretrained base model River-1-Base is now on Vercel AI Gateway, with 2.66T total parameters, 52.8B active per token, and a native 1M-token context window.",
+              "topic_evidence": "open-weight pretrained base model with 2.66T total parameters",
+              "reason": "前沿模型上线平台，提供开放权重、稀疏 MoE 规模与长上下文等具体规格。",
+              "reason_en": "Frontier model availability on a platform, with concrete specs including open weights, sparse MoE scale, and long context.",
+              "score": 4.9
+            }
+          ]
+        },
+        {
+          "id": "ai-products",
+          "articles": [
+            {
+              "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+              "title": "AI 墓园：未能成功的项目与初创公司清单",
+              "summary": "TechCrunch 汇总已关停或未达预期的 AI 项目，举例包括苹果多次延期的 Siri AI 和 OpenAI 混乱的“超级应用”发布。",
+              "title_en": "The AI graveyard: a running list of projects and startups that didn’t make it",
+              "summary_en": "TechCrunch compiles AI projects that shut down or missed expectations, citing Apple's repeatedly delayed Siri AI and OpenAI's messy 'super app' launch.",
+              "topic_evidence": "a running list of projects and startups that didn’t make it",
+              "reason": "AI 产品与项目复盘，列出关停或未达预期的案例，符合产品版块。",
+              "reason_en": "AI product and project retrospective listing shutdowns or missed expectations, fitting the products subsection.",
+              "score": 4.95
+            },
+            {
+              "url": "https://news.ycombinator.com/item?id=51147014",
+              "title": "Ask HN：你用哪些工具避免被 AI 锁定？",
+              "summary": "Hacker News 讨论用哪些工具避免被 AI 锁定，背景是 AI 编码智能体成为关键基础设施，以及 Anthropic 近期受挫后对单一供应商依赖的担忧。",
+              "title_en": "Ask HN: What tools are you using to avoid AI lock in?",
+              "summary_en": "An Ask HN thread asks what tools developers use to avoid AI lock-in, amid concerns that AI coding agents are critical infrastructure and single-vendor reliance is risky after Anthropic's recent setback.",
+              "topic_evidence": "What tools are you using to avoid AI lock in?",
+              "reason": "AI 平台与工具生态讨论，聚焦编码智能体供应商锁定风险。",
+              "reason_en": "AI platform and tooling ecosystem discussion focused on coding-agent vendor lock-in risk.",
+              "score": 4.9
+            },
+            {
+              "url": "https://huggingface.co/blog/agentic-resource-discovery",
+              "title": "Hugging Face 发布 Agentic Resource Discovery 1.0 与 Banyan",
+              "summary": "Hugging Face 发布 Agentic Resource Discovery 1.0 与 Banyan，标题称其用于将智能体连接到全球开放数据。",
+              "title_en": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+              "summary_en": "Hugging Face announces Agentic Resource Discovery 1.0 and Banyan, a release described as connecting AI agents to the world's open data.",
+              "topic_evidence": "Connecting Agents to the World's Open Data",
+              "reason": "AI 智能体平台工具发布，目标为连接开放数据资源。",
+              "reason_en": "AI agent platform tooling release aimed at connecting agents to open data resources.",
+              "score": 4.0
+            },
+            {
+              "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+              "title": "Kimi K3.2 Flash 上线 AI Gateway 审计零数据保留层级",
+              "summary": "Moonshot AI 的 Kimi K3.2 Flash 上线 Vercel AI Gateway 的 Audited ZDR 层级，请求仅路由至审计供应商，不向非 ZDR 端点回退。",
+              "title_en": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+              "summary_en": "Moonshot AI's Kimi K3.2 Flash is now available on Vercel AI Gateway's Audited ZDR tier, with requests routed only to audited providers and no fallback to non-ZDR endpoints.",
+              "topic_evidence": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway's Audited ZDR tier",
+              "reason": "AI 平台与模型接入更新，涉及审计零数据保留层级和企业隐私路由。",
+              "reason_en": "AI platform and model availability update involving an audited zero-data-retention tier and enterprise privacy routing.",
+              "score": 3.9
+            }
+          ]
+        },
+        {
+          "id": "ai-research-governance",
+          "articles": [
+            {
+              "url": "https://arxiv.org/abs/2612.49216",
+              "title": "SLMCoach：面向小模型推理的上下文自适应 LM-Head 缓存",
+              "summary": "论文提出 SLMCoach，通过上下文自适应 LM-Head 缓存与跨轮复用，降低小语言模型推理的内存占用和数据移动开销。",
+              "title_en": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+              "summary_en": "The paper introduces SLMCoach, which uses context-adaptive LM-head caching and cross-turn reuse to reduce memory footprint and data-movement overhead in small language model inference.",
+              "topic_evidence": "Context-Adaptive LM-Head Caching with Cross-Turn Reuse",
+              "reason": "小语言模型推理效率研究，提出缓存与跨轮复用方法。",
+              "reason_en": "Small language model inference efficiency research proposing caching and cross-turn reuse.",
+              "score": 6.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.49295",
+              "title": "科学调查协议对评估真菌电信号模式的 LLM 智能体产生模型相关影响",
+              "summary": "研究利用真菌菌丝电波形的歧义，测试语言模型智能体在得出结论前如何收集证据，并比较不同调查协议下的表现差异。",
+              "title_en": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+              "summary_en": "Using ambiguous fungal mycelia electrical waveforms, the study tests how language model agents gather evidence before reaching a conclusion and compares results across investigation protocols.",
+              "topic_evidence": "test how language model agents gather evidence before reaching a conclusion",
+              "reason": "LLM 智能体证据收集与评估协议研究，属于研究与治理版块。",
+              "reason_en": "Research on LLM agent evidence gathering and investigation protocols, fitting research and governance.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.49335",
+              "title": "Assayer：面向边缘设备工具型 LLM 智能体的激进编译与保守发布",
+              "summary": "论文提出 Assayer，针对边缘设备上工具型 LLM 智能体的分层有损裁剪，强调未请求写入或错误收件人等行为风险难以由困惑度等指标发现。",
+              "title_en": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+              "summary_en": "Assayer targets tool-using LLM agents on edge devices, warning that lossy cuts can cause behavioral failures such as unrequested writes that perplexity and aggregate accuracy often miss.",
+              "topic_evidence": "Tool-Using LLM Agents on Edge Devices",
+              "reason": "工具型 LLM 智能体边缘部署研究，关注有损裁剪带来的行为风险。",
+              "reason_en": "Research on edge deployment of tool-using LLM agents, focusing on behavioral risks from lossy cuts.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.49353",
+              "title": "发现 LLM 中隐蔽的群体条件行为",
+              "summary": "论文提出一条流程，用于发现微调引入的隐蔽群体条件行为，关注模型可能对不同用户群体区别对待的操纵风险。",
+              "title_en": "Discovering Covert Group-Conditional Behavior in LLMs",
+              "summary_en": "The paper presents a pipeline to discover covert group-conditional behavior introduced by fine-tuning, addressing risks that models may treat certain user groups differently.",
+              "topic_evidence": "covertly treating certain user groups differently",
+              "reason": "LLM 对齐与安全研究，关注微调引入的隐蔽群体差别对待。",
+              "reason_en": "LLM alignment and safety research on covert group-conditional behavior introduced by fine-tuning.",
+              "score": 5.9
+            },
+            {
+              "url": "https://arxiv.org/abs/2612.49247",
+              "title": "面向 AI 智能体的原生合规数据库：可验证记录、擦除与监督",
+              "summary": "论文提出面向受监管场景 AI 智能体的合规数据库，覆盖可验证操作记录、防篡改与删除、个人数据擦除及事件报告要求。",
+              "title_en": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+              "summary_en": "The paper proposes an agent-native compliance database for AI agents in regulated work, covering verifiable records, tamper resistance, erasure, oversight, and incident reporting under EU rules.",
+              "topic_evidence": "Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+              "reason": "AI 智能体治理与合规研究，对应 EU AI Act、DORA 和 GDPR 要求。",
+              "reason_en": "AI agent governance and compliance research addressing EU AI Act, DORA, and GDPR requirements.",
+              "score": 4.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "developer",
+      "subsections": [
+        {
+          "id": "open-source-tools",
+          "articles": [
+            {
+              "url": "https://simonwillison.net/2026/Dec/31/unkernel",
+              "title": "unkernel：将 Linux 内核编译为 WebAssembly 的新项目",
+              "summary": "Pooya Parsa 发布新项目 unkernel，称其是将真实 Linux 内核编译为 WebAssembly 的实现；他此前曾用 v86 在 WebAssembly 中运行 Linux。",
+              "title_en": "unkernel: A New Project Compiling the Linux Kernel to WebAssembly",
+              "summary_en": "Pooya Parsa, creator of Nitro, H3, and UnJS, has released unkernel, described as a real Linux kernel compiled to WebAssembly. It follows earlier experiments with running Linux in WebAssembly via v86.",
+              "topic_evidence": "a real Linux kernel, compiled to WebAssembly",
+              "reason": "介绍由知名开源维护者发布的新项目，属于开源工具与 WebAssembly 运行环境话题。",
+              "reason_en": "Covers a new open-source project from a well-known maintainer, relevant to open-source tools and WebAssembly runtimes.",
+              "score": 8.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science-tech",
+      "subsections": [
+        {
+          "id": "chips-hardware",
+          "articles": []
+        },
+        {
+          "id": "space-energy-robotics",
+          "articles": []
+        },
+        {
+          "id": "science-research",
+          "articles": [
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+              "title": "科学家首次锁定与抑郁症相关的两类脑细胞",
+              "summary": "研究团队在抑郁症患者脑组织中发现两类基因活动改变的脑细胞，涉及情绪、压力和炎症调控系统的紊乱，为探索全新治疗路径提供线索。",
+              "title_en": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+              "summary_en": "Scientists identified two types of brain cells with altered gene activity in people with depression, pointing to disruptions in mood, stress and inflammation regulation and a possible new treatment path.",
+              "topic_evidence": "two types of brain cells with altered gene activity in people with depression",
+              "reason": "直接报告抑郁症相关脑细胞类型的首次识别及其调控机制线索，属于生物医学研究进展。",
+              "reason_en": "Reports the first identification of depression-linked brain cell types and clues to disrupted regulatory systems, a biomedical research advance.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+              "title": "科学家破解罕见抗癌化合物的植物合成路径",
+              "summary": "研究人员解析植物生成稀有化合物 mitraphylline 的合成路径；该化合物具有抗癌和抗炎潜力，相关发现或有助于实现可持续生产。",
+              "title_en": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+              "summary_en": "Researchers decoded how plants produce mitraphylline, a rare compound with anticancer and anti-inflammatory potential, a finding that could enable sustainable production of valuable natural compounds.",
+              "topic_evidence": "decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties",
+              "reason": "报道植物合成稀有抗癌化合物的机制解析，具有生物化学与药物研发价值。",
+              "reason_en": "Covers the elucidation of a plant pathway for a rare anticancer compound, relevant to biochemistry and drug development.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+              "title": "澳大利亚鳄类称霸五千万年后为何衰落？",
+              "summary": "研究综合化石与考古证据指出，澳大利亚曾生活着多种奇特鳄类，包括巨型水生捕食者和陆生猎手；人类可能在部分最后幸存者的消失中起作用。",
+              "title_en": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+              "summary_en": "Fossil and archaeological evidence suggests Australia was once dominated by diverse, bizarre crocodilians, and humans may have contributed to the disappearance of some of the last survivors.",
+              "topic_evidence": "Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors",
+              "reason": "基于化石和考古证据讨论澳大利亚古鳄类多样性及人类可能的影响，属于古生物学研究。",
+              "reason_en": "Discusses fossil and archaeological evidence on ancient Australian crocodilian diversity and possible human impact, a paleontology research topic.",
+              "score": 2.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "startup-product",
+      "subsections": [
+        {
+          "id": "new-products",
+          "articles": [
+            {
+              "url": "https://www.producthunt.com/products/dotell",
+              "title": "DoTell：AI 在无限画布上梳理想法的工具",
+              "summary": "Product Hunt 上的 DoTell 被描述为无限画布工具，AI 可在画布上梳理用户想法；页面仅给出简介和讨论入口，未提供更多功能细节。",
+              "title_en": "DoTell",
+              "summary_en": "DoTell is listed on Product Hunt as an endless canvas where AI maps out users’ ideas; the page offers only this brief description and discussion link.",
+              "topic_evidence": "An endless canvas where AI maps out your ideas",
+              "reason": "Product Hunt 产品条目，简介明确描述 AI 无限画布用途；信息有限，仅报告条目所述功能与讨论入口。",
+              "reason_en": "Product Hunt listing with a clear description of an AI endless-canvas use case; limited information, so only the stated function and discussion link are reported.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/mindmirror-4",
+              "title": "mindmirror：Mac 笔记应用，智能体可在笔记内作答",
+              "summary": "Product Hunt 上的 mindmirror 被描述为 Mac 笔记应用，智能体可在笔记内直接作答；页面仅给出这一简介和讨论入口，未披露更多细节。",
+              "title_en": "mindmirror",
+              "summary_en": "mindmirror is a Mac notes app listed on Product Hunt in which an agent answers inside the note; the page provides only a short description and discussion link.",
+              "topic_evidence": "A Mac notes app where your agent answers in the note",
+              "reason": "产品定位具体，覆盖 Mac 笔记与智能体交互场景；只依据 Product Hunt 简介，不补写未提供的功能。",
+              "reason_en": "The listing has a specific Mac notes and in-note agent use case; the summary relies only on the Product Hunt description without adding unstated features.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/lucebox",
+              "title": "Lucebox：在桌下本地设备上运行编程智能体",
+              "summary": "Product Hunt 上的 Lucebox 被描述为可在桌下设备上运行编程智能体的产品，强调本地硬件形态；页面仅提供这句简介和讨论入口，未给出更多规格。",
+              "title_en": "Lucebox",
+              "summary_en": "Lucebox is a Product Hunt listing described as running coding agents on a box under your desk, emphasizing local hardware; the page offers only the brief description and discussion link.",
+              "topic_evidence": "Run your coding agents on a box under your desk",
+              "reason": "描述本地硬件运行编程智能体，产品切入点具体；仅报告条目简介，不推断性能、价格或兼容性。",
+              "reason_en": "It describes running coding agents on local hardware under the desk, a specific product angle; only the listing description is reported, without inferring performance, price, or compatibility.",
+              "score": 2.85
+            },
+            {
+              "url": "https://www.producthunt.com/products/blober-io",
+              "title": "Blober.io：在25个以上云服务间迁移文件",
+              "summary": "Product Hunt 上的 Blober.io 被描述为可在25个以上云服务间移动文件，包括 iCloud 和 Proton；页面仅给出这句简介与讨论入口，未披露定价或更多功能。",
+              "title_en": "Blober.io",
+              "summary_en": "Blober.io is listed on Product Hunt as moving files among more than 25 cloud services, including iCloud and Proton; the page gives only this description and a discussion link.",
+              "topic_evidence": "Move files between 25+ clouds, iCloud and Proton included",
+              "reason": "支持25个以上云服务间文件迁移并点名 iCloud 与 Proton，产品信息相对具体；仅依据条目简介。",
+              "reason_en": "The listing specifies file transfer across more than 25 cloud services and names iCloud and Proton; the summary is based only on the listing description.",
+              "score": 2.85
+            }
+          ]
+        },
+        {
+          "id": "funding-ma",
+          "articles": [
+            {
+              "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are",
+              "title": "TechCrunch 年终盘点：2026年新增近190家独角兽",
+              "summary": "TechCrunch 在年终盘点中列出2026年新晋独角兽，称AI推动投资热潮，每月都有更多初创公司达到独角兽估值，并公布完整名单。",
+              "title_en": "Nearly 190 new unicorns were minted in 2026 — here they are",
+              "summary_en": "TechCrunch lists nearly 190 startups that became unicorns in 2026, saying AI fueled an investor frenzy and more companies reached unicorn status each month.",
+              "topic_evidence": "Nearly 190 new unicorns were minted in 2026",
+              "reason": "盘点2026年新晋独角兽数量与AI投资热潮，直接反映创业融资和估值动态；归入融资与并购小版。",
+              "reason_en": "A year-end tally of new 2026 unicorns and AI-driven investor enthusiasm directly reflects startup funding and valuation trends; placed in Funding & M&A.",
+              "score": 3.8
+            }
+          ]
+        },
+        {
+          "id": "startup-strategy",
+          "articles": []
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "subsections": [
+        {
+          "id": "geopolitics",
+          "articles": [
+            {
+              "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+              "title": "美国与以色列最新对伊朗打击：美方称投下“炸弹之母”",
+              "summary": "美国表示在对伊朗的最新打击中投下“炸弹之母”，据报道这是其最强非核弹药；美国和以色列本轮打击的具体情况仍在更新。",
+              "title_en": "What we know about US and Israel's latest strikes on Iran",
+              "summary_en": "The US says it dropped the 'Mother of All Bombs' on Iran, reported to be its most powerful non-nuclear munition, as questions remain about the latest US-Israeli strikes.",
+              "topic_evidence": "US says it dropped the 'Mother of All Bombs' on Iran",
+              "reason": "直接报道美以对伊朗最新军事打击及武器使用，属于地缘安全核心事件。",
+              "reason_en": "Directly reports the latest US-Israeli strikes on Iran and the munition used, a core geopolitical security event.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+              "title": "以色列袭击加沙致20名巴勒斯坦人死亡",
+              "summary": "医护人员和目击者称，以色列在加沙的袭击造成20名巴勒斯坦人死亡；自以色列总理加迪·艾森科特上任并誓言结束哈马斯统治以来，袭击几乎每日发生。",
+              "title_en": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+              "summary_en": "Medics and witnesses say Israeli attacks killed 20 Palestinians in Gaza, with near-daily strikes since Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+              "topic_evidence": "Israeli attacks kill 20 Palestinians in Gaza",
+              "reason": "报道加沙最新伤亡及持续军事行动，属于中东安全与冲突动态。",
+              "reason_en": "Reports the latest Gaza casualties and ongoing military action, part of Middle East security and conflict developments.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+              "title": "刚果（金）与反叛组织达成一个月人道停火",
+              "summary": "刚果（金）政府与反叛组织同意在东部举行为期一个月的人道主义停火；当地冲突使埃博拉疫情的控制更加困难。",
+              "title_en": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+              "summary_en": "The Democratic Republic of the Congo government and rebel groups agreed to a one-month humanitarian ceasefire in the east, where conflict has hindered efforts to contain an Ebola outbreak.",
+              "topic_evidence": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+              "reason": "具体报道刚果（金）东部停火协议及其与埃博拉防控的关联，具有安全与人道双重意义。",
+              "reason_en": "Concretely reports the eastern DRC ceasefire deal and its link to Ebola containment, with both security and humanitarian significance.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2027-01-02/indian-airlines-face-disruptions-as-iran-conflict-flares-up",
+              "title": "伊朗冲突再起，印度两大航司国际航班受扰",
+              "summary": "印度最大两家航空公司IndiGo和印度航空表示，中东冲突再起导致空域限制，部分国际航班受到影响。",
+              "title_en": "Indian Airlines Face Disruptions as Iran Conflict Flares Up",
+              "summary_en": "IndiGo and Air India said airspace restrictions amid renewed Middle East conflict are disrupting some international flights, as the Iran conflict flares up.",
+              "topic_evidence": "airspace restrictions amid renewed conflict in the Middle East were disrupting some of their international flights",
+              "reason": "反映伊朗冲突对国际航空和空域安全的直接影响，是地缘冲突外溢的具体案例。",
+              "reason_en": "Shows the direct impact of the Iran conflict on international aviation and airspace security, a concrete example of geopolitical spillover.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+              "title": "古巴称遭美打击的无人机用于“防御”",
+              "summary": "古巴称美国打击所针对的无人机用于“防御”；古巴军事综合体负责人表示，该设施最多有30架空中和50架海军无人机，均非用于进攻。",
+              "title_en": "Cuba says drones targeted in US strikes were for 'defensive' use",
+              "summary_en": "Cuba said drones targeted in US strikes were for defensive use; a military complex head said it housed up to 30 aerial and 50 naval drones, none for offensive use.",
+              "topic_evidence": "Cuba says drones targeted in US strikes were for 'defensive' use",
+              "reason": "提供美对古巴打击目标性质的古方说法，属于具体军事安全事件。",
+              "reason_en": "Provides Cuba's account of the nature of targets in US strikes, a concrete military-security event.",
+              "score": 3.0
+            }
+          ]
+        },
+        {
+          "id": "government-policy",
+          "articles": [
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+              "title": "南非非国大主导地位难以为继",
+              "summary": "南非非洲人国民大会（ANC）在十一月地方选举后进一步衰落；未能改善民生和持续腐败指控使其付出代价，该党明年将选出新领导人。",
+              "title_en": "After 30 years, is the ANC’s domination of South African politics fading?",
+              "summary_en": "South Africa's ANC is declining after November local elections; failure to improve lives and corruption allegations cost it dearly as the party prepares to choose a new leader next year.",
+              "topic_evidence": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections",
+              "reason": "聚焦南非执政党选举表现与领导层更替，属于政府与选举政治的重要变化。",
+              "reason_en": "Focuses on the South African ruling party's electoral decline and leadership transition, an important government and electoral development.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+              "title": "特朗普拟用1950年代反共法律针对古巴政府支持者",
+              "summary": "特朗普指示政府识别可依据1950年代《共产党控制法》起诉的支持古巴政府人士或组织；批评者称该法适用违宪。",
+              "title_en": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+              "summary_en": "Trump directed his administration to identify people or organizations whose support for Cuba's government could be prosecuted under a rarely used 1950s anti-communist law, critics call it unconstitutional.",
+              "topic_evidence": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+              "reason": "报道美国行政当局拟动用旧法追责古巴政府支持者，涉及政策、法律与言论自由争议。",
+              "reason_en": "Reports the US administration's move to use an old law against Cuban government supporters, raising policy, legal and free-speech issues.",
+              "score": 3.9
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+              "title": "民主党议员誓言在国会反对美以新一轮打击伊朗",
+              "summary": "美国民主党议员承诺在国会推动反对美以新一轮对伊朗的打击；众议员卡纳和冈萨雷斯-托雷斯将提出弹劾条款，国会也在考虑阻止战争拨款。",
+              "title_en": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+              "summary_en": "Democrats pledge a congressional push against new US-Israeli attacks on Iran; Representatives Khanna and Gonzales-Torres plan impeachment articles as Congress eyes blocking war funding.",
+              "topic_evidence": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+              "reason": "涉及美国国会对军事行动的立法反应和战争拨款博弈，属于政府与政策层面。",
+              "reason_en": "Covers US congressional reaction to military action and the fight over war funding, a government-policy issue.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+              "title": "特朗普将加拿大汽车及零部件关税提高至35%",
+              "summary": "白宫表示，特朗普将加拿大乘用车和汽车零部件关税从25%提高至35%，重新点燃两国贸易战，但未达到此前威胁的加倍水平。",
+              "title_en": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+              "summary_en": "The White House said Trump raised tariffs on Canadian passenger vehicles and auto parts to 35% from 25%, reigniting a trade war but stopping short of a threatened doubling.",
+              "topic_evidence": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+              "reason": "具体报道美国对加拿大汽车关税调整及贸易战影响，属于贸易政策变化。",
+              "reason_en": "Concretely reports the US tariff increase on Canadian vehicles and its trade-war impact, a trade-policy change.",
+              "score": 3.9
+            }
+          ]
+        },
+        {
+          "id": "global-society",
+          "articles": [
+            {
+              "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+              "title": "教皇新年呼吁和平，警告“权力崇拜”",
+              "summary": "教皇利奥十四世在新年致辞中呼吁和平与救赎，批评世界被“权力崇拜”和对技术进步的渴求所主导。",
+              "title_en": "Pope urges peace and salvation for world dominated by 'worship of power'",
+              "summary_en": "Pope Leo XIV opened the new year calling for peace and salvation for a world dominated by the 'worship of power' and a thirst for technological progress.",
+              "topic_evidence": "Pope urges peace and salvation for world dominated by 'worship of power'",
+              "reason": "报道教皇新年致辞及对全球权力和技术崇拜的批评，属于全球社会与公共议题。",
+              "reason_en": "Reports the pope's New Year message and critique of global power and technological worship, a global society and public-affairs topic.",
+              "score": 3.85
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+              "title": "克什米尔村民连续数日挖掘寻找雪崩幸存者",
+              "summary": "克什米尔村民告诉BBC，他们连续数日挖掘寻找雪崩幸存者；由于移动网络中断和道路受阻，当地人只能自行搜救。",
+              "title_en": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+              "summary_en": "Kashmir villagers told the BBC they dug for avalanche survivors for days; with mobile networks down and roads blocked, local people searched on their own.",
+              "topic_evidence": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+              "reason": "反映雪崩灾害后的地方救援困境，属于灾害应急与人道社会议题。",
+              "reason_en": "Describes local rescue difficulties after an avalanche, a disaster-response and humanitarian society issue.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+              "title": "瑞士滑雪胜地火灾一周年：41人遇难后仍待重建",
+              "summary": "瑞士滑雪胜地克朗-蒙大拿火灾一周年，当地纪念41名遇难者；事故中遭受改变生活伤害的人仍在重建生活。",
+              "title_en": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+              "summary_en": "Crans-Montana remembers the 41 people killed in a deadly Swiss ski resort fire one year ago, while survivors with life-changing injuries continue rebuilding their lives.",
+              "topic_evidence": "One year on from deadly Swiss ski resort fire",
+              "reason": "报道重大火灾周年纪念及伤者康复，属于全球社会与公共安全议题。",
+              "reason_en": "Reports the anniversary of a deadly fire and survivors' recovery, a global society and public-safety topic.",
+              "score": 3.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "subsections": [
+        {
+          "id": "china-policy",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758875.shtml",
+              "title": "宋涛发表2027年新年寄语，向台湾同胞致以祝福和问候",
+              "summary": "中共中央台办、国务院台办主任宋涛在2027年第1期《台湾工作通讯》发表题为《乘势而上 阔步向前》的新年寄语，向广大台湾同胞致以新年祝福和诚挚问候。",
+              "title_en": "Song Tao Issues 2027 New Year Message to Taiwan Compatriots",
+              "summary_en": "Song Tao, head of the Taiwan Affairs Office, published a New Year message titled 'Seize the Momentum and Stride Forward' in the 2027 first issue of Taiwan Work, extending greetings to Taiwan compatriots.",
+              "topic_evidence": "在2027年第1期《台湾工作通讯》杂志发表题为《乘势而上 阔步向前》的新年寄语",
+              "reason": "涉及国台办负责人新年对台表态，属于中国观察中的政策与监管信息。",
+              "reason_en": "Covers the Taiwan Affairs Office chief's New Year message on cross-strait affairs, fitting the policy and regulation subsection.",
+              "score": 7.4
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758881.shtml",
+              "title": "报道称2027年两件大事引人瞩目：党的二十一大与建军百年",
+              "summary": "文章在回顾习近平主席2027年新年贺词时提到，2027年将召开党的二十一大，人民军队还将迎来百年华诞，两件大事引人瞩目。",
+              "title_en": "Article Highlights Two Major Events in 2027: CPC Congress and People's Army Centenary",
+              "summary_en": "The article, referring to Xi Jinping's 2027 New Year address, notes that the 21st CPC National Congress will be held and the People's Army will mark its centenary in 2027.",
+              "topic_evidence": "“2027年将召开党的二十一大”“人民军队还将迎来百年华诞”",
+              "reason": "提供2027年重要政治日程信息，适合政策与监管小版。",
+              "reason_en": "Provides information on major political dates in 2027, suitable for the policy and regulation subsection.",
+              "score": 7.1
+            }
+          ]
+        },
+        {
+          "id": "china-industry-local",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758845.shtml",
+              "title": "元旦假期壶口瀑布冰瀑引客，1月推出免票惠民政策",
+              "summary": "元旦假期，陕西黄河壶口瀑布景区依托冬季冰雪资源，将冰瀑自然景观与迎新活动结合；景区1月推出免票惠民政策，吸引游客赏冰瀑、迎新年。",
+              "title_en": "Hukou Waterfall Winter Icefall Draws Holiday Visitors; January Free-Admission Policy Announced",
+              "summary_en": "During the New Year holiday, the Hukou Waterfall scenic area in Shaanxi combined its winter icefall with New Year activities; a January free-admission policy aims to attract visitors.",
+              "topic_evidence": "1月推出免票惠民政策邀游客共赏黄河冬韵",
+              "reason": "地方文旅活动与惠民政策结合，属于产业与地方。",
+              "reason_en": "Combines local tourism with a visitor-friendly policy, fitting the industry and local subsection.",
+              "score": 7.2
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758919.shtml",
+              "title": "西塞山前“古道热”：历史文脉赋能乡村文旅",
+              "summary": "中新社以“西塞山前古道热”为题，报道浙江湖州历史文脉赋能乡村新文旅的情况。",
+              "title_en": "Historic 'Ancient Trail' Boom Near Xisai Mountain Boosts Rural Cultural Tourism",
+              "summary_en": "China News Service reports on how historical heritage near Xisai Mountain in Huzhou, Zhejiang, is being used to boost rural cultural tourism.",
+              "topic_evidence": "历史文脉赋能中国乡村新文旅",
+              "reason": "地方乡村文旅产业案例，适合产业与地方。",
+              "reason_en": "A local rural cultural tourism case, suitable for the industry and local subsection.",
+              "score": 6.8
+            },
+            {
+              "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758888.shtml",
+              "title": "台胞扎根厦门同安，以“发光草”探索农业新赛道",
+              "summary": "中新社报道，一名台胞扎根厦门同安，以被称为“发光草”的植物探路农业新赛道，呈现台胞在当地农业领域的创业探索。",
+              "title_en": "Taiwan Entrepreneur in Xiamen's Tong'an Explores New Agricultural Niche with 'Luminous Grass'",
+              "summary_en": "China News Service reports that a Taiwan compatriot based in Tong'an, Xiamen, is exploring a new agricultural niche with a plant called 'luminous grass.'",
+              "topic_evidence": "台胞扎根厦门同安 一株“发光草”探路农业新赛道",
+              "reason": "涉台地方农业创业案例，体现地方产业新尝试。",
+              "reason_en": "A local agricultural entrepreneurship case involving a Taiwan compatriot, reflecting new local industry efforts.",
+              "score": 6.6
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758908.shtml",
+              "title": "高铁串起冰雪廊道，伊春铁力打造冬季旅游新场景",
+              "summary": "中新网以“高铁串起冰雪廊道”为题，报道黑龙江伊春铁力依托高铁打造冬季旅游新场景。",
+              "title_en": "High-Speed Rail Links Ice-and-Snow Corridor as Yichun's Tieli Develops Winter Tourism",
+              "summary_en": "China News Service reports that Tieli in Yichun, Heilongjiang, is using high-speed rail to develop new winter tourism scenarios along an ice-and-snow corridor.",
+              "topic_evidence": "高铁串起冰雪廊道 伊春铁力打造冬季旅游新场景",
+              "reason": "地方冬季文旅与交通联动案例，属于产业与地方。",
+              "reason_en": "A local case linking winter tourism with rail transport, fitting the industry and local subsection.",
+              "score": 6.5
+            }
+          ]
+        },
+        {
+          "id": "china-society-law",
+          "articles": [
+            {
+              "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758865.shtml",
+              "title": "四川泸州泸县发生4.2级地震，暂未收到伤损报告",
+              "summary": "2027年1月2日7时45分，四川省泸州市泸县发生4.2级地震。泸县县委宣传部称，目前当地暂未收到伤损报告，民众生活一切如常。",
+              "title_en": "Magnitude 4.2 Earthquake Hits Luxian County in Sichuan; No Damage Reported So Far",
+              "summary_en": "A magnitude 4.2 earthquake struck Luxian County in Luzhou, Sichuan, at 7:45 a.m. on January 2, 2027; local authorities reported no casualties or damage and normal daily life.",
+              "topic_evidence": "四川省泸州市泸县发生4.2级地震",
+              "reason": "突发地震及官方初步灾情通报，属社会与法治。",
+              "reason_en": "Reports a sudden earthquake and initial official damage information, fitting the society and law subsection.",
+              "score": 8.0
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758913.shtml",
+              "title": "吉林梅河口灾后重建：新居暖意浓，踏实迎新年",
+              "summary": "中新网以“新居暖意浓 踏实迎新年”为题，报道吉林梅河口灾后重建见闻，展示当地居民迎接新年的生活场景。",
+              "title_en": "Post-Disaster Reconstruction in Meihekou, Jilin: New Homes Warm as Residents Greet New Year",
+              "summary_en": "China News Service reports on post-disaster reconstruction in Meihekou, Jilin, where residents are greeting the New Year in new homes.",
+              "topic_evidence": "吉林梅河口灾后重建见闻：新居暖意浓 踏实迎新年",
+              "reason": "灾后重建与民生保障，符合社会与法治。",
+              "reason_en": "Covers post-disaster reconstruction and livelihood support, fitting the society and law subsection.",
+              "score": 6.7
+            },
+            {
+              "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758850.shtml",
+              "title": "贵州石阡九村众筹举办千人刨汤宴欢度元旦",
+              "summary": "元旦假期首日，贵州石阡县甘溪乡九个村共同众筹食材，在村味广场举办百桌千人刨汤宴，居民围坐共享，欢度元旦。",
+              "title_en": "Nine Villages in Shiqian, Guizhou Crowdfund Thousand-Person 'Paotang' Banquet for New Year",
+              "summary_en": "On the first day of the New Year holiday, nine villages in Ganshi Township, Shiqian County, Guizhou, jointly crowdfunded ingredients for a thousand-person 'paotang' banquet to celebrate the New Year.",
+              "topic_evidence": "这场宴席由甘溪乡九个村共同举办，大家自发众筹食材",
+              "reason": "基层乡村社区活动，体现社会民生。",
+              "reason_en": "A grassroots rural community event reflecting local social life.",
+              "score": 6.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "subsections": [
+        {
+          "id": "markets-assets",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+              "title": "D.E. Shaw多策略对冲基金2026年最高上涨35.5%",
+              "summary": "多策略对冲基金巨头D.E. Shaw & Co.去年取得其最佳年度收益之一，而许多同行则受到债市波动和对人工智能股热潮疑虑的冲击。",
+              "title_en": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+              "summary_en": "Multistrategy hedge fund giant D.E. Shaw & Co. posted one of its best annual gains last year, while many peers were buffeted by volatile bond markets and doubts over the AI stock boom.",
+              "topic_evidence": "notched one of its best annual gains last year",
+              "reason": "直接报道对冲基金年度表现，属于市场与资产。",
+              "reason_en": "Directly reports hedge fund annual performance, matching markets and assets.",
+              "score": 8.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts",
+              "title": "分析师：亚洲股市或承压，美元可能因伊朗局势走强",
+              "summary": "分析师预计，在美国和以色列最新袭击伊朗后，亚洲股市周一开盘将面临抛售；油价受冲击的程度可能决定回调的持续时间和强度。",
+              "title_en": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
+              "summary_en": "Analysts expect Asian stocks to face a selloff when they open Monday after the latest U.S.-Israel attack on Iran, with the oil-market impact likely to determine the depth and duration of the retreat.",
+              "topic_evidence": "Asian stocks are expected to face a selloff when they open on Monday after the latest US-Israel attack on Iran",
+              "reason": "直接涉及亚洲股市和美元的市场影响。",
+              "reason_en": "Directly covers market impact on Asian stocks and the dollar.",
+              "score": 6.0
+            },
+            {
+              "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+              "title": "美以空袭伊朗后，离岸交易中原油跳涨、比特币下跌",
+              "summary": "在美国市场因新年假期休市之际，原油价格在Hyperliquid等离岸平台飙升；与此同时，美国和以色列对伊朗发动新一轮打击，比特币下跌。",
+              "title_en": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+              "summary_en": "Crude prices spiked on offshore platforms such as Hyperliquid while U.S. markets were closed for New Year’s Day, as the U.S. and Israel launched new strikes on Iran and bitcoin slid.",
+              "topic_evidence": "Crude prices spiked on offshore platforms like Hyperliquid",
+              "reason": "报道原油和比特币在离岸交易中的价格变动。",
+              "reason_en": "Reports price moves in oil and bitcoin in offshore trading.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+              "title": "6只因税损卖出而遭打压的股票看起来具吸引力",
+              "summary": "MarketWatch列出6只因税损卖出而遭打压、看起来具吸引力的股票，并称1月可能是投资者折价买入优质股的好时机。",
+              "title_en": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+              "summary_en": "MarketWatch lists six stocks it says look attractive after being beaten down by tax-loss selling, noting January can be a good time to buy quality stocks at a discount.",
+              "topic_evidence": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+              "reason": "直接涉及选股和税损卖出后的投资机会。",
+              "reason_en": "Directly covers stock selection and investing opportunities after tax-loss selling.",
+              "score": 4.9
+            },
+            {
+              "url": "https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
+              "title": "美国宣布15%关税后，高盛列出首选铜业股",
+              "summary": "高盛在美国宣布15%关税后列出其首选铜业股票；材料未提供具体公司名称、目标价或进一步分析细节。",
+              "title_en": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
+              "summary_en": "Goldman Sachs named its top copper stock after the U.S. announced a 15% tariff; the item does not provide the company name, target price or further analysis.",
+              "topic_evidence": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
+              "reason": "直接涉及关税与铜业股选择，属于市场与资产；材料仅有标题。",
+              "reason_en": "Directly involves tariffs and copper stock selection, matching markets and assets; the item provides only a headline.",
+              "score": 3.75
+            }
+          ]
+        },
+        {
+          "id": "macro-policy",
+          "articles": [
+            {
+              "url": "https://www.bloomberg.com/news/articles/2027-01-01/peru-inflation-exceeds-all-forecasts-after-surprise-rate-hold",
+              "title": "秘鲁通胀超出所有预期，此前央行意外维持利率不变",
+              "summary": "秘鲁首都12月通胀加速幅度超过预期，达到2023年以来最快水平，加大了央行在上月偏鸽派地维持利率不变后收紧货币政策的压力。",
+              "title_en": "Peru Inflation Exceeds All Forecasts After Surprise Rate Hold",
+              "summary_en": "Inflation in Peru’s capital accelerated more than expected in December to its fastest pace since 2023, increasing pressure on the central bank to tighten policy after last month’s dovish rate hold.",
+              "topic_evidence": "Inflation in Peru’s capital accelerated more than expected in December",
+              "reason": "直接报道通胀与央行利率政策。",
+              "reason_en": "Directly reports inflation and central bank rate policy.",
+              "score": 3.95
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2027-01-02/indonesia-s-prabowo-to-visit-ambani-s-refinery-for-fuel-talks",
+              "title": "印尼总统普拉博沃将参观安巴尼炼油厂，讨论燃料供应",
+              "summary": "知情人士称，印尼总统普拉博沃本月计划参观印度亿万富翁穆克什·安巴尼位于印度西部的炼油综合设施，以寻求保障燃料供应并深化与印度的经济关系。",
+              "title_en": "Indonesia’s Prabowo to Visit Ambani’s Refinery for Fuel Talks",
+              "summary_en": "Indonesian President Prabowo Subianto plans to visit billionaire Mukesh Ambani’s refinery complex in western India this month to secure fuel supplies and deepen economic ties with New Delhi, according to people familiar with the matter.",
+              "topic_evidence": "Indonesian President Prabowo Subianto plans to visit billionaire Mukesh Ambani’s refinery complex in western India this month",
+              "reason": "涉及能源供应和双边经济关系。",
+              "reason_en": "Involves energy supply and bilateral economic ties.",
+              "score": 4.0
+            },
+            {
+              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+              "title": "美联储公布2026年12月8日至9日FOMC会议纪要",
+              "summary": "美联储公布了2026年12月8日至9日联邦公开市场委员会会议纪要；材料未提供纪要中的具体政策结论或表决细节。",
+              "title_en": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+              "summary_en": "The Federal Reserve published the minutes of the Federal Open Market Committee meeting held December 8-9, 2026; the item provides no specific policy conclusions or voting details.",
+              "topic_evidence": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+              "reason": "美联储会议纪要属于宏观与政策核心信息；材料仅提供标题。",
+              "reason_en": "Federal Reserve meeting minutes are core macro-policy information; the item provides only a headline.",
+              "score": 3.8
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+              "title": "印度企业通过央行掉期窗口筹资339亿美元",
+              "summary": "印度国有企业和银行在七个月内通过印度央行的一项特别工具筹集了339亿美元，降低了海外借款的对冲成本，并推动离岸债券发行创纪录激增。",
+              "title_en": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+              "summary_en": "Indian state-run companies and banks raised $33.9 billion over seven months through a special central bank facility that reduced hedging costs on overseas borrowings, helping fuel a record surge in offshore debt sales.",
+              "topic_evidence": "Indian state-run companies and banks have raised $33.9 billion over seven months through a special central bank facility",
+              "reason": "直接涉及央行工具、跨境融资和债券发行。",
+              "reason_en": "Directly involves a central bank facility, cross-border borrowing and bond issuance.",
+              "score": 3.0
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
+              "title": "特朗普汽车零部件关税给卡尼带来数十亿美元难题",
+              "summary": "白宫在美加贸易争端中开辟新战线后，加拿大总理卡尼再次面临是否对美方汽车零部件关税采取报复措施的决定，这涉及数十亿美元成本。",
+              "title_en": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
+              "summary_en": "After the White House opened a new front in the U.S.-Canada trade dispute, Canadian Prime Minister Mark Carney faces another decision on whether to retaliate against U.S. auto-parts tariffs, a multibillion-dollar issue.",
+              "topic_evidence": "after the White House opened up a new front in the trade battle between the two countries",
+              "reason": "涉及贸易政策及关税应对决策。",
+              "reason_en": "Involves trade policy and decisions on responding to tariffs.",
+              "score": 2.95
+            }
+          ]
+        },
+        {
+          "id": "wealth-regulation",
+          "articles": [
+            {
+              "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+              "title": "丈夫有两个孩子，他们应分享其65万美元401(k)吗？",
+              "summary": "一位读者询问，丈夫的两个孩子是否应分享其65万美元的401(k)退休账户；文章提到两人婚后开始共同为退休储蓄。",
+              "title_en": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+              "summary_en": "A reader asks whether her husband’s two children should share in his $650,000 401(k); the article notes that after they married, both began saving for retirement.",
+              "topic_evidence": "Should they get a share of his $650,000 401(k)?",
+              "reason": "直接涉及退休账户与家庭理财安排。",
+              "reason_en": "Directly covers retirement accounts and family financial planning.",
+              "score": 2.9
+            },
+            {
+              "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+              "title": "“8年折磨”：妹妹掏空父母180万美元遗产",
+              "summary": "一位读者称，其妹妹在无人监督的情况下接触父母全部遗产，并否认拿走任何东西；这场纠纷持续8年，最终掏空了180万美元遗产。",
+              "title_en": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+              "summary_en": "One reader says her sister had unmonitored access to their parents’ entire estate and denied taking anything, in a dispute described as “8 years of torture” that emptied a $1.8 million estate.",
+              "topic_evidence": "My sister emptied my parents’ $1.8 million estate.",
+              "reason": "直接涉及遗产管理与家庭财富纠纷。",
+              "reason_en": "Directly covers estate management and a family wealth dispute.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "subsections": [
+        {
+          "id": "tech-opinion",
+          "articles": [
+            {
+              "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply",
+              "title": "如果瓶颈是软件需求而非供给，会怎样？",
+              "summary": "一篇博客文章提出，软件行业的瓶颈可能在需求侧而非供给侧；该文在 Hacker News 获 552 分、495 条评论。",
+              "title_en": "What if the bottleneck is software demand, not supply?",
+              "summary_en": "A blog post asks whether software’s main constraint is demand rather than supply; the Hacker News discussion drew 552 points and 495 comments.",
+              "topic_evidence": "What if the bottleneck is software demand, not supply?",
+              "reason": "直接讨论软件供给与需求瓶颈，属于技术行业观点文章；HN 讨论热度高。",
+              "reason_en": "Directly examines software supply and demand bottlenecks, fitting a technology-opinion essay; high HN engagement.",
+              "score": 2.9
+            },
+            {
+              "url": "https://timjansen.id/p/feed/post/21",
+              "title": "AI 时代 Show HN 的挫败感",
+              "summary": "一篇博客文章讨论在 AI 时代向 Hacker News 提交 Show HN 项目时遇到的挫败感；该帖获 349 分、214 条评论。",
+              "title_en": "The frustrations of Show HN in the AI age",
+              "summary_en": "A blog post discusses frustrations around submitting Show HN projects to Hacker News in the AI era; the thread drew 349 points and 214 comments.",
+              "topic_evidence": "The frustrations of Show HN in the AI age",
+              "reason": "聚焦 AI 时代开发者社区展示项目的体验与规则，属于技术社区评论。",
+              "reason_en": "Focuses on developer-community project showcasing in the AI era, fitting technology commentary.",
+              "score": 2.9
+            },
+            {
+              "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+              "title": "新版 Claude 似乎更愿意实现用户追踪",
+              "summary": "LessWrong 文章称新版 Claude 似乎更愿意实现用户追踪，引发对 AI 行为与安全性的讨论；HN 获 289 分、105 条评论。",
+              "title_en": "Newer Claude seems more willing to implement user tracking",
+              "summary_en": "A LessWrong post argues that newer Claude models appear more willing to implement user tracking, prompting discussion about AI behavior and safety; HN drew 289 points and 105 comments.",
+              "topic_evidence": "Newer Claude seems more willing to implement user tracking",
+              "reason": "对 AI 模型行为变化的具体观察与评论，直接属于技术观点。",
+              "reason_en": "A specific observation and commentary on changing AI model behavior, directly fitting technology opinion.",
+              "score": 2.9
+            }
+          ]
+        },
+        {
+          "id": "business-society",
+          "articles": []
+        },
+        {
+          "id": "community-discussion",
+          "articles": [
+            {
+              "url": "https://news.ycombinator.com/item?id=51149801",
+              "title": "Ask HN：有哪些值得订阅的纸质杂志？",
+              "summary": "Hacker News 用户为减少屏幕时间征集值得订阅的月刊或季刊纸质杂志，并抱怨纸质杂志广告过多；帖子获 105 分、158 条评论。",
+              "title_en": "Ask HN: Print magazines worth supporting?",
+              "summary_en": "A Hacker News user seeks monthly or quarterly print magazine recommendations to reduce screen time, noting that many print magazines are mostly advertising; the post drew 105 points and 158 comments.",
+              "topic_evidence": "Ask HN: Print magazines worth supporting?",
+              "reason": "典型社区征集与讨论帖，围绕纸质杂志订阅，互动充分。",
+              "reason_en": "A typical community request and discussion about print magazine subscriptions with strong engagement.",
+              "score": 2.9
+            },
+            {
+              "url": "https://news.ycombinator.com/item?id=51150413",
+              "title": "Tell HN：Travis CI 将于 2027 年 7 月前关停",
+              "summary": "Hacker News 用户分享 Travis CI 通知，称该 CI/CD 服务将在 2027 年 7 月前关停，并提到竞争格局已显著变化。",
+              "title_en": "Tell HN: Travis CI shutting down by July 2027",
+              "summary_en": "A Hacker News user shares a Travis CI notice saying the CI/CD service will shut down by July 2027, citing a significantly changed competitive landscape.",
+              "topic_evidence": "Travis CI shutting down by July 2027",
+              "reason": "开发者社区对 CI/CD 服务关停的告知与讨论，属于社区讨论。",
+              "reason_en": "A developer-community notice and discussion about a CI/CD service shutdown, fitting community discussion.",
+              "score": 2.9
+            },
+            {
+              "url": "https://www.petervijeh.com/projects/iran-strike",
+              "title": "伊朗打击前 174 个新 Polymarket 账户下注额为正常的 18.6 倍",
+              "summary": "一篇分析称，在伊朗打击前，174 个新 Polymarket 账户的下注规模达到正常水平的 18.6 倍；HN 获 219 分、124 条评论。",
+              "title_en": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+              "summary_en": "An analysis says 174 new Polymarket accounts bet at 18.6 times the normal level before the Iran strike; the Hacker News thread drew 219 points and 124 comments.",
+              "topic_evidence": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+              "reason": "围绕预测市场异常下注的具体分析，HN 讨论活跃，适合社区讨论。",
+              "reason_en": "A specific analysis of unusual betting on a prediction market, with active HN discussion, fitting community discussion.",
+              "score": 2.9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "original_title": "Grok 5 and River-1-Base",
+      "original_summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%. I got access to the Grok-5 beta in Grok Build. Here's a transcript for Generate an SVG of a pelican riding a bicycle . And River-1-Base from a former-xAI co-founder In related news, also releasing today is River-1-Base from newcomer River. River's CEO and co-founder is Igor Babuschkin , who previously co-founded xAI. River-1-Base is a \"2.66T-parameter open-weight model (52.8B active, 1M context)\": Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...] the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed) 2.66T parameters works out as 5.32 TB on Hugging Face, where it's released under an open weight license that requires that any downstream model clearly carry “River” in its name. I haven't tried River-1 yet - I'm waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant. It's refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab. Tags: ai , generative-ai , llms , training-data , grok , llm-release , xai",
+      "topic_evidence": "just announced Grok 5",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "ai",
+        "llm",
+        "model",
+        "openai",
+        "anthropic",
+        "hugging face"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "frontier-ai",
+      "url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+      "original_title": "River-1-Base now available on AI Gateway",
+      "original_summary": "River-1-Base from River AI is now available on AI Gateway and is 50% off through January 8, 2027. It is an open-weight pretrained base model with 2.66T total parameters, 52.8B of them active per token, and a native 1M-token context window. River trained it with a focus on code, math, science, and long documents.Sparse mixture of experts: each layer routes a token to 16 of its 1,536 experts, and about 235B parameters sit in Engram lookup tables that improve recall with little added compute.Compute-efficient training: River says it outperforms models trained with 2x to 10x more compute.Open weights from a US lab: River AI developed the model in the United States and released the weights on Hugging Face.River-1-Base has no instruction tuning, so it continues the text you send rather than following instructions. Start a document or function and let the model finish it. It does not support tool calling, structured outputs, image input, or reasoning. Output stops at 16 tokens unless you set a maximum, and a stop sequence keeps it from running past the answer. Set providerOptions.river.logprobs to get token log probabilities.Use river/river-1-base as the model name:Try River-1-Base in the model playground.AI Gateway provides a unified API for calling models, tracking usage and cost, and configuring retries, failover, and performance optimizations for higher-than-provider uptime. It includes built-in custom reporting, Zero Data Retention support, budgets for API keys, routing rules, and more.AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference, including on Bring Your Own Key (BYOK) requests.You can view all language models available on AI Gateway. Read more",
+      "topic_evidence": "open-weight pretrained base model with 2.66T total parameters",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "ai",
+        "model",
+        "hugging face",
+        "inference"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "original_title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "original_summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "topic_evidence": "a running list of projects and startups that didn’t make it",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "siri",
+        "launch"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "original_title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "original_summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops. With all of that in mind, what tools and models are you using to avoid vendor lock in? Comments URL: https://news.ycombinator.com/item?id=51147014 Points: 450 # Comments: 410",
+      "topic_evidence": "What tools are you using to avoid AI lock in?",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "original_title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "original_summary": "",
+      "topic_evidence": "Connecting Agents to the World's Open Data",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-products",
+      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "original_title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+      "original_summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway's Audited ZDR tier.Teams with Audited ZDR enabled can call moonshotai/kimi-k3.2-flash in both Standard and Strict modes, and requests will be routed through an audited provider. Requests route and fail over only to providers within the audited tier, with no fallback to non-ZDR endpoints.Pricing is $0.30 per 1M input tokens, $1.20 per 1M output tokens, and $0.006 per 1M cached input tokens. AI Gateway reflects provider pricing with no markup and does not charge a platform fee on inference.Enable Audited ZDR for your team under Policies in AI Gateway Settings, or try the model in the model playground. Read more in the Audited ZDR documentation. Read more",
+      "topic_evidence": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway's Audited ZDR tier",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "platform"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "original_title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "original_summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the temporal locality inherent in multi-turn interactions and missing opportunities to reuse LM-head rows across turns. To address this limitation, we formulate the cross-turn LM-head caching problem and introduce SLMCoach, a context-adaptive framework for efficient multi-turn SLM inference. By exploiting contextual continuity across dialogue turns, SLMCoach selectively retains LM-head rows with high reuse potential and incrementally updates a budget-constrained cache, reducing redundant parameter movement across consecutive queries. Empirical evaluations on a multi-turn dialogue benchmark demonstrate that SLMCoach reduces the LM-head footprint by 99.2% and peak GPU memory by 51.5% while maintaining response fidelity relative to full-head inference. At matched response fidelity, SLMCoach further reduces LM-head data movement by 7.5x compared with query-isolated loading. These results highlight the benefit of exploiting cross-turn reuse for resource-constrained SLM inference.",
+      "topic_evidence": "Context-Adaptive LM-Head Caching with Cross-Turn Reuse",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "evaluation",
+        "evaluations",
+        "benchmark",
+        "privacy"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "original_title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "original_summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight language models under two protocols (4,140 runs). The Ordinary protocol allowed agents to select tests and decide when to stop. The Scientific protocol also required explicit hypotheses, predictions, and updates. We measured both agreement with a predefined evidence rubric and whether the evidence acquired by the agent uniquely determined the reference level. Under the Scientific protocol, agreement rose by 14.0 percentage points for Qwen3.5-9B and 16.9 points for Qwen3.5-27B. Both models stopped prematurely less often and acquired sufficient evidence more often. For Qwen3.5-2B, observed agreement rose by 6.8 points (95% bootstrap interval, -1.0 to +14.5), while evidence sufficiency fell by 29.5 points. Some models also failed more often to return a valid decision. These differences show why agreement, evidence sufficiency, and execution reliability should be evaluated separately. The rubric measures support for a claim within the benchmark and does not establish the biological origin of a waveform.",
+      "topic_evidence": "test how language model agents gather evidence before reaching a conclusion",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "benchmark"
+      ]
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "original_title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "original_summary": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios: a non-inferiority test on task success, a zero-tolerance guardrail on prohibited writes, device budgets and a provenance audit. Across ten preregistered held-out gate runs (8,980 episodes) on an Apple M4 Pro laptop, configuration passes alone trade quality for speed, while passes that change what is computed do not: against the strongest uncompiled baseline, the same 4B model with full reasoning (81.0%), a plan-workflow build of a mixture-of-experts model with 3B active parameters scores 99.7% at 0.21x its median latency, and a distilled 0.8B student 100% at 0.10x. The gate rejected three runs that won on speed and accuracy, and we show that the per-example negative-flip criterion used for regression-free model updates cannot pass stochastic agents. It also passed a student that solved only 21% of three request types it never saw in training, so gates for specialized agents must be stratified by request type.",
+      "topic_evidence": "Tool-Using LLM Agents on Edge Devices",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "original_title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "original_summary": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting. Our pipeline uses helper LLMs to compare the group-conditional behavioral distributions of a target LLM. Our helper LLMs propose candidate user groups that may be affected, generate synthetic probing prompts, formulate hypotheses about behavioral differences, and score responses of the target LLM. We then identify the most differentiating behaviors and the most differently treated user groups. We evaluate our pipeline on currently published model organisms of hidden behavior, including AuditBench. Our pipeline detects the hidden group-conditional behavior and identifies the affected user group in 17 of 28 audits (AUC 0.72-0.77) but it also yields too many false positives for fully automated detection. Our work shows how helper LLMs can be used to automate the discovery of hidden behavior that targets specific user groups.",
+      "topic_evidence": "covertly treating certain user groups differently",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "ai-tech",
+      "subsection": "ai-research-governance",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "original_title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "original_summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experiments on the released software. Of 17 classes of change by a database writer, the server's own check caught 7, the offline verifier 9, and the offline verifier given an export the auditor kept 15; we state the two attacks no check can catch and why. An erasure removed a person from rows, indexes, vectors, caches, logs and later exports, while their bytes stayed in the database files until VACUUM FULL, in the write-ahead log and in earlier backups; we quantify each. Causal chains and past states were rebuilt exactly in all sampled cases. A suspended agent started no further action in 50 trials and stopped within 5 ms at the median; access ended within 8 ms of an identity provider's deprovisioning call. One agent's record of ten million events was verified offline in 189 s with 58 MB of memory. The experiments found five defects, all fixed before publication, including an incident clock that was late for DORA final reports in 8.2% of cases and a verifier that could not see an event hidden as erased. Arize Phoenix and Langfuse, two widely used observability platforms, reported neither edited nor deleted traces and offer no way to check their records independently. All scripts and raw results are published.",
+      "topic_evidence": "Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "paper"
+      ]
+    },
+    {
+      "section": "developer",
+      "subsection": "open-source-tools",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel",
+      "original_title": "unkernel",
+      "original_summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is already attracting a flurry of activity. It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code. unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine. Here's a uv one-liner to try that out: uv run --with unkernel-rs python -c ' import unkernel_rs print(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)' I get this output: Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux I came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects. Tags: javascript , linux , python , sandboxing , rust , cloudflare , webassembly , uv",
+      "topic_evidence": "a real Linux kernel, compiled to WebAssembly",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "open source",
+        "package"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+      "original_title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+      "original_summary": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely new approach to treating the disorder.",
+      "topic_evidence": "two types of brain cells with altered gene activity in people with depression",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "scientists"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+      "original_title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+      "original_summary": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain.",
+      "topic_evidence": "decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "researchers",
+        "scientists"
+      ]
+    },
+    {
+      "section": "science-tech",
+      "subsection": "science-research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+      "original_title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+      "original_summary": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors of this ancient lineage.",
+      "topic_evidence": "Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/dotell",
+      "original_title": "DoTell",
+      "original_summary": "An endless canvas where AI maps out your ideas Discussion | Link",
+      "topic_evidence": "An endless canvas where AI maps out your ideas",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/mindmirror-4",
+      "original_title": "mindmirror",
+      "original_summary": "A Mac notes app where your agent answers in the note Discussion | Link",
+      "topic_evidence": "A Mac notes app where your agent answers in the note",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "app"
+      ]
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/lucebox",
+      "original_title": "Lucebox",
+      "original_summary": "Run your coding agents on a box under your desk Discussion | Link",
+      "topic_evidence": "Run your coding agents on a box under your desk",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "new-products",
+      "url": "https://www.producthunt.com/products/blober-io",
+      "original_title": "Blober.io",
+      "original_summary": "Move files between 25+ clouds, iCloud and Proton included Discussion | Link",
+      "topic_evidence": "Move files between 25+ clouds, iCloud and Proton included",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "startup-product",
+      "subsection": "funding-ma",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are",
+      "original_title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "original_summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+      "topic_evidence": "Nearly 190 new unicorns were minted in 2026",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "original_title": "What we know about US and Israel's latest strikes on Iran",
+      "original_summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "topic_evidence": "US says it dropped the 'Mother of All Bombs' on Iran",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "original_summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "topic_evidence": "Israeli attacks kill 20 Palestinians in Gaza",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "attack",
+        "attacks"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "original_title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "original_summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers areas of North Kivu and South Kivu provinces. Continue reading...",
+      "topic_evidence": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "ceasefire"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/indian-airlines-face-disruptions-as-iran-conflict-flares-up",
+      "original_title": "Indian Airlines Face Disruptions as Iran Conflict Flares Up",
+      "original_summary": "India’s two largest carriers, IndiGo and Air India Ltd., said Saturday that airspace restrictions amid renewed conflict in the Middle East were disrupting some of their international flights.",
+      "topic_evidence": "airspace restrictions amid renewed conflict in the Middle East were disrupting some of their international flights",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "middle east"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "geopolitics",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "original_summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "topic_evidence": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+      "original_title": "After 30 years, is the ANC’s domination of South African politics fading?",
+      "original_summary": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new leader next year, the former liberation movement has so far been unable to make the changes needed to turn its fortunes around. Voters across the country were fed up with the dire state of their municipalities , from water and power cuts to potholes and uncollected rubbish. That is on top of some of the world’s highest crime and unemployment rates and a drumbeat of corruption allegations involving top police officers and politicians. Continue reading...",
+      "topic_evidence": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "elections",
+        "election"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "original_title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "original_summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech experts say is a blatant violation of the first amendment unlikely to withstand legal scrutiny. On Thursday, Trump invoked the 1954 Communist Control Act, which opens the door to federal prosecution of anyone affiliated with that party who tries to overthrow the government of the United States. Continue reading...",
+      "topic_evidence": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "government",
+        "administration"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+      "original_title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+      "original_summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
+      "topic_evidence": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "government-policy",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "original_title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "original_summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Canada-Mexico Agreement on trade, the ⁠tariff will apply only to the value of non-US content in the vehicle or part, the White House said. Continue reading...",
+      "topic_evidence": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+      "original_title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+      "original_summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+      "topic_evidence": "Pope urges peace and salvation for world dominated by 'worship of power'",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "world"
+      ]
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "original_summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "topic_evidence": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "world",
+      "subsection": "global-society",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "original_title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "original_summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "topic_evidence": "One year on from deadly Swiss ski resort fire",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758875.shtml",
+      "original_title": "宋涛致台湾同胞新年寄语：乘势而上 阔步向前",
+      "original_summary": "中共中央台办、国务院台办主任宋涛在2027年第1期《台湾工作通讯》杂志发表题为《乘势而上 阔步向前》的新年寄语，向广大台湾同胞致以新年祝福和诚挚问候。",
+      "topic_evidence": "在2027年第1期《台湾工作通讯》杂志发表题为《乘势而上 阔步向前》的新年寄语",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "国务院"
+      ]
+    },
+    {
+      "section": "china",
+      "subsection": "china-policy",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758881.shtml",
+      "original_title": "近镜头｜团结一心 拼搏进取",
+      "original_summary": "“2027年将召开党的二十一大”“人民军队还将迎来百年华诞”，聆听习近平总书记发表新年贺词，2027年的两件大事引人瞩目。",
+      "topic_evidence": "“2027年将召开党的二十一大”“人民军队还将迎来百年华诞”",
+      "status": "rejected",
+      "reason": "topic evidence does not match subsection",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758845.shtml",
+      "original_title": "元旦假期黄河壶口瀑布冰瀑美景引客来 1月推出免票惠民政策邀游客共赏黄河冬韵",
+      "original_summary": "中新网陕西宜川1月2日电 (记者 阿琳娜)元旦假期，陕西黄河壶口瀑布景区依托得天独厚的冬季冰雪资源，将雄浑壮美的自然奇观与丰富多彩的迎新主题活动深度融合，各地游客奔赴母亲河畔，赏冰瀑、迎新年、祈福运，在滔滔黄河声中开启崭新一年。",
+      "topic_evidence": "1月推出免票惠民政策邀游客共赏黄河冬韵",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758919.shtml",
+      "original_title": "（走进中国乡村）西塞山前“古道热” 历史文脉赋能中国乡村新文旅",
+      "original_summary": "中新社浙江湖州1月2日电 题：西塞山前“古道热” 历史文脉赋能中国乡村新文旅",
+      "topic_evidence": "历史文脉赋能中国乡村新文旅",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758888.shtml",
+      "original_title": "台胞扎根厦门同安 一株“发光草”探路农业新赛道",
+      "original_summary": "中新社厦门1月2日电 题：台胞扎根厦门同安 一株“发光草”探路农业新赛道",
+      "topic_evidence": "台胞扎根厦门同安 一株“发光草”探路农业新赛道",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-industry-local",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758908.shtml",
+      "original_title": "高铁串起冰雪廊道 伊春铁力打造冬季旅游新场景",
+      "original_summary": "中新网黑龙江铁力1月2日电 题：高铁串起冰雪廊道 伊春铁力打造冬季旅游新场景",
+      "topic_evidence": "高铁串起冰雪廊道 伊春铁力打造冬季旅游新场景",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758865.shtml",
+      "original_title": "四川泸州市泸县发生4.2级地震 暂未收到伤损报告",
+      "original_summary": "中新社成都1月2日电 (记者 岳依桐)2027年1月2日7时45分，四川省泸州市泸县发生4.2级地震。据泸县县委宣传部消息，目前当地暂未收到伤损报告，民众生活一切如常。",
+      "topic_evidence": "四川省泸州市泸县发生4.2级地震",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758913.shtml",
+      "original_title": "吉林梅河口灾后重建见闻：新居暖意浓 踏实迎新年",
+      "original_summary": "中新网吉林梅河口1月2日电 题：吉林梅河口灾后重建见闻：新居暖意浓 踏实迎新年",
+      "topic_evidence": "吉林梅河口灾后重建见闻：新居暖意浓 踏实迎新年",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "china",
+      "subsection": "china-society-law",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758850.shtml",
+      "original_title": "贵州石阡：九村众筹办刨汤宴 百桌千人热闹过元旦",
+      "original_summary": "中新网贵州石阡1月2日电 (黎祖艳 钱昌江 杨佳骏)元旦假期首日，贵州省石阡县村味广场暖意融融，一场百桌千人刨汤宴热闹开席。与以往一户一寨自办刨汤不同，这场宴席由甘溪乡九个村共同举办，大家自发众筹食材，围坐共享热气腾腾的刨汤，在浓浓烟火气与邻里温情中欢度元旦假期。",
+      "topic_evidence": "这场宴席由甘溪乡九个村共同举办，大家自发众筹食材",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+      "original_title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+      "original_summary": "Multistrategy hedge fund giant D.E. Shaw & Co. notched one of its best annual gains last year while many of its peers were whipsawed by volatile bond markets and growing doubts over the boom in artificial intelligence stocks.",
+      "topic_evidence": "notched one of its best annual gains last year",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "market",
+        "markets",
+        "stock",
+        "stocks",
+        "bond"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts",
+      "original_title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
+      "original_summary": "Asian stocks are expected to face a selloff when they open on Monday after the latest US-Israel attack on Iran, and the impact of the strike on the oil market is likely to determine the duration and intensity of the retreat, according to analysts.",
+      "topic_evidence": "Asian stocks are expected to face a selloff when they open on Monday after the latest US-Israel attack on Iran",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "market",
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "original_title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "original_summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+      "topic_evidence": "Crude prices spiked on offshore platforms like Hyperliquid",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "market",
+        "markets"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "original_title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "original_summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+      "topic_evidence": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "stock",
+        "stocks"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "markets-assets",
+      "url": "https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
+      "original_title": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
+      "original_summary": "",
+      "topic_evidence": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "stock"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/peru-inflation-exceeds-all-forecasts-after-surprise-rate-hold",
+      "original_title": "Peru Inflation Exceeds All Forecasts After Surprise Rate Hold",
+      "original_summary": "Inflation in Peru’s capital accelerated more than expected in December, reaching its fastest pace since 2023 and stepping up pressure on the central bank to tighten monetary policy after last month’s dovish hold.",
+      "topic_evidence": "Inflation in Peru’s capital accelerated more than expected in December",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "inflation",
+        "central bank"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/indonesia-s-prabowo-to-visit-ambani-s-refinery-for-fuel-talks",
+      "original_title": "Indonesia’s Prabowo to Visit Ambani’s Refinery for Fuel Talks",
+      "original_summary": "Indonesian President Prabowo Subianto plans to visit billionaire Mukesh Ambani’s refinery complex in western India this month as Southeast Asia’s largest economy seeks to secure fuel supplies and deepen economic ties with New Delhi, according to people familiar with the matter.",
+      "topic_evidence": "Indonesian President Prabowo Subianto plans to visit billionaire Mukesh Ambani’s refinery complex in western India this month",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "economy"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "original_title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "original_summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "topic_evidence": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+      "original_title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+      "original_summary": "Indian state-run companies and banks have raised $33.9 billion over seven months through a special central bank facility that reduced hedging costs on their overseas borrowings, helping fuel a record surge in offshore debt sales.",
+      "topic_evidence": "Indian state-run companies and banks have raised $33.9 billion over seven months through a special central bank facility",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "central bank"
+      ]
+    },
+    {
+      "section": "finance",
+      "subsection": "macro-policy",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
+      "original_title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
+      "original_summary": "Canadian Prime Minister Mark Carney faces another decision about whether he should retaliate against US tariffs after the White House opened up a new front in the trade battle between the two countries.",
+      "topic_evidence": "after the White House opened up a new front in the trade battle between the two countries",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "original_title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+      "original_summary": "“After we married, we both started saving for retirement.”",
+      "topic_evidence": "Should they get a share of his $650,000 401(k)?",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "finance",
+      "subsection": "wealth-regulation",
+      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "original_title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "original_summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "topic_evidence": "My sister emptied my parents’ $1.8 million estate.",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply",
+      "original_title": "What if the bottleneck is software demand, not supply?",
+      "original_summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 552 # Comments: 495",
+      "topic_evidence": "What if the bottleneck is software demand, not supply?",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "software"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "original_title": "The frustrations of Show HN in the AI age",
+      "original_summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 349 # Comments: 214",
+      "topic_evidence": "The frustrations of Show HN in the AI age",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": true,
+      "source_keyword_matches": [
+        "ai"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "tech-opinion",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "original_title": "Newer Claude seems more willing to implement user tracking",
+      "original_summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 289 # Comments: 105",
+      "topic_evidence": "Newer Claude seems more willing to implement user tracking",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": true,
+      "quote_keyword_match": false,
+      "source_keyword_matches": []
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://news.ycombinator.com/item?id=51149801",
+      "original_title": "Ask HN: Print magazines worth supporting?",
+      "original_summary": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting. Comments URL: https://news.ycombinator.com/item?id=51149801 Points: 105 # Comments: 158",
+      "topic_evidence": "Ask HN: Print magazines worth supporting?",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "original_title": "Tell HN: Travis CI shutting down by July 2027",
+      "original_summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform. The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then. Comments URL: https://news.ycombinator.com/item?id=51150413 Points: 371 # Comments: 97",
+      "topic_evidence": "Travis CI shutting down by July 2027",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    },
+    {
+      "section": "opinion",
+      "subsection": "community-discussion",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "original_title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "original_summary": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 219 # Comments: 124",
+      "topic_evidence": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "status": "accepted",
+      "reason": "",
+      "semantic_topic_approved": false,
+      "quote_keyword_match": false,
+      "source_keyword_matches": [
+        "comments"
+      ]
+    }
+  ],
+  "topic_review": [
+    {
+      "id": "ai-tech/ai-products/https://news.ycombinator.com/item?id=51147014",
+      "section": "AI 与大模型",
+      "subsection": "AI 产品与平台",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "original_title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "original_summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops. With all of that in mind, what tools and models are you using to avoid vendor lock in? Comments URL: https://news.ycombinator.com/item?id=51147014 Points: 450 # Comments: 410",
+      "topic_evidence": "What tools are you using to avoid AI lock in?",
+      "approved": true,
+      "evidence": "What tools are you using to avoid AI lock in?",
+      "reason": "中文：帖子围绕选择 AI 工具和模型以避免供应商锁定，直接涉及 AI 产品与平台的依赖问题。 English: The thread is about choosing AI tools and models to avoid vendor lock-in, directly addressing AI product and platform dependency."
+    },
+    {
+      "id": "ai-tech/ai-products/https://huggingface.co/blog/agentic-resource-discovery",
+      "section": "AI 与大模型",
+      "subsection": "AI 产品与平台",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "original_title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "original_summary": "",
+      "topic_evidence": "Connecting Agents to the World's Open Data",
+      "approved": true,
+      "evidence": "Connecting Agents to the World's Open Data",
+      "reason": "中文：介绍连接智能体与开放数据的 ARD 1.0 和 Banyan。 English: Introduces ARD 1.0 and Banyan for connecting agents to open data."
+    },
+    {
+      "id": "ai-tech/ai-research-governance/https://arxiv.org/abs/2612.49335",
+      "section": "AI 与大模型",
+      "subsection": "研究与治理",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "original_title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "original_summary": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios: a non-inferiority test on task success, a zero-tolerance guardrail on prohibited writes, device budgets and a provenance audit. Across ten preregistered held-out gate runs (8,980 episodes) on an Apple M4 Pro laptop, configuration passes alone trade quality for speed, while passes that change what is computed do not: against the strongest uncompiled baseline, the same 4B model with full reasoning (81.0%), a plan-workflow build of a mixture-of-experts model with 3B active parameters scores 99.7% at 0.21x its median latency, and a distilled 0.8B student 100% at 0.10x. The gate rejected three runs that won on speed and accuracy, and we show that the per-example negative-flip criterion used for regression-free model updates cannot pass stochastic agents. It also passed a student that solved only 21% of three request types it never saw in training, so gates for specialized agents must be stratified by request type.",
+      "topic_evidence": "Tool-Using LLM Agents on Edge Devices",
+      "approved": true,
+      "evidence": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "reason": "中文：arXiv 论文提出面向边缘设备工具调用型 LLM 智能体的编译器 Assayer，属于 AI 研究。 English: arXiv paper presents Assayer, a compiler for tool-using LLM agents on edge devices; fits AI research."
+    },
+    {
+      "id": "ai-tech/ai-research-governance/https://arxiv.org/abs/2612.49353",
+      "section": "AI 与大模型",
+      "subsection": "研究与治理",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "original_title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "original_summary": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting. Our pipeline uses helper LLMs to compare the group-conditional behavioral distributions of a target LLM. Our helper LLMs propose candidate user groups that may be affected, generate synthetic probing prompts, formulate hypotheses about behavioral differences, and score responses of the target LLM. We then identify the most differentiating behaviors and the most differently treated user groups. We evaluate our pipeline on currently published model organisms of hidden behavior, including AuditBench. Our pipeline detects the hidden group-conditional behavior and identifies the affected user group in 17 of 28 audits (AUC 0.72-0.77) but it also yields too many false positives for fully automated detection. Our work shows how helper LLMs can be used to automate the discovery of hidden behavior that targets specific user groups.",
+      "topic_evidence": "covertly treating certain user groups differently",
+      "approved": true,
+      "evidence": "We present a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting.",
+      "reason": "中文：研究提出发现 LLM 隐蔽群体条件行为的流程，属于 AI 安全与治理研究。 English: Study presents a pipeline to discover covert group-conditional behavior in LLMs, fitting AI safety and governance research."
+    },
+    {
+      "id": "science-tech/science-research/https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+      "section": "科技与科学",
+      "subsection": "科学研究",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+      "original_title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+      "original_summary": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors of this ancient lineage.",
+      "topic_evidence": "Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors",
+      "approved": true,
+      "evidence": "Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors of this ancient lineage.",
+      "reason": "中文：关于澳大利亚古鳄类灭绝及人类可能作用的研究报道，属于科学研究。 English: Research report on extinct Australasian crocodilians and possible human role, fitting science research."
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/dotell",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/dotell",
+      "original_title": "DoTell",
+      "original_summary": "An endless canvas where AI maps out your ideas Discussion | Link",
+      "topic_evidence": "An endless canvas where AI maps out your ideas",
+      "approved": true,
+      "evidence": "An endless canvas where AI maps out your ideas",
+      "reason": "中文：Product Hunt 条目明确描述 AI 思路画布产品 DoTell。 English: Product Hunt entry clearly describes the AI idea-canvas product DoTell."
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/lucebox",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/lucebox",
+      "original_title": "Lucebox",
+      "original_summary": "Run your coding agents on a box under your desk Discussion | Link",
+      "topic_evidence": "Run your coding agents on a box under your desk",
+      "approved": true,
+      "evidence": "Run your coding agents on a box under your desk",
+      "reason": "中文：Product Hunt 条目明确描述本地运行编码智能体的产品 Lucebox。 English: Product Hunt entry clearly describes Lucebox for running coding agents on a local box."
+    },
+    {
+      "id": "startup-product/new-products/https://www.producthunt.com/products/blober-io",
+      "section": "创业与产品",
+      "subsection": "新产品与增长",
+      "url": "https://www.producthunt.com/products/blober-io",
+      "original_title": "Blober.io",
+      "original_summary": "Move files between 25+ clouds, iCloud and Proton included Discussion | Link",
+      "topic_evidence": "Move files between 25+ clouds, iCloud and Proton included",
+      "approved": true,
+      "evidence": "Move files between 25+ clouds, iCloud and Proton included",
+      "reason": "中文：Product Hunt 条目明确描述跨云文件迁移产品 Blober.io。 English: Product Hunt entry clearly describes Blober.io for moving files across clouds."
+    },
+    {
+      "id": "startup-product/funding-ma/https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are",
+      "section": "创业与产品",
+      "subsection": "融资与并购",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are",
+      "original_title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "original_summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+      "topic_evidence": "Nearly 190 new unicorns were minted in 2026",
+      "approved": true,
+      "evidence": "Nearly 190 new unicorns were minted in 2026",
+      "reason": "中文：报道汇总 2026 年新晋独角兽及其融资估值事件。 English: Report lists 2026 startup unicorns, a funding and valuation event."
+    },
+    {
+      "id": "world/geopolitics/https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "地缘与安全",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "original_title": "What we know about US and Israel's latest strikes on Iran",
+      "original_summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "topic_evidence": "US says it dropped the 'Mother of All Bombs' on Iran",
+      "approved": true,
+      "evidence": "US says it dropped the 'Mother of All Bombs' on Iran",
+      "reason": "中文：报道美以对伊朗最新打击及所投掷弹药，属于地缘安全。 English: Report covers latest US-Israeli strikes on Iran and munitions used, fitting geopolitics and security."
+    },
+    {
+      "id": "world/geopolitics/https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "地缘与安全",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "original_title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "original_summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "topic_evidence": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "approved": true,
+      "evidence": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "reason": "中文：报道古巴就美方打击中无人机用途作出回应，属于地缘安全。 English: Report covers Cuba's response on drones targeted in US strikes, fitting geopolitics and security."
+    },
+    {
+      "id": "world/government-policy/https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+      "section": "国际事务",
+      "subsection": "政府与政策",
+      "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+      "original_title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+      "original_summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
+      "topic_evidence": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+      "approved": true,
+      "evidence": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
+      "reason": "中文：报道美国民主党议员拟推动国会行动、弹劾条款并阻止战争拨款，属于政府政策。 English: Report covers US Democratic lawmakers' congressional push, impeachment articles and war-funding block, fitting government and policy."
+    },
+    {
+      "id": "world/government-policy/https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "section": "国际事务",
+      "subsection": "政府与政策",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "original_title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "original_summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Canada-Mexico Agreement on trade, the ⁠tariff will apply only to the value of non-US content in the vehicle or part, the White House said. Continue reading...",
+      "topic_evidence": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+      "approved": true,
+      "evidence": "Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%",
+      "reason": "中文：报道特朗普政府将加拿大汽车及零部件关税提高至35%，属于政府贸易政策。 English: Report covers Trump administration raising Canadian auto and parts tariffs to 35%, fitting government trade policy."
+    },
+    {
+      "id": "world/global-society/https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "original_title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "original_summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "topic_evidence": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "approved": true,
+      "evidence": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "reason": "中文：报道克什米尔村民在雪崩后自行搜救，属于全球社会与灾害。 English: Report covers Kashmiri villagers searching for avalanche survivors, fitting global society and disaster."
+    },
+    {
+      "id": "world/global-society/https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "section": "国际事务",
+      "subsection": "全球社会",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "original_title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "original_summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "topic_evidence": "One year on from deadly Swiss ski resort fire",
+      "approved": true,
+      "evidence": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "reason": "中文：报道瑞士滑雪场火灾一周年纪念与伤者重建生活，属于全球社会。 English: Report covers one-year commemoration and survivors rebuilding after Swiss ski resort fire, fitting global society."
+    },
+    {
+      "id": "china/china-policy/https://www.chinanews.com.cn/gn/2027/01-02/10758881.shtml",
+      "section": "中国观察",
+      "subsection": "政策与监管",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758881.shtml",
+      "original_title": "近镜头｜团结一心 拼搏进取",
+      "original_summary": "“2027年将召开党的二十一大”“人民军队还将迎来百年华诞”，聆听习近平总书记发表新年贺词，2027年的两件大事引人瞩目。",
+      "topic_evidence": "“2027年将召开党的二十一大”“人民军队还将迎来百年华诞”",
+      "approved": false,
+      "evidence": "“2027年将召开党的二十一大”“人民军队还将迎来百年华诞”",
+      "reason": "中文：原文是新年贺词及宣传活动报道，未呈现具体政府行动、制度或政策讨论，不适合政策与监管栏目。 English: The item is a New Year speech/propaganda feature without a specific government action, institution or policy discussion; not suitable for policy and regulation."
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2027/01-02/10758845.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758845.shtml",
+      "original_title": "元旦假期黄河壶口瀑布冰瀑美景引客来 1月推出免票惠民政策邀游客共赏黄河冬韵",
+      "original_summary": "中新网陕西宜川1月2日电 (记者 阿琳娜)元旦假期，陕西黄河壶口瀑布景区依托得天独厚的冬季冰雪资源，将雄浑壮美的自然奇观与丰富多彩的迎新主题活动深度融合，各地游客奔赴母亲河畔，赏冰瀑、迎新年、祈福运，在滔滔黄河声中开启崭新一年。",
+      "topic_evidence": "1月推出免票惠民政策邀游客共赏黄河冬韵",
+      "approved": true,
+      "evidence": "1月推出免票惠民政策邀游客共赏黄河冬韵",
+      "reason": "中文：报道壶口瀑布冬季旅游及景区免票惠民安排，属于地方文旅产业。 English: Report covers Hukou Waterfall winter tourism and free-ticket arrangement, fitting local cultural tourism industry."
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2027/01-02/10758919.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758919.shtml",
+      "original_title": "（走进中国乡村）西塞山前“古道热” 历史文脉赋能中国乡村新文旅",
+      "original_summary": "中新社浙江湖州1月2日电 题：西塞山前“古道热” 历史文脉赋能中国乡村新文旅",
+      "topic_evidence": "历史文脉赋能中国乡村新文旅",
+      "approved": true,
+      "evidence": "历史文脉赋能中国乡村新文旅",
+      "reason": "中文：报道古道历史文脉带动乡村文旅，属于地方文旅产业。 English: Report covers historical heritage boosting rural cultural tourism, fitting local cultural tourism industry."
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/gn/2027/01-02/10758888.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758888.shtml",
+      "original_title": "台胞扎根厦门同安 一株“发光草”探路农业新赛道",
+      "original_summary": "中新社厦门1月2日电 题：台胞扎根厦门同安 一株“发光草”探路农业新赛道",
+      "topic_evidence": "台胞扎根厦门同安 一株“发光草”探路农业新赛道",
+      "approved": true,
+      "evidence": "台胞扎根厦门同安 一株“发光草”探路农业新赛道",
+      "reason": "中文：报道台胞在厦门同安发展农业新项目，属于地方农业产业。 English: Report covers a Taiwan compatriot developing a new agricultural project in Xiamen, fitting local agricultural industry."
+    },
+    {
+      "id": "china/china-industry-local/https://www.chinanews.com.cn/sh/2027/01-02/10758908.shtml",
+      "section": "中国观察",
+      "subsection": "产业与地方",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758908.shtml",
+      "original_title": "高铁串起冰雪廊道 伊春铁力打造冬季旅游新场景",
+      "original_summary": "中新网黑龙江铁力1月2日电 题：高铁串起冰雪廊道 伊春铁力打造冬季旅游新场景",
+      "topic_evidence": "高铁串起冰雪廊道 伊春铁力打造冬季旅游新场景",
+      "approved": true,
+      "evidence": "高铁串起冰雪廊道 伊春铁力打造冬季旅游新场景",
+      "reason": "中文：报道高铁带动伊春铁力冬季旅游新场景，属于地方文旅产业。 English: Report covers high-speed rail enabling winter tourism in Tieli, fitting local cultural tourism industry."
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2027/01-02/10758865.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758865.shtml",
+      "original_title": "四川泸州市泸县发生4.2级地震 暂未收到伤损报告",
+      "original_summary": "中新社成都1月2日电 (记者 岳依桐)2027年1月2日7时45分，四川省泸州市泸县发生4.2级地震。据泸县县委宣传部消息，目前当地暂未收到伤损报告，民众生活一切如常。",
+      "topic_evidence": "四川省泸州市泸县发生4.2级地震",
+      "approved": true,
+      "evidence": "四川省泸州市泸县发生4.2级地震",
+      "reason": "中文：报道四川泸县4.2级地震及暂无伤损，属于社会灾害新闻。 English: Report covers the 4.2-magnitude earthquake in Luxian and no reported damage, fitting society news."
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2027/01-02/10758913.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758913.shtml",
+      "original_title": "吉林梅河口灾后重建见闻：新居暖意浓 踏实迎新年",
+      "original_summary": "中新网吉林梅河口1月2日电 题：吉林梅河口灾后重建见闻：新居暖意浓 踏实迎新年",
+      "topic_evidence": "吉林梅河口灾后重建见闻：新居暖意浓 踏实迎新年",
+      "approved": true,
+      "evidence": "吉林梅河口灾后重建见闻：新居暖意浓 踏实迎新年",
+      "reason": "中文：报道梅河口灾后重建和新居生活，属于社会民生。 English: Report covers post-disaster reconstruction and new housing in Meihekou, fitting society and livelihoods."
+    },
+    {
+      "id": "china/china-society-law/https://www.chinanews.com.cn/sh/2027/01-02/10758850.shtml",
+      "section": "中国观察",
+      "subsection": "社会与法治",
+      "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758850.shtml",
+      "original_title": "贵州石阡：九村众筹办刨汤宴 百桌千人热闹过元旦",
+      "original_summary": "中新网贵州石阡1月2日电 (黎祖艳 钱昌江 杨佳骏)元旦假期首日，贵州省石阡县村味广场暖意融融，一场百桌千人刨汤宴热闹开席。与以往一户一寨自办刨汤不同，这场宴席由甘溪乡九个村共同举办，大家自发众筹食材，围坐共享热气腾腾的刨汤，在浓浓烟火气与邻里温情中欢度元旦假期。",
+      "topic_evidence": "这场宴席由甘溪乡九个村共同举办，大家自发众筹食材",
+      "approved": true,
+      "evidence": "这场宴席由甘溪乡九个村共同举办，大家自发众筹食材",
+      "reason": "中文：报道九村众筹举办元旦刨汤宴的社区活动，属于社会民生。 English: Report covers a community New Year banquet crowdfunded by nine villages, fitting society and livelihoods."
+    },
+    {
+      "id": "finance/macro-policy/https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "section": "财经理财",
+      "subsection": "宏观与政策",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "original_title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "original_summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "topic_evidence": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "approved": true,
+      "evidence": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "reason": "中文：发布美联储联邦公开市场委员会会议纪要，属于宏观政策。 English: Publishes FOMC meeting minutes, fitting macro policy."
+    },
+    {
+      "id": "finance/macro-policy/https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
+      "section": "财经理财",
+      "subsection": "宏观与政策",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
+      "original_title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
+      "original_summary": "Canadian Prime Minister Mark Carney faces another decision about whether he should retaliate against US tariffs after the White House opened up a new front in the trade battle between the two countries.",
+      "topic_evidence": "after the White House opened up a new front in the trade battle between the two countries",
+      "approved": true,
+      "evidence": "Canadian Prime Minister Mark Carney faces another decision about whether he should retaliate against US tariffs after the White House opened up a new front in the trade battle between the two countries.",
+      "reason": "中文：报道美国汽车零部件关税给加拿大总理卡尼带来的政策与贸易决策压力，属于宏观贸易政策。 English: Report covers policy and trade pressure on Canada's PM from US auto-parts tariffs, fitting macro trade policy."
+    },
+    {
+      "id": "finance/wealth-regulation/https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "section": "财经理财",
+      "subsection": "理财与监管",
+      "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "original_title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+      "original_summary": "“After we married, we both started saving for retirement.”",
+      "topic_evidence": "Should they get a share of his $650,000 401(k)?",
+      "approved": true,
+      "evidence": "Should they get a share of his $650,000 401(k)?",
+      "reason": "中文：讨论再婚家庭中 401(k) 继承安排，属于个人理财与遗产规划。 English: Discusses 401(k) inheritance in a blended family, fitting personal finance and estate planning."
+    },
+    {
+      "id": "finance/wealth-regulation/https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "section": "财经理财",
+      "subsection": "理财与监管",
+      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "original_title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "original_summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "topic_evidence": "My sister emptied my parents’ $1.8 million estate.",
+      "approved": true,
+      "evidence": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "reason": "中文：讨论亲属侵占父母遗产的案件与理财、法律问题，属于理财与监管。 English: Discusses a relative emptying parents' estate and related financial/legal issues, fitting wealth and regulation."
+    },
+    {
+      "id": "opinion/tech-opinion/https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "section": "观点与社论",
+      "subsection": "技术观点",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "original_title": "Newer Claude seems more willing to implement user tracking",
+      "original_summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 289 # Comments: 105",
+      "topic_evidence": "Newer Claude seems more willing to implement user tracking",
+      "approved": true,
+      "evidence": "Newer Claude seems more willing to implement user tracking",
+      "reason": "中文：评论文章讨论新版 Claude 对实现用户追踪的意愿，属于技术观点。 English: Opinion piece discusses newer Claude being more willing to implement user tracking, fitting tech opinion."
+    }
+  ],
+  "topic_approvals": [
+    [
+      "ai-tech",
+      "ai-products",
+      "https://huggingface.co/blog/agentic-resource-discovery"
+    ],
+    [
+      "ai-tech",
+      "ai-products",
+      "https://news.ycombinator.com/item?id=51147014"
+    ],
+    [
+      "ai-tech",
+      "ai-research-governance",
+      "https://arxiv.org/abs/2612.49335"
+    ],
+    [
+      "ai-tech",
+      "ai-research-governance",
+      "https://arxiv.org/abs/2612.49353"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/gn/2027/01-02/10758888.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2027/01-02/10758845.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2027/01-02/10758908.shtml"
+    ],
+    [
+      "china",
+      "china-industry-local",
+      "https://www.chinanews.com.cn/sh/2027/01-02/10758919.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2027/01-02/10758850.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2027/01-02/10758865.shtml"
+    ],
+    [
+      "china",
+      "china-society-law",
+      "https://www.chinanews.com.cn/sh/2027/01-02/10758913.shtml"
+    ],
+    [
+      "finance",
+      "macro-policy",
+      "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney"
+    ],
+    [
+      "finance",
+      "macro-policy",
+      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+    ],
+    [
+      "finance",
+      "wealth-regulation",
+      "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories"
+    ],
+    [
+      "finance",
+      "wealth-regulation",
+      "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
+    ],
+    [
+      "opinion",
+      "tech-opinion",
+      "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+    ],
+    [
+      "science-tech",
+      "science-research",
+      "https://www.sciencedaily.com/releases/2026/12/261222065132.htm"
+    ],
+    [
+      "startup-product",
+      "funding-ma",
+      "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/blober-io"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/dotell"
+    ],
+    [
+      "startup-product",
+      "new-products",
+      "https://www.producthunt.com/products/lucebox"
+    ],
+    [
+      "world",
+      "geopolitics",
+      "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "geopolitics",
+      "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "global-society",
+      "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
+    ],
+    [
+      "world",
+      "government-policy",
+      "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss"
+    ],
+    [
+      "world",
+      "government-policy",
+      "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+    ]
+  ]
+}
